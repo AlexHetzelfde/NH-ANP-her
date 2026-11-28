@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-11-28T17:30:37.168Z",
+  "gegenereerdOp": "2026-11-28T17:45:29.601Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -425,7 +425,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-11-28T11:15:35.237Z",
-      "gecontroleerdOp": "2026-11-28T15:45:25.909Z",
+      "gecontroleerdOp": "2026-11-28T17:45:29.601Z",
       "bronTitel": "Duels afgelast vanwege het weer ⚽️- UPDATE",
       "bronLengte": 1158,
       "checklist": {
@@ -465,7 +465,7 @@
       "ai": false,
       "controle": "geen-ai",
       "eerstGezienOp": "2026-11-28T11:15:35.237Z",
-      "gecontroleerdOp": "2026-11-28T15:45:25.909Z",
+      "gecontroleerdOp": "2026-11-28T17:45:29.601Z",
       "bronTitel": "Stroomstoring in Kwadijk",
       "bronLengte": 310,
       "huishoudens": 50,
@@ -506,6 +506,45 @@
         "percentage": 25
       },
       "tagVersie": 2
+    },
+    {
+      "id": "a314b9f627-v1",
+      "groepId": "a314b9f627",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/rietbrand-in-westzijderveld-brandstichting-vermoed/",
+      "kop": "Rietbrand achter Vermaning Westzaan, brandstichting vermoed",
+      "tekst": null,
+      "rubriek": "112",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-11-27T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 139,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-11-28T17:45:29.601Z",
+      "gecontroleerdOp": "2026-11-28T17:45:29.601Z",
+      "bronTitel": "Rietbrand achter Vermaning Westzaan, brandstichting vermoed",
+      "bronLengte": 845,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true
     },
     {
       "id": "065f632a73-v1",
@@ -607,7 +646,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-11-28T13:45:24.745Z",
-      "gecontroleerdOp": "2026-11-28T15:45:25.909Z",
+      "gecontroleerdOp": "2026-11-28T17:45:29.601Z",
       "bronTitel": "Vuurwerkpost onderschept in Wormerveer",
       "bronLengte": 1259,
       "checklist": {
@@ -647,7 +686,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-11-28T13:15:26.575Z",
-      "gecontroleerdOp": "2026-11-28T15:15:27.669Z",
+      "gecontroleerdOp": "2026-11-28T17:45:29.601Z",
       "bronTitel": "Vier centimeter ijs in Oostknollendam",
       "bronLengte": 747,
       "checklist": {
@@ -767,7 +806,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-11-28T10:45:26.409Z",
-      "gecontroleerdOp": "2026-11-28T15:15:27.669Z",
+      "gecontroleerdOp": "2026-11-28T17:45:29.601Z",
       "bronTitel": "De eerste schaatsmeters in het Twiske! 🎥",
       "bronLengte": 544,
       "checklist": {
@@ -847,7 +886,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-11-28T09:15:26.772Z",
-      "gecontroleerdOp": "2026-11-28T15:45:25.909Z",
+      "gecontroleerdOp": "2026-11-28T17:45:29.601Z",
       "bronTitel": "Twee roltrappen Station Zaandam stilgezet na ernstig ongeval in Amsterdam",
       "bronLengte": 1304,
       "checklist": {
