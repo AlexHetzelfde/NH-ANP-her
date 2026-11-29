@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-11-29T07:45:25.185Z",
+  "gegenereerdOp": "2026-11-29T08:00:43.845Z",
   "alertModus": "log",
   "bronnen": {
     "ibabs-collegeberichten": {
@@ -159,12 +159,12 @@
   },
   "bronnenZonderRubriek": [],
   "gemini": {
-    "dag": "2026-11-28",
-    "gebruikt": 43,
+    "dag": "2026-11-29",
+    "gebruikt": 0,
     "wachtTot": null,
     "modellen": {
       "gemini-flash-lite-latest": {
-        "gebruikt": 43,
+        "gebruikt": 0,
         "wachtTot": null
       },
       "gemini-3.1-flash-lite": {
@@ -499,10 +499,10 @@
         "uitgesteld": 0
       },
       "bewijsNieuw": 0,
-      "vergeten": 0,
+      "vergeten": 7,
       "tekstenOpgeruimd": 0,
       "tekstDekkingPct": 100,
-      "stukken": 782,
+      "stukken": 775,
       "bewijsStukken": 115,
       "kandidaten": 29,
       "metAnker": 29,
@@ -554,7 +554,7 @@
     "samengesteld": {
       "modus": "schaduw",
       "stukken": 91,
-      "groepen": 7,
+      "groepen": 5,
       "nieuw": 0,
       "bijgewerkt": 0,
       "ongewijzigd": 0,
@@ -562,7 +562,7 @@
       "aiGevraagd": 0,
       "aiNee": 0,
       "afgekeurd": 0,
-      "uitgesteld": 7,
+      "uitgesteld": 5,
       "geenAI": 0
     },
     "besluitenlijst": {
@@ -580,7 +580,7 @@
     "verslag": {
       "modus": "schaduw",
       "vergaderingen": 3,
-      "gecontroleerd": 0,
+      "gecontroleerd": 2,
       "verslagGevonden": 0,
       "aiGevraagd": 0,
       "onderwerpen": 0,
