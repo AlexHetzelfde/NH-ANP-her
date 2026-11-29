@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-11-29T21:30:43.091Z",
+  "gegenereerdOp": "2026-11-29T21:45:26.083Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -10,17 +10,17 @@
     "formule": "v4-22806000",
     "routes": "r1-d3346bca",
     "tekst": {
-      "werklijst": 120,
+      "werklijst": 43,
       "lokaal": 0,
-      "opgehaald": 77,
+      "opgehaald": 40,
       "mislukt": 3,
-      "uitgesteld": 40
+      "uitgesteld": 0
     },
     "bewijsNieuw": 0,
     "vergeten": 0,
     "tekstenOpgeruimd": 0,
     "tekstDekkingPct": 100,
-    "stukken": 863,
+    "stukken": 903,
     "bewijsStukken": 121,
     "kandidaten": 107,
     "metAnker": 107,
@@ -38,9 +38,9 @@
     },
     "rood": 5,
     "verhalen": {
-      "stukken": 912,
-      "verhalen": 727,
-      "metMeerStukken": 89,
+      "stukken": 929,
+      "verhalen": 743,
+      "metMeerStukken": 90,
       "bijgesneden": 0,
       "teGroot": 0,
       "aiGevraagd": 0,
@@ -53,162 +53,11 @@
   },
   "top": [
     {
-      "key": "a:8c44e84a45",
+      "key": "a:4ddf026de7",
       "soort": "agenda",
-      "kop": "Santa aan de Zaan route",
-      "S": 0.48,
-      "Sa": 0.48,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.89,
-      "Kp": 0.55,
-      "n": 9,
-      "dagen": 7,
-      "bronnen": 3,
-      "ankers": [
-        "santa",
-        "route"
-      ],
-      "bewijs": [
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-11-01T23:00:00.000Z",
-          "c": 0.66,
-          "plek": "intro",
-          "titel": "Eerste Arend Bloem-race: 70 kanoërs varen trainingsrondje van overleden kampioen"
-        },
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-11-09T23:00:00.000Z",
-          "c": 0.66,
-          "plek": "intro",
-          "titel": "Zaanse Olifantenpaadjes XXVIII: Schildersbuurt Zaandam"
-        },
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-11-26T23:00:00.000Z",
-          "c": 0.65,
-          "plek": "intro",
-          "titel": "Hoogspanning Assendelft: raad unaniem tegen, verdeeld over aanpak"
-        },
-        {
-          "bron": "nh-actueel",
-          "datum": "2026-11-05T10:34:53.000Z",
-          "c": 0.63,
-          "plek": "intro",
-          "titel": "9 overheidspartijen zetten volgende stap voor nieuwe doorfietsroutes"
-        },
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-11-02T23:00:00.000Z",
-          "c": 0.63,
-          "plek": "intro",
-          "titel": "Wanneer zijn de Sinterklaasintochten van 2026?"
-        }
-      ]
-    },
-    {
-      "key": "a:1d3ddb80b8",
-      "soort": "agenda",
-      "kop": "Luchtige lezingen in De Vuister",
-      "S": 0.34,
-      "Sa": 0.34,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.08,
-      "Kp": 0.06,
-      "n": 5,
-      "dagen": 3,
-      "bronnen": 2,
-      "ankers": [
-        "vuister",
-        "luchtig",
-        "lezing"
-      ],
-      "bewijs": [
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-11-29T21:30:43.091Z",
-          "c": 0.89,
-          "plek": "kop",
-          "titel": "Seniorenbingo De Vuister"
-        },
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-11-29T21:30:43.091Z",
-          "c": 0.89,
-          "plek": "kop",
-          "titel": "Sinterklaasfeest in De Vuister"
-        },
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-10-31T23:00:00.000Z",
-          "c": 0.77,
-          "plek": "intro",
-          "titel": "Waarheen: Theater Terra, CONNECTED VII, Wereldvrouwen 🎙"
-        },
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-11-13T23:00:00.000Z",
-          "c": 0.64,
-          "plek": "intro",
-          "titel": "Aan de Molenwerf (Westerkoog) klaar voor oplevering #bouwmarathon"
-        },
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-11-28T23:00:00.000Z",
-          "c": 0.4,
-          "plek": "tekst",
-          "titel": "Waarheen: The Smiths, Aarde, klankbeleving 🎙"
-        }
-      ]
-    },
-    {
-      "key": "a:636f396070",
-      "soort": "agenda",
-      "kop": "Kerstmarkt Oostzaan",
-      "S": 0.27,
-      "Sa": 0.27,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.23,
-      "Kp": 0.23,
-      "n": 3,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "kerstmarkt"
-      ],
-      "bewijs": [
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-11-29T21:30:43.091Z",
-          "c": 1,
-          "plek": "kop",
-          "titel": "Kerstmarkt Krommenie"
-        },
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-11-29T21:30:43.091Z",
-          "c": 1,
-          "plek": "kop",
-          "titel": "Kerstmarkt Westerwatering"
-        },
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-11-29T21:30:43.091Z",
-          "c": 0.78,
-          "plek": "intro",
-          "titel": "Wintermarkt in Dickens Stijl"
-        }
-      ]
-    },
-    {
-      "key": "a:567263ea05",
-      "soort": "agenda",
-      "kop": "Winterse vaartocht door het Wormer- en Jisperveld",
-      "S": 0.18,
-      "Sa": 0.18,
+      "kop": "Probieren Bierproefcafé",
+      "S": 0.26,
+      "Sa": 0.26,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
@@ -217,25 +66,23 @@
       "dagen": 2,
       "bronnen": 2,
       "ankers": [
-        "jisperveld",
-        "vartocht",
-        "winters",
-        "wormer"
+        "bierproefcaf",
+        "probier"
       ],
       "bewijs": [
         {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-11-29T21:30:43.091Z",
-          "c": 1,
+          "bron": "DeOrkaan",
+          "datum": "2026-11-25T23:00:00.000Z",
+          "c": 0.88,
           "plek": "kop",
-          "titel": "Excursie vaartocht ‘Trekvogels en Overwinteraars’"
+          "titel": "Waarheen: Paul Haenen, cadeautjesmarkt, probieren"
         },
         {
-          "bron": "DeOrkaan",
-          "datum": "2026-11-05T23:00:00.000Z",
-          "c": 0.32,
-          "plek": "tekst",
-          "titel": "Waarheen: Janneke de Bijl, Natuurwerkdag, Wina Ricardo🎙"
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-11-29T21:30:43.091Z",
+          "c": 0.7,
+          "plek": "intro",
+          "titel": "Buurtlunch in de Kwaker"
         }
       ]
     },
@@ -317,90 +164,32 @@
       ]
     },
     {
-      "key": "a:0918079e80",
+      "key": "a:567263ea05",
       "soort": "agenda",
-      "kop": "Garage Uitverkoop",
-      "S": 0.16,
-      "Sa": 0.16,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0,
-      "Kp": 0,
-      "n": 2,
-      "dagen": 2,
-      "bronnen": 2,
-      "ankers": [
-        "uitverkop",
-        "garag"
-      ],
-      "bewijs": [
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-11-07T23:00:00.000Z",
-          "c": 0.8,
-          "plek": "intro",
-          "titel": "Waarheen: Kolf, sjoelmiddag, Harp on Fire 🎙"
-        },
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-11-29T21:30:43.091Z",
-          "c": 0.78,
-          "plek": "intro",
-          "titel": "Hans van de Stadt verkoopt"
-        }
-      ]
-    },
-    {
-      "key": "a:8816ac2d7f",
-      "soort": "agenda",
-      "kop": "Indieplayground Zeevonk a/d Zaan",
+      "kop": "Winterse vaartocht door het Wormer- en Jisperveld",
       "S": 0.14,
       "Sa": 0.14,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.14,
-      "Kp": 0.14,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "zevonk",
-        "indieplayground"
-      ],
-      "bewijs": [
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-11-29T21:30:43.091Z",
-          "c": 0.89,
-          "plek": "kop",
-          "titel": "Indieplayground Wave Invasion!"
-        }
-      ]
-    },
-    {
-      "key": "a:4ddf026de7",
-      "soort": "agenda",
-      "kop": "Probieren Bierproefcafé",
-      "S": 0.13,
-      "Sa": 0.13,
-      "Sp": 0,
-      "route": "aanhoudend",
       "K": 0,
       "Kp": 0,
       "n": 1,
       "dagen": 1,
       "bronnen": 1,
       "ankers": [
-        "bierproefcaf",
-        "probier"
+        "jisperveld",
+        "vartocht",
+        "winters",
+        "wormer",
+        "poelboerderij"
       ],
       "bewijs": [
         {
-          "bron": "DeOrkaan",
-          "datum": "2026-11-25T23:00:00.000Z",
-          "c": 0.88,
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-11-29T21:30:43.091Z",
+          "c": 0.87,
           "plek": "kop",
-          "titel": "Waarheen: Paul Haenen, cadeautjesmarkt, probieren"
+          "titel": "Excursie vaartocht ‘Trekvogels en Overwinteraars’"
         }
       ]
     },
@@ -426,9 +215,68 @@
         {
           "bron": "waarheen-deorkaan-agenda",
           "datum": "2026-11-29T21:30:43.091Z",
-          "c": 0.86,
+          "c": 0.87,
           "plek": "kop",
           "titel": "Pepernoten Bingo"
+        }
+      ]
+    },
+    {
+      "key": "a:013c8c7800",
+      "soort": "agenda",
+      "kop": "Winter bij de Poelboerderij",
+      "S": 0.13,
+      "Sa": 0.13,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0,
+      "Kp": 0,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "poelboerderij",
+        "winter"
+      ],
+      "bewijs": [
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-11-29T21:30:43.091Z",
+          "c": 0.7,
+          "plek": "intro",
+          "titel": "Winterse vaartocht door het Wormer- en Jisperveld"
+        }
+      ]
+    },
+    {
+      "key": "a:3773e103de",
+      "soort": "agenda",
+      "kop": "Rondleiding over het Hembrugterrein",
+      "S": 0.12,
+      "Sa": 0.12,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0,
+      "Kp": 0,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "hembrugterrein",
+        "rondleiding",
+        "koude",
+        "orlog",
+        "munitiefabriek",
+        "militair",
+        "industri"
+      ],
+      "bewijs": [
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-11-29T21:30:43.091Z",
+          "c": 0.68,
+          "plek": "intro",
+          "titel": "Hembrug bij Nacht"
         }
       ]
     },
@@ -516,7 +364,7 @@
         {
           "bron": "DeOrkaan",
           "datum": "2026-11-17T23:00:00.000Z",
-          "c": 0.76,
+          "c": 0.77,
           "plek": "intro",
           "titel": "Westzaan weer Sint-dorp 🎥"
         }
@@ -542,7 +390,7 @@
         {
           "bron": "DeOrkaan",
           "datum": "2026-11-17T23:00:00.000Z",
-          "c": 0.76,
+          "c": 0.77,
           "plek": "intro",
           "titel": "Westzaan weer Sint-dorp 🎥"
         }
@@ -666,6 +514,35 @@
       ]
     },
     {
+      "key": "a:0918079e80",
+      "soort": "agenda",
+      "kop": "Garage Uitverkoop",
+      "S": 0.02,
+      "Sa": 0.02,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0,
+      "Kp": 0,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "uitverkop",
+        "garag",
+        "berend",
+        "zuiderkerkstrat"
+      ],
+      "bewijs": [
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-11-07T23:00:00.000Z",
+          "c": 0.69,
+          "plek": "intro",
+          "titel": "Waarheen: Kolf, sjoelmiddag, Harp on Fire 🎙"
+        }
+      ]
+    },
+    {
       "key": "a:4b9ea65ea4",
       "soort": "agenda",
       "kop": "Maling Academie Najaar 2026 - Schrijf u in!!",
@@ -747,33 +624,6 @@
           "c": 0.3,
           "plek": "tekst",
           "titel": "Waarheen: Kolf, sjoelmiddag, Harp on Fire 🎙"
-        }
-      ]
-    },
-    {
-      "key": "a:dbae59cdee",
-      "soort": "agenda",
-      "kop": "Reptielen bij ZNMC",
-      "S": 0.01,
-      "Sa": 0.01,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0,
-      "Kp": 0,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "reptiel",
-        "znmc"
-      ],
-      "bewijs": [
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-11-01T23:00:00.000Z",
-          "c": 0.71,
-          "plek": "intro",
-          "titel": "De Orkaan in 2 minuten: 2 november 🎧"
         }
       ]
     },
@@ -977,15 +827,14 @@
         "vermaning",
         "klankbeleving",
         "oplad",
-        "klank",
         "zintuig",
         "prikkel",
-        "stilt",
         "ertus",
         "klankschal",
         "shaker",
         "windgong",
-        "oceandrum"
+        "oceandrum",
+        "ontspan"
       ],
       "bewijs": []
     },
@@ -1097,7 +946,10 @@
         "grotouder",
         "dartussenin",
         "uitprober",
-        "vermak"
+        "vermak",
+        "proev",
+        "plezier",
+        "inspirati"
       ],
       "bewijs": []
     },
@@ -1190,6 +1042,79 @@
         "sustainability",
         "zwitsers",
         "nagel"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "a:ccd628496c",
+      "soort": "agenda",
+      "kop": "Beth & Flo",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "beth",
+        "virtuos",
+        "pianospel",
+        "absurdistisch",
+        "sprankelend"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "a:097ffe18c4",
+      "soort": "agenda",
+      "kop": "Een historische pakjesavond vol humor, muziek en romantiek",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0.1,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "pakjesavond",
+        "romantiek",
+        "zankamer",
+        "kwast",
+        "nikolasvorstelling",
+        "nikolasavond",
+        "brethuis",
+        "humor",
+        "honig",
+        "historisch",
+        "grachtenpand",
+        "onvervalst"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "a:54e622bfc6",
+      "soort": "agenda",
+      "kop": "Nick Schilder",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "schilder",
+        "taylor",
+        "mclean",
+        "singer",
+        "dylan"
       ],
       "bewijs": []
     }
@@ -3890,6 +3815,14 @@
         "n": 3,
         "bronnen": 1
       },
+      "a:4ddf026de7": {
+        "kop": "Probieren Bierproefcafé",
+        "S": 0.26,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 2,
+        "bronnen": 2
+      },
       "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/5857fce2-a78f-4232-addd-59124d3fe2c6": {
         "kop": "Bewonersreactie Gouwpark – eerst niet-bewoners weren en daarna meten",
         "S": 0.24,
@@ -3954,17 +3887,25 @@
         "n": 1,
         "bronnen": 1
       },
-      "a:4ddf026de7": {
-        "kop": "Probieren Bierproefcafé",
+      "a:522df7bca5": {
+        "kop": "Sinterklaas-Kerst Bingo",
         "S": 0.13,
         "route": "aanhoudend",
         "K": 0,
         "n": 1,
         "bronnen": 1
       },
-      "a:522df7bca5": {
-        "kop": "Sinterklaas-Kerst Bingo",
+      "a:013c8c7800": {
+        "kop": "Winter bij de Poelboerderij",
         "S": 0.13,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:3773e103de": {
+        "kop": "Rondleiding over het Hembrugterrein",
+        "S": 0.12,
         "route": "aanhoudend",
         "K": 0,
         "n": 1,
@@ -4047,22 +3988,6 @@
         "S": 0.02,
         "route": "aanhoudend",
         "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:17ea10e19c": {
-        "kop": "Invordering dwangsom m.b.t. locatie Kopermolenstraat 44 te Zaandam",
-        "S": 0.02,
-        "route": "aanhoudend",
-        "K": 0.15,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:1e60368618": {
-        "kop": "United We Shine",
-        "S": 0.02,
-        "route": "aanhoudend",
-        "K": 0.04,
         "n": 1,
         "bronnen": 1
       }
