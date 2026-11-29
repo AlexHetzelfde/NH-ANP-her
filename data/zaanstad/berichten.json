@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-11-29T09:30:45.140Z",
+  "gegenereerdOp": "2026-11-29T09:45:29.309Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -405,6 +405,45 @@
     }
   ],
   "berichten": [
+    {
+      "id": "83232c61bc-v1",
+      "groepId": "83232c61bc",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/zaanse-zeysan-13-heeft-de-snelste-vingers-van-nederland/",
+      "kop": "Zaanse Zeysan (13) heeft de snelste vingers van Nederland",
+      "tekst": null,
+      "rubriek": "ONW",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-11-28T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 530,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-11-29T09:45:29.309Z",
+      "gecontroleerdOp": "2026-11-29T09:45:29.309Z",
+      "bronTitel": "Zaanse Zeysan (13) heeft de snelste vingers van Nederland",
+      "bronLengte": 3144,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": 1172,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true
+    },
     {
       "id": "fadd3af76a-v1",
       "groepId": "fadd3af76a",
