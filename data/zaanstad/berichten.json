@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-11-29T11:30:49.783Z",
+  "gegenereerdOp": "2026-11-29T11:45:26.052Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -405,6 +405,45 @@
     }
   ],
   "berichten": [
+    {
+      "id": "ec230226ce-v1",
+      "groepId": "ec230226ce",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/fototijdreis-zuiderkerk-zaandam/",
+      "kop": "Fototijdreis: Zuiderkerk Zaandam",
+      "tekst": null,
+      "rubriek": "CUL",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-11-28T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 679,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-11-29T11:45:26.052Z",
+      "gecontroleerdOp": "2026-11-29T11:45:26.052Z",
+      "bronTitel": "Fototijdreis: Zuiderkerk Zaandam",
+      "bronLengte": 4448,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true
+    },
     {
       "id": "37fdb5c844-v1",
       "groepId": "37fdb5c844",
