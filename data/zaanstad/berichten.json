@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-11-29T09:00:44.847Z",
+  "gegenereerdOp": "2026-11-29T09:15:26.565Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -465,7 +465,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-11-29T07:15:26.181Z",
-      "gecontroleerdOp": "2026-11-29T07:15:26.181Z",
+      "gecontroleerdOp": "2026-11-29T09:15:26.565Z",
       "bronTitel": "Zie de maan… (in de Bomenbuurt natuurlijk)",
       "bronLengte": 835,
       "checklist": {
@@ -484,6 +484,36 @@
       "analyse": true,
       "alleenAgenda": true,
       "tagVersie": 2
+    },
+    {
+      "id": "e5b7ebce7b-v1",
+      "groepId": "e5b7ebce7b",
+      "versie": 1,
+      "url": "https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-11-28-2d23d7",
+      "kop": "Stroomstoring in Zaandam",
+      "tekst": null,
+      "rubriek": "112",
+      "tagBron": "bron",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-11-28T22:24:00.000Z",
+      "heeftTijd": true,
+      "woorden": 51,
+      "afgekapt": false,
+      "bronId": "stroomstoringkaart",
+      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
+      "ai": false,
+      "controle": "geen-ai",
+      "eerstGezienOp": "2026-11-29T09:15:26.565Z",
+      "gecontroleerdOp": "2026-11-29T09:15:26.565Z",
+      "bronTitel": "Stroomstoring in Zaandam",
+      "bronLengte": 370,
+      "huishoudens": 25,
+      "ernst": {
+        "huishoudens": 25,
+        "piek": 200,
+        "percentage": 13
+      }
     },
     {
       "id": "4aa95ba328-v3",
@@ -616,7 +646,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-11-28T17:45:29.601Z",
-      "gecontroleerdOp": "2026-11-29T07:15:26.181Z",
+      "gecontroleerdOp": "2026-11-29T09:15:26.565Z",
       "bronTitel": "Rietbrand achter Vermaning Westzaan, brandstichting vermoed",
       "bronLengte": 845,
       "checklist": {
@@ -736,7 +766,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-11-28T13:45:24.745Z",
-      "gecontroleerdOp": "2026-11-29T07:15:26.181Z",
+      "gecontroleerdOp": "2026-11-29T09:15:26.565Z",
       "bronTitel": "Vuurwerkpost onderschept in Wormerveer",
       "bronLengte": 1259,
       "checklist": {
@@ -776,7 +806,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-11-28T13:15:26.575Z",
-      "gecontroleerdOp": "2026-11-29T07:15:26.181Z",
+      "gecontroleerdOp": "2026-11-29T09:15:26.565Z",
       "bronTitel": "Vier centimeter ijs in Oostknollendam",
       "bronLengte": 747,
       "checklist": {
@@ -896,7 +926,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-11-28T10:45:26.409Z",
-      "gecontroleerdOp": "2026-11-29T07:15:26.181Z",
+      "gecontroleerdOp": "2026-11-29T09:15:26.565Z",
       "bronTitel": "De eerste schaatsmeters in het Twiske! 🎥",
       "bronLengte": 544,
       "checklist": {
