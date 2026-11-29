@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-11-29T21:15:27.587Z",
+  "gegenereerdOp": "2026-11-29T21:30:43.091Z",
   "alertModus": "log",
   "bronnen": {
     "ibabs-collegeberichten": {
@@ -153,6 +153,12 @@
     "stroomstoringkaart": {
       "laatsteScrape": "2026-11-29T21:15:27.587Z",
       "gevonden": 2,
+      "opeenvolgendLeeg": 0,
+      "opeenvolgendFout": 0
+    },
+    "waarheen-deorkaan-agenda": {
+      "laatsteScrape": "2026-11-29T21:30:43.091Z",
+      "gevonden": 120,
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0
     }
@@ -412,14 +418,14 @@
   },
   "laatsteRun": {
     "agenda": {
-      "nieuw": 0,
+      "nieuw": 120,
       "bijgewerkt": 0,
       "behouden": 48,
       "verdwenen": 0,
       "verlopen": 0,
       "uitBerichten": 34,
       "uitCamera": 3,
-      "zichtbaar": 70,
+      "zichtbaar": 188,
       "verborgen": 14,
       "inAfwachting": 0
     },
@@ -492,20 +498,20 @@
       "formule": "v4-22806000",
       "routes": "r1-d3346bca",
       "tekst": {
-        "werklijst": 0,
+        "werklijst": 120,
         "lokaal": 0,
-        "opgehaald": 0,
-        "mislukt": 0,
-        "uitgesteld": 0
+        "opgehaald": 77,
+        "mislukt": 3,
+        "uitgesteld": 40
       },
       "bewijsNieuw": 0,
       "vergeten": 0,
       "tekstenOpgeruimd": 0,
       "tekstDekkingPct": 100,
-      "stukken": 783,
+      "stukken": 863,
       "bewijsStukken": 121,
-      "kandidaten": 13,
-      "metAnker": 13,
+      "kandidaten": 107,
+      "metAnker": 107,
       "zonderAnker": 0,
       "afgelast": 0,
       "dubbel": 0,
@@ -520,9 +526,9 @@
       },
       "rood": 5,
       "verhalen": {
-        "stukken": 835,
-        "verhalen": 656,
-        "metMeerStukken": 87,
+        "stukken": 912,
+        "verhalen": 727,
+        "metMeerStukken": 89,
         "bijgesneden": 0,
         "teGroot": 0,
         "aiGevraagd": 0,
@@ -568,7 +574,7 @@
     "besluitenlijst": {
       "modus": "schaduw",
       "vergaderingen": 3,
-      "gecontroleerd": 0,
+      "gecontroleerd": 1,
       "besluitenlijstGevonden": 0,
       "aiGevraagd": 0,
       "alineasAI": 0,
