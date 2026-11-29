@@ -26,6 +26,28 @@
       "url": "https://zaanstad.bestuurlijkeinformatie.nl/Calendar",
       "soort": "agenda",
       "rustig": true
+    },
+    {
+      "id": "waarheen-deorkaan-agenda",
+      "naam": "waarheen-deorkaan-agenda",
+      "categorie": "lokaal",
+      "type": "gemini-recept",
+      "url": "https://waarheen.deorkaan.nl/agenda/",
+      "soort": "agenda",
+      "selectors": {
+        "itemSelector": "a.event-card",
+        "titelSelector": "h2",
+        "linkSelector": "self",
+        "datumSelector": ".date",
+        "datumAttribuut": null,
+        "samenvattingSelector": null,
+        "fotoSelector": "img",
+        "fotoAttribuut": "src"
+      },
+      "paginering": {
+        "soort": "patroon",
+        "patroon": "https://waarheen.deorkaan.nl/agenda/page/{n}/"
+      }
     }
   ]
 }
