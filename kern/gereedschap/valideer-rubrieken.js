@@ -73,11 +73,11 @@ function valideer(data, bronnen) {
   return { fouten, waarschuwingen };
 }
 
-function main() {
+// Controleert de rubrieken.json van één gemeente samen met die van _regio, zoals zanp.js ze leest.
+// Geeft { data, fouten, waarschuwingen, pad } of beëindigt het script bij een kapot of ontbrekend bestand.
+function controleerGemeente(id, arg) {
   const gemeenten = require("../basis/gemeenten");
-  const arg = process.argv[2];
-  // Zonder argument: de rubrieken.json van de gemeente samen met die van _regio, zoals zanp.js ze leest.
-  const paden = arg ? [arg] : gemeenten.bronMappen(gemeenten.STANDAARD_GEMEENTE).map((m) => gemeenten.pad(m, "rubrieken.json")).filter((p) => fs.existsSync(p));
+  const paden = arg ? [arg] : gemeenten.bronMappen(id).map((m) => gemeenten.pad(m, "rubrieken.json")).filter((p) => fs.existsSync(p));
   let data = null;
   for (const p of paden) {
     let doc;
@@ -90,24 +90,42 @@ function main() {
     data = data ? { ...data, bronnen: { ...doc.bronnen, ...data.bronnen } } : doc;
   }
   if (!data) {
-    console.error("::error::Geen rubrieken.json gevonden.");
+    console.error(`::error::Geen rubrieken.json gevonden voor ${id}.`);
     process.exit(1);
+  }
+  // De rubriekenlijst is er één voor het hele systeem (die van de standaardgemeente). Een gemeente
+  // die alleen een deel "bronnen" heeft, gebruikt die lijst.
+  if (!Array.isArray(data.rubrieken) || data.rubrieken.length === 0) {
+    const standaard = gemeenten.pad(gemeenten.STANDAARD_GEMEENTE, "rubrieken.json");
+    if (fs.existsSync(standaard)) data = { ...data, rubrieken: JSON.parse(fs.readFileSync(standaard, "utf-8")).rubrieken };
   }
   // Dezelfde lijst als zanp.js gebruikt: alle bronnen van de gemeente en van _regio.
   let bronnen = null;
   try {
-    bronnen = gemeenten.bronnenVoor();
+    bronnen = gemeenten.bronnenVoor(id);
   } catch (fout) {
-    console.warn(`De bronbestanden konden niet geladen worden (${fout.message}); de kruiscontrole wordt overgeslagen.`);
+    console.warn(`De bronbestanden van ${id} konden niet geladen worden (${fout.message}); de kruiscontrole wordt overgeslagen.`);
   }
-  const { fouten, waarschuwingen } = valideer(data, bronnen);
-  waarschuwingen.forEach((w) => console.log(`::warning file=gemeenten/zaanstad/rubrieken.json::${w}`));
-  fouten.forEach((f) => console.error(`::error file=gemeenten/zaanstad/rubrieken.json::${f}`));
-  if (fouten.length) {
-    console.error(`\n✗ rubrieken.json heeft ${fouten.length} fout(en).`);
+  return { data, ...valideer(data, bronnen), pad: `gemeenten/${id}/rubrieken.json` };
+}
+
+function main() {
+  const gemeenten = require("../basis/gemeenten");
+  const arg = process.argv[2];
+  // Zonder argument: elke gemeente samen met _regio. Met een pad: alleen dat bestand, voor de standaardgemeente.
+  const ids = arg ? [gemeenten.STANDAARD_GEMEENTE] : gemeenten.gemeenteIds().filter((id) => gemeenten.heeftEigenMap(id));
+  let aantalFouten = 0;
+  for (const id of ids) {
+    const { data, fouten, waarschuwingen, pad } = controleerGemeente(id, arg);
+    waarschuwingen.forEach((w) => console.log(`::warning file=${pad}::${w}`));
+    fouten.forEach((f) => console.error(`::error file=${pad}::${f}`));
+    aantalFouten += fouten.length;
+    if (!fouten.length) console.log(`✓ rubrieken.json is in orde (${Object.keys(data.bronnen).length} bronnen${waarschuwingen.length ? `, ${waarschuwingen.length} waarschuwing(en)` : ""}; gemeente ${id}).`);
+  }
+  if (aantalFouten) {
+    console.error(`\n✗ rubrieken.json heeft ${aantalFouten} fout(en).`);
     process.exit(1);
   }
-  console.log(`✓ rubrieken.json is in orde (${Object.keys(data.bronnen).length} bronnen${waarschuwingen.length ? `, ${waarschuwingen.length} waarschuwing(en)` : ""}).`);
 }
 
 if (require.main === module) main();

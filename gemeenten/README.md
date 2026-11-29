@@ -23,7 +23,7 @@ toelichting voor mensen en worden bij het inlezen weggelaten. Ze mogen overal st
 
 ## Welk bestand waarvoor
 
-- **Nieuws van een site toevoegen?** `nieuws.json`, via de workflow "Bron toevoegen" of met de hand.
+- **Nieuws van een site toevoegen?** `nieuws.json`, via "Bron toevoegen" (zie hieronder) of met de hand.
   Staat de bron voor meerdere gemeenten (provincie, veiligheidsregio, ...), zet hem dan in
   `_regio/nieuws.json`.
 - **Agenda?** `agenda.json`, bronnen met `soort: "agenda"`: die leveren agendapunten.
@@ -36,6 +36,34 @@ toelichting voor mensen en worden bij het inlezen weggelaten. Ze mogen overal st
   bronvalidatie laten zulke bronnen met rust (`EIGEN_SCRAPER_TYPES` in `kern/basis/gemeenten.js`).
 - **Elke bron heeft ook een regel in `rubrieken.json`** (tag, herkomst, prioriteit), in dezelfde map
   als de bron. `node gereedschap/valideer-rubrieken.js` (in `kern/`) meldt het als die ontbreekt.
+
+## Bronnen toevoegen (een of meer tegelijk)
+
+Gebruik de knop **+** bovenin de website (of open een issue met het formulier "Bron toevoegen" op
+GitHub). Je plakt een of meer urls, kiest eventueel gemeente(n), onderwerp, herkomst en soort, en tikt
+op GitHub op "Submit new issue". De workflow `bron-toevoegen.yml` bewijst per bron dat hij werkt en
+voegt hem dan toe, een voor een. De uitkomst per bron komt als reactie onder het issue. Voor een enkele
+url kan het ook handmatig vanuit de Actions-tab.
+
+Waar de bron terechtkomt (`kern/gereedschap/voeg-bron-toe.js`):
+
+| Keuze | Bestand | Koppeling in `gemeenten.json` |
+|---|---|---|
+| Precies één gemeente, en die heeft een eigen map | `gemeenten/<id>/nieuws.json` of `agenda.json` | die gemeente |
+| Meerdere gemeenten of "hele regio" | `gemeenten/_regio/nieuws.json` of `agenda.json` | die gemeenten, of `"*"` |
+| Eén gemeente zonder eigen map (nu alles behalve Zaanstad) | `gemeenten/_regio/...` | die gemeente |
+| Niets gekozen en ZANP herkent geen gemeente | `gemeenten/_regio/...` | geen (de berichten staan bij "Alles") |
+
+- Zonder gekozen gemeente stelt ZANP er zelf een voor: eerst op de domeinnaam (purmerend.nl), dan op de
+  plaatsnamen in de berichten waarmee de bron is bewezen (`kern/gereedschap/dekking.js`).
+- Waarom `_regio` voor een gemeente zonder eigen map? Een run haalt `_regio` altijd mee. Een bron in een
+  map waar nog geen run voor draait, zou stil nooit worden opgehaald.
+- De instellingen van de bron (onderwerp, herkomst, prioriteit) komen in `rubrieken.json` van dezelfde
+  map; de koppeling aan de gemeente(n) in `gemeenten.json` onder `bronnen`.
+- De lijsten in het formulier (gemeenten, onderwerpen) worden gemaakt uit `gemeenten.json` en
+  `rubrieken.json` door de workflow "Formulier bijwerken". Wijzig die lijsten dus daar, niet in
+  `.github/ISSUE_TEMPLATE/bron-toevoegen.yml`.
+- De AI bij het toevoegen is Flash-Lite (`GEMINI_MODELLEN` in de workflow), niet Flash.
 
 ## De volgorde van de bronnen
 
@@ -50,3 +78,8 @@ Maak `gemeenten/<id>/` met `gemeente.json` (naam, plaatsen, iBabs-adres, bronvol
 en `rubrieken.json`. Zie "Wat nog NIET per gemeente is" in `docs/ARCHITECTUUR.md` voor wat daarna nog
 nagelopen moet worden. De tests (`kern/tests/gemeenten.test.js`) laten zien dat een tweede gemeente
 wordt opgepikt samen met `_regio`, zonder dat Zaanstad verandert.
+
+Zodra een gemeente een eigen map heeft, komen nieuwe bronnen voor alleen die gemeente daar terecht
+("Bron toevoegen" ziet dat vanzelf aan `gemeente.json`). Bronnen die er al in `_regio` stonden blijven
+daar; verplaatsen kan met de hand (bron en rubrieken-regel mee, de koppeling in `gemeenten.json`
+blijft gelijk).

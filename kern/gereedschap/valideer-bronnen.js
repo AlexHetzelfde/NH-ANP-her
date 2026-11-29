@@ -1,6 +1,6 @@
 // valideer-bronnen.js
 //
-// Controleert de bronbestanden van de gemeente (nieuws.json, agenda.json, signalering.json en
+// Controleert de bronbestanden van alle gemeenten (nieuws.json, agenda.json, signalering.json en
 // _regio) op fouten vóór elke commit. Bronnen met een eigen scraper worden niet gecontroleerd.
 //
 // Sinds de "schone tekst"-ronde (2026-10-13): "detailSelector" wordt
@@ -12,7 +12,8 @@
 //    Zonder deze toevoeging faalde valideer-bronnen.js op die configuratie.
 
 const cheerio = require("cheerio");
-const bronnen = require("../basis/gemeenten").gewoneBronnen();
+// Alle gemeenten en _regio, niet alleen de standaardgemeente: een bron in een andere map moet ook gecontroleerd worden.
+const bronnen = require("../basis/gemeenten").gewoneBronnenAlle();
 const { geldigeTypes, scraperVoorType } = require("../scrapers/scraper-register");
 const { normaliseerUrl } = require("./bron-poort");
 

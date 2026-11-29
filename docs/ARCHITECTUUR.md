@@ -57,7 +57,7 @@ alleen die aan.
 | `verwerking/` | berichten verwerken zonder AI: `tags.js`, `koppel.js`, `agenda-regels.js`, `agenda-poort.js` (de poort: staat er een toekomstige datum in?), `aanbesteding-regels.js`, `camera-reeks.js`, `patronen.js`, `tekstarchief.js`, `tekstopschoning.js` |
 | `signalering/` | wat een bericht rood of belangrijk maakt: `alert-regels.js`, `bron-rood.js`, `jubileum.js`, `bewijs.js` (aandacht in andere media), `samengesteld.js`, `dossiers.js`, `cluster.js` (dubbel nieuws herkennen) en `prioriteit/` (score, routes, verhalen, geheugen) |
 | `functies/` | `agenda-signalering.js` (agendapunten uit het nieuws), en de raadsvergaderingen: `besluitenlijst.js` en `verslag.js` |
-| `gereedschap/` | bronnen beheren: `voeg-bron-toe.js`, `herstel-bronnen.js`, `valideer-bronnen.js`, `valideer-rubrieken.js` en hun hulpbestanden (`bron-ontdekking.js`, `bron-poort.js`, `bronnen-schrijver.js`, `gemini-recept-lus.js`) |
+| `gereedschap/` | bronnen beheren: `voeg-bron-toe.js`, `herstel-bronnen.js`, `valideer-bronnen.js`, `valideer-rubrieken.js` en hun hulpbestanden (`bron-ontdekking.js`, `bron-poort.js`, `bronnen-schrijver.js`, `gemini-recept-lus.js`, en voor "Bron toevoegen": `bronnen-invoer.js`, `bron-formulier.js`, `dekking.js`) |
 | `tests/` | alle unittests (`npm test` in `kern/`) |
 
 ## data/<gemeente>/
@@ -81,13 +81,15 @@ nieuw databestand hoeft nergens te worden aangemeld.
 | Workflow | Doet |
 |---|---|
 | `zanp-run.yml` | elk uur: controleren, `node zanp.js`, `data/zaanstad/` committen |
-| `bron-toevoegen.yml` | handmatig: een bron toevoegen en de bronbestanden + `rubrieken.json` committen |
+| `bron-toevoegen.yml` | via het formulier (issue) of handmatig: een of meer bronnen toevoegen, een voor een, en de bronbestanden, `rubrieken.json` en `gemeenten.json` committen |
+| `formulier-bijwerken.yml` | maakt het formulier "Bron toevoegen" opnieuw uit `gemeenten.json` en `rubrieken.json` |
 | `bron-herstellen.yml` | handmatig: een kapotte bron laten herstellen (maakt een pull request) |
 | `controle.yml` | bij elke push: syntaxis, bronnen, rubrieken en alle tests |
 
 ## Wat nog NIET per gemeente is
 
-De mappen, de bronnen, de plaatsen, het iBabs-adres en de data zijn per gemeente. De rest nog niet.
+De mappen, de bronnen, de plaatsen, het iBabs-adres en de data zijn per gemeente. "Bron toevoegen" weet
+waar een bron hoort (eigen map of `_regio`, zie `gemeenten/README.md`). De rest nog niet.
 Dit moet nagelopen worden voor een tweede gemeente werkt:
 
 - De AI-prompts die Zaanstreek noemen: `signalering/samengesteld.js`, `signalering/prioriteit/ai.js`,

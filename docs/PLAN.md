@@ -246,6 +246,36 @@ Pas oppakken na Fase 3, per stuk beslissen.
 - Fase 3: open
 - Fase 4 (prioriteit, rood): gebouwd, nog niet getest; draait in schaduwmodus
 
+### Bron toevoegen verbeterd 2026-11-29 (buiten de fasen om)
+
+Doel: bronnen voor meer gemeenten kunnen toevoegen, in de juiste map, met de gemeentekoppeling en
+meerdere urls tegelijk. Zie `gemeenten/README.md` voor hoe het werkt.
+
+- Gerepareerd: de keuzelijst voor het onderwerp in `bron-toevoegen.yml` bood BES en LOK aan (bestaan
+  niet) en miste GEM, WON, BED, 112, SPO en VER. Nu gelijk aan `rubrieken.json`, met een test die rood
+  wordt als ze uiteenlopen (`kern/tests/bron-toevoegen.test.js`).
+- Een nieuwe bron kwam altijd in `gemeenten/zaanstad/`, zonder koppeling in `gemeenten.json`, en de
+  instellingen altijd in het `rubrieken.json` van Zaanstad. Nu: eigen map of `_regio`, koppeling en
+  instellingen in de juiste map. `gemeenten.js` kreeg `alleBronnen`, `heeftEigenMap`, `koppelBron`
+  en `gemeentenMenu`; `rubrieken.js` kreeg `profielPad`; de validators lopen over alle gemeenten.
+- Meerdere urls in een run: `voeg-bron-toe.js` verwerkt een rij, een bron per keer, met een uitkomst per
+  bron (toegevoegd, vervangen, bestond al, twijfel, mislukt, ongeldig, uitgesteld). Feeds eerst. Maximaal
+  10 per run (`MAX_BRONNEN_PER_RUN`). Zegt Gemini HTTP 429, dan worden de overige pagina's uitgesteld.
+- De AI bij het toevoegen en herstellen is nu Flash-Lite (`GEMINI_MODELLEN: gemini-flash-lite-latest` in
+  beide workflows). Daarvoor gingen poging 2 tot 4 naar Flash, met een dagquotum van 20 dat de ZANP-run
+  ook nodig heeft. Een bron die alleen met het zwaardere model te redden is, mislukt nu; zie je dat
+  vaak, kijk dan naar `GEMINI_MODELLEN`.
+- Invoer: GitHub-issueformulier (`.github/ISSUE_TEMPLATE/bron-toevoegen.yml`, gemaakt door
+  `bron-formulier.js` via de workflow "Formulier bijwerken") en de knop + popup op de website
+  (`bron-popup.js`, `bron-popup.css`), die het formulier ingevuld opent. Alleen de eigenaar of een
+  medewerker kan een issue laten uitvoeren.
+- Gemeentevoorstel zonder AI (`dekking.js`): domeinnaam, dan plaatsnamen in de bewezen berichten.
+- Open: het onderwerp laten voorstellen door de AI (zou in de bestaande analysevraag kunnen, zonder extra
+  verzoek; niet gebouwd omdat het zonder echte Gemini-aanroepen niet te testen was). Nog niet op GitHub
+  zelf geprobeerd: het formulier (weergave en voorinvulling via de popup), het sluiten van het issue, het
+  pushen van `.github/ISSUE_TEMPLATE/` door `formulier-bijwerken.yml` en de echte Gemini-aanroepen met
+  alleen Flash-Lite. Probeer na het doorvoeren eerst een feed-url, daarna een gewone pagina.
+
 ### Bronnen toegevoegd 2026-11-16 (buiten de fasen om)
 
 - `veiligheidsregio-nieuws` (bronnen.js, type gemini-recept met selectors): nieuws van de Veiligheidsregio Zaanstreek-Waterland. Tag 112, herkomst officieel, prio 3, AI herschrijft. Gekoppeld in gemeenten.json aan zaanstad, waterland, wormerland, oostzaan, landsmeer, purmerend en edam-volendam (alleen de eerste pagina van de lijst wordt gelezen).

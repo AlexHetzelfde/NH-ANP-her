@@ -1,293 +1,470 @@
 // voeg-bron-toe.js
 //
-// Voegt een nieuwe bron toe aan de bronbestanden van de gemeente, en bewijst eerst dat die bron
-// werkt. Wordt gestart door de workflow "Bron toevoegen" (en kan ook lokaal).
+// Voegt een of meer nieuwe bronnen toe aan de bronbestanden, en bewijst eerst voor elke bron dat hij
+// werkt. Wordt gestart door de workflow "Bron toevoegen": vanuit het invulformulier (een GitHub-issue,
+// ook via de popup op de website) of met de hand vanuit de Actions-tab voor één url.
 //
-// Gebruik:
-//   node voeg-bron-toe.js <url> <bron-id> <categorie> [soort]
-//                         [--vervang] [--accepteer-twijfel]
+// Hoe een rij bronnen wordt verwerkt:
+//  - Eén bron per keer. Elke bron schrijft in dezelfde bestanden (nieuws.json, rubrieken.json,
+//    gemeenten.json), dus gelijktijdig verwerken geeft een wedstrijd om die bestanden.
+//  - Eerst de feed-urls (die kosten geen AI-verzoek), daarna de gewone pagina's.
+//  - Elke bron heeft een eigen uitkomst: toegevoegd, vervangen, bestond al, twijfel, mislukt, ongeldig
+//    of uitgesteld. Eén kapotte url stopt de rest niet.
+//  - Zegt Gemini "HTTP 429" (quotum op), dan worden de nog niet verwerkte pagina's uitgesteld in plaats
+//    van mislukt. Meer dan MAX_BRONNEN_PER_RUN (standaard 10) urls in één run: de rest wordt uitgesteld.
+//  - Tussen twee pagina's die AI gebruikten wacht het script PAUZE_MS (standaard 3 seconden).
 //
-//   categorie  lokaal | landelijk
-//   soort      auto (standaard) | nieuws | agenda
-//   --vervang  een bestaande bron met dit id mag worden vervangen
-//   --accepteer-twijfel  ook een twijfelachtige kandidaat toevoegen
+// Waar een nieuwe bron terechtkomt:
+//  - Precies één gemeente gekozen en die heeft een eigen map (gemeenten/<id>/gemeente.json):
+//    in nieuws.json of agenda.json van die gemeente.
+//  - Anders (meerdere gemeenten, "hele regio", een gemeente zonder eigen map, of geen gemeente
+//    herkend): in gemeenten/_regio/. Die map haalt elke run mee, dus de bron wordt altijd opgehaald.
+//  - De koppeling aan de gemeente(n) komt in gemeenten.json (\"bronnen\"), zodat de website de berichten bij
+//    de juiste gemeente toont. De instellingen (rubriek, herkomst, ...) komen in de rubrieken.json
+//    van dezelfde map.
 //
-// In Actions kunnen dezelfde opties als omgevingsvariabelen worden doorgegeven
-// (SOORT, VERVANG, ACCEPTEER_TWIJFEL, NAAM, RUBRIEK, HERKOMST, AGENDA_FILTER).
-//
-// Sinds de ZANP-fase-2-ronde (2026-10-26):
-//  - Een nieuwe bron moet verplicht een RUBRIEK hebben. Zonder geldige
-//    RUBRIEK stopt het script met een duidelijke foutmelding.
-//  - Een bestaande bron behoudt zijn rubriek als RUBRIEK "behouden" is.
+// Gebruik (de workflow regelt dit via omgevingsvariabelen):
+//   ISSUE_BODY       de tekst van het ingevulde formulier (zie bron-formulier.js)
+//   BRONNEN_REGELS   regels in het formaat van bronnen-invoer.js, met GEMEENTEN, RUBRIEK, HERKOMST, SOORT
+//                    als standaard
+//   BRON_URL, BRON_ID  een enkele bron (de handmatige workflow)
+//   node voeg-bron-toe.js <url> [bron-id] [categorie] [soort]   (oude manier, nog steeds mogelijk)
+//   Verder: GEMEENTEN, RUBRIEK, HERKOMST, SOORT, AGENDA_FILTER, VERVANG, ACCEPTEER_TWIJFEL,
+//   RESULTAAT_BESTAND (hier komt de uitkomst als tekst voor de reactie onder het issue),
+//   GEMINI_API_KEY en GEMINI_MODELLEN (de workflow zet dit op Flash-Lite).
 
-const { ontdekBron, maakRapport, schrijfStapSamenvatting, isDirecteFeed } = require("./bron-ontdekking");
-const { testBron, voorbeeldRegels, normaliseerUrl, telBinnenVenster } = require("./bron-poort");
+"use strict";
+
+const fs = require("fs");
+const gemeenten = require("../basis/gemeenten");
+const rubrieken = require("../basis/rubrieken");
 const { schrijfBron } = require("./bronnen-schrijver");
-const bronnen = require("../basis/gemeenten").gewoneBronnen();
-const { RUBRIEKEN, profielVoor, isBekendeBron, voegProfielToe } = require("../basis/rubrieken");
-const { beoordeelAgendaRelevantie } = require("../verwerking/agenda-regels");
+const { leesRegels, maakId } = require("./bronnen-invoer");
+const { leesIssue } = require("./bron-formulier");
+const { stelDekkingVoor } = require("./dekking");
 
 const GELDIGE_HERKOMSTEN = ["signaal", "officieel", "organisatie"];
 const GELDIGE_AGENDAFILTERS = ["alles", "eerste-of-jubileum"];
+const STATUS_ICOON = { toegevoegd: "✓", vervangen: "✓", bestond: "–", twijfel: "⚠️", mislukt: "✗", ongeldig: "✗", uitgesteld: "⏸" };
+const GESLAAGD = new Set(["toegevoegd", "vervangen"]);
 
-function leesArgumenten(argv) {
-  const positioneel = argv.filter((a) => !a.startsWith("--"));
-  const vlaggen = new Set(argv.filter((a) => a.startsWith("--")));
-  const [url, id, categorie, soort] = positioneel;
+const wacht = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+// De echte functies voor het ophalen en bewijzen van een bron. De tests geven eigen exemplaren mee.
+function echteDeps() {
+  const ontdekking = require("./bron-ontdekking");
+  const poort = require("./bron-poort");
   return {
-    url,
-    id,
-    categorie,
-    soort: (soort || process.env.SOORT || "auto").trim().toLowerCase(),
-    naam: (process.env.NAAM || "").trim() || null,
-    vervang: vlaggen.has("--vervang") || process.env.VERVANG === "true",
-    accepteerTwijfel: vlaggen.has("--accepteer-twijfel") || process.env.ACCEPTEER_TWIJFEL === "true",
-    rubriek: (process.env.RUBRIEK || "behouden").trim(),
-    herkomst: (process.env.HERKOMST || "behouden").trim().toLowerCase(),
-    agendaFilter: (process.env.AGENDA_FILTER || "behouden").trim().toLowerCase(),
+    ontdekBron: ontdekking.ontdekBron,
+    maakRapport: ontdekking.maakRapport,
+    isDirecteFeed: ontdekking.isDirecteFeed,
+    GEMINI_VERPLICHT_MELDING: ontdekking.GEMINI_VERPLICHT_MELDING,
+    testBron: poort.testBron,
+    voorbeeldRegels: poort.voorbeeldRegels,
+    normaliseerUrl: poort.normaliseerUrl,
+    telBinnenVenster: poort.telBinnenVenster,
+    beoordeelAgendaRelevantie: require("../verwerking/agenda-regels").beoordeelAgendaRelevantie,
   };
 }
 
-function bepaalZanpProfiel({ id, invoer, soort }) {
-  const huidig = isBekendeBron(id) ? profielVoor(id) : null;
+// Bepaalt de ZANP-instellingen van de bron: wat je opgeeft, anders wat er al is, anders de veilige
+// standaard (rubriek Zonder tag, herkomst onbekend, alleen kop en link).
+function bepaalZanpProfiel({ id, rubriek, herkomst, agendaFilter, soort }) {
+  const huidig = rubrieken.isBekendeBron(id) ? rubrieken.profielVoor(id) : null;
   const kies = (waarde, bestaandeWaarde, standaard) =>
-    waarde && waarde !== "behouden"
-      ? waarde
-      : bestaandeWaarde !== undefined && bestaandeWaarde !== null
-        ? bestaandeWaarde
-        : standaard;
+    waarde && waarde !== "behouden" ? waarde : bestaandeWaarde !== undefined && bestaandeWaarde !== null ? bestaandeWaarde : standaard;
 
-  const rubriek = kies(invoer.rubriek, huidig && huidig.rubriek, "ALG");
-  const herkomst = kies(invoer.herkomst, huidig && huidig.herkomst, "onbekend");
-  const agendaFilter =
-    soort === "agenda" ? kies(invoer.agendaFilter, huidig && huidig.agendaFilter, "alles") : undefined;
-  const mag = herkomst === "officieel" || herkomst === "organisatie";
-  const herschrijf = huidig && huidig.herkomst === herkomst ? huidig.herschrijf === true && mag : mag;
+  const gekozenRubriek = kies(rubriek, huidig && huidig.rubriek, "ALG");
+  const gekozenHerkomst = kies(herkomst, huidig && huidig.herkomst, "onbekend");
+  const gekozenFilter = soort === "agenda" ? kies(agendaFilter, huidig && huidig.agendaFilter, "alles") : undefined;
+  const mag = gekozenHerkomst === "officieel" || gekozenHerkomst === "organisatie";
+  const herschrijf = huidig && huidig.herkomst === gekozenHerkomst ? huidig.herschrijf === true && mag : mag;
   const prio =
-    huidig && huidig.herkomst === herkomst && Number.isInteger(huidig.prio)
-      ? huidig.prio
-      : herkomst === "organisatie"
-        ? 4
-        : 3;
-  return { rubriek, herkomst, herschrijf, prio, ...(agendaFilter ? { agendaFilter } : {}) };
+    huidig && huidig.herkomst === gekozenHerkomst && Number.isInteger(huidig.prio) ? huidig.prio : gekozenHerkomst === "organisatie" ? 4 : 3;
+  return { rubriek: gekozenRubriek, herkomst: gekozenHerkomst, herschrijf, prio, ...(gekozenFilter ? { agendaFilter: gekozenFilter } : {}) };
 }
 
-function stopMetFout(bericht, samenvatting) {
-  console.error(`\n✗ ${bericht}`);
-  schrijfStapSamenvatting(`### ✗ Bron niet toegevoegd\n\n${samenvatting || bericht}`);
-  process.exit(1);
+// Waar staat de regel van deze bron nu? Anders: het rubrieken.json van de map waar de bron komt.
+function zoekProfielPad(id, voorkeurMap) {
+  for (const map of [voorkeurMap, ...gemeenten.alleMappen().filter((m) => m !== voorkeurMap)]) {
+    const pad = rubrieken.profielPad(map);
+    if (!fs.existsSync(pad)) continue;
+    try {
+      const doc = JSON.parse(fs.readFileSync(pad, "utf-8"));
+      if (doc.bronnen && Object.prototype.hasOwnProperty.call(doc.bronnen, id)) return pad;
+    } catch {
+      /* een kapot bestand slaan we over; de validatie meldt het */
+    }
+  }
+  return rubrieken.profielPad(voorkeurMap);
 }
 
-async function main() {
-  const argumenten = leesArgumenten(process.argv.slice(2));
-  const { url, id, categorie, soort, naam, vervang, accepteerTwijfel } = argumenten;
+// In welke map komt een nieuwe bron? Zie de uitleg bovenin.
+function kiesMap(dekking) {
+  return Array.isArray(dekking) && dekking.length === 1 && gemeenten.heeftEigenMap(dekking[0]) ? dekking[0] : gemeenten.REGIO;
+}
 
-  if (!url || !id || !categorie) {
-    stopMetFout(
-      "Gebruik: node voeg-bron-toe.js <url> <bron-id> <categorie> [soort] [--vervang] [--accepteer-twijfel]"
-    );
-  }
-  if (!/^[a-z0-9][a-z0-9-]*$/i.test(id)) {
-    stopMetFout(`Bron-id "${id}" mag alleen letters, cijfers en streepjes bevatten.`);
-  }
-  if (!["lokaal", "landelijk"].includes(categorie)) {
-    stopMetFout(`Categorie "${categorie}" bestaat niet: kies lokaal of landelijk.`);
-  }
-  if (!["auto", "nieuws", "agenda"].includes(soort)) {
-    stopMetFout(`Soort "${soort}" bestaat niet: kies auto, nieuws of agenda.`);
-  }
+const naamVan = (menu, id) => (menu.find((g) => g.id === id) || { naam: id }).naam;
+const dekkingTekst = (menu, dekking) => (dekking === "*" ? "alle gemeenten" : dekking.map((id) => naamVan(menu, id)).join(", "));
 
-  const geldigeRubrieken = RUBRIEKEN.map((r) => r.code);
-  if (argumenten.rubriek !== "behouden" && !geldigeRubrieken.includes(argumenten.rubriek)) {
-    stopMetFout(
-      `Rubriek "${argumenten.rubriek}" bestaat niet. Kies uit: ${geldigeRubrieken.join(", ")}, of "behouden".`
-    );
-  }
-  if (argumenten.herkomst !== "behouden" && !GELDIGE_HERKOMSTEN.includes(argumenten.herkomst)) {
-    stopMetFout(
-      `Herkomst "${argumenten.herkomst}" bestaat niet: kies ${GELDIGE_HERKOMSTEN.join(", ")} of "behouden".`
-    );
-  }
-  if (argumenten.agendaFilter !== "behouden" && !GELDIGE_AGENDAFILTERS.includes(argumenten.agendaFilter)) {
-    stopMetFout(
-      `Agendafilter "${argumenten.agendaFilter}" bestaat niet: kies ${GELDIGE_AGENDAFILTERS.join(" of ")} of "behouden".`
-    );
-  }
+// Verwerkt één regel. Geeft altijd een uitkomst terug, gooit nooit.
+async function verwerkUrl(regel, ctx) {
+  const uit = { nr: regel.nr, url: regel.url, id: regel.id || null, status: "mislukt", reden: "", info: [], waarschuwingen: [], voorbeelden: "", rapport: "" };
   try {
-    if (!["http:", "https:"].includes(new URL(url).protocol)) throw new Error();
-  } catch {
-    stopMetFout(`"${url}" is geen geldige http(s)-url.`);
+    await verwerk(regel, ctx, uit);
+  } catch (fout) {
+    uit.status = "mislukt";
+    uit.reden = `Onverwachte fout: ${fout.message}`;
   }
+  return uit;
+}
 
-  const bestaand = bronnen.find((b) => b.id === id);
-  if (!bestaand && (!process.env.RUBRIEK || process.env.RUBRIEK === "behouden")) {
-    stopMetFout(
-      "Bij het toevoegen van een nieuwe bron is een rubriek verplicht. Geef de TAG op (kies uit: " + RUBRIEKEN.map((r) => r.code).join(", ") + ")."
-    );
+async function verwerk(regel, ctx, uit) {
+  const { deps, log, instellingen, menu } = ctx;
+  const alle = gemeenten.alleBronnen();
+
+  // Welk id? Een zelfgekozen id, anders het id van de bron met dezelfde url, anders een nieuw id uit de domeinnaam.
+  const metUrl = alle.find((x) => x.bron.url && deps.normaliseerUrl(x.bron.url) === deps.normaliseerUrl(regel.url));
+  const id = regel.id || (metUrl ? metUrl.bron.id : maakId(regel.url, new Set(alle.map((x) => x.bron.id))));
+  uit.id = id;
+  if (metUrl && metUrl.bron.id !== id) {
+    uit.status = "bestond";
+    uit.reden = `Deze url staat al in de bronbestanden bij de bron "${metUrl.bron.id}". Gebruik dat id met "vervangen" aan om hem te vervangen.`;
+    return;
   }
+  const bestaand = (alle.find((x) => x.bron.id === id) || {}).bron || null;
 
-  const genormaliseerdeUrl = normaliseerUrl(url);
-  const dubbeleBron = bronnen.find((b) => b.id !== id && normaliseerUrl(b.url) === genormaliseerdeUrl);
-  if (dubbeleBron) {
-    stopMetFout(
-      `Deze url staat al in de bronbestanden bij de bron "${dubbeleBron.id}". Gebruik het bestaande id "${dubbeleBron.id}" met "vervang" aan.`
-    );
+  const rubriek = regel.rubriek || instellingen.rubriek || null;
+  const herkomst = regel.herkomst || instellingen.herkomst || "behouden";
+  const soort = regel.soort || instellingen.soort || "auto";
+  const codes = rubrieken.RUBRIEKEN.map((r) => r.code);
+  if (!bestaand && (!rubriek || rubriek === "behouden")) {
+    uit.status = "ongeldig";
+    uit.reden = `Kies een onderwerp voor een nieuwe bron (${codes.join(", ")}), in de keuzelijst of op de regel: url | gemeenten | WON.`;
+    return;
+  }
+  if (rubriek && rubriek !== "behouden" && !codes.includes(rubriek)) {
+    uit.status = "ongeldig";
+    uit.reden = `Onderwerp "${rubriek}" bestaat niet. Kies uit: ${codes.join(", ")}.`;
+    return;
+  }
+  if (bestaand && gemeenten.EIGEN_SCRAPER_TYPES.has(bestaand.type)) {
+    uit.status = "ongeldig";
+    uit.reden = `De bron "${id}" heeft een eigen scraper en kan hier niet worden vervangen.`;
+    return;
   }
 
   if (bestaand) {
-    console.log(`Er bestaat al een bron met id "${id}" (${bestaand.type}, ${bestaand.url}). Controleren...`);
-    const oordeel = await testBron(bestaand, { siteUrl: bestaand.url });
-    if (oordeel.geslaagd && !vervang) {
-      stopMetFout(
-        `De bestaande bron "${id}" werkt nog (${oordeel.aantal} bericht(en)). Kies een ander id, of zet "vervang" aan.`
-      );
+    log.log(`Er bestaat al een bron met id "${id}" (${bestaand.type}, ${bestaand.url}). Controleren...`);
+    const oordeel = await deps.testBron(bestaand, { siteUrl: bestaand.url });
+    if (oordeel.geslaagd && !instellingen.vervang) {
+      uit.status = "bestond";
+      uit.reden = `De bestaande bron "${id}" werkt nog (${oordeel.aantal} bericht(en)). Zet "vervangen" aan om hem toch te vervangen.`;
+      return;
     }
-    console.log(
+    uit.info.push(
       oordeel.geslaagd
-        ? "De bestaande bron werkt, maar wordt op verzoek vervangen."
-        : `De bestaande bron is kapot (${oordeel.redenen[0] || "geen bruikbare berichten"}). Die wordt vervangen.`
+        ? "De bestaande bron werkte, maar is op verzoek vervangen."
+        : `De bestaande bron was kapot (${(oordeel.redenen && oordeel.redenen[0]) || "geen bruikbare berichten"}) en is vervangen.`
     );
   }
 
-  const isFeed = await isDirecteFeed(url);
-  if (isFeed) {
-    console.log("De opgegeven URL is een RSS/Atom-feed. Geen GEMINI_API_KEY nodig.");
-  } else if (!process.env.GEMINI_API_KEY) {
-    stopMetFout(
-      "GEMINI_API_KEY ontbreekt. Voor een gewone HTML-pagina heeft het toevoegen van een bron Gemini nodig. Voor een RSS/Atom-feed is Gemini niet nodig."
-    );
+  const isFeed = ctx.feedStatus.has(regel.url) ? ctx.feedStatus.get(regel.url) : await deps.isDirecteFeed(regel.url);
+  if (!isFeed && !instellingen.apiKey) {
+    uit.status = "mislukt";
+    uit.reden = deps.GEMINI_VERPLICHT_MELDING || "GEMINI_API_KEY ontbreekt. Voor een gewone HTML-pagina heeft het toevoegen van een bron Gemini nodig.";
+    return;
+  }
+  if (!isFeed && ctx.breaker.gestopt) {
+    uit.status = "uitgesteld";
+    uit.reden = "Gemini meldde eerder in deze run dat het quotum op is (HTTP 429). Stuur deze url later opnieuw in.";
+    return;
   }
 
-  const effectieveNaam = naam || (bestaand ? bestaand.naam : id);
-
-  const uit = await ontdekBron({
-    url,
+  // De log doorgeven zodat een 429 van Gemini opvalt.
+  ctx.breaker.zag429 = false;
+  const kijkLog = {
+    log: (...a) => {
+      if (a.join(" ").includes("HTTP 429")) ctx.breaker.zag429 = true;
+      log.log(...a);
+    },
+    warn: (...a) => (log.warn || log.log).apply(log, a),
+    error: (...a) => (log.error || log.log).apply(log, a),
+  };
+  const gevonden = await deps.ontdekBron({
+    url: regel.url,
     id,
-    naam: effectieveNaam,
-    categorie,
+    naam: bestaand ? bestaand.naam : id,
+    categorie: instellingen.categorie || "lokaal",
     soort,
-    apiKey: process.env.GEMINI_API_KEY,
+    apiKey: instellingen.apiKey,
     detailSelector: bestaand ? bestaand.detailSelector : undefined,
+    log: kijkLog,
   });
+  if (ctx.breaker.zag429) ctx.breaker.gestopt = true;
 
-  if (!uit.bron) {
-    const rapport = maakRapport({ url, id, verslag: uit.verslag, fout: uit.fout });
-    console.error(`\n${rapport}`);
-    stopMetFout(
-      `Geen enkele methode kon "${id}" bewijsbaar ophalen. Er is niets aan de bronbestanden veranderd.`,
-      rapport
-    );
+  if (!gevonden.bron) {
+    uit.status = "mislukt";
+    uit.reden = gevonden.fout || "Geen enkele methode kon deze bron bewijsbaar ophalen.";
+    uit.rapport = deps.maakRapport ? String(deps.maakRapport({ url: regel.url, id, verslag: gevonden.verslag, fout: gevonden.fout }) || "").slice(0, 3000) : "";
+    return;
+  }
+  if (gevonden.twijfelachtig && !instellingen.accepteerTwijfel) {
+    uit.status = "twijfel";
+    uit.reden = `Alleen een twijfelachtige kandidaat (${gevonden.bron.type}). Controleer de voorbeelden en voer de url opnieuw in met "twijfelgeval toevoegen" aangevinkt.`;
+    uit.voorbeelden = gevonden.oordeel ? deps.voorbeeldRegels(gevonden.oordeel, 3).join("\n") : "";
+    return;
   }
 
-  if (uit.twijfelachtig && !accepteerTwijfel) {
-    const rapport = maakRapport({ url, id, verslag: uit.verslag });
-    stopMetFout(
-      `Er is alleen een twijfelachtige kandidaat (${uit.bron.type}, ${uit.bron.url}). Controleer de voorbeeldberichten en start opnieuw met "accepteer twijfel" aan als ze kloppen.`,
-      rapport
-    );
-  }
+  if (bestaand && bestaand.rustig && !gevonden.bron.rustig) gevonden.bron.rustig = true;
+  if (bestaand && bestaand.filterTermen && !gevonden.bron.filterTermen) gevonden.bron.filterTermen = bestaand.filterTermen;
 
-  if (bestaand && bestaand.rustig && !uit.bron.rustig) uit.bron.rustig = true;
-  if (bestaand && bestaand.filterTermen && !uit.bron.filterTermen) {
-    uit.bron.filterTermen = bestaand.filterTermen;
-  }
-
-  const { actie, bestand } = await schrijfBron(uit.bron);
-
-  const zanp = bepaalZanpProfiel({ id, invoer: argumenten, soort: uit.bron.soort });
-  voegProfielToe(id, zanp);
-  const zanpRegel = `ZANP: rubriek ${zanp.rubriek}, herkomst ${zanp.herkomst}, ${
-    zanp.herschrijf ? "AI-samenvatting toegestaan" : "alleen kop en link"
-  }, prio ${zanp.prio}${zanp.agendaFilter ? `, agendafilter ${zanp.agendaFilter}` : ""}.`;
-  const zanpWaarschuwingen = [];
-  if (categorie === "landelijk") {
-    zanpWaarschuwingen.push(
-      "Een landelijke bron doet niet mee aan ZANP (die is regionaal) en levert dus niets op. Kies categorie lokaal."
-    );
-  }
-  if (zanp.herkomst === "onbekend") {
-    zanpWaarschuwingen.push(
-      "Herkomst is nog onbekend: de berichten komen onder Overig, zonder AI-tekst."
-    );
-  }
-  let agendaRegel = null;
-  if (uit.bron.soort === "agenda") {
-    const items = uit.oordeel.geldig || [];
-    const door = items.filter(
-      (b) => beoordeelAgendaRelevantie(b.titel, b.samenvatting || "", zanp.agendaFilter).zichtbaar
-    ).length;
-    agendaRegel = `Agendafilter "${zanp.agendaFilter}": ${door} van ${items.length} geteste item(s) zouden in de agenda zichtbaar zijn.`;
-    if (zanp.agendaFilter === "eerste-of-jubileum" && items.length >= 10 && door / items.length < 0.05) {
-      zanpWaarschuwingen.push(
-        `Bijna niets komt door het agendafilter (${door} van ${items.length}). Kies agenda_filter "alles" als je deze agenda volledig wilt zien.`
-      );
+  // Bij welke gemeente(n) hoort de bron? Gekozen, anders voorgesteld; bij een vervanging blijft de koppeling zoals hij is.
+  let dekking = null;
+  const gekozen = regel.gemeenten || instellingen.gemeenten;
+  if (gekozen) {
+    dekking = gekozen.includes("*") ? "*" : gekozen;
+  } else if (!bestaand) {
+    const voorstel = stelDekkingVoor({ url: regel.url, items: (gevonden.oordeel && gevonden.oordeel.geldig) || [], gemeenten: menu, negeer: ctx.negeer || [] });
+    if (voorstel.gemeenten.length) {
+      dekking = voorstel.gemeenten;
+      uit.info.push(`Gemeente voorgesteld door ZANP (${voorstel.reden}).`);
+    } else {
+      uit.waarschuwingen.push(`Geen gemeente herkend (${voorstel.reden}): de berichten staan alleen bij "Alles" tot je de bron aan een gemeente koppelt.`);
     }
   }
 
-  const venster = telBinnenVenster(uit.oordeel, uit.bron);
-  const geenBinnenVenster =
-    venster.binnen === 0
-      ? `Geen enkel van de ${venster.totaal} bewezen berichten valt binnen ${venster.vensterTekst}: vandaag zou deze bron dus niets opleveren.${
-          uit.bron.rustig
-            ? " De bron is als rustig gemarkeerd, dus de dagelijkse run waarschuwt hier verder niet voor."
-            : ""
-        } Dat kan kloppen, maar controleer in de voorbeelden of de datums en het jaar goed gelezen zijn.`
-      : null;
+  const doelMap = bestaand ? undefined : kiesMap(dekking);
+  const { actie, bestand, map } = await schrijfBron(gevonden.bron, gemeenten.STANDAARD_GEMEENTE, { doelMap });
 
-  const voorbeelden = voorbeeldRegels(uit.oordeel, 5).join("\n");
-  console.log(
-    `\n✓ Bron "${id}" ${actie} in ${bestand}: type ${uit.bron.type}${
-      uit.bron.soort ? `, soort ${uit.bron.soort}` : ""
-    }${uit.bron.rustig ? ", rustige bron" : ""}.`
-  );
-  console.log(`  Bewezen met de echte scraper: ${uit.oordeel.aantal} bericht(en).`);
-  console.log(
-    `  Tekstdekking: ${uit.oordeel.tekstTekst || "niet gemeten (feed-modus: items hebben al tekst)"}.`
-  );
-  console.log(`  Binnen het venster: ${venster.binnen} van ${venster.totaal} bericht(en).`);
-  if (geenBinnenVenster) {
-    console.log(`  ⚠️  ${geenBinnenVenster}`);
-    console.log(`::warning title=Bron ${id}: 0 berichten binnen het venster::${geenBinnenVenster}`);
+  const zanp = bepaalZanpProfiel({ id, rubriek, herkomst, agendaFilter: instellingen.agendaFilter, soort: gevonden.bron.soort });
+  rubrieken.voegProfielToe(id, zanp, zoekProfielPad(id, map));
+  const koppeling = dekking ? gemeenten.koppelBron(id, dekking) : null;
+
+  if (Array.isArray(dekking) && dekking.length === 1 && !gemeenten.heeftEigenMap(dekking[0]) && map === gemeenten.REGIO) {
+    uit.info.push(`${naamVan(menu, dekking[0])} heeft nog geen eigen map: de bron staat in _regio, gekoppeld aan ${naamVan(menu, dekking[0])}.`);
   }
-  if (uit.oordeel.soortReden) console.log(`  ${uit.oordeel.soortReden}`);
-  console.log(`  Voorbeelden:\n${voorbeelden}`);
-  uit.oordeel.waarschuwingen.forEach((w) => console.log(`  ⚠️  ${w}`));
-  console.log(`  ${zanpRegel}`);
-  if (agendaRegel) console.log(`  ${agendaRegel}`);
-  zanpWaarschuwingen.forEach((w) => {
-    console.log(`  ⚠️  ${w}`);
-    console.log(`::warning title=Bron ${id} (ZANP)::${w}`);
-  });
-  console.log(`Commit en push ${bestand} en rubrieken.json om 'm mee te nemen in de volgende runs.`);
+  if (zanp.herkomst === "onbekend") uit.waarschuwingen.push("Herkomst is nog onbekend: de berichten komen zonder AI-tekst, alleen kop en link.");
+  if (instellingen.categorie === "landelijk") uit.waarschuwingen.push("Een landelijke bron doet niet mee aan ZANP (die is regionaal) en levert dus niets op. Kies categorie lokaal.");
 
-  schrijfStapSamenvatting(
-    [
-      `### ✓ Bron \`${id}\` ${actie}`,
-      "",
-      `- Methode: \`${uit.bron.type}\`${uit.bron.soort ? `, soort \`${uit.bron.soort}\`` : ""}${
-        uit.bron.rustig ? ", rustige bron" : ""
-      }`,
-      `- Bewezen met de echte scraper: ${uit.oordeel.aantal} bericht(en)`,
-      `- Tekstdekking: ${uit.oordeel.tekstTekst || "niet gemeten (feed-modus: items hebben al tekst)"}`,
-      `- Binnen het venster: ${venster.binnen} van ${venster.totaal} bericht(en)`,
-      ...(uit.oordeel.soortReden ? [`- ${uit.oordeel.soortReden}`] : []),
-      `- ${zanpRegel}`,
-      ...(agendaRegel ? [`- ${agendaRegel}`] : []),
-      ...(geenBinnenVenster ? ["", `> ⚠️ **Let op: 0 berichten binnen het venster.** ${geenBinnenVenster}`] : []),
-      ...zanpWaarschuwingen.map((w) => `\n> ⚠️ ${w}`),
-      "",
-      "Voorbeelden:",
-      "",
-      "```",
-      voorbeelden,
-      "```",
-      ...uit.oordeel.waarschuwingen.map((w) => `- ⚠️ ${w}`),
-    ].join("\n")
-  );
+  const venster = deps.telBinnenVenster(gevonden.oordeel, gevonden.bron);
+  if (venster.binnen === 0) {
+    uit.waarschuwingen.push(
+      `Geen enkel van de ${venster.totaal} bewezen berichten valt binnen ${venster.vensterTekst}: vandaag zou deze bron dus niets opleveren. Controleer in de voorbeelden of de datums goed gelezen zijn.`
+    );
+  }
+  if (gevonden.bron.soort === "agenda") {
+    const items = (gevonden.oordeel && gevonden.oordeel.geldig) || [];
+    const door = items.filter((b) => deps.beoordeelAgendaRelevantie(b.titel, b.samenvatting || "", zanp.agendaFilter).zichtbaar).length;
+    uit.info.push(`Agendafilter "${zanp.agendaFilter}": ${door} van ${items.length} geteste item(s) zouden zichtbaar zijn.`);
+    if (zanp.agendaFilter === "eerste-of-jubileum" && items.length >= 10 && door / items.length < 0.05) {
+      uit.waarschuwingen.push(`Bijna niets komt door het agendafilter (${door} van ${items.length}). Kies agendafilter "alles" om de agenda volledig te zien.`);
+    }
+  }
+  if (gevonden.oordeel && Array.isArray(gevonden.oordeel.waarschuwingen)) uit.waarschuwingen.push(...gevonden.oordeel.waarschuwingen);
+
+  uit.status = actie;
+  uit.voorbeelden = deps.voorbeeldRegels(gevonden.oordeel, 5).join("\n");
+  uit.details = {
+    type: gevonden.bron.type,
+    soort: gevonden.bron.soort || "nieuws",
+    bestand,
+    map,
+    gemeenten: koppeling ? dekkingTekst(menu, koppeling === "*" ? "*" : [].concat(koppeling)) : null,
+    rubriek: zanp.rubriek,
+    herkomst: zanp.herkomst,
+    herschrijf: zanp.herschrijf,
+    prio: zanp.prio,
+    aantal: gevonden.oordeel ? gevonden.oordeel.aantal : 0,
+    binnenVenster: `${venster.binnen} van ${venster.totaal}`,
+  };
 }
 
-main().catch((fout) => {
-  console.error(`\n✗ Onverwachte fout: ${fout.stack || fout.message}`);
-  schrijfStapSamenvatting(`### ✗ Onverwachte fout\n\n\`\`\`\n${fout.message}\n\`\`\``);
+// Verwerkt de hele rij, één bron per keer. Geeft de uitkomsten in de volgorde van de invoer.
+async function verwerkRij(regels, instellingen, ctx) {
+  const maxPerRun = ctx.maxPerRun === undefined ? 10 : ctx.maxPerRun;
+  const pauzeMs = ctx.pauzeMs === undefined ? 3000 : ctx.pauzeMs;
+  const { deps } = ctx;
+  const aanBod = regels.slice(0, maxPerRun);
+  const teVeel = regels.slice(maxPerRun);
+
+  // Welke urls zijn feeds? Die kosten geen AI-verzoek en gaan eerst.
+  const feedStatus = new Map();
+  for (const r of aanBod) {
+    try {
+      feedStatus.set(r.url, Boolean(await deps.isDirecteFeed(r.url)));
+    } catch {
+      feedStatus.set(r.url, false);
+    }
+  }
+  const volgorde = [...aanBod.filter((r) => feedStatus.get(r.url)), ...aanBod.filter((r) => !feedStatus.get(r.url))];
+
+  const c = { ...ctx, instellingen, feedStatus, breaker: { gestopt: false, zag429: false } };
+  const uitkomsten = [];
+  for (let i = 0; i < volgorde.length; i++) {
+    const regel = volgorde[i];
+    const uit = await verwerkUrl(regel, c);
+    uitkomsten.push(uit);
+    const gebruikteAi = !feedStatus.get(regel.url) && !["uitgesteld", "ongeldig", "bestond"].includes(uit.status);
+    if (gebruikteAi && i < volgorde.length - 1 && pauzeMs > 0) await wacht(pauzeMs);
+  }
+  for (const r of teVeel) {
+    uitkomsten.push({ nr: r.nr, url: r.url, id: r.id || null, status: "uitgesteld", reden: `Te veel urls in één run (maximaal ${maxPerRun}). Stuur deze opnieuw in.`, info: [], waarschuwingen: [], voorbeelden: "", rapport: "" });
+  }
+  return uitkomsten.sort((a, b) => (a.nr || 0) - (b.nr || 0));
+}
+
+const cel = (tekst) => String(tekst || "").replace(/\|/g, "\\|").replace(/\r?\n/g, " ");
+
+// De uitkomst als tekst voor de reactie onder het issue en de samenvatting van de run.
+function maakResultaat(uitkomsten) {
+  const geslaagd = uitkomsten.filter((u) => GESLAAGD.has(u.status)).length;
+  const niet = uitkomsten.filter((u) => !GESLAAGD.has(u.status) && u.status !== "bestond").length;
+  const bestond = uitkomsten.filter((u) => u.status === "bestond").length;
+  const regels = [
+    `### Bronnen toevoegen: ${geslaagd} gelukt${bestond ? `, ${bestond} bestond al` : ""}${niet ? `, ${niet} niet` : ""}`,
+    "",
+    "| | Bron | Uitkomst |",
+    "|---|---|---|",
+  ];
+  for (const u of uitkomsten) {
+    let tekst;
+    if (GESLAAGD.has(u.status)) {
+      const d = u.details || {};
+      tekst =
+        `${u.status === "toegevoegd" ? "Toegevoegd" : "Vervangen"} in \`${d.bestand}\` (type ${d.type}, ${d.soort}). ` +
+        `Onderwerp ${d.rubriek}, herkomst ${d.herkomst}, ${d.herschrijf ? "AI-tekst toegestaan" : "alleen kop en link"}. ` +
+        `${d.gemeenten ? `Gemeente: ${d.gemeenten}. ` : "Geen gemeente gekoppeld. "}` +
+        `Bewezen met ${d.aantal} bericht(en), ${d.binnenVenster} binnen het venster.`;
+    } else {
+      tekst = u.reden;
+    }
+    regels.push(`| ${STATUS_ICOON[u.status] || "?"} ${cel(u.status)} | ${u.id ? `\`${cel(u.id)}\`<br>` : ""}${cel(u.url)} | ${cel(tekst)} |`);
+  }
+  for (const u of uitkomsten) {
+    const delen = [...(u.info || []).map((t) => `- ${t}`), ...(u.waarschuwingen || []).map((t) => `- ⚠️ ${t}`)];
+    if (u.voorbeelden) delen.push("", "```", u.voorbeelden, "```");
+    if (u.rapport) delen.push("", "```", u.rapport, "```");
+    if (delen.length) regels.push("", `<details><summary>Details: <code>${cel(u.id || u.url)}</code></summary>`, "", ...delen, "", "</details>");
+  }
+  const uitgesteld = uitkomsten.filter((u) => u.status === "uitgesteld");
+  if (uitgesteld.length) regels.push("", "**Opnieuw in te sturen (uitgesteld):**", "", "```", ...uitgesteld.map((u) => u.url), "```");
+  return regels.join("\n");
+}
+
+function leesInstellingen(env, vlaggen) {
+  const kies = (naam, geldig, standaard) => {
+    const w = (env[naam] || "").trim().toLowerCase();
+    return w && w !== "behouden" ? w : standaard;
+  };
+  return {
+    herkomst: kies("HERKOMST", GELDIGE_HERKOMSTEN, null),
+    soort: kies("SOORT", ["auto", "nieuws", "agenda"], null),
+    agendaFilter: kies("AGENDA_FILTER", GELDIGE_AGENDAFILTERS, "behouden"),
+    rubriek: (env.RUBRIEK || "").trim() && (env.RUBRIEK || "").trim() !== "behouden" ? env.RUBRIEK.trim().toUpperCase() : null,
+    vervang: vlaggen.has("--vervang") || env.VERVANG === "true",
+    accepteerTwijfel: vlaggen.has("--accepteer-twijfel") || env.ACCEPTEER_TWIJFEL === "true",
+    apiKey: env.GEMINI_API_KEY,
+    categorie: "lokaal",
+  };
+}
+
+// Leest de invoer uit de omgeving. Geeft { tekst, instellingen, fouten }.
+function leesInvoer(env, argv, menu) {
+  const vlaggen = new Set(argv.filter((a) => a.startsWith("--")));
+  const positioneel = argv.filter((a) => !a.startsWith("--"));
+  const instellingen = leesInstellingen(env, vlaggen);
+  const fouten = [];
+
+  if (env.ISSUE_BODY) {
+    const issue = leesIssue(env.ISSUE_BODY, { menu });
+    fouten.push(...issue.fouten);
+    Object.assign(instellingen, {
+      gemeenten: issue.standaard.gemeenten,
+      rubriek: issue.standaard.rubriek,
+      herkomst: issue.standaard.herkomst && issue.standaard.herkomst !== "behouden" ? issue.standaard.herkomst : null,
+      soort: issue.standaard.soort && issue.standaard.soort !== "auto" ? issue.standaard.soort : null,
+      vervang: instellingen.vervang || issue.vervang,
+      accepteerTwijfel: instellingen.accepteerTwijfel || issue.accepteerTwijfel,
+    });
+    return { tekst: issue.tekst, instellingen, fouten };
+  }
+
+  // Een standaard voor gemeenten uit de omgeving (de handmatige workflow). Zonder GEMEENTEN geldt, net als
+  // vroeger, de standaardgemeente: Zaanstad.
+  const gemeentenRuw = env.GEMEENTEN !== undefined ? env.GEMEENTEN : "zaanstad";
+  const lees = require("./bronnen-invoer").leesGemeenten;
+  if (gemeentenRuw.trim() && gemeentenRuw.trim().toLowerCase() !== "voorstellen") {
+    const g = lees(gemeentenRuw, menu);
+    if (g.fout) fouten.push(g.fout);
+    else instellingen.gemeenten = g.lijst;
+  } else {
+    instellingen.gemeenten = null;
+  }
+
+  if (env.BRONNEN_REGELS) return { tekst: env.BRONNEN_REGELS, instellingen, fouten };
+  const url = env.BRON_URL || positioneel[0];
+  const id = env.BRON_ID || positioneel[1] || "";
+  if (positioneel[2]) instellingen.categorie = positioneel[2];
+  if (positioneel[3] && !instellingen.soort) instellingen.soort = positioneel[3].toLowerCase();
+  return { tekst: url ? [url, "", "", "", "", id].join(" | ") : "", instellingen, fouten };
+}
+
+async function main() {
+  const env = process.env;
+  const menu = gemeenten.gemeentenMenu();
+  const rubriekCodes = rubrieken.RUBRIEKEN.map((r) => r.code);
+  const { tekst, instellingen, fouten } = leesInvoer(env, process.argv.slice(2), menu);
+
+  const uitkomsten = [];
+  const ongeldig = (url, reden) => uitkomsten.push({ nr: 0, url, id: null, status: "ongeldig", reden, info: [], waarschuwingen: [], voorbeelden: "", rapport: "" });
+  for (const f of fouten) ongeldig("(instelling)", f);
+  if (!["lokaal", "landelijk"].includes(instellingen.categorie)) ongeldig("(instelling)", `Categorie "${instellingen.categorie}" bestaat niet: kies lokaal of landelijk.`);
+  const { regels, fouten: regelFouten } = leesRegels(tekst, { menu, rubriekCodes });
+  for (const f of regelFouten) ongeldig(f.tekst, `Regel ${f.nr}: ${f.reden}`);
+  if (!regels.length && !uitkomsten.length) ongeldig("(leeg)", "Er is geen url ingevoerd.");
+
+  let verwerkt = [];
+  if (regels.length) {
+    console.log(`${regels.length} bron(nen) te verwerken, één voor één.`);
+    verwerkt = await verwerkRij(regels, instellingen, {
+      deps: echteDeps(),
+      log: console,
+      menu,
+      negeer: gemeenten.menuNegeer(),
+      maxPerRun: Number(env.MAX_BRONNEN_PER_RUN || 10),
+      pauzeMs: env.PAUZE_MS !== undefined ? Number(env.PAUZE_MS) : 3000,
+    });
+  }
+  const alle = [...uitkomsten, ...verwerkt].sort((a, b) => (a.nr || 0) - (b.nr || 0));
+
+  for (const u of alle) console.log(`${STATUS_ICOON[u.status] || "?"} ${u.id || u.url}: ${u.status}${GESLAAGD.has(u.status) ? "" : ` - ${u.reden}`}`);
+  for (const u of alle) for (const w of u.waarschuwingen || []) console.log(`::warning title=Bron ${u.id || u.url}::${String(w).replace(/\r?\n/g, " ")}`);
+
+  const markdown = maakResultaat(alle);
+  require("./bron-ontdekking").schrijfStapSamenvatting(markdown);
+  if (env.RESULTAAT_BESTAND) fs.writeFileSync(env.RESULTAAT_BESTAND, `${markdown}\n`, "utf-8");
+
+  const gelukt = alle.some((u) => GESLAAGD.has(u.status));
+  const alleBestond = alle.length > 0 && alle.every((u) => u.status === "bestond");
+  const allesGoed = alle.length > 0 && alle.every((u) => GESLAAGD.has(u.status) || u.status === "bestond");
+  if (env.GITHUB_OUTPUT) fs.appendFileSync(env.GITHUB_OUTPUT, `alles_gelukt=${allesGoed}\ngeslaagd=${gelukt}\n`, "utf-8");
+  if (gelukt || alleBestond) process.exit(0);
+  console.error("\n✗ Er is geen enkele bron toegevoegd. Zie de uitkomst per bron hierboven.");
   process.exit(1);
-});
+}
+
+if (require.main === module) {
+  main().catch((fout) => {
+    console.error(`\n✗ Onverwachte fout: ${fout.stack || fout.message}`);
+    try {
+      require("./bron-ontdekking").schrijfStapSamenvatting(`### ✗ Onverwachte fout\n\n\`\`\`\n${fout.message}\n\`\`\``);
+      if (process.env.RESULTAAT_BESTAND) fs.writeFileSync(process.env.RESULTAAT_BESTAND, `### ✗ Onverwachte fout\n\n\`\`\`\n${fout.message}\n\`\`\`\n`, "utf-8");
+    } catch {
+      /* de samenvatting is een extraatje */
+    }
+    process.exit(1);
+  });
+}
+
+module.exports = { verwerkRij, verwerkUrl, maakResultaat, leesInvoer, bepaalZanpProfiel, kiesMap, zoekProfielPad, echteDeps };

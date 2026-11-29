@@ -82,11 +82,25 @@ function isBekendeBron(bronId) {
   return Object.prototype.hasOwnProperty.call(PROFIELEN, bronId);
 }
 
-// Voor "Bron toevoegen": schrijft of vervangt de regel van een bron.
+// Het bestand waar de regel van een bron in hoort, voor een map (een gemeente of _regio).
+const profielPad = (map) => gemeenten.pad(map, "rubrieken.json");
+
+// Voor "Bron toevoegen": schrijft of vervangt de regel van een bron in het opgegeven bestand. Bestaat het
+// bestand nog niet (een gemeente of _regio zonder eigen rubrieken.json), dan wordt het aangemaakt met alleen
+// het deel "bronnen". De rubriek mag uit de lijst van het bestand zelf komen of uit de lijst van de gemeente.
 function voegProfielToe(bronId, profiel, pad = PAD) {
-  const huidig = leesBestand(pad);
-  if (!huidig.ok || !huidig.data) throw new Error("rubrieken.json is onleesbaar; herstel dat eerst.");
-  const geldigeRubrieken = new Set(huidig.rubrieken.map((r) => r.code));
+  let data;
+  let bestaand = {};
+  if (fs.existsSync(pad)) {
+    const huidig = leesBestand(pad);
+    if (!huidig.ok || !huidig.data) throw new Error("rubrieken.json is onleesbaar; herstel dat eerst.");
+    data = huidig.data;
+    bestaand = huidig.bronnen;
+  } else {
+    data = { bronnen: {} };
+  }
+  const eigen = Array.isArray(data.rubrieken) ? data.rubrieken : [];
+  const geldigeRubrieken = new Set([...RUBRIEKEN, ...eigen].map((r) => r.code));
   if (!geldigeRubrieken.has(profiel.rubriek)) throw new Error(`Onbekende rubriek "${profiel.rubriek}".`);
   const schoon = {
     rubriek: profiel.rubriek,
@@ -96,9 +110,10 @@ function voegProfielToe(bronId, profiel, pad = PAD) {
   };
   if (profiel.agendaFilter) schoon.agendaFilter = profiel.agendaFilter;
   if (schoon.herkomst === "signaal") schoon.herschrijf = false; // nooit andermans artikel herschrijven
-  huidig.data.bronnen = { ...huidig.bronnen, [bronId]: schoon };
-  fs.writeFileSync(pad, `${JSON.stringify(huidig.data, null, 2)}\n`, "utf-8");
+  data.bronnen = { ...bestaand, [bronId]: schoon };
+  fs.mkdirSync(path.dirname(pad), { recursive: true });
+  fs.writeFileSync(pad, `${JSON.stringify(data, null, 2)}\n`, "utf-8");
   return schoon;
 }
 
-module.exports = { RUBRIEKEN, PROFIELEN, STANDAARD, profielVoor, isBekendeBron, voegProfielToe, leesBestand, leesAlle, PAD };
+module.exports = { RUBRIEKEN, PROFIELEN, STANDAARD, profielVoor, isBekendeBron, voegProfielToe, leesBestand, leesAlle, profielPad, PAD };

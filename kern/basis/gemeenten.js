@@ -11,6 +11,8 @@
 //   gemeenten/_regio/               bronnen die voor meerdere gemeenten gelden; zelfde
 //                                   bestanden, zonder gemeente.json
 //   data/<id>/                      wat de run voor die gemeente schrijft
+//   gemeenten.json (repo-root)      het menu van de website: gemeenten, plaatsen en "bronnen": welke
+//                                   bron bij welke gemeente(n) hoort ("*" = alle gemeenten)
 //
 // Een run draait voor EEN gemeente: de bronnen van die gemeente plus die van _regio.
 // Een map die met een underscore begint telt niet als gemeente. Velden die met een
@@ -26,6 +28,9 @@ const REPO = path.join(__dirname, "..", "..");
 const GEMEENTEN_MAP = process.env.ZANP_GEMEENTEN_DIR || path.join(REPO, "gemeenten");
 const DATA_ROOT = path.join(REPO, "data");
 const REGIO = "_regio";
+
+// Het menubestand van de website. ZANP_DEKKING_BESTAND bestaat alleen voor de tests.
+const DEKKING_BESTAND = process.env.ZANP_DEKKING_BESTAND || path.join(REPO, "gemeenten.json");
 
 // Voor welke gemeente een run draait en waarop "Bron toevoegen/herstellen" werken.
 const STANDAARD_GEMEENTE = process.env.ZANP_GEMEENTE || "zaanstad";
@@ -121,8 +126,81 @@ function schrijfbareBestanden(id = STANDAARD_GEMEENTE) {
   return uit;
 }
 
+// Heeft deze gemeente een eigen map (met gemeente.json)? Zo niet, dan staan haar bronnen in _regio,
+// gekoppeld aan de gemeente: de run voor de standaardgemeente haalt _regio altijd mee.
+function heeftEigenMap(id) {
+  return typeof id === "string" && !id.startsWith("_") && !id.startsWith(".") && fs.existsSync(path.join(GEMEENTEN_MAP, id, "gemeente.json"));
+}
+
+// Alle mappen met bronnen: elke gemeente en _regio.
+function alleMappen() {
+  const mappen = [...gemeenteIds()];
+  if (fs.existsSync(path.join(GEMEENTEN_MAP, REGIO))) mappen.push(REGIO);
+  return mappen;
+}
+
+// ALLE bronnen van ALLE gemeenten en van _regio, ook die met een eigen scraper, elk met de map en het
+// bestand waar hij staat. Dubbelen (zelfde id of url) opsporen kan alleen over alle mappen heen.
+function alleBronnen() {
+  const uit = [];
+  for (const map of alleMappen()) {
+    for (const [bestand, sleutel] of [["nieuws.json", "bronnen"], ["agenda.json", "bronnen"], ["signalering.json", "scrapers"]]) {
+      for (const bron of lijst(leesJson(map, bestand), sleutel)) uit.push({ bron, map, bestand });
+    }
+  }
+  return uit;
+}
+
+// De bronnen die de bronvalidatie moet controleren: alles behalve de bronnen met een eigen scraper.
+const gewoneBronnenAlle = () => alleBronnen().map((x) => x.bron).filter((b) => !EIGEN_SCRAPER_TYPES.has(b.type));
+
+// gemeenten.json in de root, of null als het niet bestaat (dan is er geen gemeentemenu).
+function leesDekkingDoc() {
+  if (!fs.existsSync(DEKKING_BESTAND)) return null;
+  try {
+    return JSON.parse(fs.readFileSync(DEKKING_BESTAND, "utf-8"));
+  } catch (fout) {
+    throw new Error(`gemeenten.json is geen geldig JSON: ${fout.message}`);
+  }
+}
+
+// Het gemeentemenu: [{ id, naam, plaatsen }]. Leeg als gemeenten.json ontbreekt.
+function gemeentenMenu() {
+  const doc = leesDekkingDoc();
+  return doc && Array.isArray(doc.gemeenten) ? doc.gemeenten.map(schoon) : [];
+}
+
+// De woorden die ZANP wegstreept voordat het plaatsnamen zoekt (Zaanstreek-Waterland is geen Waterland).
+function menuNegeer() {
+  const doc = leesDekkingDoc();
+  return doc && Array.isArray(doc.negeer) ? doc.negeer.filter((x) => typeof x === "string") : [];
+}
+
+// Koppelt een bron aan gemeenten in gemeenten.json (\"bronnen\"): een lijst gemeente-id's of \"*\" voor alle.
+// Een bestaande koppeling van dezelfde bron wordt vervangen, op dezelfde plek. Geeft de nieuwe waarde terug
+// (een id, een lijst of \"*\"), of null als er niets is geschreven (geen menubestand of geen gemeenten).
+function koppelBron(bronId, dekking) {
+  const doc = leesDekkingDoc();
+  if (!doc) return null;
+  let waarde;
+  if (dekking === "*") {
+    waarde = "*";
+  } else {
+    const ids = new Set((Array.isArray(doc.gemeenten) ? doc.gemeenten : []).map((g) => g.id));
+    const gevraagd = [...new Set(Array.isArray(dekking) ? dekking : [dekking])].filter(Boolean);
+    for (const id of gevraagd) if (!ids.has(id)) throw new Error(`gemeente \"${id}\" staat niet in gemeenten.json`);
+    if (!gevraagd.length) return null;
+    waarde = gevraagd.length === 1 ? gevraagd[0] : gevraagd;
+  }
+  const bronnen = doc.bronnen && typeof doc.bronnen === "object" && !Array.isArray(doc.bronnen) ? doc.bronnen : {};
+  doc.bronnen = { ...bronnen, [bronId]: waarde };
+  fs.writeFileSync(DEKKING_BESTAND, `${JSON.stringify(doc, null, 2)}\n`, "utf-8");
+  return waarde;
+}
+
 module.exports = {
   GEMEENTEN_MAP,
+  DEKKING_BESTAND,
   REGIO,
   STANDAARD_GEMEENTE,
   EIGEN_SCRAPER_TYPES,
@@ -136,4 +214,12 @@ module.exports = {
   gewoneBronnen,
   bewijsBronnen,
   schrijfbareBestanden,
+  heeftEigenMap,
+  alleMappen,
+  alleBronnen,
+  gewoneBronnenAlle,
+  leesDekkingDoc,
+  gemeentenMenu,
+  menuNegeer,
+  koppelBron,
 };
