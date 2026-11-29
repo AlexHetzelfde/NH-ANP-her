@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-11-29T10:30:46.139Z",
+  "gegenereerdOp": "2026-11-29T10:45:25.757Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -406,6 +406,59 @@
   ],
   "berichten": [
     {
+      "id": "37fdb5c844-v1",
+      "groepId": "37fdb5c844",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/in-memoriam-floor-de-gier-1960-2026/",
+      "kop": "In memoriam: Floor de Gier (1960-2026)",
+      "tekst": null,
+      "rubriek": "BED",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-11-28T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 454,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-11-29T10:45:25.757Z",
+      "gecontroleerdOp": "2026-11-29T10:45:25.757Z",
+      "bronTitel": "In memoriam: Floor de Gier (1960-2026)",
+      "bronLengte": 2584,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true,
+      "agendapunten": [
+        {
+          "titel": "Crematieplechtigheid Floor de Gier",
+          "dag": "2026-12-02",
+          "start": "2026-12-02T16:15:00.000Z",
+          "eind": null,
+          "plaats": "Crematorium Zaanstad, Wibautstraat 282 in Zaandam",
+          "zekerheid": "afgeleid"
+        }
+      ],
+      "agendapuntenBron": "ai",
+      "agendaIds": [
+        "0e0e43d778"
+      ]
+    },
+    {
       "id": "83232c61bc-v1",
       "groepId": "83232c61bc",
       "versie": 1,
@@ -465,7 +518,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-11-29T08:15:26.479Z",
-      "gecontroleerdOp": "2026-11-29T08:15:26.479Z",
+      "gecontroleerdOp": "2026-11-29T10:45:25.757Z",
       "bronTitel": "Waarheen: The Smiths, Aarde, klankbeleving 🎙",
       "bronLengte": 1094,
       "checklist": {
