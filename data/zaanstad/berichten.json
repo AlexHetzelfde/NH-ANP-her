@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-11-29T20:00:44.940Z",
+  "gegenereerdOp": "2026-11-29T20:15:24.735Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -406,6 +406,45 @@
   ],
   "berichten": [
     {
+      "id": "abbc9e7a19-v1",
+      "groepId": "abbc9e7a19",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/automobilist-onderkoeld-na-ongeval-in-bevroren-sloot-%f0%9f%93%b8/",
+      "kop": "Automobilist onderkoeld na ongeval in bevroren sloot 📸",
+      "tekst": null,
+      "rubriek": "112",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-11-28T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 147,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-11-29T20:15:24.735Z",
+      "gecontroleerdOp": "2026-11-29T20:15:24.735Z",
+      "bronTitel": "Automobilist onderkoeld na ongeval in bevroren sloot 📸",
+      "bronLengte": 917,
+      "checklist": {
+        "gevaar": true,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": true,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": false
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true
+    },
+    {
       "id": "8e4bd89096-v1",
       "groepId": "8e4bd89096",
       "versie": 1,
@@ -425,7 +464,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-11-29T17:45:35.331Z",
-      "gecontroleerdOp": "2026-11-29T17:45:35.331Z",
+      "gecontroleerdOp": "2026-11-29T20:15:24.735Z",
       "bronTitel": "Bestuurlijke fusie Oostzaan; CDA tekent niet zomaar bij het kruisje",
       "bronLengte": 3487,
       "checklist": {
@@ -528,7 +567,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-11-29T15:15:30.816Z",
-      "gecontroleerdOp": "2026-11-29T17:45:35.331Z",
+      "gecontroleerdOp": "2026-11-29T20:15:24.735Z",
       "bronTitel": "Piet Bakker: de grote boa-quiz, kies maar…",
       "bronLengte": 2704,
       "checklist": {
@@ -568,7 +607,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-11-29T13:45:26.856Z",
-      "gecontroleerdOp": "2026-11-29T17:45:35.331Z",
+      "gecontroleerdOp": "2026-11-29T20:15:24.735Z",
       "bronTitel": "Over geld praten wij graag, maar hoe eerlijk zijn wij eigenlijk?",
       "bronLengte": 5999,
       "checklist": {
@@ -608,7 +647,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-11-29T12:45:26.901Z",
-      "gecontroleerdOp": "2026-11-29T17:45:35.331Z",
+      "gecontroleerdOp": "2026-11-29T20:15:24.735Z",
       "bronTitel": "DE-punten voor de Voedselbank",
       "bronLengte": 1185,
       "checklist": {
@@ -648,7 +687,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-11-29T11:45:26.052Z",
-      "gecontroleerdOp": "2026-11-29T17:45:35.331Z",
+      "gecontroleerdOp": "2026-11-29T20:15:24.735Z",
       "bronTitel": "Fototijdreis: Zuiderkerk Zaandam",
       "bronLengte": 4448,
       "checklist": {
@@ -688,7 +727,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-11-29T10:45:25.757Z",
-      "gecontroleerdOp": "2026-11-29T17:45:35.331Z",
+      "gecontroleerdOp": "2026-11-29T20:15:24.735Z",
       "bronTitel": "In memoriam: Floor de Gier (1960-2026)",
       "bronLengte": 2584,
       "checklist": {
@@ -782,7 +821,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-11-29T08:15:26.479Z",
-      "gecontroleerdOp": "2026-11-29T17:45:35.331Z",
+      "gecontroleerdOp": "2026-11-29T20:15:24.735Z",
       "bronTitel": "Waarheen: The Smiths, Aarde, klankbeleving 🎙",
       "bronLengte": 1094,
       "checklist": {
@@ -822,7 +861,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-11-29T07:15:26.181Z",
-      "gecontroleerdOp": "2026-11-29T17:45:35.331Z",
+      "gecontroleerdOp": "2026-11-29T20:15:24.735Z",
       "bronTitel": "Zie de maan… (in de Bomenbuurt natuurlijk)",
       "bronLengte": 835,
       "checklist": {
@@ -862,7 +901,7 @@
       "ai": false,
       "controle": "geen-ai",
       "eerstGezienOp": "2026-11-29T09:15:26.565Z",
-      "gecontroleerdOp": "2026-11-29T17:45:35.331Z",
+      "gecontroleerdOp": "2026-11-29T20:15:24.735Z",
       "bronTitel": "Stroomstoring in Zaandam",
       "bronLengte": 370,
       "huishoudens": 25,
@@ -964,7 +1003,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-11-29T06:15:29.638Z",
-      "gecontroleerdOp": "2026-11-29T17:45:35.331Z",
+      "gecontroleerdOp": "2026-11-29T20:15:24.735Z",
       "bronTitel": "BMW gaat in vlammen op bij Lidl in Zaandam 🎥",
       "bronLengte": 757,
       "checklist": {
