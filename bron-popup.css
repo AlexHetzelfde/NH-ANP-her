@@ -238,6 +238,21 @@ body.bron-open {
   background: var(--kleur-donker);
 }
 
+.bron-ander {
+  margin: 0.75rem 0 0;
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+.bron-ander-link {
+  color: #4b4f58;
+  text-decoration: underline;
+}
+
+.bron-ander-link:hover {
+  color: var(--kleur-donker);
+}
+
 @media (max-width: 520px) {
   .bron-modal {
     padding: 0.5rem;

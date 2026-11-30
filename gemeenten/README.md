@@ -31,6 +31,9 @@ toelichting voor mensen en worden bij het inlezen weggelaten. Ze mogen overal st
   Zaanstad.nieuws) wordt het alleen door `signalering/bewijs.js` bekeken en wordt het geen bericht.
   Onder `scrapers` (De Orkaan) wordt het als gewone bron opgehaald; met `alleenAgenda: true` komen de
   artikelen nooit als nieuwsbericht in de nieuwsdienst, alleen als agendapunten en termijnen.
+- **Een bron weghalen?** Zie "Een bron verwijderen" hieronder; met de hand kan ook, maar dan moet je de
+  bron, zijn regel in `rubrieken.json`, zijn koppeling in `gemeenten.json` en zijn plek in `bronvolgorde`
+  alle vier schonen.
 - **Een bron met een eigen scraper** (moties, camera, stroomstoringen, ...) staat gewoon in
   `nieuws.json`; het `type` verwijst naar een bestand in `kern/scrapers/`. "Bron herstellen" en de
   bronvalidatie laten zulke bronnen met rust (`EIGEN_SCRAPER_TYPES` in `kern/basis/gemeenten.js`).
@@ -64,6 +67,41 @@ Waar de bron terechtkomt (`kern/gereedschap/voeg-bron-toe.js`):
   `rubrieken.json` door de workflow "Formulier bijwerken". Wijzig die lijsten dus daar, niet in
   `.github/ISSUE_TEMPLATE/bron-toevoegen.yml`.
 - De AI bij het toevoegen is Flash-Lite (`GEMINI_MODELLEN` in de workflow), niet Flash.
+
+### Voorbeeldartikel: de tekst van de berichten
+
+De url van een lijstpagina geeft de koppen en links. Wil je dat ook de tekst van elk bericht of
+kalenderitem wordt opgehaald (voor de samenvatting en de agendapunten), geef dan bij de bron één los
+artikel of kalenderitem van dezelfde site op als voorbeeld:
+
+```
+https://www.voorbeeld.nl/nieuws | | WON | | | | https://www.voorbeeld.nl/nieuws/een-artikel
+```
+
+Dat is het zevende veld van een regel (in de popup: "Voorbeeldartikel"; in de handmatige workflow: `voorbeeld`).
+ZANP leest daaruit af waar de tekst staat (`detailSelector`, geen AI-verzoek) en controleert dat op andere
+berichten van de bron. Werkt dat niet, dan wordt er niets toegevoegd en staat in de uitkomst waarom; kies
+dan een ander voorbeeld of laat het weg (dan geldt de algemene tekstherkenning). Bij een feed hoeft het niet.
+Staat de bron er al en werkt hij, dan wordt alleen de `detailSelector` bijgewerkt (uitkomst "bijgewerkt").
+
+## Een bron verwijderen
+
+Open het formulier "Bron verwijderen" op GitHub (of gebruik de link onderaan de popup), kies de bron(nen) en
+bevestig. Er wordt **niets direct verwijderd**: de workflow `bron-verwijderen.yml` maakt een pull request
+(branch `verwijder/...`). Pas na "Merge" is de bron weg; sluit je de pull request, dan is er niets gebeurd.
+Voor één bron kan het ook handmatig vanuit de Actions-tab met het bron-id.
+
+Wat er verdwijnt: de bron uit `nieuws.json` of `agenda.json`, zijn regel in `rubrieken.json`, zijn koppeling
+in `gemeenten.json` en zijn plek in `bronvolgorde`. De oude berichten in `data/` blijven staan; berichten
+van een bron die er niet meer is krijgen de standaardinstellingen (zonder tag, alleen kop en link).
+
+Wat niet kan (de uitkomst zegt waarom): bronnen met een eigen scraper, bronnen uit `signalering.json` en
+bronnen die de code zelf bij naam noemt (bijvoorbeeld `bekendmakingen`). Die staan ook niet in de lijst
+van het formulier.
+
+Eenmalig nodig voor de pull requests: Settings > Actions > General > "Allow GitHub Actions to create and
+approve pull requests". Staat dat uit, dan staat de wijziging klaar op de branch en wijst de reactie onder
+het issue naar de link om de pull request zelf te openen.
 
 ## De volgorde van de bronnen
 

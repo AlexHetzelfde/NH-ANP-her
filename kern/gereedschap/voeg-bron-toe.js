@@ -8,7 +8,11 @@
 //  - Eén bron per keer. Elke bron schrijft in dezelfde bestanden (nieuws.json, rubrieken.json,
 //    gemeenten.json), dus gelijktijdig verwerken geeft een wedstrijd om die bestanden.
 //  - Eerst de feed-urls (die kosten geen AI-verzoek), daarna de gewone pagina's.
-//  - Elke bron heeft een eigen uitkomst: toegevoegd, vervangen, bestond al, twijfel, mislukt, ongeldig
+//  - Een regel mag een voorbeeldartikel hebben (7e veld): één artikel of kalenderitem van dezelfde site.
+//    Daaruit leidt detail-selector.js af waar de tekst van een bericht staat (detailSelector). Die selector
+//    wordt eerst bewezen op andere berichten van de bron; lukt dat niet, dan wordt er niets geschreven.
+//    Kost geen AI-verzoek. Staat de bron er al en werkt hij, dan wordt alleen de detailSelector bijgewerkt.
+//  - Elke bron heeft een eigen uitkomst: toegevoegd, vervangen, bijgewerkt, bestond al, twijfel, mislukt, ongeldig
 //    of uitgesteld. Eén kapotte url stopt de rest niet.
 //  - Zegt Gemini "HTTP 429" (quotum op), dan worden de nog niet verwerkte pagina's uitgesteld in plaats
 //    van mislukt. Meer dan MAX_BRONNEN_PER_RUN (standaard 10) urls in één run: de rest wordt uitgesteld.
@@ -27,7 +31,7 @@
 //   ISSUE_BODY       de tekst van het ingevulde formulier (zie bron-formulier.js)
 //   BRONNEN_REGELS   regels in het formaat van bronnen-invoer.js, met GEMEENTEN, RUBRIEK, HERKOMST, SOORT
 //                    als standaard
-//   BRON_URL, BRON_ID  een enkele bron (de handmatige workflow)
+//   BRON_URL, BRON_ID, BRON_VOORBEELD  een enkele bron (de handmatige workflow)
 //   node voeg-bron-toe.js <url> [bron-id] [categorie] [soort]   (oude manier, nog steeds mogelijk)
 //   Verder: GEMEENTEN, RUBRIEK, HERKOMST, SOORT, AGENDA_FILTER, VERVANG, ACCEPTEER_TWIJFEL,
 //   RESULTAAT_BESTAND (hier komt de uitkomst als tekst voor de reactie onder het issue),
@@ -38,15 +42,16 @@
 const fs = require("fs");
 const gemeenten = require("../basis/gemeenten");
 const rubrieken = require("../basis/rubrieken");
-const { schrijfBron } = require("./bronnen-schrijver");
+const { schrijfBron, zetDetailSelector } = require("./bronnen-schrijver");
 const { leesRegels, maakId } = require("./bronnen-invoer");
 const { leesIssue } = require("./bron-formulier");
 const { stelDekkingVoor } = require("./dekking");
+const detailSelector = require("./detail-selector");
 
 const GELDIGE_HERKOMSTEN = ["signaal", "officieel", "organisatie"];
 const GELDIGE_AGENDAFILTERS = ["alles", "eerste-of-jubileum"];
-const STATUS_ICOON = { toegevoegd: "✓", vervangen: "✓", bestond: "–", twijfel: "⚠️", mislukt: "✗", ongeldig: "✗", uitgesteld: "⏸" };
-const GESLAAGD = new Set(["toegevoegd", "vervangen"]);
+const STATUS_ICOON = { toegevoegd: "✓", vervangen: "✓", bijgewerkt: "✓", bestond: "–", twijfel: "⚠️", mislukt: "✗", ongeldig: "✗", uitgesteld: "⏸" };
+const GESLAAGD = new Set(["toegevoegd", "vervangen", "bijgewerkt"]);
 
 const wacht = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
@@ -64,6 +69,10 @@ function echteDeps() {
     normaliseerUrl: poort.normaliseerUrl,
     telBinnenVenster: poort.telBinnenVenster,
     beoordeelAgendaRelevantie: require("../verwerking/agenda-regels").beoordeelAgendaRelevantie,
+    haalHtml: (url) => require("../basis/hulpmiddelen").haalOp(url, 2, { stil: true, timeoutMs: 20_000 }),
+    leidAfUitVoorbeeld: detailSelector.leidAfUitVoorbeeld,
+    bewijsOpAndereBerichten: detailSelector.bewijsOpAndereBerichten,
+    zetDetailSelector,
   };
 }
 
@@ -133,6 +142,7 @@ async function verwerk(regel, ctx, uit) {
     return;
   }
   const bestaand = (alle.find((x) => x.bron.id === id) || {}).bron || null;
+  const voorbeeld = regel.voorbeeld || null;
 
   const rubriek = regel.rubriek || instellingen.rubriek || null;
   const herkomst = regel.herkomst || instellingen.herkomst || "behouden";
@@ -157,6 +167,10 @@ async function verwerk(regel, ctx, uit) {
   if (bestaand) {
     log.log(`Er bestaat al een bron met id "${id}" (${bestaand.type}, ${bestaand.url}). Controleren...`);
     const oordeel = await deps.testBron(bestaand, { siteUrl: bestaand.url });
+    if (oordeel.geslaagd && !instellingen.vervang && voorbeeld) {
+      await werkDetailSelectorBij({ regel, voorbeeld, id, bestaand, oordeel, ctx, uit });
+      return;
+    }
     if (oordeel.geslaagd && !instellingen.vervang) {
       uit.status = "bestond";
       uit.reden = `De bestaande bron "${id}" werkt nog (${oordeel.aantal} bericht(en)). Zet "vervangen" aan om hem toch te vervangen.`;
@@ -181,6 +195,21 @@ async function verwerk(regel, ctx, uit) {
     return;
   }
 
+  // Het voorbeeldartikel: daaruit leiden we af waar de tekst van een bericht staat. Dat kost geen AI-verzoek,
+  // en een slecht voorbeeld melden we nu al, voordat er iets wordt uitgezocht.
+  let afgeleid = null;
+  if (voorbeeld) {
+    const af = await deps.leidAfUitVoorbeeld(voorbeeld, { haalHtml: deps.haalHtml });
+    if (af.fout) {
+      uit.status = "mislukt";
+      uit.reden = af.fout;
+      return;
+    }
+    afgeleid = af;
+    uit.info.push(`Tekstvak afgeleid uit het voorbeeldartikel: \`${af.selector}\` (${af.tekens} tekens).`);
+    uit.waarschuwingen.push(...(af.waarschuwingen || []));
+  }
+
   // De log doorgeven zodat een 429 van Gemini opvalt.
   ctx.breaker.zag429 = false;
   const kijkLog = {
@@ -198,7 +227,7 @@ async function verwerk(regel, ctx, uit) {
     categorie: instellingen.categorie || "lokaal",
     soort,
     apiKey: instellingen.apiKey,
-    detailSelector: bestaand ? bestaand.detailSelector : undefined,
+    detailSelector: afgeleid ? afgeleid.selector : bestaand ? bestaand.detailSelector : undefined,
     log: kijkLog,
   });
   if (ctx.breaker.zag429) ctx.breaker.gestopt = true;
@@ -214,6 +243,23 @@ async function verwerk(regel, ctx, uit) {
     uit.reden = `Alleen een twijfelachtige kandidaat (${gevonden.bron.type}). Controleer de voorbeelden en voer de url opnieuw in met "twijfelgeval toevoegen" aangevinkt.`;
     uit.voorbeelden = gevonden.oordeel ? deps.voorbeeldRegels(gevonden.oordeel, 3).join("\n") : "";
     return;
+  }
+
+  if (afgeleid) {
+    // Een directe feed geeft de detailSelector niet door; daarom zetten we hem hier altijd zelf.
+    gevonden.bron.detailSelector = afgeleid.selector;
+    const bewijs = await deps.bewijsOpAndereBerichten(afgeleid.selector, {
+      items: (gevonden.oordeel && gevonden.oordeel.geldig) || [],
+      uitgesloten: [voorbeeld, regel.url],
+      haalHtml: deps.haalHtml,
+    });
+    if (!bewijs.ok) {
+      uit.status = "mislukt";
+      uit.reden = redenSelectorFout(afgeleid.selector, bewijs);
+      return;
+    }
+    uit.info.push(`Tekstvak \`${afgeleid.selector}\` bewezen op ${bewijs.treffers} van ${bewijs.gecontroleerd} andere bericht(en).`);
+    uit.waarschuwingen.push(...bewijs.waarschuwingen);
   }
 
   if (bestaand && bestaand.rustig && !gevonden.bron.rustig) gevonden.bron.rustig = true;
@@ -277,7 +323,45 @@ async function verwerk(regel, ctx, uit) {
     prio: zanp.prio,
     aantal: gevonden.oordeel ? gevonden.oordeel.aantal : 0,
     binnenVenster: `${venster.binnen} van ${venster.totaal}`,
+    detailSelector: gevonden.bron.detailSelector || null,
   };
+}
+
+function redenSelectorFout(selector, bewijs) {
+  const gemist = (bewijs.gemist || []).slice(0, 3).join(", ");
+  return (
+    `Het tekstvak \`${selector}\` werkt op het voorbeeldartikel, maar niet op de andere berichten van deze bron ` +
+    `(${bewijs.treffers} van ${bewijs.gecontroleerd} gelukt${gemist ? `; mis bij ${gemist}` : ""}). ` +
+    "Kies een ander voorbeeldartikel, of voer de bron opnieuw in zonder voorbeeldartikel (dan gebruikt ZANP de algemene tekstherkenning). Er is niets gewijzigd."
+  );
+}
+
+// De bron staat er al en werkt; alleen het tekstvak (detailSelector) wordt bijgewerkt, de rest blijft.
+async function werkDetailSelectorBij({ regel, voorbeeld, id, bestaand, oordeel, ctx, uit }) {
+  const { deps } = ctx;
+  const af = await deps.leidAfUitVoorbeeld(voorbeeld, { haalHtml: deps.haalHtml });
+  if (af.fout) {
+    uit.status = "mislukt";
+    uit.reden = af.fout;
+    return;
+  }
+  const bewijs = await deps.bewijsOpAndereBerichten(af.selector, {
+    items: oordeel.geldig || [],
+    uitgesloten: [voorbeeld, regel.url],
+    haalHtml: deps.haalHtml,
+  });
+  if (!bewijs.ok) {
+    uit.status = "mislukt";
+    uit.reden = redenSelectorFout(af.selector, bewijs);
+    return;
+  }
+  const { bestand, map } = await deps.zetDetailSelector(id, af.selector);
+  uit.status = "bijgewerkt";
+  uit.info.push(`De bron werkt nog; alleen het tekstvak is bijgewerkt${bestaand.detailSelector ? ` (was \`${bestaand.detailSelector}\`)` : ""}. Zet "vervangen" aan om de hele bron opnieuw te laten uitzoeken.`);
+  uit.info.push(`Tekstvak \`${af.selector}\` bewezen op ${bewijs.treffers} van ${bewijs.gecontroleerd} andere bericht(en).`);
+  uit.waarschuwingen.push(...(af.waarschuwingen || []), ...bewijs.waarschuwingen);
+  uit.voorbeelden = deps.voorbeeldRegels(oordeel, 3).join("\n");
+  uit.details = { type: bestaand.type, soort: bestaand.soort || "nieuws", bestand, map, detailSelector: af.selector, aantal: oordeel.aantal };
 }
 
 // Verwerkt de hele rij, één bron per keer. Geeft de uitkomsten in de volgorde van de invoer.
@@ -305,7 +389,7 @@ async function verwerkRij(regels, instellingen, ctx) {
     const regel = volgorde[i];
     const uit = await verwerkUrl(regel, c);
     uitkomsten.push(uit);
-    const gebruikteAi = !feedStatus.get(regel.url) && !["uitgesteld", "ongeldig", "bestond"].includes(uit.status);
+    const gebruikteAi = !feedStatus.get(regel.url) && !["uitgesteld", "ongeldig", "bestond", "bijgewerkt"].includes(uit.status);
     if (gebruikteAi && i < volgorde.length - 1 && pauzeMs > 0) await wacht(pauzeMs);
   }
   for (const r of teVeel) {
@@ -329,12 +413,16 @@ function maakResultaat(uitkomsten) {
   ];
   for (const u of uitkomsten) {
     let tekst;
-    if (GESLAAGD.has(u.status)) {
+    if (u.status === "bijgewerkt") {
+      const d = u.details || {};
+      tekst = `Tekstvak bijgewerkt in \`${d.bestand}\`: \`${d.detailSelector}\`. De bron zelf is niet veranderd (type ${d.type}, ${d.soort}).`;
+    } else if (GESLAAGD.has(u.status)) {
       const d = u.details || {};
       tekst =
         `${u.status === "toegevoegd" ? "Toegevoegd" : "Vervangen"} in \`${d.bestand}\` (type ${d.type}, ${d.soort}). ` +
         `Onderwerp ${d.rubriek}, herkomst ${d.herkomst}, ${d.herschrijf ? "AI-tekst toegestaan" : "alleen kop en link"}. ` +
-        `${d.gemeenten ? `Gemeente: ${d.gemeenten}. ` : "Geen gemeente gekoppeld. "}` +
+        `${d.gemeenten ? `Gemeente: ${d.gemeenten}. ` : u.status === "vervangen" ? "Koppeling aan gemeenten ongewijzigd. " : "Geen gemeente gekoppeld. "}` +
+        `${d.detailSelector ? `Tekstvak: \`${d.detailSelector}\`. ` : ""}` +
         `Bewezen met ${d.aantal} bericht(en), ${d.binnenVenster} binnen het venster.`;
     } else {
       tekst = u.reden;
@@ -407,7 +495,10 @@ function leesInvoer(env, argv, menu) {
   const id = env.BRON_ID || positioneel[1] || "";
   if (positioneel[2]) instellingen.categorie = positioneel[2];
   if (positioneel[3] && !instellingen.soort) instellingen.soort = positioneel[3].toLowerCase();
-  return { tekst: url ? [url, "", "", "", "", id].join(" | ") : "", instellingen, fouten };
+  const voorbeeld = (env.BRON_VOORBEELD || "").trim();
+  const velden = [url, "", "", "", "", id];
+  if (voorbeeld) velden.push(voorbeeld);
+  return { tekst: url ? velden.join(" | ") : "", instellingen, fouten };
 }
 
 async function main() {

@@ -276,6 +276,36 @@ meerdere urls tegelijk. Zie `gemeenten/README.md` voor hoe het werkt.
   pushen van `.github/ISSUE_TEMPLATE/` door `formulier-bijwerken.yml` en de echte Gemini-aanroepen met
   alleen Flash-Lite. Probeer na het doorvoeren eerst een feed-url, daarna een gewone pagina.
 
+### Voorbeeldartikel en bron verwijderen 2026-11-30 (buiten de fasen om)
+
+Twee aanvullingen op "Bron toevoegen". Zie `gemeenten/README.md` voor hoe je ze gebruikt.
+
+- **Voorbeeldartikel (detailSelector).** Een nieuwe bron kreeg nooit een `detailSelector`, dus de tekst van
+  artikelen en kalenderitems hing aan de algemene tekstherkenning. Nu kun je bij een regel een
+  voorbeeldartikel opgeven (7e veld: `url | gemeenten | onderwerp | herkomst | soort | id | voorbeeld`, in
+  de handmatige workflow het veld `voorbeeld`, in de popup "Voorbeeldartikel"). `detail-selector.js` leidt
+  daaruit af waar de tekst staat (geen AI, geen quotum), `voeg-bron-toe.js` bewijst die selector op andere
+  berichten van de bron (minstens 60% moet lukken, onbereikbare pagina's tellen niet mee) en schrijft hem
+  als `detailSelector` bij de bron, ook bij een directe feed. Lukt het bewijs niet, dan wordt er niets
+  geschreven. Een bestaande, werkende bron krijgt met een voorbeeldartikel alleen een nieuwe
+  `detailSelector` (uitkomst "bijgewerkt"); de rest van die bron blijft staan.
+  Niet gebouwd (bewuste keuze): het zelf afleiden van een artikel uit de lijstpagina, zonder voorbeeld.
+- **Bron verwijderen.** Formulier "Bron verwijderen" (gemaakt door `bron-formulier.js`, met alleen de
+  bronnen die weg mogen), de link onderaan de popup en de workflow `bron-verwijderen.yml`. Het script
+  `verwijder-bron.js` haalt de bron uit `nieuws.json`/`agenda.json`, zijn regel uit `rubrieken.json`, zijn
+  koppeling uit `gemeenten.json` en zijn plek uit `bronvolgorde`, en zet dat op een branch `verwijder/...`
+  met een pull request. Niets gaat rechtstreeks op main; pas na "Merge" is de bron weg. De oude berichten in
+  `data/` blijven staan en krijgen de standaardinstellingen. Niet weg kunnen: bronnen met een eigen scraper,
+  uit `signalering.json` en bronnen die de code bij naam noemt (`bron-verwijderbaar.js` zoekt dat zelf in
+  `kern/`, dus een nieuwe verwijzing beschermt een bron vanzelf).
+- Gerepareerd: bij "vervangen" zonder gemeentekeuze meldde de uitkomst "Geen gemeente gekoppeld", terwijl de
+  bestaande koppeling gewoon bleef staan.
+- Eenmalige repo-instelling voor de pull requests: Settings > Actions > General > "Allow GitHub Actions to
+  create and approve pull requests" (dezelfde als voor "Bron herstellen").
+- Nog niet op GitHub zelf geprobeerd: het weergeven van het nieuwe formulier, het maken van de pull request
+  door de workflow en het sluiten van het issue na het mergen. Wel getest met een echte lokale git-repo en
+  met een nagebootste `gh` (`kern/tests/bron-verwijderen.test.js`), en de popup in een echte browser.
+
 ### Bronnen toegevoegd 2026-11-16 (buiten de fasen om)
 
 - `veiligheidsregio-nieuws` (bronnen.js, type gemini-recept met selectors): nieuws van de Veiligheidsregio Zaanstreek-Waterland. Tag 112, herkomst officieel, prio 3, AI herschrijft. Gekoppeld in gemeenten.json aan zaanstad, waterland, wormerland, oostzaan, landsmeer, purmerend en edam-volendam (alleen de eerste pagina van de lijst wordt gelezen).

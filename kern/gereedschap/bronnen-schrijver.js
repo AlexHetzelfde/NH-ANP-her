@@ -106,4 +106,30 @@ async function schrijfBron(bron, gemeenteId = gemeenten.STANDAARD_GEMEENTE, opti
   return { actie, bestand: bestandNaam, map };
 }
 
-module.exports = { schrijfBron, bronNaarTekst, vindBron };
+// Zet alleen detailSelector bij een bron die al in de bestanden staat; al het andere van die bron
+// (ook toelichting met een underscore) blijft zoals het is. Bronnen met een eigen scraper kunnen
+// dit niet krijgen. Geeft { bestand, map } terug.
+async function zetDetailSelector(id, selector, gemeenteId = gemeenten.STANDAARD_GEMEENTE) {
+  const bestaand = vindBron(id, gemeenteId);
+  if (!bestaand) throw new Error(`De bron "${id}" staat in geen enkel bronbestand.`);
+  const bron = bestaand.doc[bestaand.sleutel][bestaand.index];
+  if (gemeenten.EIGEN_SCRAPER_TYPES.has(bron.type)) throw new Error(`De bron "${id}" heeft een eigen scraper en kan hier niet worden aangepast.`);
+  if (typeof selector !== "string" || !selector.trim()) throw new Error("detailSelector is leeg.");
+
+  const origineel = await fsp.readFile(bestaand.pad, "utf-8");
+  bestaand.doc[bestaand.sleutel][bestaand.index] = ordenSleutels({ ...bron, detailSelector: selector.trim() });
+  await fsp.writeFile(bestaand.pad, `${JSON.stringify(bestaand.doc, null, 2)}\n`, "utf-8");
+  const bestandNaam = `gemeenten/${path.relative(gemeenten.GEMEENTEN_MAP, bestaand.pad).split(path.sep).join("/")}`;
+  try {
+    const { valideerBronnen } = require("./valideer-bronnen");
+    const controleGemeente = bestaand.map.startsWith("_") ? gemeenteId : bestaand.map;
+    const fouten = valideerBronnen(gemeenten.gewoneBronnen(controleGemeente));
+    if (fouten.length) throw new Error(`${bestandNaam} is na het schrijven ongeldig: ${fouten.join("; ")}`);
+  } catch (fout) {
+    await fsp.writeFile(bestaand.pad, origineel, "utf-8");
+    throw new Error(`${fout.message} (${bestandNaam} is teruggezet naar de vorige staat)`);
+  }
+  return { bestand: bestandNaam, map: bestaand.map };
+}
+
+module.exports = { schrijfBron, zetDetailSelector, bronNaarTekst, vindBron };

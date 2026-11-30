@@ -105,8 +105,8 @@ test("regels: url, gemeenten, onderwerp, herkomst, soort en id; leeg of - beteke
   const { regels, fouten } = leesRegels(tekst, { menu: MENU, rubriekCodes: CODES });
   assert.deepEqual(fouten, []);
   assert.equal(regels.length, 4);
-  assert.deepEqual(regels[0], { nr: 3, url: "https://www.a.nl/nieuws", gemeenten: null, rubriek: null, herkomst: null, soort: null, id: null });
-  assert.deepEqual(regels[1], { nr: 4, url: "https://www.b.nl/agenda", gemeenten: ["purmerend", "zaanstad"], rubriek: "WON", herkomst: "officieel", soort: "agenda", id: "b-agenda" });
+  assert.deepEqual(regels[0], { nr: 3, url: "https://www.a.nl/nieuws", gemeenten: null, rubriek: null, herkomst: null, soort: null, id: null, voorbeeld: null });
+  assert.deepEqual(regels[1], { nr: 4, url: "https://www.b.nl/agenda", gemeenten: ["purmerend", "zaanstad"], rubriek: "WON", herkomst: "officieel", soort: "agenda", id: "b-agenda", voorbeeld: null });
   assert.equal(regels[2].herkomst, "signaal");
   assert.equal(regels[2].gemeenten, null);
   assert.deepEqual(regels[3].gemeenten, ["*"]);
@@ -410,6 +410,8 @@ test("invoer: een issue, een lijst met standaarden en een enkele url (de handmat
   const menu = o.gemeenten.gemeentenMenu();
   const handmatig = o.voeg.leesInvoer({ BRON_URL: "https://a.nl/rss", BRON_ID: "mijn-bron", RUBRIEK: "CUL", GEMEENTEN: "zaanstad", HERKOMST: "officieel", SOORT: "agenda" }, [], menu);
   assert.equal(handmatig.tekst, "https://a.nl/rss |  |  |  |  | mijn-bron");
+  const metVoorbeeld = o.voeg.leesInvoer({ BRON_URL: "https://a.nl/nieuws", BRON_VOORBEELD: "https://a.nl/nieuws/artikel-1" }, [], menu);
+  assert.equal(metVoorbeeld.tekst, "https://a.nl/nieuws |  |  |  |  |  | https://a.nl/nieuws/artikel-1");
   assert.deepEqual(handmatig.instellingen.gemeenten, ["zaanstad"]);
   assert.equal(handmatig.instellingen.rubriek, "CUL");
   assert.equal(handmatig.instellingen.herkomst, "officieel");
@@ -429,4 +431,161 @@ test("validatie: de bronnen van alle gemeenten worden gecontroleerd, niet alleen
   fs.writeFileSync(path.join(o.dir, "gemeenten", "purmerend", "nieuws.json"), JSON.stringify({ bronnen: [{ id: "kapot", naam: "K", categorie: "lokaal", type: "rss" }] }));
   const fouten = o.valideerBronnen(o.gemeenten.gewoneBronnenAlle());
   assert.ok(fouten.some((f) => f.includes("kapot")), fouten.join("; "));
+});
+
+
+// ---------------------------------------------------------------- voorbeeldartikel (detailSelector)
+
+test("voorbeeld: 7e veld wordt ingelezen en gecontroleerd", () => {
+  const { regels, fouten } = leesRegels(
+    [
+      "https://a.nl/nieuws | | | | | | https://a.nl/nieuws/artikel-1",
+      "https://b.nl/nieuws | | | | | | -",
+      "https://c.nl/nieuws | | | | | | geen-url",
+      "https://d.nl/nieuws | | | | | | https://www.d.nl/nieuws/",
+      "https://e.nl/nieuws | | | | | | ftp://e.nl/x",
+    ].join("\n"),
+    { menu: MENU, rubriekCodes: CODES }
+  );
+  assert.equal(regels.length, 2);
+  assert.equal(regels[0].voorbeeld, "https://a.nl/nieuws/artikel-1");
+  assert.equal(regels[1].voorbeeld, null, '"-" betekent geen voorbeeld');
+  assert.deepEqual(fouten.map((f) => f.nr), [3, 4, 5]);
+  assert.match(fouten[0].reden, /voorbeeldartikel.*geen geldige http\(s\)-url/);
+  assert.match(fouten[1].reden, /dezelfde pagina als de bron/);
+});
+
+const LANG = "Dit is een lange alinea met echte tekst over een bericht uit de regio, lang genoeg om als artikeltekst te tellen. ";
+const artikelHtml = (n, { klasse = "news-content" } = {}) =>
+  `<html><body><header><nav><a href="/">Home</a><a href="/nieuws">Nieuws</a></nav></header>` +
+  `<main><h1>Bericht ${n}</h1><div class="${klasse}"><p>${LANG.repeat(2)}${n}</p><p>${LANG}</p></div></main>` +
+  `<footer><a href="/contact">Contact</a></footer></body></html>`;
+
+// Nepdeps met items die een url hebben, en een nep-netwerk voor de artikelpagina's.
+function voorbeeldDeps(o, paginas, opties = {}) {
+  const deps = nepDeps(opties);
+  const gevraagd = [];
+  deps.haalHtml = async (url) => {
+    gevraagd.push(url);
+    if (!(url in paginas)) throw new Error("HTTP 404");
+    return paginas[url];
+  };
+  const ds = require("../gereedschap/detail-selector");
+  deps.leidAfUitVoorbeeld = ds.leidAfUitVoorbeeld;
+  deps.bewijsOpAndereBerichten = ds.bewijsOpAndereBerichten;
+  deps.zetDetailSelector = o.schrijver.zetDetailSelector;
+  const basis = deps.ontdekBron;
+  deps.ontdekSelectors = [];
+  deps.ontdekBron = async (arg) => {
+    deps.ontdekSelectors.push(arg.detailSelector);
+    const r = await basis(arg);
+    const items = ["a", "b", "c", "d"].map((x) => ({ titel: `Bericht ${x}`, samenvatting: "", url: `https://www.site.nl/nieuws/${x}` }));
+    r.oordeel = { aantal: items.length, geldig: items, waarschuwingen: [] };
+    return r;
+  };
+  deps.gevraagd = gevraagd;
+  return deps;
+}
+const GOEDE_PAGINAS = () => ({
+  "https://www.site.nl/nieuws/voorbeeld": artikelHtml("voorbeeld"),
+  "https://www.site.nl/nieuws/a": artikelHtml("a"),
+  "https://www.site.nl/nieuws/b": artikelHtml("b"),
+  "https://www.site.nl/nieuws/c": artikelHtml("c"),
+  "https://www.site.nl/nieuws/d": artikelHtml("d"),
+});
+
+test("voorbeeld: de selector wordt afgeleid, bewezen op andere berichten en bij de bron geschreven (ook bij een feed)", async () => {
+  for (const url of ["https://www.site.nl/nieuws", "https://www.site.nl/feed.xml"]) {
+    const o = omgeving();
+    const deps = voorbeeldDeps(o, GOEDE_PAGINAS());
+    const regels = rij(o, [url]).map((r) => ({ ...r, voorbeeld: "https://www.site.nl/nieuws/voorbeeld" }));
+    const [uit] = await o.voeg.verwerkRij(regels, instellingen(), { deps, log: stil, menu: o.gemeenten.gemeentenMenu(), pauzeMs: 0 });
+    assert.equal(uit.status, "toegevoegd", uit.reden);
+    assert.equal(deps.ontdekSelectors[0], "div.news-content", "de selector gaat mee naar de ontdekking");
+    const bron = o.gemeenten.alleBronnen().map((x) => x.bron).find((b) => b.id === uit.id);
+    assert.equal(bron.detailSelector, "div.news-content", "ook als de ontdekking hem niet teruggeeft");
+    assert.equal(uit.details.detailSelector, "div.news-content");
+    assert.ok(!deps.gevraagd.includes(regels[0].url), "de bronpagina zelf is geen controle");
+    assert.ok(uit.info.some((t) => /bewezen op 3 van 3 andere bericht/.test(t)), uit.info.join("|"));
+    assert.deepEqual(o.valideerBronnen(o.gemeenten.gewoneBronnenAlle()), []);
+    assert.match(o.voeg.maakResultaat([uit]), /Tekstvak: `div\.news-content`/);
+  }
+});
+
+test("voorbeeld: een voorbeeld zonder tekst of dat niet bereikbaar is mislukt vóór de AI, zonder iets te schrijven", async () => {
+  for (const [paginas, patroon] of [
+    [{}, /kon niet worden opgehaald/],
+    [{ "https://www.site.nl/nieuws/voorbeeld": "<html><body><p>kort</p></body></html>" }, /geen tekstvak/],
+  ]) {
+    const o = omgeving();
+    const voor = JSON.stringify(o.lees("gemeenten", "_regio", "nieuws.json"));
+    const deps = voorbeeldDeps(o, paginas);
+    const regels = rij(o, ["https://www.site.nl/nieuws"]).map((r) => ({ ...r, voorbeeld: "https://www.site.nl/nieuws/voorbeeld" }));
+    const [uit] = await o.voeg.verwerkRij(regels, instellingen(), { deps, log: stil, menu: o.gemeenten.gemeentenMenu(), pauzeMs: 0 });
+    assert.equal(uit.status, "mislukt");
+    assert.match(uit.reden, patroon);
+    assert.deepEqual(deps.aangeroepen, [], "geen AI-verzoek voor een slecht voorbeeld");
+    assert.equal(JSON.stringify(o.lees("gemeenten", "_regio", "nieuws.json")), voor);
+  }
+});
+
+test("voorbeeld: werkt de selector niet op andere berichten, dan wordt er niets geschreven", async () => {
+  const o = omgeving();
+  const paginas = GOEDE_PAGINAS();
+  for (const x of ["a", "b", "c", "d"]) paginas[`https://www.site.nl/nieuws/${x}`] = artikelHtml(x, { klasse: "heel-andere-klasse" });
+  const deps = voorbeeldDeps(o, paginas);
+  const voor = JSON.stringify(o.lees("gemeenten", "_regio", "nieuws.json"));
+  const regels = rij(o, ["https://www.site.nl/nieuws"]).map((r) => ({ ...r, voorbeeld: "https://www.site.nl/nieuws/voorbeeld" }));
+  const [uit] = await o.voeg.verwerkRij(regels, instellingen(), { deps, log: stil, menu: o.gemeenten.gemeentenMenu(), pauzeMs: 0 });
+  assert.equal(uit.status, "mislukt");
+  assert.match(uit.reden, /niet op de andere berichten/);
+  assert.match(uit.reden, /Er is niets gewijzigd/);
+  assert.equal(JSON.stringify(o.lees("gemeenten", "_regio", "nieuws.json")), voor);
+  assert.ok(!fs.readFileSync(path.join(o.dir, "gemeenten.json"), "utf-8").includes("site-nieuws"));
+});
+
+test("voorbeeld: andere berichten onbereikbaar of er zijn er geen: toegevoegd met een waarschuwing", async () => {
+  const o = omgeving();
+  const deps = voorbeeldDeps(o, { "https://www.site.nl/nieuws/voorbeeld": artikelHtml("voorbeeld") });
+  const regels = rij(o, ["https://www.site.nl/nieuws"]).map((r) => ({ ...r, voorbeeld: "https://www.site.nl/nieuws/voorbeeld" }));
+  const [uit] = await o.voeg.verwerkRij(regels, instellingen(), { deps, log: stil, menu: o.gemeenten.gemeentenMenu(), pauzeMs: 0 });
+  assert.equal(uit.status, "toegevoegd", uit.reden);
+  assert.ok(uit.waarschuwingen.some((t) => /alleen bewezen op het voorbeeldartikel/.test(t)), uit.waarschuwingen.join("|"));
+});
+
+test("voorbeeld: een bestaande, werkende bron krijgt alleen een nieuwe detailSelector; de rest blijft staan", async () => {
+  const o = omgeving();
+  const bestaand = o.gemeenten.alleBronnen().find((x) => x.map === "_regio" && x.bestand === "nieuws.json" && !o.gemeenten.EIGEN_SCRAPER_TYPES.has(x.bron.type));
+  assert.ok(bestaand, "de testdata heeft een gewone bron in _regio");
+  const pad = path.join(o.dir, "gemeenten", "_regio", "nieuws.json");
+  const doc = JSON.parse(fs.readFileSync(pad, "utf-8"));
+  const i = doc.bronnen.findIndex((b) => b.id === bestaand.bron.id);
+  doc.bronnen[i]._opmerking = "blijft staan";
+  fs.writeFileSync(pad, `${JSON.stringify(doc, null, 2)}\n`);
+  const voorProfiel = JSON.stringify(o.lees("gemeenten", "_regio", "rubrieken.json"));
+  const voorKoppeling = JSON.stringify(o.lees("gemeenten.json"));
+
+  const deps = voorbeeldDeps(o, GOEDE_PAGINAS());
+  deps.testBron = async () => ({ geslaagd: true, aantal: 4, redenen: [], geldig: ["a", "b", "c", "d"].map((x) => ({ titel: x, url: `https://www.site.nl/nieuws/${x}` })) });
+  const regels = [{ nr: 1, url: bestaand.bron.url, gemeenten: null, rubriek: null, herkomst: null, soort: null, id: bestaand.bron.id, voorbeeld: "https://www.site.nl/nieuws/voorbeeld" }];
+  const [uit] = await o.voeg.verwerkRij(regels, instellingen(), { deps, log: stil, menu: o.gemeenten.gemeentenMenu(), pauzeMs: 0 });
+  assert.equal(uit.status, "bijgewerkt", uit.reden);
+  assert.deepEqual(deps.aangeroepen, [], "de bron wordt niet opnieuw uitgezocht");
+  const na = JSON.parse(fs.readFileSync(pad, "utf-8")).bronnen[i];
+  assert.equal(na.detailSelector, "div.news-content");
+  assert.equal(na._opmerking, "blijft staan");
+  assert.equal(na.url, bestaand.bron.url);
+  assert.equal(JSON.stringify(o.lees("gemeenten", "_regio", "rubrieken.json")), voorProfiel);
+  assert.equal(JSON.stringify(o.lees("gemeenten.json")), voorKoppeling);
+  assert.match(o.voeg.maakResultaat([uit]), /1 gelukt/);
+  assert.deepEqual(o.valideerBronnen(o.gemeenten.gewoneBronnenAlle()), []);
+});
+
+test("voorbeeld: vervangen zonder gemeente zegt dat de koppeling ongewijzigd is, niet dat er geen is", () => {
+  const o = omgeving();
+  const tekst = o.voeg.maakResultaat([
+    { nr: 1, url: "https://a.nl", id: "a", status: "vervangen", details: { bestand: "gemeenten/_regio/nieuws.json", type: "rss", soort: "nieuws", rubriek: "WON", herkomst: "behouden", herschrijf: false, gemeenten: null, aantal: 3, binnenVenster: "3 van 3" }, info: [], waarschuwingen: [] },
+  ]);
+  assert.match(tekst, /Koppeling aan gemeenten ongewijzigd/);
+  assert.doesNotMatch(tekst, /Geen gemeente gekoppeld/);
 });

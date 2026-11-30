@@ -13,7 +13,14 @@
 //
 // De lijsten (gemeenten en onderwerpen) komen uit gemeenten.json en gemeenten/zaanstad/rubrieken.json,
 // dezelfde bestanden waar het formulier op GitHub uit gemaakt wordt. Het formaat van de regels is
-// hetzelfde als dat van kern/gereedschap/bronnen-invoer.js: url | gemeenten | onderwerp | herkomst | soort
+// hetzelfde als dat van kern/gereedschap/bronnen-invoer.js:
+//   url | gemeenten | onderwerp | herkomst | soort | id | voorbeeldartikel
+// Het voorbeeldartikel is één los artikel of kalenderitem van dezelfde site. ZANP leest daaruit af waar de tekst
+// van een bericht staat, zodat bij een gewone pagina niet alleen de kop maar ook de tekst meekomt. De popup
+// laat het id leeg (kolom 6) en vult alleen kolom 7.
+//
+// Onderaan staat een link naar het formulier "Bron verwijderen" op GitHub (een bron weghalen gaat via een
+// pull request die je zelf merget; zie .github/workflows/bron-verwijderen.yml).
 
 (function () {
   "use strict";
@@ -22,6 +29,7 @@
   // anders geldt deze vaste waarde.
   const STANDAARD_REPO = "AlexHetzelfde/NH-ANP-her";
   const FORMULIER = "bron-toevoegen.yml";
+  const FORMULIER_VERWIJDEREN = "bron-verwijderen.yml";
   const MAX_BRONNEN = 10; // gelijk aan MAX_BRONNEN_PER_RUN in de workflow
   const MAX_URL_LENGTE = 7000; // GitHub weigert te lange adressen
 
@@ -129,6 +137,8 @@
     const onderwerp = maakSelect(`bron-onderwerp-${n}`, rubrieken.map((r) => [r.code, r.naam]), "Kies een onderwerp…");
     const herkomst = maakSelect(`bron-herkomst-${n}`, HERKOMSTEN);
     const soort = maakSelect(`bron-soort-${n}`, SOORTEN);
+    // Het voorbeeldartikel hoort bij één site, dus een nieuwe rij begint daar altijd leeg.
+    const voorbeeld = maak("input", { type: "url", id: `bron-voorbeeld-${n}`, class: "bron-url bron-voorbeeld", inputmode: "url", autocomplete: "off", placeholder: "https://www.voorbeeld.nl/nieuws/een-artikel" });
     if (vorige) {
       onderwerp.value = vorige.onderwerp.value;
       herkomst.value = vorige.herkomst.value;
@@ -145,13 +155,14 @@
       maak("div", { class: "bron-veld" }, maak("span", { class: "bron-label", tekst: "Gemeente(n)" }), chips, maak("small", { class: "bron-hulp", tekst: lijstenFout ? "De gemeentenlijst kon niet geladen worden; ZANP stelt zelf een gemeente voor." : "Niets gekozen: ZANP stelt zelf een gemeente voor." })),
       veld("Onderwerp", onderwerp, lijstenFout ? "De lijst met onderwerpen kon niet geladen worden." : "Verplicht: het onderwerp van de berichten."),
       veld("Herkomst", herkomst, "Bepaalt of de AI een korte tekst mag maken. Bij twijfel: alleen kop en link."),
-      veld("Soort", soort)
+      veld("Soort", soort),
+      veld("Voorbeeldartikel (aanbevolen bij een gewone pagina)", voorbeeld, "Plak de url van één los artikel of kalenderitem van dezelfde site. Dan haalt ZANP ook de tekst van de berichten op, niet alleen de kop.")
     );
     // De eerste bron toont de opties meteen (het onderwerp is verplicht). Een volgende bron heeft de keuzes
     // van de vorige al overgenomen en blijft ingeklapt; bij een fout klapt hij vanzelf open.
     opties.open = !vorige;
     rij.append(maak("legend", { class: "bron-legend" }), kop, opties);
-    rij._velden = { url, onderwerp, herkomst, soort, chips };
+    rij._velden = { url, onderwerp, herkomst, soort, chips, voorbeeld };
     modal.querySelector(".bron-rijen").append(rij);
     zetNummers();
     return rij;
@@ -193,11 +204,12 @@
     }
   };
 
-  // Een regel in het formaat van het formulier: url | gemeenten | onderwerp | herkomst | soort
+  // Een regel in het formaat van het formulier: url | gemeenten | onderwerp | herkomst | soort | id | voorbeeld
+  // (het id laat de popup leeg).
   function regelVan(rij) {
     const v = rij._velden;
     const gekozen = [...v.chips.querySelectorAll("input:checked")].map((c) => c.value);
-    const delen = [v.url.value.trim(), gekozen.join(","), v.onderwerp.value, v.herkomst.value === "behouden" ? "" : v.herkomst.value, v.soort.value === "auto" ? "" : v.soort.value];
+    const delen = [v.url.value.trim(), gekozen.join(","), v.onderwerp.value, v.herkomst.value === "behouden" ? "" : v.herkomst.value, v.soort.value === "auto" ? "" : v.soort.value, "", v.voorbeeld.value.trim()];
     while (delen.length > 1 && delen[delen.length - 1] === "") delen.pop();
     return delen.join(" | ");
   }
@@ -222,6 +234,11 @@
       if (gezien.has(sleutel)) return toonFout("Deze url staat er al een keer in.", v.url);
       gezien.add(sleutel);
       if (!v.onderwerp.value) return toonFout(`Kies een onderwerp voor ${rij.querySelector(".bron-legend").textContent.toLowerCase()}.`, v.onderwerp);
+      const voorbeeld = v.voorbeeld.value.trim();
+      if (voorbeeld) {
+        if (!geldigeUrl(voorbeeld)) return toonFout(`Het voorbeeldartikel "${voorbeeld.slice(0, 60)}" is geen geldige url. Een url begint met https://`, v.voorbeeld);
+        if (voorbeeld.replace(/\/+$/, "").toLowerCase() === sleutel) return toonFout("Het voorbeeldartikel moet een los artikel zijn, niet dezelfde pagina als de bron.", v.voorbeeld);
+      }
       urls.push(tekst);
     }
     const adres = bouwAdres(alle.map(regelVan), urls);
@@ -263,6 +280,7 @@
       const nieuw = voegRijToe(huidig[huidig.length - 1] && huidig[huidig.length - 1]._velden);
       nieuw._velden.url.focus();
     });
+    const verwijderen = maak("a", { class: "bron-ander-link", href: `https://github.com/${repoSlug()}/issues/new?template=${FORMULIER_VERWIJDEREN}`, target: "_blank", rel: "noopener noreferrer", tekst: "Een bron verwijderen?" });
     const verder = maak("button", { type: "button", class: "bron-verstuur", tekst: "Verder naar GitHub" });
     verder.addEventListener("click", verstuur);
     kaart.append(
@@ -271,7 +289,8 @@
       maak("div", { class: "bron-rijen" }),
       meer,
       maak("p", { class: "bron-fout", role: "alert" }),
-      maak("div", { class: "bron-voet" }, maak("p", { class: "bron-stap", tekst: 'Je komt op GitHub terecht met alles al ingevuld. Tik daar op "Submit new issue". De uitkomst per bron komt als reactie onder het issue.' }), verder)
+      maak("div", { class: "bron-voet" }, maak("p", { class: "bron-stap", tekst: 'Je komt op GitHub terecht met alles al ingevuld. Tik daar op "Submit new issue". De uitkomst per bron komt als reactie onder het issue.' }), verder),
+      maak("p", { class: "bron-ander" }, verwijderen)
     );
     modal.append(kaart);
     // Een melding verdwijnt zodra je iets aanpast.

@@ -3,7 +3,7 @@
 // Leest de lijst met nieuwe bronnen die je invoert (in het invulformulier, de popup op de website of de
 // workflow) en maakt er nette regels van, of zegt per regel wat er mis is. Eén regel per bron:
 //
-//   url | gemeenten | onderwerp | herkomst | soort | id
+//   url | gemeenten | onderwerp | herkomst | soort | id | voorbeeld
 //
 // Alles na de url mag leeg blijven of "-" zijn; dan geldt de standaard van het formulier.
 //   gemeenten  id's of namen, gescheiden door komma's (purmerend, zaanstad), of * voor alle gemeenten.
@@ -12,6 +12,9 @@
 //   herkomst   behouden | signaal | officieel | organisatie
 //   soort      auto | nieuws | agenda
 //   id         eigen korte naam voor de bron; leeg: wordt gemaakt van de domeinnaam.
+//   voorbeeld  de url van één losse pagina op dezelfde site: een artikel of kalenderitem uit de lijst.
+//              ZANP leest daar af waar de tekst van een bericht staat (detailSelector) en bewijst dat
+//              op andere berichten. Leeg: ZANP gebruikt de algemene tekstherkenning.
 // Regels die leeg zijn of met # beginnen worden overgeslagen.
 
 "use strict";
@@ -80,7 +83,7 @@ function leesGemeenten(tekst, menu) {
 }
 
 // tekst: de ingevoerde regels. opties: { menu, rubriekCodes }.
-// Geeft { regels, fouten }. Een regel: { nr, url, gemeenten (lijst of null), rubriek, herkomst, soort, id } waarbij
+// Geeft { regels, fouten }. Een regel: { nr, url, gemeenten (lijst of null), rubriek, herkomst, soort, id, voorbeeld } waarbij
 // null betekent: niet opgegeven, de standaard geldt. Een fout: { nr, tekst, reden }.
 function leesRegels(tekst, { menu = [], rubriekCodes = [] } = {}) {
   const regels = [];
@@ -92,7 +95,7 @@ function leesRegels(tekst, { menu = [], rubriekCodes = [] } = {}) {
     let regel = ruw.trim();
     if (!regel || regel.startsWith("#")) return;
     regel = regel.replace(/^(?:[-*•]|\d+[.)])\s+/, "");
-    const [urlRuw, gemeentenRuw, onderwerpRuw, herkomstRuw, soortRuw, idRuw] = regel.split("|").map((x) => x.trim());
+    const [urlRuw, gemeentenRuw, onderwerpRuw, herkomstRuw, soortRuw, idRuw, voorbeeldRuw] = regel.split("|").map((x) => x.trim());
     const url = String(urlRuw || "").replace(/^<|>$/g, "");
     const fout = (reden) => fouten.push({ nr, tekst: regel.slice(0, 120), reden });
 
@@ -135,7 +138,19 @@ function leesRegels(tekst, { menu = [], rubriekCodes = [] } = {}) {
       id = idRuw;
       if (!/^[a-z0-9][a-z0-9-]*$/i.test(id)) return fout(`id "${idRuw}" mag alleen letters, cijfers en streepjes bevatten`);
     }
-    regels.push({ nr, url, gemeenten, rubriek, herkomst, soort, id });
+    let voorbeeld = null;
+    if (!leeg(voorbeeldRuw)) {
+      voorbeeld = String(voorbeeldRuw).replace(/^<|>$/g, "");
+      try {
+        if (!["http:", "https:"].includes(new URL(voorbeeld).protocol)) throw new Error();
+      } catch {
+        return fout(`voorbeeldartikel "${voorbeeld.slice(0, 80)}" is geen geldige http(s)-url`);
+      }
+      if (normaliseerUrlVoorDubbel(voorbeeld) === sleutel) {
+        return fout("het voorbeeldartikel is dezelfde pagina als de bron zelf: geef één artikel of kalenderitem uit de lijst");
+      }
+    }
+    regels.push({ nr, url, gemeenten, rubriek, herkomst, soort, id, voorbeeld });
   });
   return { regels, fouten };
 }
