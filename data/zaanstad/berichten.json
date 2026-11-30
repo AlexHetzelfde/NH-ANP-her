@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-11-30T14:15:29.809Z",
+  "gegenereerdOp": "2026-11-30T14:30:43.528Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -975,7 +975,8 @@
       "agendapuntenBron": "ai",
       "agendaIds": [
         "8fb32f6457"
-      ]
+      ],
+      "tagVersie": 2
     },
     {
       "id": "4cdaf19451-v1",
@@ -14359,44 +14360,6 @@
       "gecontroleerdOp": "2026-11-17T21:43:50.862Z",
       "bronTitel": "Nieuwe archeologische kroniek bundelt kennis uit de bodem",
       "bronLengte": 1532,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": false
-      },
-      "checklistBron": "patroon",
-      "tagVersie": 2
-    },
-    {
-      "id": "34b0653d6a-v1",
-      "groepId": "34b0653d6a",
-      "versie": 1,
-      "url": "https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Noord_Holland_legt_spelregels_voor_meedenken_vast",
-      "kop": "Noord-Holland legt spelregels voor meedenken vast",
-      "tekst": null,
-      "rubriek": "PRV",
-      "tagBron": "bron",
-      "herkomst": "officieel",
-      "prio": 3,
-      "tijd": "2026-11-16T14:19:43.000Z",
-      "heeftTijd": true,
-      "woorden": 254,
-      "afgekapt": false,
-      "bronId": "nh-actueel",
-      "bronNaam": "Provincie Noord-Holland — Actueel",
-      "ai": false,
-      "controle": null,
-      "eerstGezienOp": "2026-11-16T15:00:52.190Z",
-      "gecontroleerdOp": "2026-11-17T21:43:50.862Z",
-      "bronTitel": "Noord-Holland legt spelregels voor meedenken vast",
-      "bronLengte": 1790,
       "checklist": {
         "gevaar": false,
         "evacuatieOfNlAlert": false,
