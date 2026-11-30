@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-11-30T19:00:57.719Z",
+  "gegenereerdOp": "2026-11-30T19:15:30.048Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -405,6 +405,36 @@
     }
   ],
   "berichten": [
+    {
+      "id": "4b533dada8-v1",
+      "groepId": "4b533dada8",
+      "versie": 1,
+      "url": "https://www.stroomstoringkaart.nl/storing/2026/den-ilp-2026-11-30-5edb7d",
+      "kop": "Stroomstoring in Den Ilp en Purmerland",
+      "tekst": null,
+      "rubriek": "112",
+      "tagBron": "bron",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-11-30T18:38:00.000Z",
+      "heeftTijd": true,
+      "woorden": 52,
+      "afgekapt": false,
+      "bronId": "stroomstoringkaart",
+      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
+      "ai": false,
+      "controle": "geen-ai",
+      "eerstGezienOp": "2026-11-30T19:15:30.048Z",
+      "gecontroleerdOp": "2026-11-30T19:15:30.048Z",
+      "bronTitel": "Stroomstoring in Den Ilp en Purmerland",
+      "bronLengte": 351,
+      "huishoudens": 50,
+      "ernst": {
+        "huishoudens": 50,
+        "piek": 200,
+        "percentage": 25
+      }
+    },
     {
       "id": "74cc7fcec3-v1",
       "groepId": "74cc7fcec3",
@@ -1054,6 +1084,45 @@
       "tagVersie": 2
     },
     {
+      "id": "3ca87fbdea-v1",
+      "groepId": "3ca87fbdea",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/zaanse-olifantenpaadjes-xxx-wibautstraat-zaandam/",
+      "kop": "Zaanse Olifantenpaadjes XXX: Wibautstraat, Zaandam",
+      "tekst": null,
+      "rubriek": "ALG",
+      "tagBron": "geen",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-11-29T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 260,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-11-30T19:15:30.048Z",
+      "gecontroleerdOp": "2026-11-30T19:15:30.048Z",
+      "bronTitel": "Zaanse Olifantenpaadjes XXX: Wibautstraat, Zaandam",
+      "bronLengte": 1647,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true
+    },
+    {
       "id": "d3e022484a-v1",
       "groepId": "d3e022484a",
       "versie": 1,
@@ -1113,7 +1182,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-11-30T14:15:29.809Z",
-      "gecontroleerdOp": "2026-11-30T16:45:28.404Z",
+      "gecontroleerdOp": "2026-11-30T19:15:30.048Z",
       "bronTitel": "In het land der blonde duinen… (Piggelmee in Krommenie)",
       "bronLengte": 1714,
       "checklist": {
@@ -1207,7 +1276,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2026-11-30T12:15:29.710Z",
-      "gecontroleerdOp": "2026-11-30T16:45:28.404Z",
+      "gecontroleerdOp": "2026-11-30T19:15:30.048Z",
       "bronTitel": "Vervoerplan 2027 Amstelland-Meerlanden (voortgang uitbreiding bushalte Ouderkerk-West)",
       "bronLengte": 5098,
       "checklist": {
@@ -1328,7 +1397,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-11-30T10:45:28.213Z",
-      "gecontroleerdOp": "2026-11-30T17:15:28.557Z",
+      "gecontroleerdOp": "2026-11-30T19:15:30.048Z",
       "bronTitel": "Diamonds are not forever: Bye Bye DDI 🎥",
       "bronLengte": 3104,
       "checklist": {
@@ -1503,7 +1572,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-11-30T08:15:34.500Z",
-      "gecontroleerdOp": "2026-11-30T17:15:28.557Z",
+      "gecontroleerdOp": "2026-11-30T19:15:30.048Z",
       "bronTitel": "Zaans voor ’t hekje: dood Ana Maria & fataal ongeval Kleine Tocht",
       "bronLengte": 5928,
       "checklist": {
@@ -1660,7 +1729,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-11-30T06:15:31.157Z",
-      "gecontroleerdOp": "2026-11-30T17:15:28.557Z",
+      "gecontroleerdOp": "2026-11-30T19:15:30.048Z",
       "bronTitel": "Brand in appartement boven OBS De Eendragt in Wormer",
       "bronLengte": 1301,
       "checklist": {
