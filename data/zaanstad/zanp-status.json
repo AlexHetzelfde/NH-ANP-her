@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-11-30T15:15:28.487Z",
+  "gegenereerdOp": "2026-11-30T15:30:42.271Z",
   "alertModus": "log",
   "bronnen": {
     "ibabs-collegeberichten": {
@@ -192,7 +192,7 @@
     },
     "dagcap": 80,
     "runcap": 25,
-    "verzoekenDezeRun": 1
+    "verzoekenDezeRun": 0
   },
   "clusterBeslissingen": {
     "1fffd00f47|5c0d0b11cc": {
@@ -430,7 +430,7 @@
       "inAfwachting": 0
     },
     "berichten": {
-      "nieuw": 1,
+      "nieuw": 0,
       "update": 0,
       "opnieuw": 0,
       "ongewijzigd": 0,
@@ -447,15 +447,15 @@
     },
     "alerts": 0,
     "stroomOpgelost": {
-      "gecontroleerd": 1,
-      "opgelost": 1,
+      "gecontroleerd": 0,
+      "opgelost": 0,
       "teOud": 0,
       "onzeker": 0
     },
     "agendaSignalering": {
-      "nieuw": 1,
+      "nieuw": 0,
       "metSignaal": 0,
-      "zonderSignaal": 1,
+      "zonderSignaal": 0,
       "wachtendVooraf": 0,
       "aanAI": 0,
       "klaar": 0,
@@ -483,12 +483,12 @@
         },
         "zaanstad-nieuws": {
           "gevonden": 12,
-          "nieuw": 1,
+          "nieuw": 0,
           "fouten": []
         }
       },
-      "nieuw": 1,
-      "artikelen": 1,
+      "nieuw": 0,
+      "artikelen": 0,
       "artikelFouten": 0
     },
     "prioriteit": {
@@ -498,13 +498,13 @@
       "formule": "v4-22806000",
       "routes": "r1-d3346bca",
       "tekst": {
-        "werklijst": 1,
+        "werklijst": 0,
         "lokaal": 0,
-        "opgehaald": 1,
+        "opgehaald": 0,
         "mislukt": 0,
         "uitgesteld": 0
       },
-      "bewijsNieuw": 1,
+      "bewijsNieuw": 0,
       "vergeten": 0,
       "tekstenOpgeruimd": 0,
       "tekstDekkingPct": 100,
@@ -559,7 +559,7 @@
     },
     "samengesteld": {
       "modus": "schaduw",
-      "stukken": 91,
+      "stukken": 89,
       "groepen": 4,
       "nieuw": 0,
       "bijgewerkt": 0,
@@ -586,7 +586,7 @@
     "verslag": {
       "modus": "schaduw",
       "vergaderingen": 3,
-      "gecontroleerd": 0,
+      "gecontroleerd": 1,
       "verslagGevonden": 0,
       "aiGevraagd": 0,
       "onderwerpen": 0,
@@ -610,20 +610,6 @@
       "itemsToegevoegd": 0,
       "dossiersVerlopen": 0,
       "dossiersActief": 3
-    },
-    "kwaliteit": {
-      "verzoeken": 1,
-      "berichten": 1,
-      "ok": 0,
-      "analyseOk": 1,
-      "cijfersAfgekeurd": 0,
-      "onvoldoende": 0,
-      "fout": 0,
-      "overgeslagen": 0,
-      "tagAi": 1,
-      "tagTrefwoord": 0,
-      "tagBron": 0,
-      "tagGeen": 0
     }
   }
 }
