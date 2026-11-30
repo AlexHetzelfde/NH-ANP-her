@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-11-30T20:00:48.074Z",
+  "gegenereerdOp": "2026-11-30T20:15:28.474Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -406,37 +406,6 @@
   ],
   "berichten": [
     {
-      "id": "4b533dada8-v1",
-      "groepId": "4b533dada8",
-      "versie": 1,
-      "url": "https://www.stroomstoringkaart.nl/storing/2026/den-ilp-2026-11-30-5edb7d",
-      "kop": "Stroomstoring in Den Ilp en Purmerland",
-      "tekst": null,
-      "rubriek": "112",
-      "tagBron": "bron",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-30T18:38:00.000Z",
-      "heeftTijd": true,
-      "woorden": 52,
-      "afgekapt": false,
-      "bronId": "stroomstoringkaart",
-      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
-      "ai": false,
-      "controle": "geen-ai",
-      "eerstGezienOp": "2026-11-30T19:15:30.048Z",
-      "gecontroleerdOp": "2026-11-30T19:15:30.048Z",
-      "bronTitel": "Stroomstoring in Den Ilp en Purmerland",
-      "bronLengte": 351,
-      "huishoudens": 50,
-      "ernst": {
-        "huishoudens": 50,
-        "piek": 200,
-        "percentage": 25
-      },
-      "tagVersie": 2
-    },
-    {
       "id": "74cc7fcec3-v1",
       "groepId": "74cc7fcec3",
       "versie": 1,
@@ -456,7 +425,7 @@
       "ai": false,
       "controle": "geen-ai",
       "eerstGezienOp": "2026-11-30T18:15:27.598Z",
-      "gecontroleerdOp": "2026-11-30T18:15:27.598Z",
+      "gecontroleerdOp": "2026-11-30T20:15:28.474Z",
       "bronTitel": "Stroomstoring in Middenbeemster",
       "bronLengte": 331,
       "huishoudens": 25,
