@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-11-30T09:45:27.011Z",
+  "gegenereerdOp": "2026-11-30T10:00:50.111Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -468,7 +468,8 @@
       "persType": {
         "soort": "uitkomst",
         "zin": "Uitslag: verworpen met 22% voor."
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "77f98f34f1-v1",
@@ -477,8 +478,8 @@
       "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/aa4d222f-e2fc-4fa9-b8a0-062cba136ad4",
       "kop": "Gemeenteraad Zaanstad verwerpt motie over verplichte participatie bij bouwplannen",
       "tekst": null,
-      "rubriek": "GEM",
-      "tagBron": "bron",
+      "rubriek": "WON",
+      "tagBron": "trefwoord",
       "herkomst": "officieel",
       "prio": 3,
       "tijd": "2026-11-30T09:45:28.423Z",
@@ -536,7 +537,8 @@
       "persType": {
         "soort": "uitkomst",
         "zin": "Uitslag: verworpen met 41% voor."
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "212a87c409-v1",
@@ -604,7 +606,8 @@
       "persType": {
         "soort": "uitkomst",
         "zin": "Uitslag: verworpen met 27% voor."
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "fa669a590f-v1",
@@ -672,7 +675,8 @@
       "persType": {
         "soort": "uitkomst",
         "zin": "Uitslag: verworpen met 27% voor."
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "30141a7241-v1",
@@ -744,7 +748,8 @@
       "persType": {
         "soort": "uitkomst",
         "zin": "Verworpen, zie besluitenlijst in het raadsinformatiesysteem"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "14110ff0ef-v1",
@@ -814,7 +819,8 @@
       "persType": {
         "soort": "uitkomst",
         "zin": "Uitslag: verworpen met 35% voor."
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "641b4475fd-v1",
@@ -844,7 +850,8 @@
         "huishoudens": 100,
         "piek": 200,
         "percentage": 50
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "4afb1d0993-v1",
@@ -914,7 +921,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "dd4f43cdcc-v1",
@@ -954,7 +962,8 @@
       "checklistBron": "ai",
       "persType": {
         "soort": "overig"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "cd0a7cca92-v1",
@@ -14142,92 +14151,6 @@
         }
       ],
       "agendapuntenBron": "patroon",
-      "tagVersie": 2
-    },
-    {
-      "id": "1ed86ff81f-v1",
-      "groepId": "1ed86ff81f",
-      "versie": 1,
-      "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/bd986c99-720b-4ecc-9423-3610fceeca2c",
-      "kop": "Schriftelijke vragen: Artikel 51 vragen DZ niet-nagekomen toezeggingen en niet-gehandhaafd amendement",
-      "tekst": null,
-      "rubriek": "GEM",
-      "tagBron": "bron",
-      "herkomst": "officieel",
-      "prio": 3,
-      "tijd": "2026-11-16T10:00:48.563Z",
-      "heeftTijd": true,
-      "woorden": 1031,
-      "afgekapt": true,
-      "bronId": "zaanstad-schriftelijke-vragen",
-      "bronNaam": "Gemeente Zaanstad: schriftelijke vragen (iBabs)",
-      "ai": false,
-      "controle": "geen-ai",
-      "eerstGezienOp": "2026-11-16T10:00:47.538Z",
-      "gecontroleerdOp": "2026-11-16T10:00:47.538Z",
-      "bronTitel": "Schriftelijke vragen: Artikel 51 vragen DZ niet-nagekomen toezeggingen en niet-gehandhaafd amendement",
-      "bronLengte": 6990,
-      "vraag": {
-        "status": "gesteld",
-        "nummer": "1039",
-        "onderwerp": "Artikel 51 vragen DZ niet-nagekomen toezeggingen en niet-gehandhaafd amendement",
-        "datumVraag": "2026-11-11",
-        "datumAntwoord": null,
-        "verwachteAfdoening": "2026-12-17",
-        "raadsleden": [
-          "Kerkhoven, Jos"
-        ],
-        "steunfractieleden": [],
-        "partijen": [
-          "DZ"
-        ],
-        "portefeuillehouders": [
-          "Laan, van der H."
-        ]
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "0585d203d7-v1",
-      "groepId": "0585d203d7",
-      "versie": 1,
-      "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/f51a949b-891c-4a2e-b8b8-6b7c8383a690",
-      "kop": "Schriftelijke vragen: Artikel 51 vragen PVV beleidsnotitie vaartuig in goede staat van onderhoud",
-      "tekst": null,
-      "rubriek": "GEM",
-      "tagBron": "bron",
-      "herkomst": "officieel",
-      "prio": 3,
-      "tijd": "2026-11-16T10:00:48.563Z",
-      "heeftTijd": true,
-      "woorden": 438,
-      "afgekapt": false,
-      "bronId": "zaanstad-schriftelijke-vragen",
-      "bronNaam": "Gemeente Zaanstad: schriftelijke vragen (iBabs)",
-      "ai": false,
-      "controle": "geen-ai",
-      "eerstGezienOp": "2026-11-16T10:00:47.538Z",
-      "gecontroleerdOp": "2026-11-16T10:00:47.538Z",
-      "bronTitel": "Schriftelijke vragen: Artikel 51 vragen PVV beleidsnotitie vaartuig in goede staat van onderhoud",
-      "bronLengte": 3059,
-      "vraag": {
-        "status": "gesteld",
-        "nummer": "1038",
-        "onderwerp": "Artikel 51 vragen PVV beleidsnotitie vaartuig in goede staat van onderhoud",
-        "datumVraag": "2026-11-10",
-        "datumAntwoord": null,
-        "verwachteAfdoening": "2026-12-15",
-        "raadsleden": [],
-        "steunfractieleden": [
-          "Beekhuis- de Boer, Very"
-        ],
-        "partijen": [
-          "PVV"
-        ],
-        "portefeuillehouders": [
-          "Doeves - de Boer, M."
-        ]
-      },
       "tagVersie": 2
     }
   ]
