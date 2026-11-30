@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-11-30T10:00:50.111Z",
+  "gegenereerdOp": "2026-11-30T10:15:27.281Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -405,6 +405,76 @@
     }
   ],
   "berichten": [
+    {
+      "id": "051d58b155-v1",
+      "groepId": "051d58b155",
+      "versie": 1,
+      "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/e24741ff-6abd-493a-8f8e-5b25e6b62082",
+      "kop": "Gemeente Zaanstad neemt motie voor herziene Participatieverordening an",
+      "tekst": null,
+      "rubriek": "GEM",
+      "tagBron": "bron",
+      "herkomst": "officieel",
+      "prio": 3,
+      "tijd": "2026-11-30T10:15:28.673Z",
+      "heeftTijd": true,
+      "woorden": 152,
+      "afgekapt": false,
+      "bronId": "zaanstad-moties",
+      "bronNaam": "Gemeente Zaanstad: moties en stemmingen (iBabs)",
+      "ai": true,
+      "controle": "cijfers-ok",
+      "eerstGezienOp": "2026-11-30T10:15:27.281Z",
+      "gecontroleerdOp": "2026-11-30T10:15:27.281Z",
+      "bronTitel": "Motie aangenomen: Herziene Participatieverordening",
+      "bronLengte": 1020,
+      "stemming": {
+        "uitslag": "aangenomen",
+        "voorPct": 95,
+        "tegenPct": 5,
+        "fractiesVoor": [
+          "CDA  (1)",
+          "D66 (3)",
+          "Democratisch Zaanstad (2)",
+          "DENK (2)",
+          "Forum voor Democratie (3)",
+          "Lokaal Zaans (8)",
+          "Partij voor de Dieren (1)",
+          "POV (3)",
+          "PRO (6)",
+          "PVV (3)",
+          "ROSA (2)",
+          "SP (1)"
+        ],
+        "fractiesTegen": [
+          "VVD (2)"
+        ],
+        "indiener": "Kerkhoven, Jos",
+        "fracties": [
+          "DZ",
+          "D66",
+          "ROSA"
+        ],
+        "medeondertekenaars": [
+          "Vos, Robbert",
+          "Schuttevaer, Mariska"
+        ],
+        "vergaderdatum": "2026-11-26",
+        "vergadering": "Raadsvergadering 2026",
+        "agendapunt": "7.2. Participatieverordening gemeente Zaanstad 2027",
+        "type": "Motie",
+        "code": "26M101"
+      },
+      "strekking": {
+        "tekst": "verzoekt het college uiterlijk 1 april 2027 een herziene Participatieverordening aan de raad voor te leggen waarin de visie van 17 april 2025 volledig is verwerkt, inclusief het Zaans kwaliteitskader en de rol van de raad bij grote kwesties, en daarbij de werkgroep Participatie actief te betrekken en gebruik te maken van de ervaringen van andere gemeenten, zoals Amsterdam, Ingediend door: Jos Kerkhoven, Democratisch Zaanstad Robbert Vos, D66 Mariska Schuttevaer, ROSA Aangenomen, zie besluitenlijst in het raadsinformatiesysteem",
+        "aanleiding": "constaterende dat • de raad op 17 april 2025 unaniem de Visie op lokale democratie en participatie vaststelde als inhoudelijke basis voor de Participatieverordening;",
+        "bron": "dictum"
+      },
+      "persType": {
+        "soort": "uitkomst",
+        "zin": "Motie aangenomen: Herziene Participatieverordening"
+      }
+    },
     {
       "id": "cf51328639-v1",
       "groepId": "cf51328639",
@@ -1365,7 +1435,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-11-29T16:15:27.977Z",
-      "gecontroleerdOp": "2026-11-30T07:45:30.986Z",
+      "gecontroleerdOp": "2026-11-30T10:15:27.281Z",
       "bronTitel": "De Facebook AI-robot van het padje…",
       "bronLengte": 970,
       "checklist": {
