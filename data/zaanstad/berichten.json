@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-11-30T07:00:47.183Z",
+  "gegenereerdOp": "2026-11-30T07:15:38.502Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -406,6 +406,45 @@
   ],
   "berichten": [
     {
+      "id": "a77a69f50b-v1",
+      "groepId": "a77a69f50b",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/snoep-voor-het-oog-oertijd-om-de-hoek-%f0%9f%a6%a3-%f0%9f%93%b8/",
+      "kop": "Snoep voor het oog: Oertijd om de hoek 🦣 📸",
+      "tekst": null,
+      "rubriek": "CUL",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-11-29T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 139,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-11-30T07:15:38.502Z",
+      "gecontroleerdOp": "2026-11-30T07:15:38.502Z",
+      "bronTitel": "Snoep voor het oog: Oertijd om de hoek 🦣 📸",
+      "bronLengte": 780,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true
+    },
+    {
       "id": "b1366281ba-v1",
       "groepId": "b1366281ba",
       "versie": 1,
@@ -465,7 +504,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-11-30T00:15:31.806Z",
-      "gecontroleerdOp": "2026-11-30T05:15:25.401Z",
+      "gecontroleerdOp": "2026-11-30T07:15:38.502Z",
       "bronTitel": "Vrouwen Zaandijk trekken aan het kortste eind tegen Beerse Boys ⚽️",
       "bronLengte": 2572,
       "checklist": {
@@ -505,7 +544,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-11-29T20:15:24.735Z",
-      "gecontroleerdOp": "2026-11-30T05:15:25.401Z",
+      "gecontroleerdOp": "2026-11-30T07:15:38.502Z",
       "bronTitel": "Automobilist onderkoeld na ongeval in bevroren sloot 📸",
       "bronLengte": 917,
       "checklist": {
@@ -545,7 +584,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-11-29T17:45:35.331Z",
-      "gecontroleerdOp": "2026-11-30T05:15:25.401Z",
+      "gecontroleerdOp": "2026-11-30T07:15:38.502Z",
       "bronTitel": "Bestuurlijke fusie Oostzaan; CDA tekent niet zomaar bij het kruisje",
       "bronLengte": 3487,
       "checklist": {
@@ -648,7 +687,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-11-29T15:15:30.816Z",
-      "gecontroleerdOp": "2026-11-30T05:15:25.401Z",
+      "gecontroleerdOp": "2026-11-30T07:15:38.502Z",
       "bronTitel": "Piet Bakker: de grote boa-quiz, kies maar…",
       "bronLengte": 2704,
       "checklist": {
@@ -688,7 +727,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-11-29T13:45:26.856Z",
-      "gecontroleerdOp": "2026-11-30T05:15:25.401Z",
+      "gecontroleerdOp": "2026-11-30T07:15:38.502Z",
       "bronTitel": "Over geld praten wij graag, maar hoe eerlijk zijn wij eigenlijk?",
       "bronLengte": 5999,
       "checklist": {
@@ -728,7 +767,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-11-29T12:45:26.901Z",
-      "gecontroleerdOp": "2026-11-30T05:15:25.401Z",
+      "gecontroleerdOp": "2026-11-30T07:15:38.502Z",
       "bronTitel": "DE-punten voor de Voedselbank",
       "bronLengte": 1185,
       "checklist": {
@@ -768,7 +807,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-11-29T11:45:26.052Z",
-      "gecontroleerdOp": "2026-11-30T05:15:25.401Z",
+      "gecontroleerdOp": "2026-11-30T07:15:38.502Z",
       "bronTitel": "Fototijdreis: Zuiderkerk Zaandam",
       "bronLengte": 4448,
       "checklist": {
@@ -808,7 +847,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-11-29T10:45:25.757Z",
-      "gecontroleerdOp": "2026-11-30T05:15:25.401Z",
+      "gecontroleerdOp": "2026-11-30T07:15:38.502Z",
       "bronTitel": "In memoriam: Floor de Gier (1960-2026)",
       "bronLengte": 2584,
       "checklist": {
@@ -862,7 +901,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-11-29T09:45:29.309Z",
-      "gecontroleerdOp": "2026-11-30T05:15:25.401Z",
+      "gecontroleerdOp": "2026-11-30T07:15:38.502Z",
       "bronTitel": "Zaanse Zeysan (13) heeft de snelste vingers van Nederland",
       "bronLengte": 3144,
       "checklist": {
