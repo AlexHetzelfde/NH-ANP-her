@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-11-30T11:30:39.865Z",
+  "gegenereerdOp": "2026-11-30T11:45:28.299Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -913,7 +913,7 @@
       "ai": false,
       "controle": "geen-ai",
       "eerstGezienOp": "2026-11-30T09:45:27.011Z",
-      "gecontroleerdOp": "2026-11-30T09:45:27.011Z",
+      "gecontroleerdOp": "2026-11-30T11:45:28.299Z",
       "bronTitel": "Stroomstoring in Wormer",
       "bronLengte": 345,
       "huishoudens": 100,
@@ -954,6 +954,45 @@
         "percentage": 25
       },
       "tagVersie": 2
+    },
+    {
+      "id": "9d92f6032a-v1",
+      "groepId": "9d92f6032a",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/de-orkaan-in-2-minuten-30-november-%f0%9f%8e%a7/",
+      "kop": "De Orkaan in 2 minuten: 30 november 🎧",
+      "tekst": null,
+      "rubriek": "ALG",
+      "tagBron": "geen",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-11-29T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 54,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-11-30T11:45:28.299Z",
+      "gecontroleerdOp": "2026-11-30T11:45:28.299Z",
+      "bronTitel": "De Orkaan in 2 minuten: 30 november 🎧",
+      "bronLengte": 322,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true
     },
     {
       "id": "05e4143be7-v1",
@@ -1069,7 +1108,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-11-30T09:45:27.011Z",
-      "gecontroleerdOp": "2026-11-30T09:45:27.011Z",
+      "gecontroleerdOp": "2026-11-30T11:45:28.299Z",
       "bronTitel": "Sport: laatste kwart nekt dames De Zaan, KZ heeft niet veel aan gelijkspel",
       "bronLengte": 5998,
       "checklist": {
@@ -1109,7 +1148,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2026-11-30T09:45:27.011Z",
-      "gecontroleerdOp": "2026-11-30T09:45:27.011Z",
+      "gecontroleerdOp": "2026-11-30T11:45:28.299Z",
       "bronTitel": "Vervoerplan 2027 Amstelland-Meerlanden (voortgang uitbreiding bushalte Ouderkerk-West)",
       "bronLengte": 5173,
       "checklist": {
@@ -1307,7 +1346,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-11-30T07:15:38.502Z",
-      "gecontroleerdOp": "2026-11-30T09:45:27.011Z",
+      "gecontroleerdOp": "2026-11-30T11:45:28.299Z",
       "bronTitel": "Snoep voor het oog: Oertijd om de hoek 🦣 📸",
       "bronLengte": 780,
       "checklist": {
@@ -1387,7 +1426,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-11-30T00:15:31.806Z",
-      "gecontroleerdOp": "2026-11-30T09:45:27.011Z",
+      "gecontroleerdOp": "2026-11-30T11:45:28.299Z",
       "bronTitel": "Vrouwen Zaandijk trekken aan het kortste eind tegen Beerse Boys ⚽️",
       "bronLengte": 2572,
       "checklist": {
@@ -1427,7 +1466,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-11-29T20:15:24.735Z",
-      "gecontroleerdOp": "2026-11-30T09:45:27.011Z",
+      "gecontroleerdOp": "2026-11-30T11:45:28.299Z",
       "bronTitel": "Automobilist onderkoeld na ongeval in bevroren sloot 📸",
       "bronLengte": 917,
       "checklist": {
@@ -1570,7 +1609,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-11-29T15:15:30.816Z",
-      "gecontroleerdOp": "2026-11-30T09:45:27.011Z",
+      "gecontroleerdOp": "2026-11-30T11:45:28.299Z",
       "bronTitel": "Piet Bakker: de grote boa-quiz, kies maar…",
       "bronLengte": 2704,
       "checklist": {
