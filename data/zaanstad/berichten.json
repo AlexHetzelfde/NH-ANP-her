@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-11-30T08:00:48.379Z",
+  "gegenereerdOp": "2026-11-30T08:15:34.500Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -406,6 +406,122 @@
   ],
   "berichten": [
     {
+      "id": "ef90142aa2-v1",
+      "groepId": "ef90142aa2",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/zaans-voor-t-hekje-dood-ana-maria-fataal-ongeval-kleine-tocht/",
+      "kop": "Zaans voor ’t hekje: dood Ana Maria & fataal ongeval Kleine Tocht",
+      "tekst": null,
+      "rubriek": "REC",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-11-29T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 924,
+      "afgekapt": true,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-11-30T08:15:34.500Z",
+      "gecontroleerdOp": "2026-11-30T08:15:34.500Z",
+      "bronTitel": "Zaans voor ’t hekje: dood Ana Maria & fataal ongeval Kleine Tocht",
+      "bronLengte": 5928,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": true,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": 2,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true,
+      "agendapunten": [
+        {
+          "titel": "Zaken rond ernstige verkeersongevallen bij rechtbank Alkmaar",
+          "dag": "2026-12-01",
+          "start": null,
+          "eind": null,
+          "plaats": "Alkmaar",
+          "zekerheid": "afgeleid"
+        },
+        {
+          "titel": "Zaken bij de politierechter in Alkmaar",
+          "dag": "2026-12-01",
+          "start": null,
+          "eind": null,
+          "plaats": "Alkmaar",
+          "zekerheid": "afgeleid"
+        },
+        {
+          "titel": "Inhoudelijke behandeling zaak rond de dood van Ana Maria Vasiliu-Stoica",
+          "dag": "2026-12-03",
+          "start": null,
+          "eind": null,
+          "plaats": "Haarlem",
+          "zekerheid": "afgeleid"
+        },
+        {
+          "titel": "Zitting politierechter Haarlem over rijden onder invloed",
+          "dag": "2026-12-02",
+          "start": null,
+          "eind": null,
+          "plaats": "Haarlem",
+          "zekerheid": "afgeleid"
+        },
+        {
+          "titel": "Zaken bij politierechter Haarlem",
+          "dag": "2026-12-03",
+          "start": null,
+          "eind": null,
+          "plaats": "Haarlem",
+          "zekerheid": "afgeleid"
+        },
+        {
+          "titel": "Zaken bij politierechter Haarlem",
+          "dag": "2026-12-04",
+          "start": null,
+          "eind": null,
+          "plaats": "Haarlem",
+          "zekerheid": "afgeleid"
+        },
+        {
+          "titel": "Zitting bestuursrechter Haarlem over betaling Meedoen Zaanstad",
+          "dag": "2026-12-02",
+          "start": null,
+          "eind": null,
+          "plaats": "Haarlem",
+          "zekerheid": "afgeleid"
+        },
+        {
+          "titel": "Bezwaarhoorzitting Zaanstad over sluiting bedrijfspand Rak Westzaan",
+          "dag": "2026-12-01",
+          "start": null,
+          "eind": null,
+          "plaats": "Zaanstad",
+          "zekerheid": "afgeleid"
+        }
+      ],
+      "agendapuntenBron": "ai",
+      "agendaIds": [
+        "f9039be8f1",
+        "a6057021ae",
+        "eb74f36b5f",
+        "a19a8f8fbb",
+        "3798514861",
+        "31fa0275ef",
+        "4a181320c6",
+        "aa186a8fdc"
+      ]
+    },
+    {
       "id": "a77a69f50b-v1",
       "groepId": "a77a69f50b",
       "versie": 1,
@@ -465,7 +581,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-11-30T06:15:31.157Z",
-      "gecontroleerdOp": "2026-11-30T06:15:31.157Z",
+      "gecontroleerdOp": "2026-11-30T08:15:34.500Z",
       "bronTitel": "Brand in appartement boven OBS De Eendragt in Wormer",
       "bronLengte": 1301,
       "checklist": {
@@ -1000,37 +1116,6 @@
       "checklistBron": "ai",
       "analyse": true,
       "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "e5b7ebce7b-v1",
-      "groepId": "e5b7ebce7b",
-      "versie": 1,
-      "url": "https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-11-28-2d23d7",
-      "kop": "Stroomstoring in Zaandam",
-      "tekst": null,
-      "rubriek": "112",
-      "tagBron": "bron",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-28T22:24:00.000Z",
-      "heeftTijd": true,
-      "woorden": 51,
-      "afgekapt": false,
-      "bronId": "stroomstoringkaart",
-      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
-      "ai": false,
-      "controle": "geen-ai",
-      "eerstGezienOp": "2026-11-29T09:15:26.565Z",
-      "gecontroleerdOp": "2026-11-29T22:15:26.753Z",
-      "bronTitel": "Stroomstoring in Zaandam",
-      "bronLengte": 370,
-      "huishoudens": 25,
-      "ernst": {
-        "huishoudens": 25,
-        "piek": 200,
-        "percentage": 13
-      },
       "tagVersie": 2
     },
     {
