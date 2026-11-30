@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-11-30T13:00:49.112Z",
+  "gegenereerdOp": "2026-11-30T13:15:28.595Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -923,6 +923,45 @@
         "percentage": 50
       },
       "tagVersie": 2
+    },
+    {
+      "id": "4cdaf19451-v1",
+      "groepId": "4cdaf19451",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/wonen-op-het-hembrugterrein-tjebbe-vraagt-t/",
+      "kop": "Wonen op het Hembrugterrein? Tjebbe vraagt ’t 🎥",
+      "tekst": null,
+      "rubriek": "WON",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-11-29T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 74,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-11-30T13:15:28.595Z",
+      "gecontroleerdOp": "2026-11-30T13:15:28.595Z",
+      "bronTitel": "Wonen op het Hembrugterrein? Tjebbe vraagt ’t 🎥",
+      "bronLengte": 478,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": false
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true
     },
     {
       "id": "278e94e2e5-v1",
