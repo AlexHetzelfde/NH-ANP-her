@@ -9,12 +9,18 @@ body:
       value: |
         Plak de urls, één per regel. Alleen jij (of een medewerker van de repo) kan dit laten uitvoeren.
         De uitkomst per bron komt als reactie onder dit issue.
+
+        **Voorbeeldartikel (aanbevolen voor een gewone pagina):** de lijstpagina is de url die je plakt. Wil je dat ook de
+        tekst van elk bericht of kalenderitem wordt opgehaald, zet er dan één los artikel of kalenderitem van dezelfde
+        site achter, als zevende veld: url | | WON | | | | https://site.nl/nieuws/een-artikel . ZANP leest daaruit af waar de
+        tekst staat en controleert dat op andere berichten. Lukt dat niet, dan wordt er niets toegevoegd.
+        Een bron weghalen? Gebruik het formulier "Bron verwijderen".
   - type: textarea
     id: bronnen
     attributes:
       label: "Urls (één per regel)"
-      description: "Per regel mag je afwijken van de keuzes hieronder: url | gemeenten | onderwerp | herkomst | soort"
-      placeholder: "https://www.voorbeeld.nl/nieuws\nhttps://www.voorbeeld.nl/agenda.xml | purmerend | WON | officieel | agenda"
+      description: "Per regel mag je afwijken van de keuzes hieronder: url | gemeenten | onderwerp | herkomst | soort | id | voorbeeldartikel. Het voorbeeldartikel is één artikel of kalenderitem van dezelfde site (zie de uitleg hierboven); laat je het weg, dan gebruikt ZANP de algemene tekstherkenning."
+      placeholder: "https://www.voorbeeld.nl/nieuws | | WON | | | | https://www.voorbeeld.nl/nieuws/een-artikel\nhttps://www.voorbeeld.nl/agenda.xml | purmerend | WON | officieel | agenda"
     validations:
       required: true
   - type: dropdown
