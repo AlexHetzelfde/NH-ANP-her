@@ -34,8 +34,9 @@
       "type": "gemini-recept",
       "url": "https://waarheen.deorkaan.nl/agenda/",
       "soort": "agenda",
+      "detailSelector": "main",
       "selectors": {
-        "itemSelector": "a.event-card",
+        "itemSelector": ".results-events a.event-card",
         "titelSelector": "h2",
         "linkSelector": "self",
         "datumSelector": ".date",
