@@ -9,6 +9,12 @@ name: Bron toevoegen
 #     alles gelukt is. Alleen de eigenaar of een medewerker van de repo kan dit starten.
 #  2. Handmatig vanuit de Actions-tab, voor een enkele url (hieronder).
 #
+# Bij een gewone pagina (geen feed) kun je een voorbeeldartikel meegeven: een los artikel of kalenderitem van
+# dezelfde site. Daaruit leidt kern/gereedschap/detail-selector.js af waar de tekst van een bericht staat,
+# en dat wordt bewezen op andere berichten van de bron. Zo komt de tekst van de berichten mee, niet alleen
+# de kop. In het formulier is dat het zevende veld van een regel; hieronder het veld "voorbeeld".
+# Een bron weghalen kan met het formulier of de workflow "Bron verwijderen".
+#
 # De bron wordt pas toegevoegd als is BEWEZEN dat hij werkt: de echte scraper moet berichten ophalen die
 # aan de kwaliteitseisen voldoen (kern/gereedschap/bron-poort.js). Lukt dat niet, dan verandert er niets
 # aan de bronbestanden voor die bron.
@@ -34,6 +40,10 @@ on:
         type: string
       bron_id:
         description: "Korte naam voor deze bron, geen spaties (leeg = wordt gemaakt van de domeinnaam)"
+        required: false
+        type: string
+      voorbeeld:
+        description: "Voorbeeldartikel: de url van één los artikel of kalenderitem van dezelfde site. ZANP leest daaruit af waar de tekst staat (detailSelector) en controleert dat op andere berichten. Leeg = algemene tekstherkenning"
         required: false
         type: string
       gemeenten:
@@ -142,6 +152,7 @@ jobs:
           ISSUE_BODY: ${{ github.event.issue.body }}
           BRON_URL: ${{ inputs.url }}
           BRON_ID: ${{ inputs.bron_id }}
+          BRON_VOORBEELD: ${{ inputs.voorbeeld }}
           GEMEENTEN: ${{ inputs.gemeenten }}
           SOORT: ${{ inputs.soort }}
           RUBRIEK: ${{ inputs.rubriek }}

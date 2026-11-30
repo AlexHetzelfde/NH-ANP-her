@@ -1,8 +1,8 @@
 name: Formulier bijwerken
 
-# Maakt het invulformulier "Bron toevoegen" (.github/ISSUE_TEMPLATE/bron-toevoegen.yml) opnieuw uit
-# gemeenten.json en gemeenten/zaanstad/rubrieken.json, zodat de keuzelijsten (gemeenten en onderwerpen) nooit uit
-# de pas lopen met de bestanden waar ze uit komen. Draait na elke wijziging aan een van die bestanden,
+# Maakt de invulformulieren "Bron toevoegen" en "Bron verwijderen" (.github/ISSUE_TEMPLATE/) opnieuw uit
+# gemeenten.json, de rubrieken.json-bestanden en de bronbestanden, zodat de keuzelijsten (gemeenten,
+# onderwerpen en de bronnen die weg mogen) nooit uit de pas lopen met de bestanden waar ze uit komen. Draait na elke wijziging aan een van die bestanden,
 # en handmatig vanuit de Actions-tab. Verandert er niets aan het formulier, dan gebeurt er niets.
 on:
   push:
@@ -10,7 +10,11 @@ on:
     paths:
       - "gemeenten.json"
       - "gemeenten/*/rubrieken.json"
+      - "gemeenten/*/nieuws.json"
+      - "gemeenten/*/agenda.json"
+      - "gemeenten/*/signalering.json"
       - "kern/gereedschap/bron-formulier.js"
+      - "kern/gereedschap/bron-verwijderbaar.js"
   workflow_dispatch:
 
 permissions:
@@ -42,10 +46,10 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add .github/ISSUE_TEMPLATE
           if git diff --quiet --cached; then
-            echo "Het formulier is al actueel."
+            echo "De formulieren zijn al actueel."
             exit 0
           fi
-          git commit -m "Formulier Bron toevoegen bijgewerkt uit gemeenten.json en rubrieken.json"
+          git commit -m "Formulieren Bron toevoegen en Bron verwijderen bijgewerkt"
           gelukt=0
           for poging in 1 2 3 4; do
             if git pull --rebase origin "$GITHUB_REF_NAME" && git push; then gelukt=1; break; fi
