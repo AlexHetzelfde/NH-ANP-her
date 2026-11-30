@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-11-30T14:00:49.582Z",
+  "gegenereerdOp": "2026-11-30T14:15:29.809Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -925,6 +925,59 @@
       "tagVersie": 2
     },
     {
+      "id": "ac1c0254e8-v1",
+      "groepId": "ac1c0254e8",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/toneelvoorstelling-piggelmee-en-het-tovervisje/",
+      "kop": "In het land der blonde duinen… (Piggelmee in Krommenie)",
+      "tekst": null,
+      "rubriek": "CUL",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-11-29T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 286,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-11-30T14:15:29.809Z",
+      "gecontroleerdOp": "2026-11-30T14:15:29.809Z",
+      "bronTitel": "In het land der blonde duinen… (Piggelmee in Krommenie)",
+      "bronLengte": 1714,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true,
+      "agendapunten": [
+        {
+          "titel": "Toneelstuk Piggelmee en het tovervisje in Krommenie",
+          "dag": "2026-12-09",
+          "start": "2026-12-09T14:00:00.000Z",
+          "eind": null,
+          "plaats": "buurtcentrum de Pelikaan in Krommenie",
+          "zekerheid": "afgeleid"
+        }
+      ],
+      "agendapuntenBron": "ai",
+      "agendaIds": [
+        "8fb32f6457"
+      ]
+    },
+    {
       "id": "4cdaf19451-v1",
       "groepId": "4cdaf19451",
       "versie": 1,
@@ -984,7 +1037,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2026-11-30T12:15:29.710Z",
-      "gecontroleerdOp": "2026-11-30T12:15:29.710Z",
+      "gecontroleerdOp": "2026-11-30T14:15:29.809Z",
       "bronTitel": "Vervoerplan 2027 Amstelland-Meerlanden (voortgang uitbreiding bushalte Ouderkerk-West)",
       "bronLengte": 5098,
       "checklist": {
