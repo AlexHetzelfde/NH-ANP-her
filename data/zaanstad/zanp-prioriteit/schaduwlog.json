@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-11-30T18:00:48.714Z",
+  "gegenereerdOp": "2026-11-30T18:15:27.598Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -10,8 +10,8 @@
     "formule": "v4-22806000",
     "routes": "r1-d3346bca",
     "tekst": {
-      "werklijst": 0,
-      "lokaal": 0,
+      "werklijst": 1,
+      "lokaal": 1,
       "opgehaald": 0,
       "mislukt": 0,
       "uitgesteld": 0
@@ -20,10 +20,10 @@
     "vergeten": 0,
     "tekstenOpgeruimd": 0,
     "tekstDekkingPct": 100,
-    "stukken": 920,
+    "stukken": 921,
     "bewijsStukken": 132,
-    "kandidaten": 114,
-    "metAnker": 114,
+    "kandidaten": 115,
+    "metAnker": 115,
     "zonderAnker": 0,
     "afgelast": 0,
     "dubbel": 0,
@@ -38,9 +38,9 @@
     },
     "rood": 5,
     "verhalen": {
-      "stukken": 953,
+      "stukken": 954,
       "verhalen": 762,
-      "metMeerStukken": 95,
+      "metMeerStukken": 96,
       "bijgesneden": 0,
       "teGroot": 0,
       "aiGevraagd": 0,
@@ -156,7 +156,7 @@
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.34,
-      "Kp": 0.12,
+      "Kp": 0.11,
       "n": 9,
       "dagen": 7,
       "bronnen": 1,
@@ -314,6 +314,33 @@
       ]
     },
     {
+      "key": "n:https://www.stroomstoringkaart.nl/storing/2026/middenbeemster-2026-11-30-c4893a",
+      "soort": "nieuws",
+      "kop": "Stroomstoring in Middenbeemster",
+      "S": 0.18,
+      "Sa": 0.18,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.8,
+      "Kp": 0.62,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "middenbemster",
+        "randwijklan"
+      ],
+      "bewijs": [
+        {
+          "bron": "nh-actueel",
+          "datum": "2026-11-24T13:12:03.000Z",
+          "c": 0.96,
+          "plek": "kop",
+          "titel": "Werkzaamheden aan viaduct N244 bij Middenbeemster starten in augustus"
+        }
+      ]
+    },
+    {
       "key": "a:0ab37c4d5c",
       "soort": "agenda",
       "kop": "Boban Braspenning",
@@ -438,7 +465,7 @@
       "Sa": 0.12,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.37,
+      "K": 0.36,
       "Kp": 0.12,
       "n": 1,
       "dagen": 1,
@@ -1172,25 +1199,6 @@
         "mclean",
         "singer",
         "dylan"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:1507c61a12",
-      "soort": "agenda",
-      "kop": "Wintermarkt Kogerkerk",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "kogerkerk",
-        "wintermarkt"
       ],
       "bewijs": []
     }
@@ -3915,6 +3923,14 @@
         "n": 1,
         "bronnen": 1
       },
+      "n:https://www.stroomstoringkaart.nl/storing/2026/middenbeemster-2026-11-30-c4893a": {
+        "kop": "Stroomstoring in Middenbeemster",
+        "S": 0.18,
+        "route": "aanhoudend",
+        "K": 0.8,
+        "n": 1,
+        "bronnen": 1
+      },
       "a:0ab37c4d5c": {
         "kop": "Boban Braspenning",
         "S": 0.16,
@@ -4053,14 +4069,6 @@
       },
       "a:49166521c8": {
         "kop": "Adventstijd in de Leliekerk",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:851aebeae1": {
-        "kop": "CREAMarkt",
         "S": 0,
         "route": "geen",
         "K": 0,
