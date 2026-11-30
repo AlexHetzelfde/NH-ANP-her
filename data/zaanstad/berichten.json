@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-11-30T15:30:42.271Z",
+  "gegenereerdOp": "2026-11-30T15:45:27.557Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -405,6 +405,92 @@
     }
   ],
   "berichten": [
+    {
+      "id": "d326e735e5-v1",
+      "groepId": "d326e735e5",
+      "versie": 1,
+      "url": "https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Fietstunnel_N201_Hoofddorp_gesloten_voor_onderhoud",
+      "kop": "Fietstunnel N201 bij Kruisweg in Hoofddorp dicht voor onderhoud",
+      "tekst": null,
+      "rubriek": "VER",
+      "tagBron": "ai",
+      "herkomst": "officieel",
+      "prio": 3,
+      "tijd": "2026-11-30T16:12:15.000Z",
+      "heeftTijd": true,
+      "woorden": 177,
+      "afgekapt": false,
+      "bronId": "nh-actueel",
+      "bronNaam": "Provincie Noord-Holland — Actueel",
+      "ai": true,
+      "controle": "cijfers-ok",
+      "eerstGezienOp": "2026-11-30T15:45:27.557Z",
+      "gecontroleerdOp": "2026-11-30T15:45:27.557Z",
+      "bronTitel": "Fietstunnel N201 Hoofddorp gesloten voor onderhoud",
+      "bronLengte": 1148,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": false
+      },
+      "checklistBron": "ai",
+      "persType": {
+        "soort": "gepland",
+        "zin": "Van maandag 7 tot en met vrijdag 11 december 2026 zijn er werkzaamheden aan de fietstunnel bij de Kruisweg (N201) in Hoofddorp."
+      }
+    },
+    {
+      "id": "a070f05b38-v1",
+      "groepId": "a070f05b38",
+      "versie": 1,
+      "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/43603594-3a03-44bc-9671-5649bc99e104",
+      "kop": "Democratisch Zaanstad en Forum voor Democratie stellen vragen over verbrakking",
+      "tekst": null,
+      "rubriek": "GEM",
+      "tagBron": "bron",
+      "herkomst": "officieel",
+      "prio": 3,
+      "tijd": "2026-11-30T15:45:30.462Z",
+      "heeftTijd": true,
+      "woorden": 837,
+      "afgekapt": true,
+      "bronId": "zaanstad-schriftelijke-vragen",
+      "bronNaam": "Gemeente Zaanstad: schriftelijke vragen (iBabs)",
+      "ai": true,
+      "controle": "cijfers-ok",
+      "eerstGezienOp": "2026-11-30T15:45:27.557Z",
+      "gecontroleerdOp": "2026-11-30T15:45:27.557Z",
+      "bronTitel": "Schriftelijke vragen: Artikel 51 vragen DZ-Forum inzake verbrakking",
+      "bronLengte": 5994,
+      "vraag": {
+        "status": "gesteld",
+        "nummer": "1041",
+        "onderwerp": "Artikel 51 vragen DZ-Forum inzake verbrakking",
+        "datumVraag": "2026-11-30",
+        "datumAntwoord": null,
+        "verwachteAfdoening": null,
+        "raadsleden": [
+          "Jahn, Ingrid",
+          "Kerkhoven, Jos"
+        ],
+        "steunfractieleden": [],
+        "partijen": [
+          "DZ",
+          "Forum voor democratie"
+        ],
+        "portefeuillehouders": []
+      },
+      "persType": {
+        "soort": "overig"
+      }
+    },
     {
       "id": "051d58b155-v1",
       "groepId": "051d58b155",
@@ -1007,7 +1093,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-11-30T13:15:28.595Z",
-      "gecontroleerdOp": "2026-11-30T13:15:28.595Z",
+      "gecontroleerdOp": "2026-11-30T15:45:27.557Z",
       "bronTitel": "Wonen op het Hembrugterrein? Tjebbe vraagt ’t 🎥",
       "bronLengte": 478,
       "checklist": {
