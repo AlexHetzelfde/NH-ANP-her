@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-11-30T22:45:27.945Z",
+  "gegenereerdOp": "2026-11-30T23:00:49.974Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -17,13 +17,13 @@
       "uitgesteld": 0
     },
     "bewijsNieuw": 0,
-    "vergeten": 0,
-    "tekstenOpgeruimd": 0,
+    "vergeten": 10,
+    "tekstenOpgeruimd": 1,
     "tekstDekkingPct": 100,
-    "stukken": 927,
+    "stukken": 917,
     "bewijsStukken": 132,
-    "kandidaten": 119,
-    "metAnker": 119,
+    "kandidaten": 109,
+    "metAnker": 109,
     "zonderAnker": 0,
     "afgelast": 0,
     "dubbel": 0,
@@ -38,14 +38,14 @@
     },
     "rood": 5,
     "verhalen": {
-      "stukken": 960,
-      "verhalen": 768,
-      "metMeerStukken": 96,
+      "stukken": 940,
+      "verhalen": 751,
+      "metMeerStukken": 97,
       "bijgesneden": 0,
       "teGroot": 0,
       "aiGevraagd": 0,
       "aiBanden": 0,
-      "metRoute": 4,
+      "metRoute": 1,
       "nieuwRood": 0,
       "zonderDoel": 0,
       "routeRood": 3
@@ -56,14 +56,14 @@
       "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/be99a1b2-447b-460a-bf7f-3d32d7af8589",
       "soort": "nieuws",
       "kop": "Motie verworpen: Volg de visie op participatie, ook voor de Zaanse Schans",
-      "S": 0.5,
-      "Sa": 0.5,
+      "S": 0.44,
+      "Sa": 0.44,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.74,
+      "K": 0.73,
       "Kp": 0.46,
       "n": 4,
-      "dagen": 2,
+      "dagen": 1,
       "bronnen": 2,
       "ankers": [
         "schan",
@@ -151,8 +151,8 @@
       "key": "a:aea0d9f918",
       "soort": "agenda",
       "kop": "Last onder bestuursdwang sluiting bedrijfspand Rak 39 te Westzaan",
-      "S": 0.35,
-      "Sa": 0.35,
+      "S": 0.34,
+      "Sa": 0.34,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.33,
@@ -244,40 +244,6 @@
           "c": 0.33,
           "plek": "tekst",
           "titel": "Parkinson Café Zaanstad"
-        }
-      ]
-    },
-    {
-      "key": "a:4ddf026de7",
-      "soort": "agenda",
-      "kop": "Probieren Bierproefcafé",
-      "S": 0.24,
-      "Sa": 0.24,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0,
-      "Kp": 0,
-      "n": 2,
-      "dagen": 2,
-      "bronnen": 2,
-      "ankers": [
-        "bierproefcaf",
-        "probier"
-      ],
-      "bewijs": [
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-11-25T23:00:00.000Z",
-          "c": 0.88,
-          "plek": "kop",
-          "titel": "Waarheen: Paul Haenen, cadeautjesmarkt, probieren"
-        },
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-11-29T21:30:43.091Z",
-          "c": 0.7,
-          "plek": "intro",
-          "titel": "Buurtlunch in de Kwaker"
         }
       ]
     },
@@ -384,8 +350,8 @@
       "ankers": [
         "jisperveld",
         "vartocht",
-        "winters",
         "wormer",
+        "winters",
         "poelboerderij"
       ],
       "bewijs": [
@@ -495,33 +461,6 @@
       ]
     },
     {
-      "key": "a:ed7f3b1262",
-      "soort": "agenda",
-      "kop": "Sherlock Holmes",
-      "S": 0.09,
-      "Sa": 0.09,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0,
-      "Kp": 0,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "sherlock",
-        "holme"
-      ],
-      "bewijs": [
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-11-28T23:00:00.000Z",
-          "c": 0.33,
-          "plek": "tekst",
-          "titel": "Waarheen: The Smiths, Aarde, klankbeleving 🎙"
-        }
-      ]
-    },
-    {
       "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/e24741ff-6abd-493a-8f8e-5b25e6b62082",
       "soort": "nieuws",
       "kop": "Motie aangenomen: Herziene Participatieverordening",
@@ -542,7 +481,7 @@
         {
           "bron": "zaanstad-moties",
           "datum": "2026-11-26T20:15:30.029Z",
-          "c": 0.39,
+          "c": 0.4,
           "plek": "tekst",
           "titel": "Motie verworpen: Volg de visie op participatie, ook voor de Zaanse Schans"
         }
@@ -806,258 +745,6 @@
       ]
     },
     {
-      "key": "a:49166521c8",
-      "soort": "agenda",
-      "kop": "Adventstijd in de Leliekerk",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "adventstijd",
-        "leliekerk"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:851aebeae1",
-      "soort": "agenda",
-      "kop": "CREAMarkt",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "creamarkt"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:6bace8c649",
-      "soort": "agenda",
-      "kop": "De Fabriek: Killer of Sheep",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "killer",
-        "shep",
-        "burnet",
-        "blaxploitation",
-        "kayce",
-        "charle",
-        "henry",
-        "sander",
-        "verit",
-        "vertelling",
-        "arbeider",
-        "slachthuis"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:7a18e5adae",
-      "soort": "agenda",
-      "kop": "Het Danspaleis",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "danspaleis",
-        "doris"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:db81cffcdc",
-      "soort": "agenda",
-      "kop": "Klankbeleving in de Vermaning",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "vermaning",
-        "klankbeleving",
-        "oplad",
-        "zintuig",
-        "prikkel",
-        "ertus",
-        "klankschal",
-        "shaker",
-        "windgong",
-        "oceandrum",
-        "ontspan"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:400625d3ee",
-      "soort": "agenda",
-      "kop": "Luchtige lezingen in De Vuister",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "luchtig",
-        "finland",
-        "lezing",
-        "ingewikkeld",
-        "uitstekend",
-        "onbegrijpelijk",
-        "relati",
-        "uiterard"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:ca09cc632b",
-      "soort": "agenda",
-      "kop": "Romeinen bij Krommenie",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "romein",
-        "kleij",
-        "zondagcaf"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:74ea82d57b",
-      "soort": "agenda",
-      "kop": "Sinterklaasfeest bij Lab-44",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "sinterklasfest",
-        "pietenshow"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:85cc69cd15",
-      "soort": "agenda",
-      "kop": "The Smiths Presumably",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "presumably",
-        "smith",
-        "morrissey",
-        "charming",
-        "bigmouth",
-        "strike",
-        "again",
-        "there",
-        "never",
-        "suedehead",
-        "everyday",
-        "sunday"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:d0389dde20",
-      "soort": "agenda",
-      "kop": "UPfest Zaandam",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "upfest",
-        "festivaldag",
-        "grotouder",
-        "dartussenin",
-        "uitprober",
-        "vermak",
-        "proev",
-        "plezier",
-        "inspirati"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:50eae4ca29",
-      "soort": "agenda",
-      "kop": "Windkracht Zes in De Kolk",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0.15,
-      "Kp": 0.15,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "windkracht",
-        "dubielak",
-        "maike"
-      ],
-      "bewijs": []
-    },
-    {
       "key": "a:76f6fe6a7e",
       "soort": "agenda",
       "kop": "De toekomst van ons Zaanse erfgoed",
@@ -1077,10 +764,10 @@
         "toekomst",
         "historisch",
         "restauratie",
+        "krommeniedijk",
         "opknap",
         "projectleider",
         "allebei",
-        "krommeniedijk",
         "bestemming",
         "gekreg"
       ],
@@ -1175,8 +862,8 @@
         "humor",
         "honig",
         "historisch",
-        "grachtenpand",
-        "onvervalst"
+        "theater",
+        "grachtenpand"
       ],
       "bewijs": []
     },
@@ -1199,6 +886,282 @@
         "mclean",
         "singer",
         "dylan"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "a:1507c61a12",
+      "soort": "agenda",
+      "kop": "Wintermarkt Kogerkerk",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "kogerkerk",
+        "wintermarkt"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "a:98e8704606",
+      "soort": "agenda",
+      "kop": "Zaandijker filmmiddag",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "filmmiddag",
+        "zandijker",
+        "harnessed",
+        "mainstream",
+        "bioscopanbod",
+        "mededog",
+        "menselijkheid"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "a:b7e109a10f",
+      "soort": "agenda",
+      "kop": "Romeo en Julia",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "romeo",
+        "julia",
+        "ostpol",
+        "chung",
+        "shakespear"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "a:b8e141a77f",
+      "soort": "agenda",
+      "kop": "Kerstfeest bij Café Lamers",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "lamer",
+        "telle",
+        "heinek"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "a:f51c6713c8",
+      "soort": "agenda",
+      "kop": "Pepernoten Bingo",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "bingo",
+        "pepernot",
+        "carolin",
+        "maike"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "a:3708c76ab0",
+      "soort": "agenda",
+      "kop": "Seniorenbingo De Vuister",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "seniorenbingo"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "a:0c7d0fb79c",
+      "soort": "agenda",
+      "kop": "Sinterklaasfeest in De Vuister",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "sinterklasfest",
+        "gelov",
+        "opgegev",
+        "mailadre",
+        "sinterklas"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "a:5dd43fb620",
+      "soort": "agenda",
+      "kop": "Tim Kroezen",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "kroez"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "a:1d8547d302",
+      "soort": "agenda",
+      "kop": "Tis hier Geen Hotel 3",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "hotel",
+        "drenth",
+        "liesker",
+        "tishiergenhotel"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "a:ae37100ef7",
+      "soort": "agenda",
+      "kop": "Zaansessions bij Podium de Flux",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "podium",
+        "zansession",
+        "desert",
+        "colossus",
+        "creativ",
+        "factory",
+        "flux"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "a:614b41100d",
+      "soort": "agenda",
+      "kop": "2de Kans Kunst",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "kunst"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "a:54b8e151c4",
+      "soort": "agenda",
+      "kop": "Hans van de Stadt verkoopt",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "stadt",
+        "verkopt",
+        "kankerbestrijding"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "a:00513ed5b7",
+      "soort": "agenda",
+      "kop": "Show Yours Skills",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "your",
+        "skil",
+        "hiphop",
+        "zantj",
+        "shadowfac",
+        "studio",
+        "verdieping",
+        "show",
+        "your_skil",
+        "muziekfanat",
+        "connectie",
+        "crowd"
       ],
       "bewijs": []
     }
@@ -1248,208 +1211,6 @@
     "aiPerVerzoek": 6
   },
   "dagen": {
-    "2026-11-17": {
-      "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/593d6a59-4139-4b53-b3f6-9f52ba69d796": {
-        "kop": "Implementatie nieuw metronetwerk en maatregelen",
-        "S": 0.37,
-        "route": "aanhoudend",
-        "K": 0.64,
-        "n": 2,
-        "bronnen": 1
-      },
-      "n:https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Kruispunt_Wibautstraat_Thorbeckeweg_N516_in_Zaandam_4_maanden_dicht_wegens_werkzaamheden": {
-        "kop": "Kruispunt Wibautstraat/Thorbeckeweg (N516) in Zaandam 4 maanden dicht wegens werkzaamheden",
-        "S": 0.22,
-        "route": "aanhoudend",
-        "K": 0.58,
-        "n": 3,
-        "bronnen": 1
-      },
-      "a:a0100eb92c": {
-        "kop": "Molens openen deuren ter ere van 80 jaar UNESCO",
-        "S": 0.14,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:aea0d9f918": {
-        "kop": "Last onder bestuursdwang sluiting bedrijfspand Rak 39 te Westzaan",
-        "S": 0.11,
-        "route": "aanhoudend",
-        "K": 0.16,
-        "n": 2,
-        "bronnen": 1
-      },
-      "a:adb796eec6": {
-        "kop": "Sluiting woning Nienke van Hichtumstraat 4 te Zaandam",
-        "S": 0.09,
-        "route": "aanhoudend",
-        "K": 0.16,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:ce4ae67b87": {
-        "kop": "Maling Academie Najaar 2026 - Schrijf u in!!",
-        "S": 0.07,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:4b9ea65ea4": {
-        "kop": "Maling Academie Najaar 2026 - Schrijf u in!!",
-        "S": 0.07,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:df64e6f44d": {
-        "kop": "Zaanstad Beraad",
-        "S": 0.06,
-        "route": "aanhoudend",
-        "K": 0.13,
-        "n": 2,
-        "bronnen": 1
-      },
-      "a:4e43e184bd": {
-        "kop": "Raadsvergadering",
-        "S": 0.03,
-        "route": "aanhoudend",
-        "K": 0.15,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:e26813c04c": {
-        "kop": "Geweigerde huisvestingsvergunning Klipperstraat 37 te Zaandam - Microsoft Teams",
-        "S": 0.03,
-        "route": "aanhoudend",
-        "K": 0.16,
-        "n": 2,
-        "bronnen": 1
-      },
-      "a:54bf0d34fe": {
-        "kop": "Verkeersbesluit plaatsen laadpaal voor elektrische auto's locatie Kaaikhof te Assendelft",
-        "S": 0.02,
-        "route": "aanhoudend",
-        "K": 0.15,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:7f80a7d896": {
-        "kop": "Webinar ‘De wooncoöperatie’",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:d687f6b7ef": {
-        "kop": "Bestuurlijke boete kamerverhuur Klipperstraat 37 te Zaandam - Microsoft Teams",
-        "S": 0,
-        "route": "geen",
-        "K": 0.15,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:e92c9914b6": {
-        "kop": "Zaanstad Beraad",
-        "S": 0,
-        "route": "geen",
-        "K": 0.13,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:63d1539b24": {
-        "kop": "Dag van de Mantelzorg",
-        "S": 0,
-        "route": "geen",
-        "K": 0.2,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:e41b9aa2a8": {
-        "kop": "Kelapa Muda: Kinderen van de Molukken",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:a1d48a4237": {
-        "kop": "Besluit tot invordering last onder dwangsom illegale woningsplitsing De Weer 23 Zaandam",
-        "S": 0,
-        "route": "geen",
-        "K": 0.15,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:85028be697": {
-        "kop": "Regionale Raadsledenbijeenkomst",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:0a13415ebf": {
-        "kop": "Pokertoernooi in de Pelikaan",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:f6354ef2ca": {
-        "kop": "Nationaal Congres Bodemdaling",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:3acacdce09": {
-        "kop": "lunchwebinar: dilemma’s voorleggen aan inwoners",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:37e36d019e": {
-        "kop": "Zaanstad Beraad",
-        "S": 0,
-        "route": "geen",
-        "K": 0.25,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:cabf81de91": {
-        "kop": "Zaans & Reüniek De Waakzaamheid: Hans & Candy Dulfer",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:822c3f1bd8": {
-        "kop": "Werkbezoek: Werkom",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:daf1d6b222": {
-        "kop": "Coverband Back Noise",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      }
-    },
     "2026-11-18": {
       "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-11-18-bbd5c0": {
         "kop": "Stroomstoring in Zaandam",
@@ -4069,6 +3830,208 @@
       },
       "a:49166521c8": {
         "kop": "Adventstijd in de Leliekerk",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      }
+    },
+    "2026-12-01": {
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/be99a1b2-447b-460a-bf7f-3d32d7af8589": {
+        "kop": "Motie verworpen: Volg de visie op participatie, ook voor de Zaanse Schans",
+        "S": 0.44,
+        "route": "aanhoudend",
+        "K": 0.73,
+        "n": 4,
+        "bronnen": 2
+      },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/092e1f4c-2aa8-468e-be97-c9b019f08f6d": {
+        "kop": "Motie verworpen: vrijwillig blijft vrijwillig",
+        "S": 0.37,
+        "route": "aanhoudend",
+        "K": 0.85,
+        "n": 2,
+        "bronnen": 1
+      },
+      "a:aea0d9f918": {
+        "kop": "Last onder bestuursdwang sluiting bedrijfspand Rak 39 te Westzaan",
+        "S": 0.34,
+        "route": "aanhoudend",
+        "K": 0.33,
+        "n": 9,
+        "bronnen": 1
+      },
+      "a:522df7bca5": {
+        "kop": "Sinterklaas-Kerst Bingo",
+        "S": 0.27,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 3,
+        "bronnen": 1
+      },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/aa4d222f-e2fc-4fa9-b8a0-062cba136ad4": {
+        "kop": "Motie verworpen: verplichte participatie bij afwijkende bouwplannen",
+        "S": 0.21,
+        "route": "aanhoudend",
+        "K": 0.64,
+        "n": 1,
+        "bronnen": 1
+      },
+      "n:https://www.stroomstoringkaart.nl/storing/2026/middenbeemster-2026-11-30-c4893a": {
+        "kop": "Stroomstoring in Middenbeemster",
+        "S": 0.18,
+        "route": "aanhoudend",
+        "K": 0.8,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:0ab37c4d5c": {
+        "kop": "Boban Braspenning",
+        "S": 0.15,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:567263ea05": {
+        "kop": "Winterse vaartocht door het Wormer- en Jisperveld",
+        "S": 0.13,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:013c8c7800": {
+        "kop": "Winter bij de Poelboerderij",
+        "S": 0.12,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:3773e103de": {
+        "kop": "Rondleiding over het Hembrugterrein",
+        "S": 0.11,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/12b3e6b9-ccf3-4ec6-a4f7-1acde9f73908": {
+        "kop": "Motie verworpen: Kies voor leefbaarheid en daarom tegen erfgoedstatus schootsvelden",
+        "S": 0.11,
+        "route": "aanhoudend",
+        "K": 0.36,
+        "n": 1,
+        "bronnen": 1
+      },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/e24741ff-6abd-493a-8f8e-5b25e6b62082": {
+        "kop": "Motie aangenomen: Herziene Participatieverordening",
+        "S": 0.08,
+        "route": "aanhoudend",
+        "K": 0.14,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:3616a13544": {
+        "kop": "Sinterklaasmuseum Westzaan",
+        "S": 0.06,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:860bf35798": {
+        "kop": "Tegen verkeersbesluit 10407261 plaatsen laadpaal locatie Saendelverlaan Assendelft",
+        "S": 0.06,
+        "route": "aanhoudend",
+        "K": 0.31,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:e38b5e1899": {
+        "kop": "Last onder dwangsom m.b.t. schuttingen locatie Fluitekruidweg 1 Zaandam",
+        "S": 0.06,
+        "route": "aanhoudend",
+        "K": 0.16,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:e694b9a1f5": {
+        "kop": "Sluiting woning i.v.m. overtreding Opiumwet Parkrijklaan 101 te Assendelft",
+        "S": 0.04,
+        "route": "aanhoudend",
+        "K": 0.16,
+        "n": 2,
+        "bronnen": 1
+      },
+      "a:1e60368618": {
+        "kop": "United We Shine",
+        "S": 0.02,
+        "route": "aanhoudend",
+        "K": 0.04,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:0918079e80": {
+        "kop": "Garage Uitverkoop",
+        "S": 0.02,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:4b9ea65ea4": {
+        "kop": "Maling Academie Najaar 2026 - Schrijf u in!!",
+        "S": 0.02,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:17ea10e19c": {
+        "kop": "Invordering dwangsom m.b.t. locatie Kopermolenstraat 44 te Zaandam",
+        "S": 0.02,
+        "route": "aanhoudend",
+        "K": 0.15,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:ea17f0694b": {
+        "kop": "BOERenMARKT",
+        "S": 0.01,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:76f6fe6a7e": {
+        "kop": "De toekomst van ons Zaanse erfgoed",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:ea9f298eda": {
+        "kop": "Lichtjesavond in Zaandijk",
+        "S": 0,
+        "route": "geen",
+        "K": 0.23,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:1c7531cdd2": {
+        "kop": "Babel Cinema: Barbara Buser",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:ccd628496c": {
+        "kop": "Beth & Flo",
         "S": 0,
         "route": "geen",
         "K": 0,
