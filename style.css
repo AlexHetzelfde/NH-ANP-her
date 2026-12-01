@@ -1776,3 +1776,51 @@ body.modal-open {
 .wire-chips-kolom .chip {
   text-align: left;
 }
+
+/* --- Bronstatus --- */
+.tab { position: relative; }
+.tab-teken {
+  position: absolute;
+  top: 0.55rem;
+  right: 0.7rem;
+  min-width: 1.1rem;
+  padding: 0 0.25rem;
+  border-radius: 999px;
+  background: var(--kleur-nieuws);
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 700;
+  line-height: 1.1rem;
+  text-align: center;
+}
+.tab-teken-let-op { background: var(--kleur-agenda); }
+
+.bronstatus-samenvatting { margin: 0.5rem 0 1rem; }
+.bronstatus-kaart {
+  margin: 0 0 1rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--kleur-rand);
+  border-left: 5px solid var(--kleur-rand);
+  border-radius: 8px;
+  background: var(--kleur-oppervlak);
+}
+.bronstatus-kaart.bronstatus-stuk { border-left-color: var(--kleur-nieuws); }
+.bronstatus-kaart.bronstatus-letop { border-left-color: var(--kleur-agenda); }
+.bronstatus-kop { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
+.bronstatus-id { color: #6b6b6b; font-size: 0.85rem; }
+.bronstatus-reden { margin: 0.5rem 0; }
+.bronstatus-feiten { display: grid; gap: 0.35rem; margin: 0.5rem 0; }
+.bronstatus-feiten > div { display: grid; grid-template-columns: 11rem 1fr; gap: 0.5rem; }
+.bronstatus-feiten dt { color: #6b6b6b; }
+.bronstatus-feiten dd { margin: 0; overflow-wrap: anywhere; }
+.bronstatus-feiten code { font-size: 0.85rem; background: var(--kleur-zacht); padding: 0.05rem 0.3rem; border-radius: 4px; }
+.bronstatus-klein { color: #6b6b6b; font-size: 0.85rem; }
+.bronstatus-acties { margin: 0.6rem 0 0; }
+.bronstatus-allesgoed { padding: 0.8rem 1rem; border-radius: 8px; background: var(--kleur-accent-licht); }
+.bronstatus-gezond summary { cursor: pointer; margin: 1rem 0 0.5rem; }
+.bronstatus-gezond ul { margin: 0; padding-left: 1.2rem; }
+.bronstatus-chip-stuk { background: var(--kleur-nieuws-licht); color: var(--kleur-nieuws); border-color: var(--kleur-nieuws); }
+.bronstatus-chip-letop { background: var(--kleur-agenda-licht); color: #7a5a06; border-color: var(--kleur-agenda); }
+@media (max-width: 600px) {
+  .bronstatus-feiten > div { grid-template-columns: 1fr; gap: 0; }
+}

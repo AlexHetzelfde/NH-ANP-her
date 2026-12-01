@@ -15,6 +15,7 @@
         <button type="button" class="tab" role="tab" id="tab-nieuwsdienst" data-tab="nieuwsdienst" aria-controls="paneel-nieuwsdienst" aria-selected="true" aria-label="Nieuwsdienst" title="Nieuwsdienst"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg></button>
         <button type="button" class="tab" role="tab" id="tab-agenda" data-tab="agenda" aria-controls="paneel-agenda" aria-selected="false" tabindex="-1" aria-label="Agenda" title="Agenda"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17 12h-5v5h5v-5zM16 1v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2V5a2 2 0 0 0-2-2h-1V1h-2zm3 18H5V8h14v11z"/></svg></button>
         <button type="button" class="tab" role="tab" id="tab-dossiers" data-tab="dossiers" aria-controls="paneel-dossiers" aria-selected="false" tabindex="-1" aria-label="Dossiers" title="Dossiers" hidden><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20 6h-8l-2-2H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm0 12H4V8h16v10z"/></svg></button>
+        <button type="button" class="tab" role="tab" id="tab-bronstatus" data-tab="bronstatus" aria-controls="paneel-bronstatus" aria-selected="false" tabindex="-1" aria-label="Bronstatus" title="Bronstatus"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 12h4l2-6 4 12 2-6h6"/></svg><span class="tab-teken" id="bronstatus-teken" hidden></span></button>
       </nav>
     </aside>
 
@@ -63,6 +64,11 @@
         <!-- ================= Dossiers (alleen zichtbaar als ZANP_DOSSIER_MODUS "aan" is) ================= -->
         <section id="paneel-dossiers" class="paneel paneel-smal" role="tabpanel" aria-labelledby="tab-dossiers" hidden>
           <div id="dossiers-inhoud"><p class="laden">Dossiers laden…</p></div>
+        </section>
+
+        <!-- ================= Bronstatus: doen de bronnen het nog? Gevuld uit zanp-bronstatus.json ================= -->
+        <section id="paneel-bronstatus" class="paneel paneel-smal" role="tabpanel" aria-labelledby="tab-bronstatus" hidden>
+          <div id="bronstatus-inhoud"><p class="laden">Bronstatus laden…</p></div>
         </section>
 
         <!-- Schuifknoppen zoals bij het ANP: een kolom naar links of rechts. -->

@@ -41,7 +41,7 @@
 //  - escapeHtml escapet ook aanhalingstekens; links zijn alleen http(s).
 
 const TIJDZONE = "Europe/Amsterdam";
-const TABS = ["nieuwsdienst", "agenda", "dossiers"];
+const TABS = ["nieuwsdienst", "agenda", "dossiers", "bronstatus"];
 const VERVERS_MS = 5 * 60 * 1000;
 const VEROUDERD_MINUTEN = 90;
 
@@ -86,6 +86,7 @@ function bewaarOpslag(sleutel, waarde) {
 }
 
 const state = {
+  bronstatus: null, // uit zanp-bronstatus.json
   berichten: [],
   zichtbaar: [], // berichten na het samenvoegen van dubbel nieuws
   perGroep: new Map(),
@@ -725,6 +726,99 @@ function renderDossiers() {
       .join("")}</ul>`;
 }
 
+// --- bronstatus: doen de bronnen het nog? -------------------------------------------
+// data/zaanstad/zanp-bronstatus.json, elk uur geschreven door kern/bronstatus.
+
+const STANDAARD_REPO = "AlexHetzelfde/NH-ANP-her";
+
+function repoSlug() {
+  const m = location.hostname.match(/^([^.]+)\.github\.io$/i);
+  const repo = location.pathname.split("/").filter(Boolean)[0];
+  return m && repo ? `${m[1]}/${repo}` : STANDAARD_REPO;
+}
+
+// Opent het GitHub-formulier "Bron verwijderen", met de bron al ingevuld. Verwijderen gebeurt daar
+// pas na bevestiging, en alleen door de eigenaar of een medewerker van de repo.
+function verwijderBronLink(id) {
+  const q = new URLSearchParams({ template: "bron-verwijderen.yml", title: `Bron verwijderen: ${id}`, "verwijder-ids": id });
+  return `https://github.com/${repoSlug()}/issues/new?${q.toString()}`;
+}
+
+function bronstatusLijst(status) {
+  const bronnen = state.bronstatus && state.bronstatus.bronnen && typeof state.bronstatus.bronnen === "object" ? Object.values(state.bronstatus.bronnen) : [];
+  return bronnen.filter((b) => b && b.status === status).sort((a, b) => String(a.naam).localeCompare(String(b.naam), "nl"));
+}
+
+// Een kapotte bron: alles wat je nodig hebt om zelf te beoordelen of het echt een fout is.
+function bronKaartHtml(b) {
+  const r = b.reden || {};
+  const kan = b.kan || {};
+  const feiten = [];
+  feiten.push(["Sinds", formatteerDatum(b.sinds)]);
+  feiten.push(["Laatst goed opgehaald", b.laatsteSucces ? formatteerDatum(b.laatsteSucces) : "onbekend (nog niet bijgehouden)"]);
+  feiten.push(["Laatste poging", formatteerDatum(b.laatsteScrape)]);
+  const lb = b.laatsteBericht;
+  const berichtHtml = lb && lb.kop
+    ? `${lb.url ? `<a href="${escapeHtml(veiligeUrl(lb.url))}" target="_blank" rel="noopener">${escapeHtml(lb.kop)} ↗</a>` : escapeHtml(lb.kop)}${lb.tijd ? ` <span class="bronstatus-klein">(${escapeHtml(formatteerDatum(lb.tijd))})</span>` : ""}`
+    : "geen bekend";
+  const nu = r.nu
+    ? { label: "Wat er nu terugkomt", html: `<code>${escapeHtml(r.nu)}</code>` }
+    : r.hint && r.hint.bericht
+      ? { label: "Laatst bekende foutmelding", html: `<code>${escapeHtml(r.hint.bericht)}</code>${r.hint.tijd ? ` <span class="bronstatus-klein">(${escapeHtml(formatteerDatum(r.hint.tijd))})</span>` : ""}` }
+      : null;
+  const acties = [];
+  if (b.url) acties.push(`<a href="${escapeHtml(veiligeUrl(b.url))}" target="_blank" rel="noopener">Open de bron ↗</a>`);
+  if (kan.verwijderen) acties.push(`<a href="${escapeHtml(verwijderBronLink(b.id))}" target="_blank" rel="noopener">Bron verwijderen ↗</a>`);
+  let noot = "";
+  if (kan.herstellen === false && kan.verwijderen === false) noot = "Deze bron heeft een eigen scraper (code): herstellen of verwijderen kan niet vanaf hier en vraagt een aanpassing in de code.";
+  else if (kan.herstellen && r.categorie === "leeg") noot = "Dagelijks zoekt het systeem zelf naar een werkende manier om deze bron op te halen. Dat levert een voorstel op GitHub op dat jij kunt goedkeuren.";
+  return `
+    <article class="bronstatus-kaart bronstatus-${escapeHtml(b.status)}">
+      <div class="bronstatus-kop"><strong>${escapeHtml(b.naam)}</strong> <span class="chip bronstatus-chip-${escapeHtml(b.status)}">${b.status === "stuk" ? "stuk" : "let op"}</span> <code class="bronstatus-id">${escapeHtml(b.id)}</code></div>
+      <p class="bronstatus-reden">${escapeHtml(r.tekst || "Reden onbekend.")}</p>
+      <dl class="bronstatus-feiten">
+        ${feiten.map(([k, v]) => `<div><dt>${escapeHtml(k)}</dt><dd>${escapeHtml(v)}</dd></div>`).join("")}
+        <div><dt>Laatste goede bericht</dt><dd>${berichtHtml}</dd></div>
+        ${nu ? `<div><dt>${escapeHtml(nu.label)}</dt><dd>${nu.html}</dd></div>` : ""}
+      </dl>
+      ${acties.length ? `<p class="bronstatus-acties">${acties.join(" · ")}</p>` : ""}
+      ${noot ? `<p class="uitleg">${escapeHtml(noot)}</p>` : ""}
+    </article>`;
+}
+
+function renderBronstatus() {
+  const vak = document.getElementById("bronstatus-inhoud");
+  if (!vak) return;
+  const view = state.bronstatus;
+  const teken = document.getElementById("bronstatus-teken");
+  const stuk = bronstatusLijst("stuk");
+  const letop = bronstatusLijst("letop");
+  if (teken) {
+    teken.hidden = !(stuk.length || letop.length);
+    teken.textContent = String(stuk.length || "!");
+    teken.classList.toggle("tab-teken-let-op", !stuk.length);
+    teken.title = stuk.length ? `${stuk.length} bron(nen) stuk` : "Een bron vraagt aandacht";
+  }
+  if (!view || !view.bronnen) {
+    vak.innerHTML = '<h2>Bronstatus</h2><p class="uitleg">De bronstatus verschijnt na de eerstvolgende run van de workflow.</p>';
+    return;
+  }
+  const gezond = bronstatusLijst("gezond");
+  const s = view.samenvatting || {};
+  vak.innerHTML = `
+    <h2>Bronstatus</h2>
+    <p class="uitleg">Elk uur wordt gecontroleerd of de bronnen nog berichten opleveren. Een bron heet <strong>let op</strong> als hij een paar keer achter elkaar niets opleverde en <strong>stuk</strong> als dat langer duurt. Een bron zonder bericht kan ook gewoon een rustige bron zijn: kijk bij het laatste goede bericht of dat nog klopt. Bijgewerkt ${escapeHtml(formatteerDatum(view.gegenereerdOp))}.</p>
+    <p class="bronstatus-samenvatting"><strong>${s.stuk || 0}</strong> stuk · <strong>${s.letOp || 0}</strong> let op · <strong>${s.gezond || 0}</strong> gezond</p>
+    ${stuk.length || letop.length ? [...stuk, ...letop].map(bronKaartHtml).join("") : '<p class="bronstatus-allesgoed">Alle bronnen doen het.</p>'}
+    ${gezond.length ? `<details class="bronstatus-gezond"><summary>Gezonde bronnen (${gezond.length})</summary><ul>${gezond.map((b) => `<li><span>${escapeHtml(b.naam)}</span> <span class="bronstatus-klein">laatst opgehaald ${escapeHtml(formatteerDatum(b.laatsteScrape))}${b.laatsteBericht && b.laatsteBericht.kop ? `, laatste bericht: ${escapeHtml(b.laatsteBericht.kop)}` : ""}</span></li>`).join("")}</ul></details>` : ""}`;
+}
+
+// Waarschuwing bij een bericht uit een bron die nu niet werkt: er kan nieuwer nieuws zijn dat we missen.
+function bronStukTekst(bronId) {
+  const b = state.bronstatus && state.bronstatus.bronnen && state.bronstatus.bronnen[bronId];
+  return b && b.status === "stuk" ? "Deze bron werkt nu niet goed: er kan nieuwer nieuws zijn dat we missen. Zie het tabblad Bronstatus." : "";
+}
+
 // --- volledige tekst uit het tekstarchief ----------------------------------------
 
 // data/zaanstad/zanp-teksten/JJJJ-MM-DD.json: per publicatiedag één bestand, pas geladen als
@@ -1212,6 +1306,7 @@ function renderWireItem(r, kolomCode) {
       <div class="title-row">
         <button type="button" class="wire-kop" aria-haspopup="dialog">${isNieuw ? '<span class="nieuw-stip">nieuw</span> ' : ""}${escapeHtml(r.kop)}${r.versie > 1 ? ` <span class="versie-suffix">(${r.versie})</span>` : ""}</button>
         ${r.rood && r.rood.label ? `<span class="chip chip-rood" title="${escapeHtml(r.rood.reden || "")}">${escapeHtml(r.rood.label)}</span>` : ""}
+        ${bronStukTekst(r.bronId) ? `<span class="chip bronstatus-chip-stuk" title="${escapeHtml(bronStukTekst(r.bronId))}">bron stuk</span>` : ""}
       </div>
       <dl class="wire-meta">
         <div><dt>tijd</dt><dd>${tijd}</dd></div>
@@ -1308,6 +1403,7 @@ function popupMetaRegel(r) {
   const delen = [dag];
   if (r.heeftTijd) delen.push(tijdVan(r.tijd));
   delen.push(r.bronNaam || "bron onbekend");
+  if (bronStukTekst(r.bronId)) delen.push("⚠ bron werkt nu niet goed");
   delen.push(`Prio: ${Number.isInteger(r.prio) ? r.prio : 3}`);
   delen.push(`Versie: ${r.versie || 1}`);
   if (r.woorden != null) delen.push(`Woorden: ${r.woorden}${r.afgekapt ? "+" : ""}`);
@@ -1783,6 +1879,7 @@ function renderStatusregel() {
   if (!el) return;
   const delen = [];
   let verouderd = false;
+  let bronNamenVoorTitel = "";
 
   const stempel = (state.status && state.status.gegenereerdOp) || state.berichtenGegenereerdOp;
   if (stempel) {
@@ -1799,12 +1896,21 @@ function renderStatusregel() {
     if (zonderRubriek > 0) {
       delen.push(`${zonderRubriek} ${zonderRubriek === 1 ? "bron heeft" : "bronnen hebben"} nog geen rubriek-instelling`);
     }
-    const bronnen = state.status.bronnen && typeof state.status.bronnen === "object" ? Object.values(state.status.bronnen) : [];
-    const leeg = bronnen.filter((b) => b && Number(b.opeenvolgendLeeg) >= 3).length;
-    if (leeg > 0) delen.push(`${leeg} ${leeg === 1 ? "bron levert" : "bronnen leverden"} drie runs achter elkaar niets op`);
+    // Met de bronstatus noemen we de bronnen bij naam; zonder dat bestand blijft de oude, globale regel.
+    const stuk = bronstatusLijst("stuk");
+    if (state.bronstatus && state.bronstatus.bronnen) {
+      if (stuk.length > 0) {
+        bronNamenVoorTitel = stuk.map((b) => b.naam).join("; ");
+        delen.push(`⚠ ${stuk.length} ${stuk.length === 1 ? "bron werkt" : "bronnen werken"} niet (zie Bronstatus)`);
+      }
+    } else {
+      const bronnen = state.status.bronnen && typeof state.status.bronnen === "object" ? Object.values(state.status.bronnen) : [];
+      const leeg = bronnen.filter((b) => b && Number(b.opeenvolgendLeeg) >= 3).length;
+      if (leeg > 0) delen.push(`${leeg} ${leeg === 1 ? "bron levert" : "bronnen leverden"} drie runs achter elkaar niets op`);
+    }
   }
   el.textContent = delen.join(" · ");
-  el.title = el.textContent; // de regel blijft op een lijn; de volledige tekst staat in de tooltip
+  el.title = bronNamenVoorTitel ? `${el.textContent} — niet werkend: ${bronNamenVoorTitel}` : el.textContent; // de regel blijft op een lijn; de volledige tekst staat in de tooltip
   el.classList.toggle("verouderd", verouderd);
 }
 
@@ -2006,6 +2112,7 @@ function renderAlles() {
   renderAgenda();
   renderStatusregel();
   renderDossiers();
+  renderBronstatus();
 }
 
 let laatsteVerversing = Date.now();
@@ -2017,12 +2124,14 @@ async function ververs() {
   if (verversBezig) return;
   verversBezig = true;
   try {
-    const [berichten, agenda, status, dossiersRes] = await Promise.allSettled([
+    const [berichten, agenda, status, dossiersRes, bronstatusRes] = await Promise.allSettled([
       laadJson(DATA_MAP + "berichten.json"),
       laadJson(DATA_MAP + "agenda.json"),
       laadJson(DATA_MAP + "zanp-status.json"),
       laadJson(DATA_MAP + "zanp-dossiers.json"),
+      laadJson(DATA_MAP + "zanp-bronstatus.json"),
     ]);
+    if (bronstatusRes.status === "fulfilled") state.bronstatus = bronstatusRes.value;
     const staat = bewaarUiStaat();
     let veranderd = false;
     if (berichten.status === "fulfilled") {
@@ -2072,13 +2181,15 @@ async function initialiseer() {
   koppelPopup();
 
   // Alles tegelijk ophalen; één ontbrekend bestand mag de rest niet blokkeren.
-  const [berichten, agenda, status, dossiersRes, gemeentenRes] = await Promise.allSettled([
+  const [berichten, agenda, status, dossiersRes, gemeentenRes, bronstatusRes] = await Promise.allSettled([
     laadJson(DATA_MAP + "berichten.json"),
     laadJson(DATA_MAP + "agenda.json"),
     laadJson(DATA_MAP + "zanp-status.json"),
     laadJson(DATA_MAP + "zanp-dossiers.json"), // bestaat pas na de eerste run met dossiers; een fout hier is geen probleem
     laadJson("gemeenten.json"), // zonder dit bestand is er geen gemeentemenu; de rest werkt gewoon
+    laadJson(DATA_MAP + "zanp-bronstatus.json"), // bestaat pas na de eerste run met de bronstatus
   ]);
+  if (bronstatusRes.status === "fulfilled") state.bronstatus = bronstatusRes.value;
 
   if (gemeentenRes.status === "fulfilled") zetGemeenten(gemeentenRes.value);
   renderGemeenteKiezer();
@@ -2107,6 +2218,7 @@ async function initialiseer() {
     renderAgenda();
   }
   renderStatusregel();
+  renderBronstatus();
 
   koppelVerversen();
 }

@@ -4,8 +4,9 @@
 //
 // Sinds 2026-11-14: de pitchmachine (en daarmee data/bron-gezondheid.json) is
 // uit de repo gehaald. De tellers komen nu uit data/zanp-status.json
-// (opeenvolgendLeeg per bron). Het script draait alleen nog handmatig, via de
-// workflow "Bron herstellen"; er is geen automatische trigger meer. De
+// (opeenvolgendLeeg per bron). Het script draait via de workflow "Bron herstellen":
+// handmatig, of gestart door de stap "Bronstatus melden" van de ZANP-run (zie
+// bronstatus/melding.js; hooguit een keer per dag, voor een bron die leeg blijft). De
 // "venster"-aanleiding (wel berichten, maar niets binnen het leeftijdsvenster)
 // bestond alleen in de pitchrun en komt dus niet meer voor.
 //

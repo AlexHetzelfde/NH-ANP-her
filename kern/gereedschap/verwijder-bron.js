@@ -11,6 +11,8 @@
 //  - zijn plek in "bronvolgorde" van de gemeente.json waar hij in staat.
 // Wat er NIET verdwijnt: de oude berichten in data/. Die blijven staan; een bericht van een bron die er niet
 // meer is, krijgt gewoon de standaardinstellingen (Zonder tag, herkomst onbekend, alleen kop en link).
+// De bronstatus (bronstatus/) hoeft niet apart opgeruimd: bij de eerstvolgende run verdwijnt de bron daar vanzelf,
+// en een open issue "Bron kapot: <id>" wordt dan automatisch gesloten (bronstatus/melding.js).
 //
 // Wat niet kan: bronnen met een eigen scraper, bronnen uit signalering.json en bronnen die de code zelf bij
 // naam noemt (zie bron-verwijderbaar.js). Zo'n bron wordt geweigerd met een uitleg; de rest gaat gewoon door.
@@ -211,6 +213,7 @@ function maakPrTekst(verwijderd, { issueNummer } = {}) {
     ...verwijderd.map((u) => `- \`${u.id}\` (${u.type}, ${u.soort}): ${u.wijzigingen.join(", ")}`),
     "",
     "De oude berichten in `data/` blijven staan. Berichten van een bron die er niet meer is krijgen de standaardinstellingen.",
+    "De bronstatus en een eventueel issue \"Bron kapot: …\" ruimen zichzelf op bij de eerstvolgende run.",
     "",
     "**Mergen = de bron(nen) zijn weg. Sluiten zonder mergen = er verandert niets.**",
   ];

@@ -55,6 +55,7 @@ alleen die aan.
 | `scrapers/` | één bestand per brontype (iBabs, RSS, WordPress, TenderNed, moties, camera, stroomstoringen, ...). `scraper-register.js` koppelt een `type` aan zijn scraper |
 | `ai/` | `gemini.js` (alle Gemini-aanroepen, modellen, quotum), `wire.js` (maakt `berichten.json` en `agenda.json`, met de AI-koppen), `agenda-ai.js` (de AI-kant van de agenda-signalering), `brontrouw.js` (klopt de AI-tekst met de bron?), `spelling.js` |
 | `verwerking/` | berichten verwerken zonder AI: `tags.js`, `koppel.js`, `agenda-regels.js`, `agenda-poort.js` (de poort: staat er een toekomstige datum in?), `aanbesteding-regels.js`, `camera-reeks.js`, `patronen.js`, `tekstarchief.js`, `tekstopschoning.js` |
+| `bronstatus/` | doen de bronnen het nog? `classificeer.js`, `beoordeel.js`, `voorbeeld.js`, `index.js` en `melding.js` (zie het hoofdstuk Bronstatus hieronder) |
 | `signalering/` | wat een bericht rood of belangrijk maakt: `alert-regels.js`, `bron-rood.js`, `jubileum.js`, `bewijs.js` (aandacht in andere media), `samengesteld.js`, `dossiers.js`, `cluster.js` (dubbel nieuws herkennen) en `prioriteit/` (score, routes, verhalen, geheugen) |
 | `functies/` | `agenda-signalering.js` (agendapunten uit het nieuws), en de raadsvergaderingen: `besluitenlijst.js` en `verslag.js` |
 | `gereedschap/` | bronnen beheren: `voeg-bron-toe.js`, `herstel-bronnen.js`, `valideer-bronnen.js`, `valideer-rubrieken.js` en hun hulpbestanden (`bron-ontdekking.js`, `bron-poort.js`, `bronnen-schrijver.js`, `gemini-recept-lus.js`, en voor "Bron toevoegen": `bronnen-invoer.js`, `bron-formulier.js`, `dekking.js`, `detail-selector.js`; voor "Bron verwijderen": `verwijder-bron.js`, `bron-verwijderbaar.js`) |
@@ -67,7 +68,8 @@ Alles wat de run voor die gemeente schrijft. Niet met de hand aanpassen.
 | Bestand | Inhoud |
 |---|---|
 | `berichten.json`, `agenda.json` | wat de website toont |
-| `zanp-status.json`, `zanp-log.json` | status per bron, quotum en het logboek per run |
+| `zanp-status.json`, `zanp-log.json` | tellers per bron (inclusief het laatste goede bericht), quotum en het logboek per run |
+| `zanp-bronstatus.json` | per bron: gezond, let op of stuk, met reden, voorbeeld en wat je ermee kunt (zie Bronstatus); voor de tab Bronstatus en de meldingen |
 | `zanp-prioriteit/` | geheugen en logs van de prioriteitsberekening, bewijsstukken |
 | `zanp-teksten/` | volledige teksten per publicatiedag (14 dagen); bij agenda-items de startdag van het evenement |
 | `zanp-agenda-voortgang.json` | per nieuw bericht: heeft de poort een datum gezien, en heeft de AI het gelezen (zie hieronder) |
@@ -80,12 +82,43 @@ nieuw databestand hoeft nergens te worden aangemeld.
 
 | Workflow | Doet |
 |---|---|
-| `zanp-run.yml` | elk uur: controleren, `node zanp.js`, `data/zaanstad/` committen |
+| `zanp-run.yml` | elk uur: controleren, `node zanp.js`, `data/zaanstad/` committen, en daarna de bronstatus melden (issues, herstelpoging; mag falen zonder de run te stoppen) |
 | `bron-toevoegen.yml` | via het formulier (issue) of handmatig: een of meer bronnen toevoegen, een voor een, en de bronbestanden, `rubrieken.json` en `gemeenten.json` committen |
 | `bron-verwijderen.yml` | via het formulier (issue) of handmatig: een of meer bronnen weghalen, als pull request (nooit rechtstreeks op main) |
 | `formulier-bijwerken.yml` | maakt de formulieren "Bron toevoegen" en "Bron verwijderen" opnieuw uit `gemeenten.json`, `rubrieken.json` en de bronbestanden |
-| `bron-herstellen.yml` | handmatig: een kapotte bron laten herstellen (maakt een pull request) |
+| `bron-herstellen.yml` | een kapotte bron laten herstellen (maakt een pull request). Handmatig, of dagelijks gestart door de stap "Bronstatus melden" |
 | `controle.yml` | bij elke push: syntaxis, bronnen, rubrieken en alle tests |
+
+## Bronstatus: doen de bronnen het nog?
+
+Elke run beoordeelt `kern/bronstatus/` alle bronnen die zijn opgehaald. Er is geen aparte test: de scrape zelf
+is de test, zodat dit geen extra verzoeken kost. Het resultaat staat in `data/<gemeente>/zanp-bronstatus.json`
+en is te zien op de tab **Bronstatus** van de website.
+
+| Onderdeel | Doet |
+|---|---|
+| `classificeer.js` | zet een foutmelding om in een categorie (time-out, serverfout, geblokkeerd, verdwenen, dns, leeg, ...) en zegt of een nieuwe poging zin heeft |
+| `beoordeel.js` | status per bron: **gezond**, **let op** of **stuk**. Drempels bovenaan het bestand: 3 fouten achter elkaar is stuk; lege scrapes 3 / 10 (rustige bronnen en agenda's 14 / 30) |
+| `voorbeeld.js` | het laatste goede bericht en een korte, schone versie van de foutmelding. Het laatste goede bericht staat ook in `zanp-status.json`, zodat het blijft bestaan als het uit `berichten.json` is verlopen |
+| `index.js` | `bouwBronstatus()`, aangeroepen aan het eind van `zanp.js`. Bepaalt ook per bron wat je ermee kunt (`kan.herstellen`, `kan.verwijderen`), met `bron-verwijderbaar.js` |
+| `melding.js` | losse stap na de run: samenvatting op de Actions-pagina, een issue "Bron kapot: <id>" per kapotte bron, en een herstelpoging |
+
+**Wat er gebeurt bij een probleem**
+
+1. Een tijdelijke fout (time-out, 5xx, geen verbinding) krijgt in dezelfde run één nieuwe poging, na een pauze
+   (`ZANP_HERPOGING_WACHT_MS`, `ZANP_HERPOGING_MAX`). Fouten die zo'n poging niet oplost (403, 404, dns) niet.
+2. Pas na meerdere scrapes achter elkaar verandert de status, zodat een enkele storing niets meldt.
+3. Een bron die wel antwoordt maar niets oplevert (de pagina is waarschijnlijk veranderd) en die herstelbaar is,
+   krijgt dagelijks een herstelpoging: de workflow `bron-herstellen.yml`. Die maakt een pull request, of een issue
+   als er niets werkends te vinden is.
+4. Alle andere kapotte bronnen krijgen een issue met de reden, het laatste goede bericht en wat je kunt doen.
+   Bronnen met een eigen scraper (camera, moties, schriftelijke vragen, ...) kunnen niet automatisch worden
+   hersteld of verwijderd: dat is een aanpassing in de code.
+5. Een issue sluit zichzelf zodra de bron weer werkt of uit de bronbestanden is verwijderd.
+
+**Bron verwijderen:** de tab heeft bij een verwijderbare bron een knop die het formulier "Bron verwijderen" opent
+met de bron al ingevuld. Na het mergen van het voorstel verdwijnt de bron bij de eerstvolgende run uit de
+bronstatus, en een open issue "Bron kapot: <id>" wordt gesloten.
 
 ## Wat nog NIET per gemeente is
 

@@ -67,6 +67,9 @@ const {
 const gedeeld = require("./basis/gedeeld");
 const wire = require("./ai/wire");
 const runlog = require("./basis/runlog");
+const bronstatus = require("./bronstatus");
+const { classificeer } = require("./bronstatus/classificeer");
+const { kiesVoorbeeld } = require("./bronstatus/voorbeeld");
 const jubileum = require("./signalering/jubileum");
 const bronRood = require("./signalering/bron-rood");
 const stroomErnst = require("./signalering/stroom-ernst");
@@ -146,6 +149,8 @@ function leesInstellingen(env) {
     versieControleUren: getal("VERSIE_CONTROLE_UREN", 2, env),
     alertModus: env.ALERT_MODUS === "aan" ? "aan" : "log",
     alles: env.ZANP_ALLES === "1" || env.ZANP_ALLES === "true",
+    herpogingWachtMs: getal("ZANP_HERPOGING_WACHT_MS", 20_000, env), // pauze voor een nieuwe poging na een tijdelijke fout
+    herpogingMax: getal("ZANP_HERPOGING_MAX", 6, env), // hoeveel bronnen per run een nieuwe poging krijgen
   };
 }
 
@@ -396,6 +401,7 @@ async function draai(deps = {}) {
 
   logFase("ZANP 1 — Bronnen kiezen");
   const status = await leesStatus();
+  const vorigeBronstatus = await leesJson("zanp-bronstatus.json", null); // om te weten sinds wanneer een status geldt
   // Een bron die uit de bronbestanden is gehaald, mag geen statusregel houden:
   // de site telt "bronnen die niets opleveren" uit dit bestand, dus een achtergebleven regel
   // blijft die melding eeuwig veroorzaken.
@@ -467,6 +473,48 @@ async function draai(deps = {}) {
         })
       )
     : { resultaat: [], regelsPerBron: new Map() };
+
+  // Een tijdelijke fout (time-out, serverfout, even geen verbinding) lost zich vaak zelf op.
+  // Bronnen die daardoor niets opleverden krijgen één nieuwe poging, na een pauze. Fouten die een
+  // nieuwe poging niet oplost (geblokkeerd, verdwenen, pagina veranderd) slaan we over.
+  const pogingenPerBron = new Map(); // bron-id -> aantal pogingen (alleen als er opnieuw is geprobeerd)
+  const aantalPerBron = {};
+  for (const b of ruwe) aantalPerBron[b.bronId] = (aantalPerBron[b.bronId] || 0) + 1;
+  const foutTekstVan = (id) => {
+    if (scrapeFouten.has(id)) return scrapeFouten.get(id).bericht;
+    const eigen = scraperFouten.get(id);
+    return !aantalPerBron[id] && eigen && eigen.length ? eigen[0] : null;
+  };
+  const herprobeer = teScrapenEffectief
+    .filter((b) => {
+      const tekst = foutTekstVan(b.id);
+      return tekst && classificeer(tekst).tijdelijk;
+    })
+    .slice(0, inst.herpogingMax);
+  if (herprobeer.length) {
+    console.log(`${herprobeer.length} bron(nen) kregen een tijdelijke fout; nieuwe poging over ${Math.round(inst.herpogingWachtMs / 1000)}s: ${herprobeer.map((b) => b.id).join(", ")}.`);
+    await (deps.pauze || pauzeer)(inst.herpogingWachtMs);
+    const ids = new Set(herprobeer.map((b) => b.id));
+    for (const id of ids) {
+      scrapeFouten.delete(id);
+      scraperFouten.delete(id);
+      pogingenPerBron.set(id, 2);
+    }
+    const tweede = await vangBronFouten(ids, () =>
+      scrape(herprobeer, {
+        parallel: SCRAPE_PARALLEL,
+        timeoutMs: SCRAPE_TIMEOUT_MS,
+        opFout: (bron, fout, duurSec) =>
+          scrapeFouten.set(bron.id, { bericht: kortTekst(`${fout.message}${oorzaakTekst(fout)}`, 250), duurSec }),
+      })
+    );
+    ruwe.push(...tweede.resultaat);
+    for (const [id, regels] of tweede.regelsPerBron) scraperFouten.set(id, regels);
+    const gelukt = [...ids].filter((id) => tweede.resultaat.some((b) => b.bronId === id)).length;
+    runLog.tel("bronnen", "nieuwePoging", ids.size);
+    runLog.tel("bronnen", "nieuwePogingGelukt", gelukt);
+    runLog.regel("bronnen", `Nieuwe poging na een tijdelijke fout: ${gelukt} van ${ids.size} bron(nen) leverden nu wel iets op.`);
+  }
   logDuur(startScrapen, `Scrapen van ${teScrapen.length} bronnen`);
 
   const bronPerId = Object.fromEntries(
@@ -478,7 +526,11 @@ async function draai(deps = {}) {
   );
 
   const gevondenPerBron = {};
-  for (const b of ruwe) gevondenPerBron[b.bronId] = (gevondenPerBron[b.bronId] || 0) + 1;
+  const ruwePerBron = {};
+  for (const b of ruwe) {
+    gevondenPerBron[b.bronId] = (gevondenPerBron[b.bronId] || 0) + 1;
+    (ruwePerBron[b.bronId] = ruwePerBron[b.bronId] || []).push(b);
+  }
   // Een bron telt als "mislukt" als scrapen een fout gaf, of als hij niets opleverde en de
   // scraper zelf een foutregel schreef. Een foutregel naast gevonden berichten (bijvoorbeeld
   // een detailpagina die niet lukte) is een melding, geen mislukte bron.
@@ -499,6 +551,15 @@ async function draai(deps = {}) {
     status.bronnen[bron.id] = {
       laatsteScrape: nu.toISOString(),
       gevonden,
+      // Voor de bronstatus (kern/bronstatus): wanneer het voor het laatst werkte, en met welk bericht.
+      // Het bericht blijft bewaard ook als het uit berichten.json is verlopen.
+      ...(gevonden > 0
+        ? { laatsteSucces: nu.toISOString(), laatsteBericht: kiesVoorbeeld(ruwePerBron[bron.id]) }
+        : {
+            ...(vorig.laatsteSucces ? { laatsteSucces: vorig.laatsteSucces } : {}),
+            ...(vorig.laatsteBericht ? { laatsteBericht: vorig.laatsteBericht } : {}),
+          }),
+      ...(pogingenPerBron.has(bron.id) ? { pogingen: pogingenPerBron.get(bron.id) } : {}),
       opeenvolgendLeeg: gevonden === 0 ? (vorig.opeenvolgendLeeg || 0) + 1 : 0,
       // opeenvolgendLeeg telt ook bronnen die stuk zijn. opeenvolgendFout telt alleen echte
       // fouten; laatsteFout blijft staan tot er een nieuwe fout komt.
@@ -1333,6 +1394,14 @@ async function draai(deps = {}) {
       Object.fromEntries(Object.entries(modelStaat.modellen).map(([m, s]) => [m, s.wachtTot ? `${s.gebruikt} (wacht tot ${s.wachtTot})` : s.gebruikt]))
     );
   }
+  // Bronstatus: doen de bronnen het nog? Een fout hierin mag de run nooit stoppen.
+  try {
+    const bronView = bronstatus.bouwBronstatus({ bronnen, status, vorige: vorigeBronstatus, records, nu });
+    await schrijfJson("zanp-bronstatus.json", bronView);
+    runLog.zet("bronnen", "bronstatus", bronView.samenvatting);
+  } catch (fout) {
+    console.warn(`Bronstatus schrijven mislukt (de run gaat gewoon door): ${fout.message}`);
+  }
   runLog.zet("run", "duurSeconden", Math.round((Date.now() - startRun) / 1000));
   runLog.drukAf();
   await schrijfJson("zanp-status.json", {
@@ -1389,6 +1458,8 @@ async function vangBronFouten(bronIds, werk) {
     console.error = origineel;
   }
 }
+
+const pauzeer = (ms) => new Promise((klaar) => setTimeout(klaar, ms));
 
 function kortTekst(tekst, max = 200) {
   const t = String(tekst == null ? "" : tekst).replace(/\s+/g, " ").trim();
