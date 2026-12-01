@@ -1,21 +1,79 @@
 {
-  "gegenereerdOp": "2026-12-01T12:15:30.909Z",
+  "gegenereerdOp": "2026-12-01T12:30:50.706Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 954,
+    "stukken": 955,
     "verhalen": 760,
     "metMeerStukken": 97,
     "bijgesneden": 0,
     "teGroot": 0,
     "aiGevraagd": 0,
     "aiBanden": 0,
-    "metRoute": 2,
+    "metRoute": 3,
     "nieuwRood": 0,
     "zonderDoel": 0,
     "routeRood": 3
   },
   "verhalen": [
+    {
+      "id": "n:https://www.deorkaan.nl/vakbonden-kondigen-stakingen-aan-in-streekvervoer/",
+      "kop": "Vakbonden kondigen stakingen aan in streekvervoer",
+      "meting": {
+        "stukken": 5,
+        "media": 3,
+        "mediaStukken": 5,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 4,
+        "eerste": "2026-11-17T23:00:00.000Z",
+        "laatste": "2026-12-01T12:27:00.000Z"
+      },
+      "routes": [
+        {
+          "route": "vervolg",
+          "reden": "Vervolg: verhaal van 14 dagen met stukken op 4 dagen en een nieuw stuk",
+          "doel": null
+        }
+      ],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/vakbonden-kondigen-stakingen-aan-in-streekvervoer/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-17T23:00:00.000Z",
+          "type": null,
+          "titel": "Vakbonden kondigen stakingen aan in streekvervoer"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/512999/reizigers-opgelet-streekvervoer-ligt-maandag-en-dinsdag-opnieuw-plat-door-staking",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-11-18T15:17:00.000Z",
+          "type": null,
+          "titel": "Reizigers opgelet: streekvervoer ligt maandag en dinsdag opnieuw plat…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/ov-staking-in-de-zaanstreek-lang-wachten-op-de-bus/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-22T23:00:00.000Z",
+          "type": null,
+          "titel": "OV-staking in de Zaanstreek: lang wachten op de bus"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/twee-dagen-staking-bij-streekvervoer/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-22T23:00:00.000Z",
+          "type": null,
+          "titel": "Twee dagen staking bij streekvervoer"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/cao-akkoord-streekvervoer-stakingen-van-de-baan",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-01T12:27:00.000Z",
+          "type": null,
+          "titel": "CAO-akkoord streekvervoer: stakingen van de baan"
+        }
+      ]
+    },
     {
       "id": "n:https://www.deorkaan.nl/bewoners-russische-buurt-starten-petitie-om-poller-te-behouden/",
       "kop": "Bewoners Russische Buurt starten petitie om poller te behouden",
@@ -546,51 +604,6 @@
           "datum": "2026-11-18T23:00:00.000Z",
           "type": null,
           "titel": "Feesten én wonen op Hembrugterrein (met ‘aanvaardbare overlast’)"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.deorkaan.nl/vakbonden-kondigen-stakingen-aan-in-streekvervoer/",
-      "kop": "Vakbonden kondigen stakingen aan in streekvervoer",
-      "meting": {
-        "stukken": 4,
-        "media": 2,
-        "mediaStukken": 4,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 3,
-        "eerste": "2026-11-17T23:00:00.000Z",
-        "laatste": "2026-11-22T23:00:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/vakbonden-kondigen-stakingen-aan-in-streekvervoer/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-17T23:00:00.000Z",
-          "type": null,
-          "titel": "Vakbonden kondigen stakingen aan in streekvervoer"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/512999/reizigers-opgelet-streekvervoer-ligt-maandag-en-dinsdag-opnieuw-plat-door-staking",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-11-18T15:17:00.000Z",
-          "type": null,
-          "titel": "Reizigers opgelet: streekvervoer ligt maandag en dinsdag opnieuw plat…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/ov-staking-in-de-zaanstreek-lang-wachten-op-de-bus/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-22T23:00:00.000Z",
-          "type": null,
-          "titel": "OV-staking in de Zaanstreek: lang wachten op de bus"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/twee-dagen-staking-bij-streekvervoer/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-22T23:00:00.000Z",
-          "type": null,
-          "titel": "Twee dagen staking bij streekvervoer"
         }
       ]
     },
