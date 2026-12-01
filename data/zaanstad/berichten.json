@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-01T07:30:44.101Z",
+  "gegenereerdOp": "2026-12-01T07:45:27.489Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -405,6 +405,36 @@
     }
   ],
   "berichten": [
+    {
+      "id": "dab422853b-v1",
+      "groepId": "dab422853b",
+      "versie": 1,
+      "url": "https://www.stroomstoringkaart.nl/storing/2026/beets-2026-12-01-aa99e4",
+      "kop": "Stroomstoring in Beets",
+      "tekst": null,
+      "rubriek": "112",
+      "tagBron": "bron",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-01T07:10:00.000Z",
+      "heeftTijd": true,
+      "woorden": 49,
+      "afgekapt": false,
+      "bronId": "stroomstoringkaart",
+      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
+      "ai": false,
+      "controle": "geen-ai",
+      "eerstGezienOp": "2026-12-01T07:45:27.489Z",
+      "gecontroleerdOp": "2026-12-01T07:45:27.489Z",
+      "bronTitel": "Stroomstoring in Beets",
+      "bronLengte": 357,
+      "huishoudens": 100,
+      "ernst": {
+        "huishoudens": 100,
+        "piek": 200,
+        "percentage": 50
+      }
+    },
     {
       "id": "5fb17a7bea-v1",
       "groepId": "5fb17a7bea",
