@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-01T12:00:49.085Z",
+  "gegenereerdOp": "2026-12-01T12:15:30.909Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -22,8 +22,8 @@
     "tekstDekkingPct": 100,
     "stukken": 930,
     "bewijsStukken": 132,
-    "kandidaten": 115,
-    "metAnker": 115,
+    "kandidaten": 113,
+    "metAnker": 113,
     "zonderAnker": 0,
     "afgelast": 0,
     "dubbel": 0,
@@ -251,8 +251,8 @@
       "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/aa4d222f-e2fc-4fa9-b8a0-062cba136ad4",
       "soort": "nieuws",
       "kop": "Motie verworpen: verplichte participatie bij afwijkende bouwplannen",
-      "S": 0.21,
-      "Sa": 0.21,
+      "S": 0.2,
+      "Sa": 0.2,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.63,
@@ -281,40 +281,6 @@
     },
     {
       "key": "n:https://www.stroomstoringkaart.nl/storing/2026/landsmeer-2026-12-01-708dca",
-      "soort": "nieuws",
-      "kop": "Stroomstoring in Landsmeer",
-      "S": 0.19,
-      "Sa": 0.19,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.62,
-      "Kp": 0.44,
-      "n": 2,
-      "dagen": 2,
-      "bronnen": 2,
-      "ankers": [
-        "landsmer",
-        "rhijnestein"
-      ],
-      "bewijs": [
-        {
-          "bron": "vervoerregio-overzichten",
-          "datum": "2026-11-03T11:00:54.646Z",
-          "c": 0.73,
-          "plek": "intro",
-          "titel": "Inzicht in rituitval EBS en de verdeling daarvan over buslijnen"
-        },
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-11-25T23:00:00.000Z",
-          "c": 0.68,
-          "plek": "intro",
-          "titel": "Identiteit en voorzieningen centraal in verder overleg Oostzaan – Purmerend"
-        }
-      ]
-    },
-    {
-      "key": "n:https://www.stroomstoringkaart.nl/storing/2026/landsmeer-2026-12-01-e26e27",
       "soort": "nieuws",
       "kop": "Stroomstoring in Landsmeer",
       "S": 0.19,
@@ -1220,6 +1186,30 @@
         "drenth",
         "liesker",
         "tishiergenhotel"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "a:ae37100ef7",
+      "soort": "agenda",
+      "kop": "Zaansessions bij Podium de Flux",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "podium",
+        "zansession",
+        "desert",
+        "colossus",
+        "creativ",
+        "factory",
+        "flux"
       ],
       "bewijs": []
     }
