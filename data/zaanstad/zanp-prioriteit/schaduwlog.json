@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-01T10:30:49.961Z",
+  "gegenereerdOp": "2026-12-01T10:45:27.983Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -10,8 +10,8 @@
     "formule": "v4-22806000",
     "routes": "r1-d3346bca",
     "tekst": {
-      "werklijst": 0,
-      "lokaal": 0,
+      "werklijst": 3,
+      "lokaal": 3,
       "opgehaald": 0,
       "mislukt": 0,
       "uitgesteld": 0
@@ -20,10 +20,10 @@
     "vergeten": 0,
     "tekstenOpgeruimd": 0,
     "tekstDekkingPct": 100,
-    "stukken": 925,
+    "stukken": 927,
     "bewijsStukken": 132,
-    "kandidaten": 114,
-    "metAnker": 114,
+    "kandidaten": 115,
+    "metAnker": 115,
     "zonderAnker": 0,
     "afgelast": 0,
     "dubbel": 0,
@@ -38,14 +38,14 @@
     },
     "rood": 5,
     "verhalen": {
-      "stukken": 949,
-      "verhalen": 756,
+      "stukken": 951,
+      "verhalen": 757,
       "metMeerStukken": 97,
       "bijgesneden": 0,
       "teGroot": 0,
-      "aiGevraagd": 0,
+      "aiGevraagd": 1,
       "aiBanden": 0,
-      "metRoute": 1,
+      "metRoute": 2,
       "nieuwRood": 0,
       "zonderDoel": 0,
       "routeRood": 3
@@ -356,7 +356,7 @@
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.79,
-      "Kp": 0.62,
+      "Kp": 0.61,
       "n": 1,
       "dagen": 1,
       "bronnen": 1,
@@ -399,6 +399,50 @@
           "c": 0.85,
           "plek": "kop",
           "titel": "Waarheen: trimloop, Boban Benjamin Braspenning, Franks & Maddogs 🎙"
+        }
+      ]
+    },
+    {
+      "key": "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/e06ae510-c26b-4cdd-a336-a3cd63625878",
+      "soort": "nieuws",
+      "kop": "Implementatie nieuw metronetwerk en maatregelenpakket",
+      "S": 0.14,
+      "Sa": 0.14,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 1,
+      "Kp": 0.73,
+      "n": 2,
+      "dagen": 2,
+      "bronnen": 1,
+      "ankers": [
+        "implementati",
+        "matregelenpakket",
+        "metronetwerk",
+        "reizigersgroei",
+        "eindrapportag",
+        "goudappel",
+        "impactanalys",
+        "madeweg",
+        "verschijning",
+        "bedrijfsgevoelig",
+        "drese",
+        "metrostation"
+      ],
+      "bewijs": [
+        {
+          "bron": "vervoerregio-overzichten",
+          "datum": "2026-11-12T23:00:00.000Z",
+          "c": 0.86,
+          "plek": "kop",
+          "titel": "Proefweekend nieuw metronetwerk en onveiligheid Van der Madeweg"
+        },
+        {
+          "bron": "vervoerregio-overzichten",
+          "datum": "2026-11-09T23:00:00.000Z",
+          "c": 0.86,
+          "plek": "kop",
+          "titel": "Nieuw metronetwerk Amsterdam"
         }
       ]
     },
@@ -1176,30 +1220,6 @@
         "drenth",
         "liesker",
         "tishiergenhotel"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:ae37100ef7",
-      "soort": "agenda",
-      "kop": "Zaansessions bij Podium de Flux",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "podium",
-        "zansession",
-        "desert",
-        "colossus",
-        "creativ",
-        "factory",
-        "flux"
       ],
       "bewijs": []
     }
@@ -3956,6 +3976,14 @@
         "n": 1,
         "bronnen": 1
       },
+      "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/e06ae510-c26b-4cdd-a336-a3cd63625878": {
+        "kop": "Implementatie nieuw metronetwerk en maatregelenpakket",
+        "S": 0.14,
+        "route": "aanhoudend",
+        "K": 1,
+        "n": 2,
+        "bronnen": 1
+      },
       "a:567263ea05": {
         "kop": "Winterse vaartocht door het Wormer- en Jisperveld",
         "S": 0.13,
@@ -4065,14 +4093,6 @@
         "S": 0.02,
         "route": "aanhoudend",
         "K": 0.15,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:ea17f0694b": {
-        "kop": "BOERenMARKT",
-        "S": 0.01,
-        "route": "aanhoudend",
-        "K": 0,
         "n": 1,
         "bronnen": 1
       }
