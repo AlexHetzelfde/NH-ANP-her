@@ -1,16 +1,16 @@
 {
-  "gegenereerdOp": "2026-12-01T12:30:50.706Z",
+  "gegenereerdOp": "2026-12-01T12:45:33.895Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 955,
-    "verhalen": 760,
-    "metMeerStukken": 97,
+    "stukken": 956,
+    "verhalen": 759,
+    "metMeerStukken": 98,
     "bijgesneden": 0,
     "teGroot": 0,
     "aiGevraagd": 0,
     "aiBanden": 0,
-    "metRoute": 3,
+    "metRoute": 4,
     "nieuwRood": 0,
     "zonderDoel": 0,
     "routeRood": 3
@@ -222,6 +222,50 @@
           "datum": "2026-12-01T08:37:00.000Z",
           "type": "incident",
           "titel": "Stroomstoring in Landsmeer"
+        }
+      ]
+    },
+    {
+      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/bd986c99-720b-4ecc-9423-3610fceeca2c",
+      "kop": "Schriftelijke vragen: Artikel 51 vragen DZ niet-nagekomen toezeggingen en niet-gehandhaafd amendement",
+      "meting": {
+        "stukken": 3,
+        "media": 1,
+        "mediaStukken": 1,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 3,
+        "eerste": "2026-11-16T10:00:48.563Z",
+        "laatste": "2026-11-30T23:00:00.000Z"
+      },
+      "routes": [
+        {
+          "route": "vervolg",
+          "reden": "Vervolg: verhaal van 15 dagen met stukken op 3 dagen en een nieuw stuk",
+          "doel": null
+        }
+      ],
+      "leden": [
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/bd986c99-720b-4ecc-9423-3610fceeca2c",
+          "bron": "zaanstad-schriftelijke-vragen",
+          "datum": "2026-11-16T10:00:48.563Z",
+          "type": null,
+          "titel": "Schriftelijke vragen: Artikel 51 vragen DZ niet-nagekomen toezegginge…"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/374d8c39-c41c-4f2b-8da0-549d7ecc9b58",
+          "bron": "zaanstad-schriftelijke-vragen",
+          "datum": "2026-11-17T14:01:27.222Z",
+          "type": null,
+          "titel": "Antwoord op schriftelijke vragen: Artikel 51 vragen LZ inzake Eilande…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/am-hervat-werk-eilanden-van-hain-na-vergunning/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-30T23:00:00.000Z",
+          "type": null,
+          "titel": "AM hervat werk Eilanden van Hain na vergunning"
         }
       ]
     },
