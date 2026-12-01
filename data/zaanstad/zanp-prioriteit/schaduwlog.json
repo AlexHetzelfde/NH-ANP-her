@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-01T09:00:50.330Z",
+  "gegenereerdOp": "2026-12-01T09:15:31.052Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -10,20 +10,20 @@
     "formule": "v4-22806000",
     "routes": "r1-d3346bca",
     "tekst": {
-      "werklijst": 0,
-      "lokaal": 0,
+      "werklijst": 1,
+      "lokaal": 1,
       "opgehaald": 0,
       "mislukt": 0,
       "uitgesteld": 0
     },
     "bewijsNieuw": 0,
-    "vergeten": 0,
+    "vergeten": 1,
     "tekstenOpgeruimd": 0,
     "tekstDekkingPct": 100,
     "stukken": 924,
     "bewijsStukken": 132,
-    "kandidaten": 113,
-    "metAnker": 113,
+    "kandidaten": 114,
+    "metAnker": 114,
     "zonderAnker": 0,
     "afgelast": 0,
     "dubbel": 0,
@@ -38,12 +38,12 @@
     },
     "rood": 5,
     "verhalen": {
-      "stukken": 947,
-      "verhalen": 754,
+      "stukken": 948,
+      "verhalen": 755,
       "metMeerStukken": 97,
       "bijgesneden": 0,
       "teGroot": 0,
-      "aiGevraagd": 0,
+      "aiGevraagd": 1,
       "aiBanden": 0,
       "metRoute": 2,
       "nieuwRood": 0,
@@ -612,8 +612,8 @@
       "key": "a:e38b5e1899",
       "soort": "agenda",
       "kop": "Last onder dwangsom m.b.t. schuttingen locatie Fluitekruidweg 1 Zaandam",
-      "S": 0.06,
-      "Sa": 0.06,
+      "S": 0.05,
+      "Sa": 0.05,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.16,
@@ -632,6 +632,43 @@
           "c": 1,
           "plek": "kop",
           "titel": "Afwijzing verzoek tot handhaving verwijderen laadpaal Leverkruidweg t.h.v. Fluitekruidweg 1."
+        }
+      ]
+    },
+    {
+      "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Noord_Hollandse_gemeenten_bieden_samen_95_procent_van_gevraagde_opvangplekken_voor_de_spreidingswet_aan",
+      "soort": "nieuws",
+      "kop": "Noord-Hollandse gemeenten bieden samen 95 procent van gevraagde opvangplekken voor de spreidingswet aan",
+      "S": 0.05,
+      "Sa": 0.05,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.17,
+      "Kp": 0.16,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "opvangplek",
+        "spreidingswet",
+        "hollands",
+        "asiel",
+        "migrati",
+        "gevragd",
+        "brink",
+        "commissaris",
+        "arthur",
+        "procent",
+        "koning",
+        "asielzoeker"
+      ],
+      "bewijs": [
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-11-17T23:00:00.000Z",
+          "c": 0.31,
+          "plek": "tekst",
+          "titel": "De dag die je wist dat zou komen: Noord-Holland krijgt eigen lied"
         }
       ]
     },
@@ -1163,24 +1200,6 @@
         "creativ",
         "factory",
         "flux"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:614b41100d",
-      "soort": "agenda",
-      "kop": "2de Kans Kunst",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "kunst"
       ],
       "bewijs": []
     }
@@ -4001,6 +4020,14 @@
         "n": 1,
         "bronnen": 1
       },
+      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Noord_Hollandse_gemeenten_bieden_samen_95_procent_van_gevraagde_opvangplekken_voor_de_spreidingswet_aan": {
+        "kop": "Noord-Hollandse gemeenten bieden samen 95 procent van gevraagde opvangplekken voor de spreidingswet aan",
+        "S": 0.05,
+        "route": "aanhoudend",
+        "K": 0.17,
+        "n": 1,
+        "bronnen": 1
+      },
       "a:e694b9a1f5": {
         "kop": "Sluiting woning i.v.m. overtreding Opiumwet Parkrijklaan 101 te Assendelft",
         "S": 0.04,
@@ -4048,14 +4075,6 @@
         "K": 0,
         "n": 1,
         "bronnen": 1
-      },
-      "a:76f6fe6a7e": {
-        "kop": "De toekomst van ons Zaanse erfgoed",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
       }
     }
   }
