@@ -1,9 +1,9 @@
 {
-  "gegenereerdOp": "2026-12-01T08:30:39.872Z",
+  "gegenereerdOp": "2026-12-01T08:45:28.338Z",
   "samenvatting": {
     "totaal": 20,
-    "gezond": 15,
-    "letOp": 1,
+    "gezond": 16,
+    "letOp": 0,
     "stuk": 4,
     "onbekend": 0
   },
@@ -59,8 +59,8 @@
       "status": "gezond",
       "sinds": "2026-12-01T07:15:30.110Z",
       "reden": null,
-      "laatsteScrape": "2026-12-01T08:15:38.496Z",
-      "laatsteSucces": "2026-12-01T08:15:38.496Z",
+      "laatsteScrape": "2026-12-01T08:45:28.338Z",
+      "laatsteSucces": "2026-12-01T08:45:28.338Z",
       "gevonden": 15,
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
@@ -77,25 +77,20 @@
       "type": "generieke-lijst",
       "soort": "nieuws",
       "url": "https://www.noord-holland.nl/Onderwerpen/Cultuur_en_Erfgoed",
-      "status": "stuk",
-      "sinds": "2026-12-01T07:45:27.489Z",
-      "reden": {
-        "categorie": "time-out",
-        "tekst": "De site antwoordde niet op tijd (of de verbinding werd afgebroken).",
-        "tijdelijk": true,
-        "nu": "time-out na 45.0s bij nh-cultuur",
-        "aantal": 3
+      "status": "gezond",
+      "sinds": "2026-12-01T08:45:28.338Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-01T08:45:28.338Z",
+      "laatsteSucces": "2026-12-01T08:45:28.338Z",
+      "gevonden": 15,
+      "opeenvolgendLeeg": 0,
+      "opeenvolgendFout": 0,
+      "laatsteBericht": {
+        "kop": "Onderhoud busbaan Nieuw-Vennep loopt door tot 14 december",
+        "url": "https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Onderhoud_busbaan_Nieuw_Vennep_loopt_door_tot_14_december",
+        "tijd": "2026-11-30T16:50:40.000Z"
       },
-      "laatsteScrape": "2026-12-01T07:45:27.489Z",
-      "laatsteSucces": null,
-      "gevonden": 0,
-      "opeenvolgendLeeg": 3,
-      "opeenvolgendFout": 3,
-      "laatsteBericht": null,
-      "kan": {
-        "herstellen": true,
-        "verwijderen": true
-      }
+      "kan": null
     },
     "zaanstad-hoorzittingen": {
       "id": "zaanstad-hoorzittingen",
@@ -241,8 +236,8 @@
       "status": "gezond",
       "sinds": "2026-12-01T07:15:30.110Z",
       "reden": null,
-      "laatsteScrape": "2026-12-01T08:15:38.496Z",
-      "laatsteSucces": "2026-12-01T08:15:38.496Z",
+      "laatsteScrape": "2026-12-01T08:45:28.338Z",
+      "laatsteSucces": "2026-12-01T08:45:28.338Z",
       "gevonden": 12,
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
@@ -262,8 +257,8 @@
       "status": "gezond",
       "sinds": "2026-12-01T07:15:30.110Z",
       "reden": null,
-      "laatsteScrape": "2026-12-01T08:15:38.496Z",
-      "laatsteSucces": "2026-12-01T08:15:38.496Z",
+      "laatsteScrape": "2026-12-01T08:45:28.338Z",
+      "laatsteSucces": "2026-12-01T08:45:28.338Z",
       "gevonden": 10,
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
@@ -300,8 +295,8 @@
       "status": "gezond",
       "sinds": "2026-12-01T07:15:30.110Z",
       "reden": null,
-      "laatsteScrape": "2026-12-01T08:15:38.496Z",
-      "laatsteSucces": "2026-12-01T08:15:38.496Z",
+      "laatsteScrape": "2026-12-01T08:45:28.338Z",
+      "laatsteSucces": "2026-12-01T08:45:28.338Z",
       "gevonden": 1,
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
@@ -324,7 +319,7 @@
         "categorie": "leeg",
         "tekst": "Levert al een tijd niets op. De laatst bekende foutmelding: de site antwoordde niet op tijd (of de verbinding werd afgebroken).",
         "tijdelijk": false,
-        "aantal": 44,
+        "aantal": 45,
         "hint": {
           "categorie": "time-out",
           "tekst": "De site antwoordde niet op tijd (of de verbinding werd afgebroken).",
@@ -332,10 +327,10 @@
           "tijd": "2026-11-30T22:15:26.201Z"
         }
       },
-      "laatsteScrape": "2026-12-01T08:15:38.496Z",
+      "laatsteScrape": "2026-12-01T08:45:28.338Z",
       "laatsteSucces": null,
       "gevonden": 0,
-      "opeenvolgendLeeg": 44,
+      "opeenvolgendLeeg": 45,
       "opeenvolgendFout": 0,
       "laatsteBericht": {
         "kop": "Gemeente Zaanstad neemt motie voor herziene Participatieverordening an",
@@ -360,7 +355,7 @@
         "categorie": "leeg",
         "tekst": "Levert al een tijd niets op. De laatst bekende foutmelding: de site antwoordde niet op tijd (of de verbinding werd afgebroken).",
         "tijdelijk": false,
-        "aantal": 33,
+        "aantal": 34,
         "hint": {
           "categorie": "time-out",
           "tekst": "De site antwoordde niet op tijd (of de verbinding werd afgebroken).",
@@ -368,10 +363,10 @@
           "tijd": "2026-12-01T00:15:27.730Z"
         }
       },
-      "laatsteScrape": "2026-12-01T08:15:38.496Z",
+      "laatsteScrape": "2026-12-01T08:45:28.338Z",
       "laatsteSucces": null,
       "gevonden": 0,
-      "opeenvolgendLeeg": 33,
+      "opeenvolgendLeeg": 34,
       "opeenvolgendFout": 0,
       "laatsteBericht": {
         "kop": "Democratisch Zaanstad en Forum voor Democratie stellen vragen over verbrakking",
@@ -390,20 +385,25 @@
       "type": "camera",
       "soort": "nieuws",
       "url": "https://zoek.officielebekendmakingen.nl/rss?q=(c.product-area==%22officielepublicaties%22)and(((w.publicatienaam==%22Tractatenblad%22))or((w.publicatienaam==%22Staatsblad%22))or((w.publicatienaam==%22Staatscourant%22))or((w.publicatienaam==%22Gemeenteblad%22))or((w.publicatienaam==%22Provinciaal%20blad%22))or((w.publicatienaam==%22Waterschapsblad%22))or((w.publicatienaam==%22Blad%20gemeenschappelijke%20regeling%22)))and(cql.textAndIndexes=%22camera%22)%20AND%20dt.creator==%22Zaanstad%22",
-      "status": "letop",
-      "sinds": "2026-12-01T08:15:38.496Z",
+      "status": "stuk",
+      "sinds": "2026-12-01T08:45:28.338Z",
       "reden": {
-        "categorie": "geblokkeerd",
-        "tekst": "De site weigert ons (HTTP 401 of 403): we zijn waarschijnlijk geblokkeerd.",
+        "categorie": "leeg",
+        "tekst": "Levert al een tijd niets op. De laatst bekende foutmelding: de site weigert ons (HTTP 401 of 403): we zijn waarschijnlijk geblokkeerd.",
         "tijdelijk": false,
-        "nu": "RSS-feed ophalen mislukt: HTTP 403",
-        "aantal": 1
+        "aantal": 540,
+        "hint": {
+          "categorie": "geblokkeerd",
+          "tekst": "De site weigert ons (HTTP 401 of 403): we zijn waarschijnlijk geblokkeerd.",
+          "bericht": "RSS-feed ophalen mislukt: HTTP 403",
+          "tijd": "2026-12-01T08:15:38.496Z"
+        }
       },
-      "laatsteScrape": "2026-12-01T08:15:38.496Z",
+      "laatsteScrape": "2026-12-01T08:45:28.338Z",
       "laatsteSucces": null,
       "gevonden": 0,
-      "opeenvolgendLeeg": 539,
-      "opeenvolgendFout": 1,
+      "opeenvolgendLeeg": 540,
+      "opeenvolgendFout": 0,
       "laatsteBericht": null,
       "kan": {
         "herstellen": false,
@@ -420,15 +420,15 @@
       "status": "gezond",
       "sinds": "2026-12-01T07:15:30.110Z",
       "reden": null,
-      "laatsteScrape": "2026-12-01T08:15:38.496Z",
-      "laatsteSucces": "2026-12-01T08:15:38.496Z",
-      "gevonden": 4,
+      "laatsteScrape": "2026-12-01T08:45:28.338Z",
+      "laatsteSucces": "2026-12-01T08:45:28.338Z",
+      "gevonden": 5,
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
       "laatsteBericht": {
         "kop": "Stroomstoring in Landsmeer",
-        "url": "https://www.stroomstoringkaart.nl/storing/2026/landsmeer-2026-12-01-e26e27",
-        "tijd": "2026-12-01T07:54:00.000Z"
+        "url": "https://www.stroomstoringkaart.nl/storing/2026/landsmeer-2026-12-01-708dca",
+        "tijd": "2026-12-01T08:37:00.000Z"
       },
       "kan": null
     },

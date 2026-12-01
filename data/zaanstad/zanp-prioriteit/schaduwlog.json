@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-01T08:30:39.872Z",
+  "gegenereerdOp": "2026-12-01T08:45:28.338Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -10,8 +10,8 @@
     "formule": "v4-22806000",
     "routes": "r1-d3346bca",
     "tekst": {
-      "werklijst": 0,
-      "lokaal": 0,
+      "werklijst": 1,
+      "lokaal": 1,
       "opgehaald": 0,
       "mislukt": 0,
       "uitgesteld": 0
@@ -20,10 +20,10 @@
     "vergeten": 0,
     "tekstenOpgeruimd": 0,
     "tekstDekkingPct": 100,
-    "stukken": 923,
+    "stukken": 924,
     "bewijsStukken": 132,
-    "kandidaten": 112,
-    "metAnker": 112,
+    "kandidaten": 113,
+    "metAnker": 113,
     "zonderAnker": 0,
     "afgelast": 0,
     "dubbel": 0,
@@ -38,13 +38,13 @@
     },
     "rood": 5,
     "verhalen": {
-      "stukken": 946,
-      "verhalen": 754,
+      "stukken": 947,
+      "verhalen": 755,
       "metMeerStukken": 97,
       "bijgesneden": 0,
       "teGroot": 0,
-      "aiGevraagd": 0,
-      "aiBanden": 0,
+      "aiGevraagd": 1,
+      "aiBanden": 1,
       "metRoute": 2,
       "nieuwRood": 0,
       "zonderDoel": 0,
@@ -60,7 +60,7 @@
       "Sa": 0.42,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.73,
+      "K": 0.72,
       "Kp": 0.45,
       "n": 4,
       "dagen": 1,
@@ -151,8 +151,8 @@
       "key": "a:aea0d9f918",
       "soort": "agenda",
       "kop": "Last onder bestuursdwang sluiting bedrijfspand Rak 39 te Westzaan",
-      "S": 0.34,
-      "Sa": 0.34,
+      "S": 0.33,
+      "Sa": 0.33,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.33,
@@ -280,6 +280,40 @@
       ]
     },
     {
+      "key": "n:https://www.stroomstoringkaart.nl/storing/2026/landsmeer-2026-12-01-708dca",
+      "soort": "nieuws",
+      "kop": "Stroomstoring in Landsmeer",
+      "S": 0.19,
+      "Sa": 0.19,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.62,
+      "Kp": 0.44,
+      "n": 2,
+      "dagen": 2,
+      "bronnen": 2,
+      "ankers": [
+        "landsmer",
+        "rhijnestein"
+      ],
+      "bewijs": [
+        {
+          "bron": "vervoerregio-overzichten",
+          "datum": "2026-11-03T11:00:54.646Z",
+          "c": 0.73,
+          "plek": "intro",
+          "titel": "Inzicht in rituitval EBS en de verdeling daarvan over buslijnen"
+        },
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-11-25T23:00:00.000Z",
+          "c": 0.68,
+          "plek": "intro",
+          "titel": "Identiteit en voorzieningen centraal in verder overleg Oostzaan – Purmerend"
+        }
+      ]
+    },
+    {
       "key": "n:https://www.stroomstoringkaart.nl/storing/2026/landsmeer-2026-12-01-e26e27",
       "soort": "nieuws",
       "kop": "Stroomstoring in Landsmeer",
@@ -300,7 +334,7 @@
         {
           "bron": "vervoerregio-overzichten",
           "datum": "2026-11-03T11:00:54.646Z",
-          "c": 0.72,
+          "c": 0.73,
           "plek": "intro",
           "titel": "Inzicht in rituitval EBS en de verdeling daarvan over buslijnen"
         },
@@ -402,8 +436,8 @@
       "key": "a:013c8c7800",
       "soort": "agenda",
       "kop": "Winter bij de Poelboerderij",
-      "S": 0.12,
-      "Sa": 0.12,
+      "S": 0.11,
+      "Sa": 0.11,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
@@ -1147,26 +1181,6 @@
       "bronnen": 0,
       "ankers": [
         "kunst"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:54b8e151c4",
-      "soort": "agenda",
-      "kop": "Hans van de Stadt verkoopt",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "stadt",
-        "verkopt",
-        "kankerbestrijding"
       ],
       "bewijs": []
     }
@@ -3891,6 +3905,14 @@
         "n": 2,
         "bronnen": 2
       },
+      "n:https://www.stroomstoringkaart.nl/storing/2026/landsmeer-2026-12-01-708dca": {
+        "kop": "Stroomstoring in Landsmeer",
+        "S": 0.19,
+        "route": "aanhoudend",
+        "K": 0.62,
+        "n": 2,
+        "bronnen": 2
+      },
       "n:https://www.stroomstoringkaart.nl/storing/2026/middenbeemster-2026-11-30-c4893a": {
         "kop": "Stroomstoring in Middenbeemster",
         "S": 0.18,
@@ -4032,14 +4054,6 @@
         "S": 0,
         "route": "geen",
         "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:ea9f298eda": {
-        "kop": "Lichtjesavond in Zaandijk",
-        "S": 0,
-        "route": "geen",
-        "K": 0.23,
         "n": 0,
         "bronnen": 0
       }
