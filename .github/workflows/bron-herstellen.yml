@@ -1,7 +1,9 @@
 name: Bron herstellen
 
-# Handmatig een bron laten herstellen die niets meer oplevert, zonder te
-# wachten tot de dagelijkse run dat na twee lege runs zelf doet. Er wordt
+# Een bron laten herstellen die niets meer oplevert. Dit kan handmatig, en de
+# stap "Bronstatus melden" van de ZANP-run start deze workflow zelf (hooguit een
+# keer per dag) voor een bron die opgehaald wordt maar niets oplevert (zie
+# kern/bronstatus/melding.js). Er wordt
 # opnieuw uitgezocht hoe de bron op te halen is (dezelfde ontdekking en
 # poort als bij "Bron toevoegen"). Het resultaat komt als pull request, of als
 # issue als er niets werkends te vinden is. Er wordt nooit iets rechtstreeks

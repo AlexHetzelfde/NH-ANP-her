@@ -81,6 +81,9 @@ concurrency:
 
 permissions:
   contents: write # nodig om data/zaanstad/berichten.json, agenda.json en zanp-status.json te committen
+  issues: write # de stap "Bronstatus melden" opent en sluit issues "Bron kapot: <bron-id>"
+  actions: write # diezelfde stap start de workflow "Bron herstellen" voor een bron die leeg blijft
+  pull-requests: read # en kijkt of er al een herstelvoorstel (herstel/<bron-id>) openstaat
 
 jobs:
   zanp:
@@ -164,3 +167,13 @@ jobs:
             echo "::error::Pushen mislukte na 4 pogingen"
             exit 1
           fi
+
+      # De berichten zijn hierboven al opgeslagen. Deze stap meldt alleen welke bronnen het niet meer
+      # doen (samenvatting op deze pagina, een issue per kapotte bron, en zo nodig een herstelpoging).
+      # Een fout hier mag de run nooit rood maken. Uitleg: kern/bronstatus/melding.js.
+      - name: Bronstatus melden
+        continue-on-error: true
+        working-directory: kern
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node bronstatus/melding.js
