@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-01T16:15:33.897Z",
+  "gegenereerdOp": "2026-12-01T16:30:43.279Z",
   "alertModus": "log",
   "bronnen": {
     "ibabs-collegeberichten": {
@@ -29,9 +29,9 @@
       "opeenvolgendFout": 0
     },
     "nh-actueel": {
-      "laatsteScrape": "2026-12-01T16:00:50.662Z",
+      "laatsteScrape": "2026-12-01T16:30:43.279Z",
       "gevonden": 15,
-      "laatsteSucces": "2026-12-01T16:00:50.662Z",
+      "laatsteSucces": "2026-12-01T16:30:43.279Z",
       "laatsteBericht": {
         "kop": "Noord-Hollandse gemeenten bieden samen 95 procent van gevraagde opvangplekken voor de spreidingswet aan",
         "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Noord_Hollandse_gemeenten_bieden_samen_95_procent_van_gevraagde_opvangplekken_voor_de_spreidingswet_aan",
@@ -46,15 +46,14 @@
       }
     },
     "nh-cultuur": {
-      "laatsteScrape": "2026-12-01T16:00:50.662Z",
+      "laatsteScrape": "2026-12-01T16:30:43.279Z",
       "gevonden": 3,
-      "laatsteSucces": "2026-12-01T16:00:50.662Z",
+      "laatsteSucces": "2026-12-01T16:30:43.279Z",
       "laatsteBericht": {
         "kop": "Heel Noord-Holland gaat weer schaatsen",
         "url": "https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Heel_Noord_Holland_gaat_weer_schaatsen",
         "tijd": "2026-11-26T23:00:00.000Z"
       },
-      "pogingen": 2,
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
       "laatsteFout": {
@@ -141,13 +140,13 @@
       "opeenvolgendFout": 0
     },
     "vervoerregio-overzichten": {
-      "laatsteScrape": "2026-12-01T16:00:50.662Z",
+      "laatsteScrape": "2026-12-01T16:30:43.279Z",
       "gevonden": 2,
       "meldtLijst": true,
       "gezien": 10,
-      "laatsteLijstGelezen": "2026-12-01T16:00:50.662Z",
+      "laatsteLijstGelezen": "2026-12-01T16:30:43.279Z",
       "opeenvolgendZonderLijst": 0,
-      "laatsteSucces": "2026-12-01T16:00:50.662Z",
+      "laatsteSucces": "2026-12-01T16:30:43.279Z",
       "laatsteBericht": {
         "kop": "Implementatie nieuw metronetwerk en maatregelenpakket",
         "url": "https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/e06ae510-c26b-4cdd-a336-a3cd63625878",
@@ -162,14 +161,13 @@
       }
     },
     "zaanstad-moties": {
-      "laatsteScrape": "2026-12-01T16:00:50.662Z",
+      "laatsteScrape": "2026-12-01T16:30:43.279Z",
       "gevonden": 0,
       "meldtLijst": true,
       "gezien": 500,
-      "laatsteLijstGelezen": "2026-12-01T16:00:50.662Z",
+      "laatsteLijstGelezen": "2026-12-01T16:30:43.279Z",
       "opeenvolgendZonderLijst": 0,
-      "pogingen": 2,
-      "opeenvolgendLeeg": 60,
+      "opeenvolgendLeeg": 61,
       "opeenvolgendFout": 0,
       "laatsteFout": {
         "tijd": "2026-12-01T15:01:06.092Z",
@@ -178,13 +176,13 @@
       }
     },
     "zaanstad-camera": {
-      "laatsteScrape": "2026-12-01T16:00:50.662Z",
+      "laatsteScrape": "2026-12-01T16:30:43.279Z",
       "gevonden": 0,
       "meldtLijst": true,
       "gezien": 85,
-      "laatsteLijstGelezen": "2026-12-01T16:00:50.662Z",
+      "laatsteLijstGelezen": "2026-12-01T16:30:43.279Z",
       "opeenvolgendZonderLijst": 0,
-      "opeenvolgendLeeg": 555,
+      "opeenvolgendLeeg": 556,
       "opeenvolgendFout": 0,
       "laatsteFout": {
         "tijd": "2026-12-01T15:01:06.092Z",
@@ -205,13 +203,14 @@
       "opeenvolgendFout": 0
     },
     "zaanstad-schriftelijke-vragen": {
-      "laatsteScrape": "2026-12-01T16:00:50.662Z",
+      "laatsteScrape": "2026-12-01T16:30:43.279Z",
       "gevonden": 0,
       "meldtLijst": true,
       "gezien": 300,
-      "laatsteLijstGelezen": "2026-12-01T16:00:50.662Z",
+      "laatsteLijstGelezen": "2026-12-01T16:30:43.279Z",
       "opeenvolgendZonderLijst": 0,
-      "opeenvolgendLeeg": 49,
+      "pogingen": 2,
+      "opeenvolgendLeeg": 50,
       "opeenvolgendFout": 0,
       "laatsteFout": {
         "tijd": "2026-12-01T00:15:27.730Z",
@@ -220,9 +219,9 @@
       }
     },
     "DeOrkaan": {
-      "laatsteScrape": "2026-12-01T16:00:50.662Z",
+      "laatsteScrape": "2026-12-01T16:30:43.279Z",
       "gevonden": 12,
-      "laatsteSucces": "2026-12-01T16:00:50.662Z",
+      "laatsteSucces": "2026-12-01T16:30:43.279Z",
       "laatsteBericht": {
         "kop": "Merel Kan: het Droste-effect van Krommeniedijk",
         "url": "https://www.deorkaan.nl/merel-kan-het-droste-effect-van-krommeniedijk/",
@@ -237,9 +236,9 @@
       }
     },
     "veiligheidsregio-nieuws": {
-      "laatsteScrape": "2026-12-01T16:00:50.662Z",
+      "laatsteScrape": "2026-12-01T16:30:43.279Z",
       "gevonden": 10,
-      "laatsteSucces": "2026-12-01T16:00:50.662Z",
+      "laatsteSucces": "2026-12-01T16:30:43.279Z",
       "laatsteBericht": {
         "kop": "Brand en stroomstoring in Volendam: samen zorgen voor de veiligheid van bewoners",
         "url": "https://www.veiligheidsregiozaanstreekwaterland.nl/nieuws/nieuwsbericht/artikel/brand-en-stroomstoring-in-volendam-samen-zorgen-voor-de-veiligheid-van-bewoners",
@@ -249,9 +248,9 @@
       "opeenvolgendFout": 0
     },
     "stroomstoringkaart": {
-      "laatsteScrape": "2026-12-01T16:00:50.662Z",
+      "laatsteScrape": "2026-12-01T16:30:43.279Z",
       "gevonden": 1,
-      "laatsteSucces": "2026-12-01T16:00:50.662Z",
+      "laatsteSucces": "2026-12-01T16:30:43.279Z",
       "laatsteBericht": {
         "kop": "Stroomstoring in Purmerend",
         "url": "https://www.stroomstoringkaart.nl/storing/2026/purmerend-2026-12-01-207410",
@@ -547,7 +546,7 @@
       "nieuw": 0,
       "update": 0,
       "opnieuw": 0,
-      "ongewijzigd": 0,
+      "ongewijzigd": 5,
       "seed": 0
     },
     "cluster": {
@@ -673,8 +672,8 @@
     },
     "samengesteld": {
       "modus": "schaduw",
-      "stukken": 81,
-      "groepen": 1,
+      "stukken": 80,
+      "groepen": 2,
       "nieuw": 0,
       "bijgewerkt": 0,
       "ongewijzigd": 0,
@@ -682,7 +681,7 @@
       "aiGevraagd": 0,
       "aiNee": 0,
       "afgekeurd": 0,
-      "uitgesteld": 1,
+      "uitgesteld": 2,
       "geenAI": 0
     },
     "besluitenlijst": {
@@ -700,7 +699,7 @@
     "verslag": {
       "modus": "schaduw",
       "vergaderingen": 4,
-      "gecontroleerd": 1,
+      "gecontroleerd": 0,
       "verslagGevonden": 0,
       "aiGevraagd": 0,
       "onderwerpen": 0,
