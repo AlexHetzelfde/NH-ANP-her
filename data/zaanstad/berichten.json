@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-01T19:45:31.901Z",
+  "gegenereerdOp": "2026-12-01T20:00:47.979Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -450,37 +450,6 @@
       },
       "persType": {
         "soort": "overig"
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "93b55fd9b9-v1",
-      "groepId": "93b55fd9b9",
-      "versie": 1,
-      "url": "https://www.stroomstoringkaart.nl/storing/2026/krommenie-2026-12-01-058102",
-      "kop": "Stroomstoring in Krommenie",
-      "tekst": null,
-      "rubriek": "112",
-      "tagBron": "bron",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-12-01T12:57:00.000Z",
-      "heeftTijd": true,
-      "woorden": 44,
-      "afgekapt": false,
-      "bronId": "stroomstoringkaart",
-      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
-      "ai": false,
-      "controle": "geen-ai",
-      "eerstGezienOp": "2026-12-01T18:30:46.959Z",
-      "gecontroleerdOp": "2026-12-01T18:30:46.959Z",
-      "bronTitel": "Stroomstoring in Krommenie",
-      "bronLengte": 318,
-      "huishoudens": 25,
-      "ernst": {
-        "huishoudens": 25,
-        "piek": 200,
-        "percentage": 13
       },
       "tagVersie": 2
     },
