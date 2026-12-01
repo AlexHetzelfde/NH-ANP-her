@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-01T16:45:28.400Z",
+  "gegenereerdOp": "2026-12-01T17:01:01.947Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -405,37 +405,6 @@
     }
   ],
   "berichten": [
-    {
-      "id": "ff6dc51021-v1",
-      "groepId": "ff6dc51021",
-      "versie": 1,
-      "url": "https://www.stroomstoringkaart.nl/storing/2026/purmerend-2026-12-01-207410",
-      "kop": "Stroomstoring in Purmerend",
-      "tekst": null,
-      "rubriek": "112",
-      "tagBron": "bron",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-12-01T11:23:00.000Z",
-      "heeftTijd": true,
-      "woorden": 52,
-      "afgekapt": false,
-      "bronId": "stroomstoringkaart",
-      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
-      "ai": false,
-      "controle": "geen-ai",
-      "eerstGezienOp": "2026-12-01T11:45:27.801Z",
-      "gecontroleerdOp": "2026-12-01T16:30:43.279Z",
-      "bronTitel": "Stroomstoring in Purmerend",
-      "bronLengte": 370,
-      "huishoudens": 25,
-      "ernst": {
-        "huishoudens": 25,
-        "piek": 200,
-        "percentage": 13
-      },
-      "tagVersie": 2
-    },
     {
       "id": "219109c615-v2",
       "groepId": "219109c615",
@@ -981,7 +950,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-01T09:45:31.539Z",
-      "gecontroleerdOp": "2026-12-01T14:30:46.118Z",
+      "gecontroleerdOp": "2026-12-01T17:01:01.947Z",
       "bronTitel": "Snoep voor het oog: vijftig tinten roze",
       "bronLengte": 640,
       "checklist": {
