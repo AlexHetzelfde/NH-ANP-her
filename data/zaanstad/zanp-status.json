@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-01T16:00:50.662Z",
+  "gegenereerdOp": "2026-12-01T16:15:33.897Z",
   "alertModus": "log",
   "bronnen": {
     "ibabs-collegeberichten": {
@@ -561,8 +561,8 @@
     },
     "alerts": 0,
     "stroomOpgelost": {
-      "gecontroleerd": 1,
-      "opgelost": 1,
+      "gecontroleerd": 0,
+      "opgelost": 0,
       "teOud": 0,
       "onzeker": 0
     },
@@ -619,7 +619,7 @@
         "uitgesteld": 0
       },
       "bewijsNieuw": 0,
-      "vergeten": 19,
+      "vergeten": 0,
       "tekstenOpgeruimd": 0,
       "tekstDekkingPct": 100,
       "stukken": 929,
@@ -674,7 +674,7 @@
     "samengesteld": {
       "modus": "schaduw",
       "stukken": 81,
-      "groepen": 2,
+      "groepen": 1,
       "nieuw": 0,
       "bijgewerkt": 0,
       "ongewijzigd": 0,
@@ -682,7 +682,7 @@
       "aiGevraagd": 0,
       "aiNee": 0,
       "afgekeurd": 0,
-      "uitgesteld": 2,
+      "uitgesteld": 1,
       "geenAI": 0
     },
     "besluitenlijst": {
@@ -700,7 +700,7 @@
     "verslag": {
       "modus": "schaduw",
       "vergaderingen": 4,
-      "gecontroleerd": 0,
+      "gecontroleerd": 1,
       "verslagGevonden": 0,
       "aiGevraagd": 0,
       "onderwerpen": 0,
