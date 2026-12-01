@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-01T11:30:51.613Z",
+  "gegenereerdOp": "2026-12-01T11:45:27.801Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -406,6 +406,36 @@
   ],
   "berichten": [
     {
+      "id": "ff6dc51021-v1",
+      "groepId": "ff6dc51021",
+      "versie": 1,
+      "url": "https://www.stroomstoringkaart.nl/storing/2026/purmerend-2026-12-01-207410",
+      "kop": "Stroomstoring in Purmerend",
+      "tekst": null,
+      "rubriek": "112",
+      "tagBron": "bron",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-01T11:23:00.000Z",
+      "heeftTijd": true,
+      "woorden": 52,
+      "afgekapt": false,
+      "bronId": "stroomstoringkaart",
+      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
+      "ai": false,
+      "controle": "geen-ai",
+      "eerstGezienOp": "2026-12-01T11:45:27.801Z",
+      "gecontroleerdOp": "2026-12-01T11:45:27.801Z",
+      "bronTitel": "Stroomstoring in Purmerend",
+      "bronLengte": 370,
+      "huishoudens": 25,
+      "ernst": {
+        "huishoudens": 25,
+        "piek": 200,
+        "percentage": 13
+      }
+    },
+    {
       "id": "219109c615-v2",
       "groepId": "219109c615",
       "versie": 2,
@@ -465,7 +495,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2026-12-01T09:15:31.052Z",
-      "gecontroleerdOp": "2026-12-01T09:15:31.052Z",
+      "gecontroleerdOp": "2026-12-01T11:45:27.801Z",
       "bronTitel": "Noord-Hollandse gemeenten bieden samen 95 procent van gevraagde opvangplekken voor de spreidingswet aan",
       "bronLengte": 3336,
       "checklist": {
@@ -600,7 +630,7 @@
       "ai": false,
       "controle": "geen-ai",
       "eerstGezienOp": "2026-12-01T00:15:27.730Z",
-      "gecontroleerdOp": "2026-12-01T09:15:31.052Z",
+      "gecontroleerdOp": "2026-12-01T11:45:27.801Z",
       "bronTitel": "Stroomstoring in Middenbeemster",
       "bronLengte": 330,
       "huishoudens": 25,
@@ -610,6 +640,45 @@
         "percentage": 13
       },
       "tagVersie": 2
+    },
+    {
+      "id": "844163eb78-v1",
+      "groepId": "844163eb78",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/de-orkaan-in-2-minuten-1-december-%f0%9f%8e%a7/",
+      "kop": "De Orkaan in 2 minuten: 1 december 🎧",
+      "tekst": null,
+      "rubriek": "ALG",
+      "tagBron": "geen",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-11-30T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 53,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-12-01T11:45:27.801Z",
+      "gecontroleerdOp": "2026-12-01T11:45:27.801Z",
+      "bronTitel": "De Orkaan in 2 minuten: 1 december 🎧",
+      "bronLengte": 315,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true
     },
     {
       "id": "c5a934dc04-v1",
@@ -843,7 +912,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-01T07:15:30.110Z",
-      "gecontroleerdOp": "2026-12-01T09:15:31.052Z",
+      "gecontroleerdOp": "2026-12-01T11:45:27.801Z",
       "bronTitel": "Na bijna acht jaar geen vaste fouilleergebieden meer in Zaanstad",
       "bronLengte": 5997,
       "checklist": {
@@ -924,7 +993,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2026-11-30T15:45:27.557Z",
-      "gecontroleerdOp": "2026-12-01T09:15:31.052Z",
+      "gecontroleerdOp": "2026-12-01T11:45:27.801Z",
       "bronTitel": "Fietstunnel N201 Hoofddorp gesloten voor onderhoud",
       "bronLengte": 1148,
       "checklist": {
@@ -1664,7 +1733,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-11-30T19:15:30.048Z",
-      "gecontroleerdOp": "2026-12-01T09:15:31.052Z",
+      "gecontroleerdOp": "2026-12-01T11:45:27.801Z",
       "bronTitel": "Zaanse Olifantenpaadjes XXX: Wibautstraat, Zaandam",
       "bronLengte": 1647,
       "checklist": {
@@ -1744,7 +1813,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-11-30T14:15:29.809Z",
-      "gecontroleerdOp": "2026-12-01T09:15:31.052Z",
+      "gecontroleerdOp": "2026-12-01T11:45:27.801Z",
       "bronTitel": "In het land der blonde duinen… (Piggelmee in Krommenie)",
       "bronLengte": 1714,
       "checklist": {
@@ -1798,7 +1867,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-11-30T13:15:28.595Z",
-      "gecontroleerdOp": "2026-12-01T09:15:31.052Z",
+      "gecontroleerdOp": "2026-12-01T11:45:27.801Z",
       "bronTitel": "Wonen op het Hembrugterrein? Tjebbe vraagt ’t 🎥",
       "bronLengte": 478,
       "checklist": {
@@ -1838,7 +1907,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2026-11-30T12:15:29.710Z",
-      "gecontroleerdOp": "2026-12-01T09:15:31.052Z",
+      "gecontroleerdOp": "2026-12-01T11:45:27.801Z",
       "bronTitel": "Vervoerplan 2027 Amstelland-Meerlanden (voortgang uitbreiding bushalte Ouderkerk-West)",
       "bronLengte": 5098,
       "checklist": {
