@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-01T13:15:28.155Z",
+  "gegenereerdOp": "2026-12-01T13:27:31.030Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -477,6 +477,47 @@
       "tagVersie": 2
     },
     {
+      "id": "313c95b2e2-v1",
+      "groepId": "313c95b2e2",
+      "versie": 1,
+      "url": "https://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBNHO:2026:16391&pk_campaign=rss&pk_medium=rss&pk_keyword=uitspraken",
+      "kop": "Rechtbank: gemeente Waterland mocht omgevingsvergunning verlenen voor vijftien woningen in Marken",
+      "tekst": null,
+      "rubriek": "WON",
+      "tagBron": "ai",
+      "herkomst": "officieel",
+      "prio": 3,
+      "tijd": "2026-12-01T10:02:23.000Z",
+      "heeftTijd": true,
+      "woorden": 924,
+      "afgekapt": true,
+      "bronId": "rechtspraak-noord-holland",
+      "bronNaam": "Rechtspraak — Rechtbank Noord-Holland",
+      "ai": true,
+      "controle": "cijfers-ok",
+      "eerstGezienOp": "2026-12-01T13:27:31.030Z",
+      "gecontroleerdOp": "2026-12-01T13:27:31.030Z",
+      "bronTitel": "ECLI:NL:RBNHO:2026:16391 Rechtbank Noord-Holland, 23-11-2026, HAA 25/2962",
+      "bronLengte": 5999,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "persType": {
+        "soort": "uitkomst",
+        "zin": "De rechtbank komt in deze uitspraak tot het oordeel dat het college de omgevingsvergunning mocht verlenen."
+      }
+    },
+    {
       "id": "b050c09c38-v1",
       "groepId": "b050c09c38",
       "versie": 1,
@@ -519,35 +560,43 @@
       "tagVersie": 2
     },
     {
-      "id": "dcfbd325a9-v1",
-      "groepId": "dcfbd325a9",
+      "id": "3f1afc0fb0-v1",
+      "groepId": "3f1afc0fb0",
       "versie": 1,
-      "url": "https://www.stroomstoringkaart.nl/storing/2026/landsmeer-2026-12-01-708dca",
-      "kop": "Stroomstoring in Landsmeer",
+      "url": "https://www.deorkaan.nl/gewonde-en-aanhouding-bij-botsing-industrieweg-wormerveer/",
+      "kop": "Gewonde en aanhouding bij botsing Industrieweg Wormerveer",
       "tekst": null,
       "rubriek": "112",
-      "tagBron": "bron",
+      "tagBron": "ai",
       "herkomst": "signaal",
       "prio": 3,
-      "tijd": "2026-12-01T08:37:00.000Z",
-      "heeftTijd": true,
-      "woorden": 44,
+      "tijd": "2026-11-30T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 202,
       "afgekapt": false,
-      "bronId": "stroomstoringkaart",
-      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
       "ai": false,
-      "controle": "geen-ai",
-      "eerstGezienOp": "2026-12-01T08:45:28.338Z",
-      "gecontroleerdOp": "2026-12-01T13:15:28.155Z",
-      "bronTitel": "Stroomstoring in Landsmeer",
-      "bronLengte": 315,
-      "huishoudens": 25,
-      "ernst": {
-        "huishoudens": 25,
-        "piek": 200,
-        "percentage": 13
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-12-01T13:27:31.030Z",
+      "gecontroleerdOp": "2026-12-01T13:27:31.030Z",
+      "bronTitel": "Gewonde en aanhouding bij botsing Industrieweg Wormerveer",
+      "bronLengte": 1270,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": true,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
       },
-      "tagVersie": 2
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true
     },
     {
       "id": "554e10b31f-v1",
@@ -586,7 +635,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "39a4b200b4-v1",
@@ -1557,7 +1607,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2026-11-30T22:30:39.727Z",
-      "gecontroleerdOp": "2026-11-30T22:30:39.727Z",
+      "gecontroleerdOp": "2026-12-01T13:27:31.030Z",
       "bronTitel": "Dringende zorgen over verkeersveiligheid Vaartdijk Assendelft en afhandeling bewonersmeldingen",
       "bronLengte": 437,
       "checklist": {
@@ -1598,7 +1648,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2026-11-30T22:30:39.727Z",
-      "gecontroleerdOp": "2026-11-30T22:30:39.727Z",
+      "gecontroleerdOp": "2026-12-01T13:27:31.030Z",
       "bronTitel": "Kennisgeving gemeenteraad Zaanstad - 28-11-2026",
       "bronLengte": 1347,
       "checklist": {
@@ -1639,7 +1689,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2026-11-30T22:30:39.727Z",
-      "gecontroleerdOp": "2026-11-30T22:30:39.727Z",
+      "gecontroleerdOp": "2026-12-01T13:27:31.030Z",
       "bronTitel": "Vrijwillige schuldhulp een warm hart met impact, ook in uw gemeente",
       "bronLengte": 3675,
       "checklist": {
@@ -6989,7 +7039,7 @@
       "analyse": true,
       "alleenAgenda": true,
       "agendaIds": [
-        "3baf2860f1"
+        "3a934eb6e8"
       ],
       "tagVersie": 2
     },

@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-01T13:15:28.155Z",
+  "gegenereerdOp": "2026-12-01T13:27:31.030Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -10,27 +10,27 @@
     "formule": "v4-22806000",
     "routes": "r1-d3346bca",
     "tekst": {
-      "werklijst": 1,
+      "werklijst": 13,
       "lokaal": 1,
-      "opgehaald": 0,
-      "mislukt": 0,
+      "opgehaald": 5,
+      "mislukt": 7,
       "uitgesteld": 0
     },
-    "bewijsNieuw": 1,
+    "bewijsNieuw": 0,
     "vergeten": 0,
     "tekstenOpgeruimd": 0,
     "tekstDekkingPct": 100,
-    "stukken": 932,
+    "stukken": 945,
     "bewijsStukken": 134,
-    "kandidaten": 112,
-    "metAnker": 112,
-    "zonderAnker": 0,
+    "kandidaten": 120,
+    "metAnker": 119,
+    "zonderAnker": 1,
     "afgelast": 0,
     "dubbel": 0,
     "tau": 0.5,
     "besluit": {
-      "boven": 0,
-      "wacht": 0,
+      "boven": 1,
+      "wacht": 1,
       "onderdrukt": 0,
       "veto": 0,
       "nieuwRood": 0,
@@ -38,12 +38,12 @@
     },
     "rood": 5,
     "verhalen": {
-      "stukken": 958,
-      "verhalen": 760,
-      "metMeerStukken": 99,
+      "stukken": 968,
+      "verhalen": 767,
+      "metMeerStukken": 101,
       "bijgesneden": 0,
       "teGroot": 0,
-      "aiGevraagd": 1,
+      "aiGevraagd": 2,
       "aiBanden": 0,
       "metRoute": 4,
       "nieuwRood": 0,
@@ -52,6 +52,60 @@
     }
   },
   "top": [
+    {
+      "key": "a:053eab63f6",
+      "soort": "agenda",
+      "kop": "Regioraad",
+      "S": 0.59,
+      "Sa": 0.59,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.61,
+      "Kp": 0.29,
+      "n": 9,
+      "dagen": 9,
+      "bronnen": 3,
+      "ankers": [
+        "regiorad"
+      ],
+      "bewijs": [
+        {
+          "bron": "vervoerregio-overzichten",
+          "datum": "2026-11-08T23:00:00.000Z",
+          "c": 0.69,
+          "plek": "intro",
+          "titel": "Flexibiliteit in begrotingsuitwerking voor OV en deelmobiliteit"
+        },
+        {
+          "bron": "vervoerregio-overzichten",
+          "datum": "2026-11-23T23:00:00.000Z",
+          "c": 0.68,
+          "plek": "intro",
+          "titel": "Implementatie nieuw metronetwerk en maatregelen"
+        },
+        {
+          "bron": "vervoerregio-overzichten",
+          "datum": "2026-11-03T11:00:54.646Z",
+          "c": 0.67,
+          "plek": "intro",
+          "titel": "Dienstregeling en rituitval EBS"
+        },
+        {
+          "bron": "vervoerregio-overzichten",
+          "datum": "2026-11-19T23:00:44.960Z",
+          "c": 0.67,
+          "plek": "intro",
+          "titel": "Verlaag tarieven OV"
+        },
+        {
+          "bron": "vervoerregio-overzichten",
+          "datum": "2026-11-22T23:00:00.000Z",
+          "c": 0.64,
+          "plek": "intro",
+          "titel": "Aanvullende vragen nieuwe ov-abonnementenstructuur"
+        }
+      ]
+    },
     {
       "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/be99a1b2-447b-460a-bf7f-3d32d7af8589",
       "soort": "nieuws",
@@ -280,40 +334,6 @@
       ]
     },
     {
-      "key": "n:https://www.stroomstoringkaart.nl/storing/2026/landsmeer-2026-12-01-708dca",
-      "soort": "nieuws",
-      "kop": "Stroomstoring in Landsmeer",
-      "S": 0.19,
-      "Sa": 0.19,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.62,
-      "Kp": 0.44,
-      "n": 2,
-      "dagen": 2,
-      "bronnen": 2,
-      "ankers": [
-        "landsmer",
-        "rhijnestein"
-      ],
-      "bewijs": [
-        {
-          "bron": "vervoerregio-overzichten",
-          "datum": "2026-11-03T11:00:54.646Z",
-          "c": 0.73,
-          "plek": "intro",
-          "titel": "Inzicht in rituitval EBS en de verdeling daarvan over buslijnen"
-        },
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-11-25T23:00:00.000Z",
-          "c": 0.68,
-          "plek": "intro",
-          "titel": "Identiteit en voorzieningen centraal in verder overleg Oostzaan – Purmerend"
-        }
-      ]
-    },
-    {
       "key": "a:0ab37c4d5c",
       "soort": "agenda",
       "kop": "Boban Braspenning",
@@ -338,6 +358,35 @@
           "c": 0.85,
           "plek": "kop",
           "titel": "Waarheen: trimloop, Boban Benjamin Braspenning, Franks & Maddogs 🎙"
+        }
+      ]
+    },
+    {
+      "key": "a:04822ca725",
+      "soort": "agenda",
+      "kop": "Jaap Schipperlezing | De winnaars van de Jonge Maaskantprijs 2026!",
+      "S": 0.13,
+      "Sa": 0.13,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.19,
+      "Kp": 0.19,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "maskantprij",
+        "schipperlezing",
+        "jonge",
+        "winnar"
+      ],
+      "bewijs": [
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-11-29T21:30:43.091Z",
+          "c": 0.87,
+          "plek": "kop",
+          "titel": "Jaap Schipperlezing in de Bullekerk"
         }
       ]
     },
@@ -535,6 +584,42 @@
           "c": 0.4,
           "plek": "tekst",
           "titel": "Motie verworpen: Volg de visie op participatie, ook voor de Zaanse Schans"
+        }
+      ]
+    },
+    {
+      "key": "a:462a1ee306",
+      "soort": "agenda",
+      "kop": "Zaanstad Beraad",
+      "S": 0.07,
+      "Sa": 0.07,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.26,
+      "Kp": 0.09,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "toekomstbeld",
+        "analys",
+        "radzal",
+        "grondstoffenplan",
+        "centrum",
+        "vergaderzal",
+        "vragenur",
+        "pauze",
+        "concept",
+        "wissel",
+        "fractie"
+      ],
+      "bewijs": [
+        {
+          "bron": "ibabs-collegeberichten",
+          "datum": "2026-11-17T23:00:00.000Z",
+          "c": 0.43,
+          "plek": "tekst",
+          "titel": "Besluitenlijst B&W 10-11-2026"
         }
       ]
     },
@@ -770,7 +855,36 @@
         {
           "bron": "zaanstad-kalender",
           "datum": "2026-11-05T04:00:52.742Z",
-          "c": 0.65,
+          "c": 0.66,
+          "plek": "intro",
+          "titel": "Workshop: Participatie bij opvanglocaties en Hoe ga je om met emoties bij participatie"
+        }
+      ]
+    },
+    {
+      "key": "a:d168d461ce",
+      "soort": "agenda",
+      "kop": "Maling Academie Najaar 2026 - Schrijf u in!!",
+      "S": 0.02,
+      "Sa": 0.02,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0,
+      "Kp": 0,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "academi",
+        "schrijf",
+        "najar",
+        "maling"
+      ],
+      "bewijs": [
+        {
+          "bron": "zaanstad-kalender",
+          "datum": "2026-11-05T04:00:52.742Z",
+          "c": 0.66,
           "plek": "intro",
           "titel": "Workshop: Participatie bij opvanglocaties en Hoe ga je om met emoties bij participatie"
         }
@@ -927,6 +1041,33 @@
       "bewijs": []
     },
     {
+      "key": "a:e18d92579a",
+      "soort": "agenda",
+      "kop": "Zaanstad Beraad",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0.13,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "andelhouder",
+        "geheim",
+        "sessi",
+        "radzal",
+        "verbrakking",
+        "delegatiebesluit",
+        "vergaderzal",
+        "algemen",
+        "veiligheidsplan",
+        "vergaderavond"
+      ],
+      "bewijs": []
+    },
+    {
       "key": "a:097ffe18c4",
       "soort": "agenda",
       "kop": "Een historische pakjesavond vol humor, muziek en romantiek",
@@ -1043,6 +1184,27 @@
       "bewijs": []
     },
     {
+      "key": "a:a33fc39dc9",
+      "soort": "agenda",
+      "kop": "EXTRA DATUM VOOR Maling Academie Najaar 2026",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "maling",
+        "academi",
+        "najar",
+        "extra"
+      ],
+      "bewijs": []
+    },
+    {
       "key": "a:b8e141a77f",
       "soort": "agenda",
       "kop": "Kerstfeest bij Café Lamers",
@@ -1057,6 +1219,7 @@
       "bronnen": 0,
       "ankers": [
         "lamer",
+        "kerstfest",
         "telle",
         "heinek"
       ],
@@ -1097,110 +1260,8 @@
       "dagen": 0,
       "bronnen": 0,
       "ankers": [
-        "seniorenbingo"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:0c7d0fb79c",
-      "soort": "agenda",
-      "kop": "Sinterklaasfeest in De Vuister",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "sinterklasfest",
-        "gelov",
-        "opgegev",
-        "mailadre",
-        "sinterklas"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:5dd43fb620",
-      "soort": "agenda",
-      "kop": "Tim Kroezen",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "kroez"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:1d8547d302",
-      "soort": "agenda",
-      "kop": "Tis hier Geen Hotel 3",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "hotel",
-        "drenth",
-        "liesker",
-        "tishiergenhotel"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:ae37100ef7",
-      "soort": "agenda",
-      "kop": "Zaansessions bij Podium de Flux",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "podium",
-        "zansession",
-        "desert",
-        "colossus",
-        "creativ",
-        "factory",
-        "flux"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:614b41100d",
-      "soort": "agenda",
-      "kop": "2de Kans Kunst",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "kunst"
+        "seniorenbingo",
+        "vuister"
       ],
       "bewijs": []
     }
@@ -3877,6 +3938,14 @@
       }
     },
     "2026-12-01": {
+      "a:053eab63f6": {
+        "kop": "Regioraad",
+        "S": 0.59,
+        "route": "aanhoudend",
+        "K": 0.61,
+        "n": 9,
+        "bronnen": 3
+      },
       "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/be99a1b2-447b-460a-bf7f-3d32d7af8589": {
         "kop": "Motie verworpen: Volg de visie op participatie, ook voor de Zaanse Schans",
         "S": 0.44,
@@ -3973,6 +4042,14 @@
         "n": 1,
         "bronnen": 1
       },
+      "a:04822ca725": {
+        "kop": "Jaap Schipperlezing | De winnaars van de Jonge Maaskantprijs 2026!",
+        "S": 0.13,
+        "route": "aanhoudend",
+        "K": 0.19,
+        "n": 1,
+        "bronnen": 1
+      },
       "a:013c8c7800": {
         "kop": "Winter bij de Poelboerderij",
         "S": 0.12,
@@ -4002,6 +4079,14 @@
         "S": 0.08,
         "route": "aanhoudend",
         "K": 0.14,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:462a1ee306": {
+        "kop": "Zaanstad Beraad",
+        "S": 0.07,
+        "route": "aanhoudend",
+        "K": 0.26,
         "n": 1,
         "bronnen": 1
       },
@@ -4050,30 +4135,6 @@
         "S": 0.02,
         "route": "aanhoudend",
         "K": 0.04,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:0918079e80": {
-        "kop": "Garage Uitverkoop",
-        "S": 0.02,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:4b9ea65ea4": {
-        "kop": "Maling Academie Najaar 2026 - Schrijf u in!!",
-        "S": 0.02,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:17ea10e19c": {
-        "kop": "Invordering dwangsom m.b.t. locatie Kopermolenstraat 44 te Zaandam",
-        "S": 0.02,
-        "route": "aanhoudend",
-        "K": 0.15,
         "n": 1,
         "bronnen": 1
       }
