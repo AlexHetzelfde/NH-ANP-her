@@ -1,10 +1,10 @@
 {
-  "gegenereerdOp": "2026-12-01T08:00:47.895Z",
+  "gegenereerdOp": "2026-12-01T08:15:38.496Z",
   "samenvatting": {
     "totaal": 20,
     "gezond": 15,
-    "letOp": 0,
-    "stuk": 5,
+    "letOp": 1,
+    "stuk": 4,
     "onbekend": 0
   },
   "bronnen": {
@@ -59,8 +59,8 @@
       "status": "gezond",
       "sinds": "2026-12-01T07:15:30.110Z",
       "reden": null,
-      "laatsteScrape": "2026-12-01T07:45:27.489Z",
-      "laatsteSucces": "2026-12-01T07:45:27.489Z",
+      "laatsteScrape": "2026-12-01T08:15:38.496Z",
+      "laatsteSucces": "2026-12-01T08:15:38.496Z",
       "gevonden": 15,
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
@@ -241,14 +241,14 @@
       "status": "gezond",
       "sinds": "2026-12-01T07:15:30.110Z",
       "reden": null,
-      "laatsteScrape": "2026-12-01T07:45:27.489Z",
-      "laatsteSucces": "2026-12-01T07:45:27.489Z",
+      "laatsteScrape": "2026-12-01T08:15:38.496Z",
+      "laatsteSucces": "2026-12-01T08:15:38.496Z",
       "gevonden": 12,
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
       "laatsteBericht": {
-        "kop": "Na bijna acht jaar geen vaste fouilleergebieden meer in Zaanstad",
-        "url": "https://www.deorkaan.nl/na-bijna-acht-jaar-geen-vaste-fouilleergebieden-meer-in-zaanstad/",
+        "kop": "17 Zaanse PS-kandidaten in Noord-Holland (PvdD & VVD aan kop)",
+        "url": "https://www.deorkaan.nl/17-noord-hollandse-ps-kandidaten/",
         "tijd": "2026-11-30T23:00:00.000Z"
       },
       "kan": null
@@ -262,8 +262,8 @@
       "status": "gezond",
       "sinds": "2026-12-01T07:15:30.110Z",
       "reden": null,
-      "laatsteScrape": "2026-12-01T07:45:27.489Z",
-      "laatsteSucces": "2026-12-01T07:45:27.489Z",
+      "laatsteScrape": "2026-12-01T08:15:38.496Z",
+      "laatsteSucces": "2026-12-01T08:15:38.496Z",
       "gevonden": 10,
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
@@ -300,8 +300,8 @@
       "status": "gezond",
       "sinds": "2026-12-01T07:15:30.110Z",
       "reden": null,
-      "laatsteScrape": "2026-12-01T07:45:27.489Z",
-      "laatsteSucces": "2026-12-01T07:45:27.489Z",
+      "laatsteScrape": "2026-12-01T08:15:38.496Z",
+      "laatsteSucces": "2026-12-01T08:15:38.496Z",
       "gevonden": 1,
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
@@ -324,7 +324,7 @@
         "categorie": "leeg",
         "tekst": "Levert al een tijd niets op. De laatst bekende foutmelding: de site antwoordde niet op tijd (of de verbinding werd afgebroken).",
         "tijdelijk": false,
-        "aantal": 43,
+        "aantal": 44,
         "hint": {
           "categorie": "time-out",
           "tekst": "De site antwoordde niet op tijd (of de verbinding werd afgebroken).",
@@ -332,10 +332,10 @@
           "tijd": "2026-11-30T22:15:26.201Z"
         }
       },
-      "laatsteScrape": "2026-12-01T07:45:27.489Z",
+      "laatsteScrape": "2026-12-01T08:15:38.496Z",
       "laatsteSucces": null,
       "gevonden": 0,
-      "opeenvolgendLeeg": 43,
+      "opeenvolgendLeeg": 44,
       "opeenvolgendFout": 0,
       "laatsteBericht": {
         "kop": "Gemeente Zaanstad neemt motie voor herziene Participatieverordening an",
@@ -360,7 +360,7 @@
         "categorie": "leeg",
         "tekst": "Levert al een tijd niets op. De laatst bekende foutmelding: de site antwoordde niet op tijd (of de verbinding werd afgebroken).",
         "tijdelijk": false,
-        "aantal": 32,
+        "aantal": 33,
         "hint": {
           "categorie": "time-out",
           "tekst": "De site antwoordde niet op tijd (of de verbinding werd afgebroken).",
@@ -368,10 +368,10 @@
           "tijd": "2026-12-01T00:15:27.730Z"
         }
       },
-      "laatsteScrape": "2026-12-01T07:45:27.489Z",
+      "laatsteScrape": "2026-12-01T08:15:38.496Z",
       "laatsteSucces": null,
       "gevonden": 0,
-      "opeenvolgendLeeg": 32,
+      "opeenvolgendLeeg": 33,
       "opeenvolgendFout": 0,
       "laatsteBericht": {
         "kop": "Democratisch Zaanstad en Forum voor Democratie stellen vragen over verbrakking",
@@ -390,25 +390,20 @@
       "type": "camera",
       "soort": "nieuws",
       "url": "https://zoek.officielebekendmakingen.nl/rss?q=(c.product-area==%22officielepublicaties%22)and(((w.publicatienaam==%22Tractatenblad%22))or((w.publicatienaam==%22Staatsblad%22))or((w.publicatienaam==%22Staatscourant%22))or((w.publicatienaam==%22Gemeenteblad%22))or((w.publicatienaam==%22Provinciaal%20blad%22))or((w.publicatienaam==%22Waterschapsblad%22))or((w.publicatienaam==%22Blad%20gemeenschappelijke%20regeling%22)))and(cql.textAndIndexes=%22camera%22)%20AND%20dt.creator==%22Zaanstad%22",
-      "status": "stuk",
-      "sinds": "2026-12-01T07:15:30.110Z",
+      "status": "letop",
+      "sinds": "2026-12-01T08:15:38.496Z",
       "reden": {
-        "categorie": "leeg",
-        "tekst": "Levert al een tijd niets op. De laatst bekende foutmelding: de site weigert ons (HTTP 401 of 403): we zijn waarschijnlijk geblokkeerd.",
+        "categorie": "geblokkeerd",
+        "tekst": "De site weigert ons (HTTP 401 of 403): we zijn waarschijnlijk geblokkeerd.",
         "tijdelijk": false,
-        "aantal": 538,
-        "hint": {
-          "categorie": "geblokkeerd",
-          "tekst": "De site weigert ons (HTTP 401 of 403): we zijn waarschijnlijk geblokkeerd.",
-          "bericht": "RSS-feed ophalen mislukt: HTTP 403",
-          "tijd": "2026-12-01T05:15:37.607Z"
-        }
+        "nu": "RSS-feed ophalen mislukt: HTTP 403",
+        "aantal": 1
       },
-      "laatsteScrape": "2026-12-01T07:45:27.489Z",
+      "laatsteScrape": "2026-12-01T08:15:38.496Z",
       "laatsteSucces": null,
       "gevonden": 0,
-      "opeenvolgendLeeg": 538,
-      "opeenvolgendFout": 0,
+      "opeenvolgendLeeg": 539,
+      "opeenvolgendFout": 1,
       "laatsteBericht": null,
       "kan": {
         "herstellen": false,
@@ -425,15 +420,15 @@
       "status": "gezond",
       "sinds": "2026-12-01T07:15:30.110Z",
       "reden": null,
-      "laatsteScrape": "2026-12-01T07:45:27.489Z",
-      "laatsteSucces": "2026-12-01T07:45:27.489Z",
-      "gevonden": 2,
+      "laatsteScrape": "2026-12-01T08:15:38.496Z",
+      "laatsteSucces": "2026-12-01T08:15:38.496Z",
+      "gevonden": 4,
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
       "laatsteBericht": {
-        "kop": "Stroomstoring in Beets",
-        "url": "https://www.stroomstoringkaart.nl/storing/2026/beets-2026-12-01-aa99e4",
-        "tijd": "2026-12-01T07:10:00.000Z"
+        "kop": "Stroomstoring in Landsmeer",
+        "url": "https://www.stroomstoringkaart.nl/storing/2026/landsmeer-2026-12-01-e26e27",
+        "tijd": "2026-12-01T07:54:00.000Z"
       },
       "kan": null
     },

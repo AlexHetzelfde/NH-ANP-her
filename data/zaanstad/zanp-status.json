@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-01T08:00:47.895Z",
+  "gegenereerdOp": "2026-12-01T08:15:38.496Z",
   "alertModus": "log",
   "bronnen": {
     "ibabs-collegeberichten": {
@@ -15,9 +15,9 @@
       "opeenvolgendFout": 0
     },
     "nh-actueel": {
-      "laatsteScrape": "2026-12-01T07:45:27.489Z",
+      "laatsteScrape": "2026-12-01T08:15:38.496Z",
       "gevonden": 15,
-      "laatsteSucces": "2026-12-01T07:45:27.489Z",
+      "laatsteSucces": "2026-12-01T08:15:38.496Z",
       "laatsteBericht": {
         "kop": "Onderhoud busbaan Nieuw-Vennep loopt door tot 14 december",
         "url": "https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Onderhoud_busbaan_Nieuw_Vennep_loopt_door_tot_14_december",
@@ -91,9 +91,9 @@
       "opeenvolgendFout": 0
     },
     "vervoerregio-overzichten": {
-      "laatsteScrape": "2026-12-01T07:45:27.489Z",
+      "laatsteScrape": "2026-12-01T08:15:38.496Z",
       "gevonden": 1,
-      "laatsteSucces": "2026-12-01T07:45:27.489Z",
+      "laatsteSucces": "2026-12-01T08:15:38.496Z",
       "laatsteBericht": {
         "kop": "Vervoerplan 2027 Amstelland-Meerlanden (voortgang uitbreiding bushalte Ouderkerk-West)",
         "url": "https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/38786bb0-0b7a-418c-8266-c87d7271ef54",
@@ -108,9 +108,9 @@
       }
     },
     "zaanstad-moties": {
-      "laatsteScrape": "2026-12-01T07:45:27.489Z",
+      "laatsteScrape": "2026-12-01T08:15:38.496Z",
       "gevonden": 0,
-      "opeenvolgendLeeg": 43,
+      "opeenvolgendLeeg": 44,
       "opeenvolgendFout": 0,
       "laatsteFout": {
         "tijd": "2026-11-30T22:15:26.201Z",
@@ -119,12 +119,12 @@
       }
     },
     "zaanstad-camera": {
-      "laatsteScrape": "2026-12-01T07:45:27.489Z",
+      "laatsteScrape": "2026-12-01T08:15:38.496Z",
       "gevonden": 0,
-      "opeenvolgendLeeg": 538,
-      "opeenvolgendFout": 0,
+      "opeenvolgendLeeg": 539,
+      "opeenvolgendFout": 1,
       "laatsteFout": {
-        "tijd": "2026-12-01T05:15:37.607Z",
+        "tijd": "2026-12-01T08:15:38.496Z",
         "bericht": "RSS-feed ophalen mislukt: HTTP 403",
         "duurSec": null
       }
@@ -136,9 +136,9 @@
       "opeenvolgendFout": 0
     },
     "zaanstad-schriftelijke-vragen": {
-      "laatsteScrape": "2026-12-01T07:45:27.489Z",
+      "laatsteScrape": "2026-12-01T08:15:38.496Z",
       "gevonden": 0,
-      "opeenvolgendLeeg": 32,
+      "opeenvolgendLeeg": 33,
       "opeenvolgendFout": 0,
       "laatsteFout": {
         "tijd": "2026-12-01T00:15:27.730Z",
@@ -147,12 +147,12 @@
       }
     },
     "DeOrkaan": {
-      "laatsteScrape": "2026-12-01T07:45:27.489Z",
+      "laatsteScrape": "2026-12-01T08:15:38.496Z",
       "gevonden": 12,
-      "laatsteSucces": "2026-12-01T07:45:27.489Z",
+      "laatsteSucces": "2026-12-01T08:15:38.496Z",
       "laatsteBericht": {
-        "kop": "Na bijna acht jaar geen vaste fouilleergebieden meer in Zaanstad",
-        "url": "https://www.deorkaan.nl/na-bijna-acht-jaar-geen-vaste-fouilleergebieden-meer-in-zaanstad/",
+        "kop": "17 Zaanse PS-kandidaten in Noord-Holland (PvdD & VVD aan kop)",
+        "url": "https://www.deorkaan.nl/17-noord-hollandse-ps-kandidaten/",
         "tijd": "2026-11-30T23:00:00.000Z"
       },
       "opeenvolgendLeeg": 0,
@@ -164,9 +164,9 @@
       }
     },
     "veiligheidsregio-nieuws": {
-      "laatsteScrape": "2026-12-01T07:45:27.489Z",
+      "laatsteScrape": "2026-12-01T08:15:38.496Z",
       "gevonden": 10,
-      "laatsteSucces": "2026-12-01T07:45:27.489Z",
+      "laatsteSucces": "2026-12-01T08:15:38.496Z",
       "laatsteBericht": {
         "kop": "Brand en stroomstoring in Volendam: samen zorgen voor de veiligheid van bewoners",
         "url": "https://www.veiligheidsregiozaanstreekwaterland.nl/nieuws/nieuwsbericht/artikel/brand-en-stroomstoring-in-volendam-samen-zorgen-voor-de-veiligheid-van-bewoners",
@@ -176,13 +176,13 @@
       "opeenvolgendFout": 0
     },
     "stroomstoringkaart": {
-      "laatsteScrape": "2026-12-01T07:45:27.489Z",
-      "gevonden": 2,
-      "laatsteSucces": "2026-12-01T07:45:27.489Z",
+      "laatsteScrape": "2026-12-01T08:15:38.496Z",
+      "gevonden": 4,
+      "laatsteSucces": "2026-12-01T08:15:38.496Z",
       "laatsteBericht": {
-        "kop": "Stroomstoring in Beets",
-        "url": "https://www.stroomstoringkaart.nl/storing/2026/beets-2026-12-01-aa99e4",
-        "tijd": "2026-12-01T07:10:00.000Z"
+        "kop": "Stroomstoring in Landsmeer",
+        "url": "https://www.stroomstoringkaart.nl/storing/2026/landsmeer-2026-12-01-e26e27",
+        "tijd": "2026-12-01T07:54:00.000Z"
       },
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0
@@ -197,11 +197,11 @@
   "bronnenZonderRubriek": [],
   "gemini": {
     "dag": "2026-12-01",
-    "gebruikt": 0,
+    "gebruikt": 3,
     "wachtTot": null,
     "modellen": {
       "gemini-flash-lite-latest": {
-        "gebruikt": 0,
+        "gebruikt": 3,
         "wachtTot": null
       },
       "gemini-3.1-flash-lite": {
@@ -223,7 +223,7 @@
     },
     "dagcap": 80,
     "runcap": 25,
-    "verzoekenDezeRun": 0
+    "verzoekenDezeRun": 3
   },
   "clusterBeslissingen": {
     "1fffd00f47|5c0d0b11cc": {
@@ -432,19 +432,19 @@
       "runs": 18
     },
     "2026-12-01": {
-      "verzoeken": 1,
-      "berichten": 1,
+      "verzoeken": 2,
+      "berichten": 2,
       "ok": 0,
-      "analyseOk": 1,
+      "analyseOk": 2,
       "cijfersAfgekeurd": 0,
       "onvoldoende": 0,
       "fout": 0,
       "overgeslagen": 0,
-      "tagAi": 1,
+      "tagAi": 2,
       "tagTrefwoord": 0,
       "tagBron": 0,
       "tagGeen": 0,
-      "runs": 1
+      "runs": 2
     }
   },
   "laatsteRun": {
@@ -461,14 +461,14 @@
       "inAfwachting": 0
     },
     "berichten": {
-      "nieuw": 0,
+      "nieuw": 3,
       "update": 0,
       "opnieuw": 0,
-      "ongewijzigd": 0,
+      "ongewijzigd": 6,
       "seed": 0
     },
     "cluster": {
-      "vergeleken": 153,
+      "vergeleken": 190,
       "automatisch": 0,
       "aiGevraagd": 0,
       "aiJa": 0,
@@ -484,13 +484,13 @@
       "onzeker": 0
     },
     "agendaSignalering": {
-      "nieuw": 0,
-      "metSignaal": 0,
+      "nieuw": 1,
+      "metSignaal": 1,
       "zonderSignaal": 0,
       "wachtendVooraf": 0,
-      "aanAI": 0,
-      "klaar": 0,
-      "punten": 0,
+      "aanAI": 1,
+      "klaar": 1,
+      "punten": 1,
       "verledenGefilterd": 0,
       "teruggezet": 0,
       "fouten": 0,
@@ -529,8 +529,8 @@
       "formule": "v4-22806000",
       "routes": "r1-d3346bca",
       "tekst": {
-        "werklijst": 0,
-        "lokaal": 0,
+        "werklijst": 3,
+        "lokaal": 3,
         "opgehaald": 0,
         "mislukt": 0,
         "uitgesteld": 0
@@ -539,10 +539,10 @@
       "vergeten": 0,
       "tekstenOpgeruimd": 0,
       "tekstDekkingPct": 100,
-      "stukken": 920,
+      "stukken": 923,
       "bewijsStukken": 132,
-      "kandidaten": 110,
-      "metAnker": 110,
+      "kandidaten": 112,
+      "metAnker": 112,
       "zonderAnker": 0,
       "afgelast": 0,
       "dubbel": 0,
@@ -557,14 +557,14 @@
       },
       "rood": 5,
       "verhalen": {
-        "stukken": 943,
-        "verhalen": 752,
+        "stukken": 946,
+        "verhalen": 755,
         "metMeerStukken": 97,
         "bijgesneden": 0,
         "teGroot": 0,
-        "aiGevraagd": 0,
-        "aiBanden": 0,
-        "metRoute": 1,
+        "aiGevraagd": 3,
+        "aiBanden": 1,
+        "metRoute": 2,
         "nieuwRood": 0,
         "zonderDoel": 0,
         "routeRood": 3
@@ -579,7 +579,7 @@
     },
     "stroomErnst": {
       "rood": 0,
-      "nietRood": 2,
+      "nietRood": 4,
       "onbekend": 0,
       "piek": 200,
       "nieuwePiek": false
@@ -590,7 +590,7 @@
     },
     "samengesteld": {
       "modus": "schaduw",
-      "stukken": 75,
+      "stukken": 76,
       "groepen": 1,
       "nieuw": 0,
       "bijgewerkt": 0,
@@ -605,7 +605,7 @@
     "besluitenlijst": {
       "modus": "schaduw",
       "vergaderingen": 3,
-      "gecontroleerd": 0,
+      "gecontroleerd": 1,
       "besluitenlijstGevonden": 0,
       "aiGevraagd": 0,
       "alineasAI": 0,
@@ -628,10 +628,10 @@
       "fouten": 0
     },
     "dossiers": {
-      "stubsNieuw": 0,
+      "stubsNieuw": 2,
       "stubsVerlopen": 0,
-      "stubsTotaal": 512,
-      "verhalen": 473,
+      "stubsTotaal": 514,
+      "verhalen": 474,
       "kandidaten": 0,
       "aiControles": 0,
       "aiJa": 0,
@@ -641,6 +641,20 @@
       "itemsToegevoegd": 0,
       "dossiersVerlopen": 0,
       "dossiersActief": 3
+    },
+    "kwaliteit": {
+      "verzoeken": 1,
+      "berichten": 1,
+      "ok": 0,
+      "analyseOk": 1,
+      "cijfersAfgekeurd": 0,
+      "onvoldoende": 0,
+      "fout": 0,
+      "overgeslagen": 0,
+      "tagAi": 1,
+      "tagTrefwoord": 0,
+      "tagBron": 0,
+      "tagGeen": 0
     }
   }
 }

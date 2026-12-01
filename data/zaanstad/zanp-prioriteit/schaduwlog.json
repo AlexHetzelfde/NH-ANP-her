@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-01T08:00:47.895Z",
+  "gegenereerdOp": "2026-12-01T08:15:38.496Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -10,8 +10,8 @@
     "formule": "v4-22806000",
     "routes": "r1-d3346bca",
     "tekst": {
-      "werklijst": 0,
-      "lokaal": 0,
+      "werklijst": 3,
+      "lokaal": 3,
       "opgehaald": 0,
       "mislukt": 0,
       "uitgesteld": 0
@@ -20,10 +20,10 @@
     "vergeten": 0,
     "tekstenOpgeruimd": 0,
     "tekstDekkingPct": 100,
-    "stukken": 920,
+    "stukken": 923,
     "bewijsStukken": 132,
-    "kandidaten": 110,
-    "metAnker": 110,
+    "kandidaten": 112,
+    "metAnker": 112,
     "zonderAnker": 0,
     "afgelast": 0,
     "dubbel": 0,
@@ -38,14 +38,14 @@
     },
     "rood": 5,
     "verhalen": {
-      "stukken": 943,
-      "verhalen": 752,
+      "stukken": 946,
+      "verhalen": 755,
       "metMeerStukken": 97,
       "bijgesneden": 0,
       "teGroot": 0,
-      "aiGevraagd": 0,
-      "aiBanden": 0,
-      "metRoute": 1,
+      "aiGevraagd": 3,
+      "aiBanden": 1,
+      "metRoute": 2,
       "nieuwRood": 0,
       "zonderDoel": 0,
       "routeRood": 3
@@ -56,8 +56,8 @@
       "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/be99a1b2-447b-460a-bf7f-3d32d7af8589",
       "soort": "nieuws",
       "kop": "Motie verworpen: Volg de visie op participatie, ook voor de Zaanse Schans",
-      "S": 0.43,
-      "Sa": 0.43,
+      "S": 0.42,
+      "Sa": 0.42,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.73,
@@ -276,6 +276,40 @@
           "c": 0.63,
           "plek": "intro",
           "titel": "Zaanstad wil vrijwillige bijdragen voor Zaanse Schans"
+        }
+      ]
+    },
+    {
+      "key": "n:https://www.stroomstoringkaart.nl/storing/2026/landsmeer-2026-12-01-e26e27",
+      "soort": "nieuws",
+      "kop": "Stroomstoring in Landsmeer",
+      "S": 0.19,
+      "Sa": 0.19,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.62,
+      "Kp": 0.44,
+      "n": 2,
+      "dagen": 2,
+      "bronnen": 2,
+      "ankers": [
+        "landsmer",
+        "rhijnestein"
+      ],
+      "bewijs": [
+        {
+          "bron": "vervoerregio-overzichten",
+          "datum": "2026-11-03T11:00:54.646Z",
+          "c": 0.72,
+          "plek": "intro",
+          "titel": "Inzicht in rituitval EBS en de verdeling daarvan over buslijnen"
+        },
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-11-25T23:00:00.000Z",
+          "c": 0.68,
+          "plek": "intro",
+          "titel": "Identiteit en voorzieningen centraal in verder overleg Oostzaan – Purmerend"
         }
       ]
     },
@@ -1133,35 +1167,6 @@
         "stadt",
         "verkopt",
         "kankerbestrijding"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:00513ed5b7",
-      "soort": "agenda",
-      "kop": "Show Yours Skills",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "your",
-        "skil",
-        "hiphop",
-        "zantj",
-        "shadowfac",
-        "studio",
-        "verdieping",
-        "show",
-        "your_skil",
-        "muziekfanat",
-        "connectie",
-        "crowd"
       ],
       "bewijs": []
     }
@@ -3878,6 +3883,14 @@
         "n": 1,
         "bronnen": 1
       },
+      "n:https://www.stroomstoringkaart.nl/storing/2026/landsmeer-2026-12-01-e26e27": {
+        "kop": "Stroomstoring in Landsmeer",
+        "S": 0.19,
+        "route": "aanhoudend",
+        "K": 0.62,
+        "n": 2,
+        "bronnen": 2
+      },
       "n:https://www.stroomstoringkaart.nl/storing/2026/middenbeemster-2026-11-30-c4893a": {
         "kop": "Stroomstoring in Middenbeemster",
         "S": 0.18,
@@ -4027,14 +4040,6 @@
         "S": 0,
         "route": "geen",
         "K": 0.23,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:1c7531cdd2": {
-        "kop": "Babel Cinema: Barbara Buser",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
         "n": 0,
         "bronnen": 0
       }
