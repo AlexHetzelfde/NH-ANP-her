@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-01T22:45:35.724Z",
+  "gegenereerdOp": "2026-12-01T23:00:50.249Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -17,13 +17,13 @@
       "uitgesteld": 0
     },
     "bewijsNieuw": 0,
-    "vergeten": 0,
-    "tekstenOpgeruimd": 0,
+    "vergeten": 19,
+    "tekstenOpgeruimd": 1,
     "tekstDekkingPct": 100,
-    "stukken": 932,
+    "stukken": 913,
     "bewijsStukken": 136,
-    "kandidaten": 120,
-    "metAnker": 119,
+    "kandidaten": 122,
+    "metAnker": 121,
     "zonderAnker": 1,
     "afgelast": 0,
     "dubbel": 0,
@@ -38,14 +38,14 @@
     },
     "rood": 6,
     "verhalen": {
-      "stukken": 976,
-      "verhalen": 770,
-      "metMeerStukken": 104,
+      "stukken": 959,
+      "verhalen": 761,
+      "metMeerStukken": 101,
       "bijgesneden": 0,
       "teGroot": 0,
       "aiGevraagd": 0,
       "aiBanden": 0,
-      "metRoute": 5,
+      "metRoute": 2,
       "nieuwRood": 0,
       "zonderDoel": 0,
       "routeRood": 3
@@ -110,14 +110,14 @@
       "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/be99a1b2-447b-460a-bf7f-3d32d7af8589",
       "soort": "nieuws",
       "kop": "Motie verworpen: Volg de visie op participatie, ook voor de Zaanse Schans",
-      "S": 0.47,
-      "Sa": 0.47,
+      "S": 0.41,
+      "Sa": 0.41,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.71,
       "Kp": 0.44,
       "n": 4,
-      "dagen": 2,
+      "dagen": 1,
       "bronnen": 2,
       "ankers": [
         "schan",
@@ -263,8 +263,8 @@
       "key": "a:522df7bca5",
       "soort": "agenda",
       "kop": "Sinterklaas-Kerst Bingo",
-      "S": 0.26,
-      "Sa": 0.26,
+      "S": 0.25,
+      "Sa": 0.25,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
@@ -450,8 +450,8 @@
       "ankers": [
         "jisperveld",
         "vartocht",
-        "winters",
         "wormer",
+        "winters",
         "poelboerderij"
       ],
       "bewijs": [
@@ -832,35 +832,6 @@
       ]
     },
     {
-      "key": "a:4b9ea65ea4",
-      "soort": "agenda",
-      "kop": "Maling Academie Najaar 2026 - Schrijf u in!!",
-      "S": 0.02,
-      "Sa": 0.02,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0,
-      "Kp": 0,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "academi",
-        "schrijf",
-        "najar",
-        "maling"
-      ],
-      "bewijs": [
-        {
-          "bron": "zaanstad-kalender",
-          "datum": "2026-11-05T04:00:52.742Z",
-          "c": 0.66,
-          "plek": "intro",
-          "titel": "Workshop: Participatie bij opvanglocaties en Hoe ga je om met emoties bij participatie"
-        }
-      ]
-    },
-    {
       "key": "a:d168d461ce",
       "soort": "agenda",
       "kop": "Maling Academie Najaar 2026 - Schrijf u in!!",
@@ -905,8 +876,7 @@
       "ankers": [
         "maling",
         "academi",
-        "najar",
-        "extra"
+        "najar"
       ],
       "bewijs": [
         {
@@ -975,53 +945,6 @@
       ]
     },
     {
-      "key": "a:76f6fe6a7e",
-      "soort": "agenda",
-      "kop": "De toekomst van ons Zaanse erfgoed",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "stadsherstel",
-        "daniel",
-        "erfgoed",
-        "toekomst",
-        "historisch",
-        "restauratie",
-        "opknap",
-        "projectleider",
-        "allebei",
-        "krommeniedijk",
-        "gekreg",
-        "bestemming"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:ea9f298eda",
-      "soort": "agenda",
-      "kop": "Lichtjesavond in Zaandijk",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0.23,
-      "Kp": 0.23,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "lichtjesavond"
-      ],
-      "bewijs": []
-    },
-    {
       "key": "a:1c7531cdd2",
       "soort": "agenda",
       "kop": "Babel Cinema: Barbara Buser",
@@ -1035,9 +958,9 @@
       "dagen": 0,
       "bronnen": 0,
       "ankers": [
+        "barbara",
         "buser",
         "cinema",
-        "barbara",
         "babel",
         "pioner",
         "sustainability",
@@ -1086,8 +1009,8 @@
         "geheim",
         "sessi",
         "delegatiebesluit",
-        "vergaderzal",
         "algemen",
+        "vergaderzal",
         "verbrakking",
         "veiligheidsplan",
         "vergaderavond"
@@ -1270,6 +1193,64 @@
         "vuister"
       ],
       "bewijs": []
+    },
+    {
+      "key": "a:0c7d0fb79c",
+      "soort": "agenda",
+      "kop": "Sinterklaasfeest in De Vuister",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "vuister",
+        "sinterklasfest"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "a:5dd43fb620",
+      "soort": "agenda",
+      "kop": "Tim Kroezen",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "kroez"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "a:1d8547d302",
+      "soort": "agenda",
+      "kop": "Tis hier Geen Hotel 3",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "hotel",
+        "drenth",
+        "liesker",
+        "tishiergenhotel"
+      ],
+      "bewijs": []
     }
   ],
   "formule": {
@@ -1317,208 +1298,6 @@
     "aiPerVerzoek": 6
   },
   "dagen": {
-    "2026-11-18": {
-      "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-11-18-bbd5c0": {
-        "kop": "Stroomstoring in Zaandam",
-        "S": 0.66,
-        "route": "piek",
-        "K": 0.96,
-        "n": 5,
-        "bronnen": 2
-      },
-      "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-11-18-75cfc9": {
-        "kop": "Stroomstoring in Zaandam",
-        "S": 0.52,
-        "route": "piek",
-        "K": 0.82,
-        "n": 5,
-        "bronnen": 2
-      },
-      "n:https://www.stroomstoringkaart.nl/storing/2026/krommenie-2026-11-18-faa512": {
-        "kop": "Stroomstoring in Krommenie",
-        "S": 0.43,
-        "route": "piek",
-        "K": 0.79,
-        "n": 3,
-        "bronnen": 2
-      },
-      "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/593d6a59-4139-4b53-b3f6-9f52ba69d796": {
-        "kop": "Implementatie nieuw metronetwerk en maatregelen",
-        "S": 0.36,
-        "route": "aanhoudend",
-        "K": 0.64,
-        "n": 2,
-        "bronnen": 1
-      },
-      "n:https://www.stroomstoringkaart.nl/storing/2026/broek-in-waterland-2026-11-18-ace54d": {
-        "kop": "Stroomstoring in Broek in Waterland",
-        "S": 0.33,
-        "route": "aanhoudend",
-        "K": 0.81,
-        "n": 4,
-        "bronnen": 1
-      },
-      "n:https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/PAS_melders_op_Texel_kunnen_natuurvergunning_aanvragen": {
-        "kop": "PAS-melders op Texel kunnen natuurvergunning aanvragen",
-        "S": 0.33,
-        "route": "aanhoudend",
-        "K": 0.37,
-        "n": 1,
-        "bronnen": 1
-      },
-      "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-11-18-3fba32": {
-        "kop": "Stroomstoring in Zaandam",
-        "S": 0.33,
-        "route": "aanhoudend",
-        "K": 0.81,
-        "n": 4,
-        "bronnen": 1
-      },
-      "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-11-18-c7f109": {
-        "kop": "Stroomstoring in Zaandam",
-        "S": 0.32,
-        "route": "aanhoudend",
-        "K": 0.81,
-        "n": 4,
-        "bronnen": 1
-      },
-      "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-11-18-a694ec": {
-        "kop": "Stroomstoring in Zaandam",
-        "S": 0.32,
-        "route": "aanhoudend",
-        "K": 0.81,
-        "n": 4,
-        "bronnen": 1
-      },
-      "n:https://www.stroomstoringkaart.nl/storing/2026/broek-in-waterland-2026-11-18-293fb9": {
-        "kop": "Stroomstoring in Broek in Waterland",
-        "S": 0.32,
-        "route": "aanhoudend",
-        "K": 0.8,
-        "n": 4,
-        "bronnen": 1
-      },
-      "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-11-18-4d1b99": {
-        "kop": "Stroomstoring in Zaandam",
-        "S": 0.32,
-        "route": "aanhoudend",
-        "K": 0.8,
-        "n": 4,
-        "bronnen": 1
-      },
-      "n:https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Zo_brengen_natuurherstel_en_samenwerking_vergunningen_op_Texel_dichterbij": {
-        "kop": "Zo brengen natuurherstel en samenwerking vergunningen op Texel dichterbij",
-        "S": 0.29,
-        "route": "aanhoudend",
-        "K": 0.36,
-        "n": 1,
-        "bronnen": 1
-      },
-      "n:https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Kruispunt_Wibautstraat_Thorbeckeweg_N516_in_Zaandam_4_maanden_dicht_wegens_werkzaamheden": {
-        "kop": "Kruispunt Wibautstraat/Thorbeckeweg (N516) in Zaandam 4 maanden dicht wegens werkzaamheden",
-        "S": 0.24,
-        "route": "aanhoudend",
-        "K": 0.59,
-        "n": 3,
-        "bronnen": 1
-      },
-      "a:a0100eb92c": {
-        "kop": "Molens openen deuren ter ere van 80 jaar UNESCO",
-        "S": 0.13,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/d39bb1f7-1061-4d1c-8ee5-da7a05ef8d09": {
-        "kop": "Schriftelijke inspraak agenda-initiatief Evenementen op de Hemkade en het Hembrugterrein",
-        "S": 0.11,
-        "route": "aanhoudend",
-        "K": 0.35,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:aea0d9f918": {
-        "kop": "Last onder bestuursdwang sluiting bedrijfspand Rak 39 te Westzaan",
-        "S": 0.1,
-        "route": "aanhoudend",
-        "K": 0.16,
-        "n": 2,
-        "bronnen": 1
-      },
-      "a:adb796eec6": {
-        "kop": "Sluiting woning Nienke van Hichtumstraat 4 te Zaandam",
-        "S": 0.09,
-        "route": "aanhoudend",
-        "K": 0.16,
-        "n": 1,
-        "bronnen": 1
-      },
-      "n:https://zoek.officielebekendmakingen.nl/gmb-2026-535233.html": {
-        "kop": "Beschikking saneringsevaluatie - Zeeheldenbuurt, Wormerveer",
-        "S": 0.09,
-        "route": "aanhoudend",
-        "K": 0.4,
-        "n": 1,
-        "bronnen": 1
-      },
-      "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/9021ddc7-6cd7-4561-89b1-6a77b3c564a3": {
-        "kop": "Kennisgeving wethouder Groenewoud: persbericht warmtenet Krommenie",
-        "S": 0.08,
-        "route": "aanhoudend",
-        "K": 0.15,
-        "n": 1,
-        "bronnen": 1
-      },
-      "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/93fa08b9-02ff-4a71-9a81-625b73c0c95f": {
-        "kop": "Brief aan omwonenden Saendenborch",
-        "S": 0.07,
-        "route": "aanhoudend",
-        "K": 0.33,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:ce4ae67b87": {
-        "kop": "Maling Academie Najaar 2026 - Schrijf u in!!",
-        "S": 0.06,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:4b9ea65ea4": {
-        "kop": "Maling Academie Najaar 2026 - Schrijf u in!!",
-        "S": 0.06,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:df64e6f44d": {
-        "kop": "Zaanstad Beraad",
-        "S": 0.06,
-        "route": "aanhoudend",
-        "K": 0.13,
-        "n": 2,
-        "bronnen": 1
-      },
-      "a:4e43e184bd": {
-        "kop": "Raadsvergadering",
-        "S": 0.03,
-        "route": "aanhoudend",
-        "K": 0.14,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:e26813c04c": {
-        "kop": "Geweigerde huisvestingsvergunning Klipperstraat 37 te Zaandam - Microsoft Teams",
-        "S": 0.03,
-        "route": "aanhoudend",
-        "K": 0.15,
-        "n": 2,
-        "bronnen": 1
-      }
-    },
     "2026-11-19": {
       "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-11-18-bbd5c0": {
         "kop": "Stroomstoring in Zaandam",
@@ -4141,6 +3920,208 @@
         "S": 0.02,
         "route": "aanhoudend",
         "K": 0.04,
+        "n": 1,
+        "bronnen": 1
+      }
+    },
+    "2026-12-02": {
+      "a:053eab63f6": {
+        "kop": "Regioraad",
+        "S": 0.58,
+        "route": "aanhoudend",
+        "K": 0.6,
+        "n": 9,
+        "bronnen": 3
+      },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/be99a1b2-447b-460a-bf7f-3d32d7af8589": {
+        "kop": "Motie verworpen: Volg de visie op participatie, ook voor de Zaanse Schans",
+        "S": 0.41,
+        "route": "aanhoudend",
+        "K": 0.71,
+        "n": 4,
+        "bronnen": 2
+      },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/092e1f4c-2aa8-468e-be97-c9b019f08f6d": {
+        "kop": "Motie verworpen: vrijwillig blijft vrijwillig",
+        "S": 0.35,
+        "route": "aanhoudend",
+        "K": 0.82,
+        "n": 2,
+        "bronnen": 1
+      },
+      "a:aea0d9f918": {
+        "kop": "Last onder bestuursdwang sluiting bedrijfspand Rak 39 te Westzaan",
+        "S": 0.32,
+        "route": "aanhoudend",
+        "K": 0.32,
+        "n": 9,
+        "bronnen": 1
+      },
+      "a:522df7bca5": {
+        "kop": "Sinterklaas-Kerst Bingo",
+        "S": 0.25,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 3,
+        "bronnen": 1
+      },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/aa4d222f-e2fc-4fa9-b8a0-062cba136ad4": {
+        "kop": "Motie verworpen: verplichte participatie bij afwijkende bouwplannen",
+        "S": 0.2,
+        "route": "aanhoudend",
+        "K": 0.62,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:0ab37c4d5c": {
+        "kop": "Boban Braspenning",
+        "S": 0.14,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:04822ca725": {
+        "kop": "Jaap Schipperlezing | De winnaars van de Jonge Maaskantprijs 2026!",
+        "S": 0.13,
+        "route": "aanhoudend",
+        "K": 0.19,
+        "n": 1,
+        "bronnen": 1
+      },
+      "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/e06ae510-c26b-4cdd-a336-a3cd63625878": {
+        "kop": "Implementatie nieuw metronetwerk en maatregelenpakket",
+        "S": 0.13,
+        "route": "aanhoudend",
+        "K": 1,
+        "n": 2,
+        "bronnen": 1
+      },
+      "a:567263ea05": {
+        "kop": "Winterse vaartocht door het Wormer- en Jisperveld",
+        "S": 0.12,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:013c8c7800": {
+        "kop": "Winter bij de Poelboerderij",
+        "S": 0.11,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:3773e103de": {
+        "kop": "Rondleiding over het Hembrugterrein",
+        "S": 0.1,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/12b3e6b9-ccf3-4ec6-a4f7-1acde9f73908": {
+        "kop": "Motie verworpen: Kies voor leefbaarheid en daarom tegen erfgoedstatus schootsvelden",
+        "S": 0.1,
+        "route": "aanhoudend",
+        "K": 0.35,
+        "n": 1,
+        "bronnen": 1
+      },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/e24741ff-6abd-493a-8f8e-5b25e6b62082": {
+        "kop": "Motie aangenomen: Herziene Participatieverordening",
+        "S": 0.07,
+        "route": "aanhoudend",
+        "K": 0.14,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:462a1ee306": {
+        "kop": "Zaanstad Beraad",
+        "S": 0.07,
+        "route": "aanhoudend",
+        "K": 0.26,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:3616a13544": {
+        "kop": "Sinterklaasmuseum Westzaan",
+        "S": 0.06,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:860bf35798": {
+        "kop": "Tegen verkeersbesluit 10407261 plaatsen laadpaal locatie Saendelverlaan Assendelft",
+        "S": 0.05,
+        "route": "aanhoudend",
+        "K": 0.31,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:e38b5e1899": {
+        "kop": "Last onder dwangsom m.b.t. schuttingen locatie Fluitekruidweg 1 Zaandam",
+        "S": 0.05,
+        "route": "aanhoudend",
+        "K": 0.16,
+        "n": 1,
+        "bronnen": 1
+      },
+      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Noord_Hollandse_gemeenten_bieden_samen_95_procent_van_gevraagde_opvangplekken_voor_de_spreidingswet_aan": {
+        "kop": "Noord-Hollandse gemeenten bieden samen 95 procent van gevraagde opvangplekken voor de spreidingswet aan",
+        "S": 0.04,
+        "route": "aanhoudend",
+        "K": 0.17,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:e694b9a1f5": {
+        "kop": "Sluiting woning i.v.m. overtreding Opiumwet Parkrijklaan 101 te Assendelft",
+        "S": 0.03,
+        "route": "aanhoudend",
+        "K": 0.16,
+        "n": 2,
+        "bronnen": 1
+      },
+      "a:1e60368618": {
+        "kop": "United We Shine",
+        "S": 0.02,
+        "route": "aanhoudend",
+        "K": 0.04,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:0918079e80": {
+        "kop": "Garage Uitverkoop",
+        "S": 0.02,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:d168d461ce": {
+        "kop": "Maling Academie Najaar 2026 - Schrijf u in!!",
+        "S": 0.02,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:a33fc39dc9": {
+        "kop": "EXTRA DATUM VOOR Maling Academie Najaar 2026",
+        "S": 0.02,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:17ea10e19c": {
+        "kop": "Invordering dwangsom m.b.t. locatie Kopermolenstraat 44 te Zaandam",
+        "S": 0.02,
+        "route": "aanhoudend",
+        "K": 0.15,
         "n": 1,
         "bronnen": 1
       }
