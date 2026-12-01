@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-01T14:00:53.228Z",
+  "gegenereerdOp": "2026-12-01T14:15:28.730Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -597,7 +597,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "3f1afc0fb0-v1",
@@ -14387,49 +14388,6 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "tagVersie": 2
-    },
-    {
-      "id": "e64e2ac147-v1",
-      "groepId": "e64e2ac147",
-      "versie": 1,
-      "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/374d8c39-c41c-4f2b-8da0-549d7ecc9b58",
-      "kop": "Antwoord op schriftelijke vragen: Artikel 51 vragen LZ inzake Eilanden van Hain te Krommenie",
-      "tekst": null,
-      "rubriek": "GEM",
-      "tagBron": "bron",
-      "herkomst": "officieel",
-      "prio": 3,
-      "tijd": "2026-11-17T14:01:27.222Z",
-      "heeftTijd": true,
-      "woorden": 2188,
-      "afgekapt": true,
-      "bronId": "zaanstad-schriftelijke-vragen",
-      "bronNaam": "Gemeente Zaanstad: schriftelijke vragen (iBabs)",
-      "ai": false,
-      "controle": "geen-ai",
-      "eerstGezienOp": "2026-11-17T14:01:26.720Z",
-      "gecontroleerdOp": "2026-11-17T14:01:26.720Z",
-      "bronTitel": "Antwoord op schriftelijke vragen: Artikel 51 vragen LZ inzake Eilanden van Hain te Krommenie",
-      "bronLengte": 14998,
-      "vraag": {
-        "status": "beantwoord",
-        "nummer": "1037",
-        "onderwerp": "Artikel 51 vragen LZ inzake Eilanden van Hain te Krommenie",
-        "datumVraag": "2026-10-22",
-        "datumAntwoord": "2026-11-17",
-        "verwachteAfdoening": "2026-11-26",
-        "raadsleden": [],
-        "steunfractieleden": [
-          "Kuijt, Rosalie"
-        ],
-        "partijen": [
-          "Lokaal Zaans"
-        ],
-        "portefeuillehouders": [
-          "Laan, van der H."
-        ]
-      },
       "tagVersie": 2
     }
   ]

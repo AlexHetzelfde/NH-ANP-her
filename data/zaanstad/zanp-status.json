@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-01T14:00:53.228Z",
+  "gegenereerdOp": "2026-12-01T14:15:28.730Z",
   "alertModus": "log",
   "bronnen": {
     "ibabs-collegeberichten": {
@@ -274,11 +274,11 @@
   "bronnenZonderRubriek": [],
   "gemini": {
     "dag": "2026-12-01",
-    "gebruikt": 31,
+    "gebruikt": 32,
     "wachtTot": null,
     "modellen": {
       "gemini-flash-lite-latest": {
-        "gebruikt": 30,
+        "gebruikt": 31,
         "wachtTot": null
       },
       "gemini-3.1-flash-lite": {
@@ -304,7 +304,7 @@
     },
     "dagcap": 80,
     "runcap": 25,
-    "verzoekenDezeRun": 2
+    "verzoekenDezeRun": 1
   },
   "clusterBeslissingen": {
     "1fffd00f47|5c0d0b11cc": {
@@ -542,10 +542,10 @@
       "inAfwachting": 0
     },
     "berichten": {
-      "nieuw": 1,
+      "nieuw": 0,
       "update": 0,
       "opnieuw": 0,
-      "ongewijzigd": 6,
+      "ongewijzigd": 0,
       "seed": 0
     },
     "cluster": {
@@ -565,12 +565,12 @@
       "onzeker": 0
     },
     "agendaSignalering": {
-      "nieuw": 1,
-      "metSignaal": 1,
+      "nieuw": 0,
+      "metSignaal": 0,
       "zonderSignaal": 0,
       "wachtendVooraf": 0,
-      "aanAI": 1,
-      "klaar": 1,
+      "aanAI": 0,
+      "klaar": 0,
       "punten": 0,
       "verledenGefilterd": 0,
       "teruggezet": 0,
@@ -594,13 +594,13 @@
           "fouten": []
         },
         "zaanstad-nieuws": {
-          "gevonden": 14,
-          "nieuw": 0,
+          "gevonden": 13,
+          "nieuw": 1,
           "fouten": []
         }
       },
-      "nieuw": 0,
-      "artikelen": 0,
+      "nieuw": 1,
+      "artikelen": 1,
       "artikelFouten": 0
     },
     "prioriteit": {
@@ -610,18 +610,18 @@
       "formule": "v4-22806000",
       "routes": "r1-d3346bca",
       "tekst": {
-        "werklijst": 1,
-        "lokaal": 1,
+        "werklijst": 0,
+        "lokaal": 0,
         "opgehaald": 0,
         "mislukt": 0,
         "uitgesteld": 0
       },
-      "bewijsNieuw": 0,
+      "bewijsNieuw": 1,
       "vergeten": 0,
       "tekstenOpgeruimd": 0,
       "tekstDekkingPct": 100,
       "stukken": 946,
-      "bewijsStukken": 134,
+      "bewijsStukken": 135,
       "kandidaten": 120,
       "metAnker": 119,
       "zonderAnker": 1,
@@ -638,12 +638,12 @@
       },
       "rood": 6,
       "verhalen": {
-        "stukken": 969,
-        "verhalen": 767,
+        "stukken": 970,
+        "verhalen": 768,
         "metMeerStukken": 102,
         "bijgesneden": 0,
         "teGroot": 0,
-        "aiGevraagd": 0,
+        "aiGevraagd": 1,
         "aiBanden": 0,
         "metRoute": 4,
         "nieuwRood": 0,
@@ -671,7 +671,7 @@
     },
     "samengesteld": {
       "modus": "schaduw",
-      "stukken": 80,
+      "stukken": 81,
       "groepen": 1,
       "nieuw": 0,
       "bijgewerkt": 0,
@@ -722,20 +722,6 @@
       "itemsToegevoegd": 0,
       "dossiersVerlopen": 0,
       "dossiersActief": 4
-    },
-    "kwaliteit": {
-      "verzoeken": 1,
-      "berichten": 1,
-      "ok": 0,
-      "analyseOk": 1,
-      "cijfersAfgekeurd": 0,
-      "onvoldoende": 0,
-      "fout": 0,
-      "overgeslagen": 0,
-      "tagAi": 1,
-      "tagTrefwoord": 0,
-      "tagBron": 0,
-      "tagGeen": 0
     }
   }
 }
