@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-01T01:30:39.886Z",
+  "gegenereerdOp": "2026-12-01T01:45:33.619Z",
   "alertModus": "log",
   "bronnen": {
     "ibabs-collegeberichten": {
@@ -15,7 +15,7 @@
       "opeenvolgendFout": 0
     },
     "nh-actueel": {
-      "laatsteScrape": "2026-12-01T01:15:26.371Z",
+      "laatsteScrape": "2026-12-01T01:45:33.619Z",
       "gevonden": 15,
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
@@ -26,8 +26,8 @@
       }
     },
     "nh-cultuur": {
-      "laatsteScrape": "2026-12-01T01:15:26.371Z",
-      "gevonden": 15,
+      "laatsteScrape": "2026-12-01T01:45:33.619Z",
+      "gevonden": 3,
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
       "laatsteFout": {
@@ -84,7 +84,7 @@
       "opeenvolgendFout": 0
     },
     "vervoerregio-overzichten": {
-      "laatsteScrape": "2026-12-01T01:15:26.371Z",
+      "laatsteScrape": "2026-12-01T01:45:33.619Z",
       "gevonden": 1,
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
@@ -95,9 +95,9 @@
       }
     },
     "zaanstad-moties": {
-      "laatsteScrape": "2026-12-01T01:15:26.371Z",
+      "laatsteScrape": "2026-12-01T01:45:33.619Z",
       "gevonden": 0,
-      "opeenvolgendLeeg": 30,
+      "opeenvolgendLeeg": 31,
       "opeenvolgendFout": 0,
       "laatsteFout": {
         "tijd": "2026-11-30T22:15:26.201Z",
@@ -106,13 +106,13 @@
       }
     },
     "zaanstad-camera": {
-      "laatsteScrape": "2026-12-01T01:15:26.371Z",
+      "laatsteScrape": "2026-12-01T01:45:33.619Z",
       "gevonden": 0,
-      "opeenvolgendLeeg": 525,
-      "opeenvolgendFout": 0,
+      "opeenvolgendLeeg": 526,
+      "opeenvolgendFout": 1,
       "laatsteFout": {
-        "tijd": "2026-11-30T20:45:28.075Z",
-        "bericht": "RSS-feed ophalen mislukt: HTTP 504",
+        "tijd": "2026-12-01T01:45:33.619Z",
+        "bericht": "RSS-feed ophalen mislukt: HTTP 403",
         "duurSec": null
       }
     },
@@ -123,9 +123,9 @@
       "opeenvolgendFout": 0
     },
     "zaanstad-schriftelijke-vragen": {
-      "laatsteScrape": "2026-12-01T01:15:26.371Z",
+      "laatsteScrape": "2026-12-01T01:45:33.619Z",
       "gevonden": 0,
-      "opeenvolgendLeeg": 19,
+      "opeenvolgendLeeg": 20,
       "opeenvolgendFout": 0,
       "laatsteFout": {
         "tijd": "2026-12-01T00:15:27.730Z",
@@ -134,7 +134,7 @@
       }
     },
     "DeOrkaan": {
-      "laatsteScrape": "2026-12-01T01:15:26.371Z",
+      "laatsteScrape": "2026-12-01T01:45:33.619Z",
       "gevonden": 12,
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
@@ -145,13 +145,13 @@
       }
     },
     "veiligheidsregio-nieuws": {
-      "laatsteScrape": "2026-12-01T01:15:26.371Z",
+      "laatsteScrape": "2026-12-01T01:45:33.619Z",
       "gevonden": 10,
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0
     },
     "stroomstoringkaart": {
-      "laatsteScrape": "2026-12-01T01:15:26.371Z",
+      "laatsteScrape": "2026-12-01T01:45:33.619Z",
       "gevonden": 1,
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0
@@ -433,7 +433,7 @@
       "nieuw": 0,
       "update": 0,
       "opnieuw": 0,
-      "ongewijzigd": 0,
+      "ongewijzigd": 6,
       "seed": 0
     },
     "cluster": {
