@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-01T09:30:39.216Z",
+  "gegenereerdOp": "2026-12-01T09:45:31.539Z",
   "alertModus": "log",
   "bronnen": {
     "ibabs-collegeberichten": {
@@ -15,9 +15,9 @@
       "opeenvolgendFout": 0
     },
     "nh-actueel": {
-      "laatsteScrape": "2026-12-01T09:15:31.052Z",
+      "laatsteScrape": "2026-12-01T09:45:31.539Z",
       "gevonden": 15,
-      "laatsteSucces": "2026-12-01T09:15:31.052Z",
+      "laatsteSucces": "2026-12-01T09:45:31.539Z",
       "laatsteBericht": {
         "kop": "Noord-Hollandse gemeenten bieden samen 95 procent van gevraagde opvangplekken voor de spreidingswet aan",
         "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Noord_Hollandse_gemeenten_bieden_samen_95_procent_van_gevraagde_opvangplekken_voor_de_spreidingswet_aan",
@@ -32,7 +32,7 @@
       }
     },
     "nh-cultuur": {
-      "laatsteScrape": "2026-12-01T09:15:31.052Z",
+      "laatsteScrape": "2026-12-01T09:45:31.539Z",
       "gevonden": 0,
       "laatsteSucces": "2026-12-01T08:45:28.338Z",
       "laatsteBericht": {
@@ -41,10 +41,10 @@
         "tijd": "2026-11-30T16:50:40.000Z"
       },
       "pogingen": 2,
-      "opeenvolgendLeeg": 1,
-      "opeenvolgendFout": 1,
+      "opeenvolgendLeeg": 2,
+      "opeenvolgendFout": 2,
       "laatsteFout": {
-        "tijd": "2026-12-01T09:15:31.052Z",
+        "tijd": "2026-12-01T09:45:31.539Z",
         "bericht": "time-out na 45.0s bij nh-cultuur",
         "duurSec": 45
       }
@@ -97,9 +97,9 @@
       "opeenvolgendFout": 0
     },
     "vervoerregio-overzichten": {
-      "laatsteScrape": "2026-12-01T09:15:31.052Z",
+      "laatsteScrape": "2026-12-01T09:45:31.539Z",
       "gevonden": 1,
-      "laatsteSucces": "2026-12-01T09:15:31.052Z",
+      "laatsteSucces": "2026-12-01T09:45:31.539Z",
       "laatsteBericht": {
         "kop": "Vervoerplan 2027 Amstelland-Meerlanden (voortgang uitbreiding bushalte Ouderkerk-West)",
         "url": "https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/38786bb0-0b7a-418c-8266-c87d7271ef54",
@@ -114,9 +114,9 @@
       }
     },
     "zaanstad-moties": {
-      "laatsteScrape": "2026-12-01T09:15:31.052Z",
+      "laatsteScrape": "2026-12-01T09:45:31.539Z",
       "gevonden": 0,
-      "opeenvolgendLeeg": 46,
+      "opeenvolgendLeeg": 47,
       "opeenvolgendFout": 0,
       "laatsteFout": {
         "tijd": "2026-11-30T22:15:26.201Z",
@@ -125,9 +125,9 @@
       }
     },
     "zaanstad-camera": {
-      "laatsteScrape": "2026-12-01T09:15:31.052Z",
+      "laatsteScrape": "2026-12-01T09:45:31.539Z",
       "gevonden": 0,
-      "opeenvolgendLeeg": 541,
+      "opeenvolgendLeeg": 542,
       "opeenvolgendFout": 0,
       "laatsteFout": {
         "tijd": "2026-12-01T08:15:38.496Z",
@@ -142,9 +142,9 @@
       "opeenvolgendFout": 0
     },
     "zaanstad-schriftelijke-vragen": {
-      "laatsteScrape": "2026-12-01T09:15:31.052Z",
+      "laatsteScrape": "2026-12-01T09:45:31.539Z",
       "gevonden": 0,
-      "opeenvolgendLeeg": 35,
+      "opeenvolgendLeeg": 36,
       "opeenvolgendFout": 0,
       "laatsteFout": {
         "tijd": "2026-12-01T00:15:27.730Z",
@@ -153,12 +153,12 @@
       }
     },
     "DeOrkaan": {
-      "laatsteScrape": "2026-12-01T09:15:31.052Z",
+      "laatsteScrape": "2026-12-01T09:45:31.539Z",
       "gevonden": 12,
-      "laatsteSucces": "2026-12-01T09:15:31.052Z",
+      "laatsteSucces": "2026-12-01T09:45:31.539Z",
       "laatsteBericht": {
-        "kop": "17 Zaanse PS-kandidaten in Noord-Holland (PvdD & VVD aan kop)",
-        "url": "https://www.deorkaan.nl/17-noord-hollandse-ps-kandidaten/",
+        "kop": "Snoep voor het oog: vijftig tinten roze",
+        "url": "https://www.deorkaan.nl/snoep-voor-het-oog-vijftig-tinten-roze/",
         "tijd": "2026-11-30T23:00:00.000Z"
       },
       "opeenvolgendLeeg": 0,
@@ -170,9 +170,9 @@
       }
     },
     "veiligheidsregio-nieuws": {
-      "laatsteScrape": "2026-12-01T09:15:31.052Z",
+      "laatsteScrape": "2026-12-01T09:45:31.539Z",
       "gevonden": 10,
-      "laatsteSucces": "2026-12-01T09:15:31.052Z",
+      "laatsteSucces": "2026-12-01T09:45:31.539Z",
       "laatsteBericht": {
         "kop": "Brand en stroomstoring in Volendam: samen zorgen voor de veiligheid van bewoners",
         "url": "https://www.veiligheidsregiozaanstreekwaterland.nl/nieuws/nieuwsbericht/artikel/brand-en-stroomstoring-in-volendam-samen-zorgen-voor-de-veiligheid-van-bewoners",
@@ -182,9 +182,9 @@
       "opeenvolgendFout": 0
     },
     "stroomstoringkaart": {
-      "laatsteScrape": "2026-12-01T09:15:31.052Z",
+      "laatsteScrape": "2026-12-01T09:45:31.539Z",
       "gevonden": 5,
-      "laatsteSucces": "2026-12-01T09:15:31.052Z",
+      "laatsteSucces": "2026-12-01T09:45:31.539Z",
       "laatsteBericht": {
         "kop": "Stroomstoring in Landsmeer",
         "url": "https://www.stroomstoringkaart.nl/storing/2026/landsmeer-2026-12-01-708dca",
@@ -203,11 +203,11 @@
   "bronnenZonderRubriek": [],
   "gemini": {
     "dag": "2026-12-01",
-    "gebruikt": 7,
+    "gebruikt": 9,
     "wachtTot": null,
     "modellen": {
       "gemini-flash-lite-latest": {
-        "gebruikt": 7,
+        "gebruikt": 9,
         "wachtTot": null
       },
       "gemini-3.1-flash-lite": {
@@ -229,7 +229,7 @@
     },
     "dagcap": 80,
     "runcap": 25,
-    "verzoekenDezeRun": 0
+    "verzoekenDezeRun": 2
   },
   "clusterBeslissingen": {
     "1fffd00f47|5c0d0b11cc": {
@@ -438,19 +438,19 @@
       "runs": 18
     },
     "2026-12-01": {
-      "verzoeken": 3,
-      "berichten": 3,
+      "verzoeken": 4,
+      "berichten": 4,
       "ok": 1,
-      "analyseOk": 2,
+      "analyseOk": 3,
       "cijfersAfgekeurd": 0,
       "onvoldoende": 0,
       "fout": 0,
       "overgeslagen": 0,
-      "tagAi": 3,
+      "tagAi": 4,
       "tagTrefwoord": 0,
       "tagBron": 0,
       "tagGeen": 0,
-      "runs": 3
+      "runs": 4
     }
   },
   "laatsteRun": {
@@ -467,10 +467,10 @@
       "inAfwachting": 0
     },
     "berichten": {
-      "nieuw": 0,
+      "nieuw": 1,
       "update": 0,
       "opnieuw": 0,
-      "ongewijzigd": 0,
+      "ongewijzigd": 1,
       "seed": 0
     },
     "cluster": {
@@ -490,9 +490,9 @@
       "onzeker": 0
     },
     "agendaSignalering": {
-      "nieuw": 0,
+      "nieuw": 1,
       "metSignaal": 0,
-      "zonderSignaal": 0,
+      "zonderSignaal": 1,
       "wachtendVooraf": 0,
       "aanAI": 0,
       "klaar": 0,
@@ -535,8 +535,8 @@
       "formule": "v4-22806000",
       "routes": "r1-d3346bca",
       "tekst": {
-        "werklijst": 0,
-        "lokaal": 0,
+        "werklijst": 1,
+        "lokaal": 1,
         "opgehaald": 0,
         "mislukt": 0,
         "uitgesteld": 0
@@ -545,7 +545,7 @@
       "vergeten": 0,
       "tekstenOpgeruimd": 0,
       "tekstDekkingPct": 100,
-      "stukken": 924,
+      "stukken": 925,
       "bewijsStukken": 132,
       "kandidaten": 114,
       "metAnker": 114,
@@ -563,14 +563,14 @@
       },
       "rood": 5,
       "verhalen": {
-        "stukken": 948,
-        "verhalen": 755,
+        "stukken": 949,
+        "verhalen": 756,
         "metMeerStukken": 97,
         "bijgesneden": 0,
         "teGroot": 0,
-        "aiGevraagd": 0,
+        "aiGevraagd": 1,
         "aiBanden": 0,
-        "metRoute": 2,
+        "metRoute": 1,
         "nieuwRood": 0,
         "zonderDoel": 0,
         "routeRood": 3
@@ -596,7 +596,7 @@
     },
     "samengesteld": {
       "modus": "schaduw",
-      "stukken": 75,
+      "stukken": 76,
       "groepen": 1,
       "nieuw": 0,
       "bijgewerkt": 0,
@@ -647,6 +647,20 @@
       "itemsToegevoegd": 0,
       "dossiersVerlopen": 0,
       "dossiersActief": 3
+    },
+    "kwaliteit": {
+      "verzoeken": 1,
+      "berichten": 1,
+      "ok": 0,
+      "analyseOk": 1,
+      "cijfersAfgekeurd": 0,
+      "onvoldoende": 0,
+      "fout": 0,
+      "overgeslagen": 0,
+      "tagAi": 1,
+      "tagTrefwoord": 0,
+      "tagBron": 0,
+      "tagGeen": 0
     }
   }
 }
