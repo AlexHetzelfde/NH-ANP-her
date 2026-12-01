@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-01T13:45:28.980Z",
+  "gegenereerdOp": "2026-12-01T14:00:53.228Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -425,7 +425,7 @@
       "ai": false,
       "controle": "geen-ai",
       "eerstGezienOp": "2026-12-01T11:45:27.801Z",
-      "gecontroleerdOp": "2026-12-01T11:45:27.801Z",
+      "gecontroleerdOp": "2026-12-01T14:00:53.228Z",
       "bronTitel": "Stroomstoring in Purmerend",
       "bronLengte": 370,
       "huishoudens": 25,
@@ -538,7 +538,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2026-12-01T09:15:31.052Z",
-      "gecontroleerdOp": "2026-12-01T11:45:27.801Z",
+      "gecontroleerdOp": "2026-12-01T14:00:53.228Z",
       "bronTitel": "Noord-Hollandse gemeenten bieden samen 95 procent van gevraagde opvangplekken voor de spreidingswet aan",
       "bronLengte": 3336,
       "checklist": {
@@ -559,6 +559,45 @@
         "zin": "Noord-Hollandse gemeenten bieden samen 95 procent van gevraagde opvangplekken voor de spreidingswet aan"
       },
       "tagVersie": 2
+    },
+    {
+      "id": "6de7580bd3-v1",
+      "groepId": "6de7580bd3",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/scheefwoners-brandaris-voor-eind-2026-huis-uit/",
+      "kop": "Scheefwoners Brandaris voor eind 2026 huis uit",
+      "tekst": null,
+      "rubriek": "WON",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-11-30T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 323,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-12-01T14:00:53.228Z",
+      "gecontroleerdOp": "2026-12-01T14:00:53.228Z",
+      "bronTitel": "Scheefwoners Brandaris voor eind 2026 huis uit",
+      "bronLengte": 2083,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": 3500000,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true
     },
     {
       "id": "3f1afc0fb0-v1",
@@ -700,7 +739,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-01T11:45:27.801Z",
-      "gecontroleerdOp": "2026-12-01T11:45:27.801Z",
+      "gecontroleerdOp": "2026-12-01T14:00:53.228Z",
       "bronTitel": "De Orkaan in 2 minuten: 1 december 🎧",
       "bronLengte": 315,
       "checklist": {
@@ -952,7 +991,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-01T07:15:30.110Z",
-      "gecontroleerdOp": "2026-12-01T11:45:27.801Z",
+      "gecontroleerdOp": "2026-12-01T14:00:53.228Z",
       "bronTitel": "Na bijna acht jaar geen vaste fouilleergebieden meer in Zaanstad",
       "bronLengte": 5997,
       "checklist": {
@@ -1033,7 +1072,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2026-11-30T15:45:27.557Z",
-      "gecontroleerdOp": "2026-12-01T11:45:27.801Z",
+      "gecontroleerdOp": "2026-12-01T14:00:53.228Z",
       "bronTitel": "Fietstunnel N201 Hoofddorp gesloten voor onderhoud",
       "bronLengte": 1148,
       "checklist": {
@@ -1773,7 +1812,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-11-30T19:15:30.048Z",
-      "gecontroleerdOp": "2026-12-01T11:45:27.801Z",
+      "gecontroleerdOp": "2026-12-01T14:00:53.228Z",
       "bronTitel": "Zaanse Olifantenpaadjes XXX: Wibautstraat, Zaandam",
       "bronLengte": 1647,
       "checklist": {
