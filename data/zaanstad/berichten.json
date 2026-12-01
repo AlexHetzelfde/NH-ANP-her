@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-01T17:15:31.209Z",
+  "gegenereerdOp": "2026-12-01T17:30:39.258Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -406,6 +406,53 @@
   ],
   "berichten": [
     {
+      "id": "32c1a29849-v1",
+      "groepId": "32c1a29849",
+      "versie": 1,
+      "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/2776fbef-8f04-4fb4-b315-7af669be383a",
+      "kop": "DZ en Forum voor Democratie stellen schriftelijke vragen over verbrakking in Polder Westzaan",
+      "tekst": null,
+      "rubriek": "GEM",
+      "tagBron": "bron",
+      "herkomst": "officieel",
+      "prio": 3,
+      "tijd": "2026-12-01T17:30:41.810Z",
+      "heeftTijd": true,
+      "woorden": 840,
+      "afgekapt": true,
+      "bronId": "zaanstad-schriftelijke-vragen",
+      "bronNaam": "Gemeente Zaanstad: schriftelijke vragen (iBabs)",
+      "ai": true,
+      "controle": "cijfers-ok",
+      "eerstGezienOp": "2026-12-01T17:30:39.258Z",
+      "gecontroleerdOp": "2026-12-01T17:30:39.258Z",
+      "bronTitel": "Schriftelijke vragen: Artikel 51 vragen DZ-Forum inzake verbrakking",
+      "bronLengte": 5998,
+      "vraag": {
+        "status": "gesteld",
+        "nummer": "1041",
+        "onderwerp": "Artikel 51 vragen DZ-Forum inzake verbrakking",
+        "datumVraag": "2026-11-30",
+        "datumAntwoord": null,
+        "verwachteAfdoening": "2027-01-05",
+        "raadsleden": [
+          "Jahn, Ingrid",
+          "Kerkhoven, Jos"
+        ],
+        "steunfractieleden": [],
+        "partijen": [
+          "DZ",
+          "Forum voor democratie"
+        ],
+        "portefeuillehouders": [
+          "'t Veer, van J."
+        ]
+      },
+      "persType": {
+        "soort": "overig"
+      }
+    },
+    {
       "id": "219109c615-v2",
       "groepId": "219109c615",
       "versie": 2,
@@ -425,7 +472,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-01T10:45:27.983Z",
-      "gecontroleerdOp": "2026-12-01T15:01:06.092Z",
+      "gecontroleerdOp": "2026-12-01T17:30:39.258Z",
       "bronTitel": "17 (nee! 21!) Zaanse PS-kandidaten Noord-Holland (PvdD, CU & VVD aan kop",
       "bronLengte": 2021,
       "checklist": {
@@ -530,6 +577,45 @@
       "tagVersie": 2
     },
     {
+      "id": "23fbbc3465-v1",
+      "groepId": "23fbbc3465",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/cameratoezicht-elzenstraat-voor-vierde-keer-verlengd/",
+      "kop": "Cameratoezicht Elzenstraat voor vierde keer verlengd",
+      "tekst": null,
+      "rubriek": "GEM",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-11-30T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 249,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-12-01T17:30:39.258Z",
+      "gecontroleerdOp": "2026-12-01T17:30:39.258Z",
+      "bronTitel": "Cameratoezicht Elzenstraat voor vierde keer verlengd",
+      "bronLengte": 1556,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true
+    },
+    {
       "id": "4a47cde300-v1",
       "groepId": "4a47cde300",
       "versie": 1,
@@ -589,7 +675,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-01T15:01:06.092Z",
-      "gecontroleerdOp": "2026-12-01T15:01:06.092Z",
+      "gecontroleerdOp": "2026-12-01T17:30:39.258Z",
       "bronTitel": "Busstakingen donderdag en vrijdag van de baan",
       "bronLengte": 1761,
       "checklist": {
@@ -749,7 +835,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-01T12:45:33.895Z",
-      "gecontroleerdOp": "2026-12-01T15:01:06.092Z",
+      "gecontroleerdOp": "2026-12-01T17:30:39.258Z",
       "bronTitel": "AM hervat werk Eilanden van Hain na vergunning",
       "bronLengte": 4029,
       "checklist": {
@@ -869,7 +955,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-01T10:45:27.983Z",
-      "gecontroleerdOp": "2026-12-01T15:01:06.092Z",
+      "gecontroleerdOp": "2026-12-01T17:30:39.258Z",
       "bronTitel": "Buurtbewoonster: als poller verdwijnt moet Hogendijk echt veiliger",
       "bronLengte": 2850,
       "checklist": {
@@ -909,7 +995,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2026-12-01T10:45:27.983Z",
-      "gecontroleerdOp": "2026-12-01T15:01:06.092Z",
+      "gecontroleerdOp": "2026-12-01T17:30:39.258Z",
       "bronTitel": "Implementatie nieuw metronetwerk en maatregelenpakket",
       "bronLengte": 5998,
       "checklist": {
