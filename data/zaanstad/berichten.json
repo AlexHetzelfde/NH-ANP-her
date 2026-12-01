@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-01T14:45:28.757Z",
+  "gegenereerdOp": "2026-12-01T15:01:06.092Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -456,7 +456,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-01T10:45:27.983Z",
-      "gecontroleerdOp": "2026-12-01T12:45:33.895Z",
+      "gecontroleerdOp": "2026-12-01T15:01:06.092Z",
       "bronTitel": "17 (nee! 21!) Zaanse PS-kandidaten Noord-Holland (PvdD, CU & VVD aan kop",
       "bronLengte": 2021,
       "checklist": {
@@ -559,6 +559,45 @@
         "zin": "Noord-Hollandse gemeenten bieden samen 95 procent van gevraagde opvangplekken voor de spreidingswet aan"
       },
       "tagVersie": 2
+    },
+    {
+      "id": "be5d02d2f2-v1",
+      "groepId": "be5d02d2f2",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/busstakingen-donderdag-en-vrijdag-van-de-baan/",
+      "kop": "Busstakingen donderdag en vrijdag van de baan",
+      "tekst": null,
+      "rubriek": "VER",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-11-30T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 284,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-12-01T15:01:06.092Z",
+      "gecontroleerdOp": "2026-12-01T15:01:06.092Z",
+      "bronTitel": "Busstakingen donderdag en vrijdag van de baan",
+      "bronLengte": 1761,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": 13000,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true
     },
     {
       "id": "6de7580bd3-v1",
@@ -700,7 +739,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-01T12:45:33.895Z",
-      "gecontroleerdOp": "2026-12-01T12:45:33.895Z",
+      "gecontroleerdOp": "2026-12-01T15:01:06.092Z",
       "bronTitel": "AM hervat werk Eilanden van Hain na vergunning",
       "bronLengte": 4029,
       "checklist": {
@@ -820,7 +859,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-01T10:45:27.983Z",
-      "gecontroleerdOp": "2026-12-01T12:45:33.895Z",
+      "gecontroleerdOp": "2026-12-01T15:01:06.092Z",
       "bronTitel": "Buurtbewoonster: als poller verdwijnt moet Hogendijk echt veiliger",
       "bronLengte": 2850,
       "checklist": {
@@ -860,7 +899,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2026-12-01T10:45:27.983Z",
-      "gecontroleerdOp": "2026-12-01T12:45:33.895Z",
+      "gecontroleerdOp": "2026-12-01T15:01:06.092Z",
       "bronTitel": "Implementatie nieuw metronetwerk en maatregelenpakket",
       "bronLengte": 5998,
       "checklist": {
@@ -1032,7 +1071,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2026-11-30T16:15:28.188Z",
-      "gecontroleerdOp": "2026-12-01T12:45:33.895Z",
+      "gecontroleerdOp": "2026-12-01T15:01:06.092Z",
       "bronTitel": "Onderhoud busbaan Nieuw-Vennep loopt door tot 14 december",
       "bronLengte": 1623,
       "checklist": {
@@ -1853,7 +1892,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-11-30T15:15:28.487Z",
-      "gecontroleerdOp": "2026-12-01T12:45:33.895Z",
+      "gecontroleerdOp": "2026-12-01T15:01:06.092Z",
       "bronTitel": "Zaanstad wacht bezwaarprocedure niet af: poller definitief gezakt",
       "bronLengte": 5998,
       "checklist": {
