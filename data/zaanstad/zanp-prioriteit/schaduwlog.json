@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-01T00:00:50.874Z",
+  "gegenereerdOp": "2026-12-01T00:15:27.730Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -10,8 +10,8 @@
     "formule": "v4-22806000",
     "routes": "r1-d3346bca",
     "tekst": {
-      "werklijst": 0,
-      "lokaal": 0,
+      "werklijst": 1,
+      "lokaal": 1,
       "opgehaald": 0,
       "mislukt": 0,
       "uitgesteld": 0
@@ -20,10 +20,10 @@
     "vergeten": 0,
     "tekstenOpgeruimd": 0,
     "tekstDekkingPct": 100,
-    "stukken": 917,
+    "stukken": 918,
     "bewijsStukken": 132,
-    "kandidaten": 108,
-    "metAnker": 108,
+    "kandidaten": 109,
+    "metAnker": 109,
     "zonderAnker": 0,
     "afgelast": 0,
     "dubbel": 0,
@@ -38,7 +38,7 @@
     },
     "rood": 5,
     "verhalen": {
-      "stukken": 940,
+      "stukken": 941,
       "verhalen": 751,
       "metMeerStukken": 97,
       "bijgesneden": 0,
@@ -56,8 +56,8 @@
       "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/be99a1b2-447b-460a-bf7f-3d32d7af8589",
       "soort": "nieuws",
       "kop": "Motie verworpen: Volg de visie op participatie, ook voor de Zaanse Schans",
-      "S": 0.44,
-      "Sa": 0.44,
+      "S": 0.43,
+      "Sa": 0.43,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.73,
@@ -276,6 +276,33 @@
           "c": 0.63,
           "plek": "intro",
           "titel": "Zaanstad wil vrijwillige bijdragen voor Zaanse Schans"
+        }
+      ]
+    },
+    {
+      "key": "n:https://www.stroomstoringkaart.nl/storing/2026/middenbeemster-2026-12-01-89e007",
+      "soort": "nieuws",
+      "kop": "Stroomstoring in Middenbeemster",
+      "S": 0.18,
+      "Sa": 0.18,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.8,
+      "Kp": 0.62,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "middenbemster",
+        "randwijklan"
+      ],
+      "bewijs": [
+        {
+          "bron": "nh-actueel",
+          "datum": "2026-11-24T13:12:03.000Z",
+          "c": 0.96,
+          "plek": "kop",
+          "titel": "Werkzaamheden aan viaduct N244 bij Middenbeemster starten in augustus"
         }
       ]
     },
@@ -1135,28 +1162,6 @@
         "muziekfanat",
         "connectie",
         "crowd"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:3542317e51",
-      "soort": "agenda",
-      "kop": "De Fabriek: Amélie - 25th Anniversary -",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "ameli",
-        "anniversary",
-        "poulain",
-        "parijs",
-        "montmartr"
       ],
       "bewijs": []
     }
@@ -3881,6 +3886,14 @@
         "n": 1,
         "bronnen": 1
       },
+      "n:https://www.stroomstoringkaart.nl/storing/2026/middenbeemster-2026-12-01-89e007": {
+        "kop": "Stroomstoring in Middenbeemster",
+        "S": 0.18,
+        "route": "aanhoudend",
+        "K": 0.8,
+        "n": 1,
+        "bronnen": 1
+      },
       "a:0ab37c4d5c": {
         "kop": "Boban Braspenning",
         "S": 0.15,
@@ -4019,14 +4032,6 @@
       },
       "a:1c7531cdd2": {
         "kop": "Babel Cinema: Barbara Buser",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:ccd628496c": {
-        "kop": "Beth & Flo",
         "S": 0,
         "route": "geen",
         "K": 0,
