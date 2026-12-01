@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-01T15:30:44.922Z",
+  "gegenereerdOp": "2026-12-01T15:45:28.129Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -588,7 +588,8 @@
         "huishoudens": 50,
         "piek": 200,
         "percentage": 25
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "4a47cde300-v1",
@@ -627,7 +628,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "be5d02d2f2-v1",
@@ -14459,44 +14461,6 @@
       },
       "checklistBron": "patroon",
       "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "1f52726dfd-v1",
-      "groepId": "1f52726dfd",
-      "versie": 1,
-      "url": "https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Kruispunt_Wibautstraat_Thorbeckeweg_N516_in_Zaandam_4_maanden_dicht_wegens_werkzaamheden",
-      "kop": "Kruispunt Wibautstraat/Thorbeckeweg (N516) in Zaandam 4 maanden dicht wegens werkzaamheden",
-      "tekst": null,
-      "rubriek": "VER",
-      "tagBron": "trefwoord",
-      "herkomst": "officieel",
-      "prio": 3,
-      "tijd": "2026-11-17T15:43:55.000Z",
-      "heeftTijd": true,
-      "woorden": 414,
-      "afgekapt": false,
-      "bronId": "nh-actueel",
-      "bronNaam": "Provincie Noord-Holland — Actueel",
-      "ai": false,
-      "controle": null,
-      "eerstGezienOp": "2026-11-17T16:00:51.834Z",
-      "gecontroleerdOp": "2026-11-18T22:00:53.211Z",
-      "bronTitel": "Kruispunt Wibautstraat/Thorbeckeweg (N516) in Zaandam 4 maanden dicht wegens werkzaamheden",
-      "bronLengte": 2776,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "patroon",
       "tagVersie": 2
     }
   ]
