@@ -38,6 +38,7 @@ const path = require("path");
 const cheerio = require("cheerio");
 const { knipStrekking } = require("./moties-tekst");
 const { oorzaakTekst } = require("../basis/hulpmiddelen");
+const { meldGelezen } = require("../basis/leesverslag");
 
 let pdfParse;
 try {
@@ -387,6 +388,7 @@ async function scrapeMoties(bron) {
   }
 
   const moties = rijen.map(parseRij).filter((m) => m.id && m.titel);
+  meldGelezen(bron.id, moties.length); // lijst gelezen, vóór het filter op vergaderdatum, type en "al bekend"
   const stats = { lijst: moties.length, buitenVenster: 0, amendement: 0, bekend: 0, zonderUitslag: 0, nietGestemd: 0, mislukt: 0, nieuw: 0 };
 
   const inVenster = [];

@@ -48,6 +48,7 @@ const cheerio = require("cheerio");
 const { bouwLijstBody, parseerNlDatum } = require("./ibabs");
 const { parseerDetail, leesPdfTekst } = require("./ibabs-dashboard");
 const { oorzaakTekst, vandaagAmsterdam, dagVerschil, kalenderdagAmsterdam } = require("../basis/hulpmiddelen");
+const { meldGelezen } = require("../basis/leesverslag");
 
 let pdfParse;
 try {
@@ -454,6 +455,7 @@ async function scrapeSchriftelijkeVragen(bron) {
   }
 
   const vragen = ruweRijen.map((rij) => parseRij(rij, basisUrl)).filter((v) => v.id && v.onderwerp);
+  meldGelezen(bron.id, vragen.length); // lijst gelezen, vóór het filter op venster en "al bekend"
   const stats = { lijst: vragen.length, bekend: 0, buitenVenster: 0, nieuw: 0, antwoord: 0, mislukt: 0 };
 
   const zonderDatum = vragen.filter((v) => !v.datumVraag).length;

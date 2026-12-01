@@ -50,6 +50,11 @@ function maakIssueTekst(b, { runLink } = {}) {
     `- Laatste poging: ${tijdTekst(b.laatsteScrape)}`,
     `- Achter elkaar: ${b.opeenvolgendFout} fout(en), ${b.opeenvolgendLeeg} keer leeg`
   );
+  if (b.meldtLijst) {
+    regels.push(
+      `- Lijst voor het laatst gelezen: ${tijdTekst(b.laatsteLijstGelezen)}; bij de laatste poging ${b.gezien || 0} rij(en) gezien; ${b.opeenvolgendZonderLijst || 0} keer achter elkaar geen enkele rij`
+    );
+  }
   if (b.url) regels.push(`- Bron: ${b.url}`);
   if (b.laatsteBericht && b.laatsteBericht.kop) {
     regels.push("", `**Laatste goede bericht:** ${b.laatsteBericht.url ? `[${b.laatsteBericht.kop}](${b.laatsteBericht.url})` : b.laatsteBericht.kop} (${tijdTekst(b.laatsteBericht.tijd)}). Staat de bron zelf wel nieuwer nieuws? Dan ziet onze scraper het niet meer.`);

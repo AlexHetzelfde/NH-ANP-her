@@ -27,6 +27,7 @@ const MAX_DOCUMENT_TEKST_LENGTE = 15000;
 const REQUEST_TIMEOUT_MS = 15_000;
 
 const { binnenLeeftijdsgrens, MAX_LEEFTIJD_DAGEN, oorzaakTekst } = require("../basis/hulpmiddelen");
+const { meldGelezen } = require("../basis/leesverslag");
 
 let pdfParse;
 try {
@@ -159,6 +160,7 @@ async function scrapeIbabs(bron) {
   const alleBerichten = rijen
     .map((rij) => normaliseerRij(rij, bron, config))
     .filter((b) => b.titel);
+  meldGelezen(bron.id, alleBerichten.length); // lijst gelezen, vóór het filter op leeftijd
 
   const zonderDatum = alleBerichten.filter((b) => !b.gepubliceerdOp);
   if (zonderDatum.length > 0) {

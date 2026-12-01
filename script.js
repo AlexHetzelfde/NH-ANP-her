@@ -755,7 +755,8 @@ function bronKaartHtml(b) {
   const kan = b.kan || {};
   const feiten = [];
   feiten.push(["Sinds", formatteerDatum(b.sinds)]);
-  feiten.push(["Laatst goed opgehaald", b.laatsteSucces ? formatteerDatum(b.laatsteSucces) : "onbekend (nog niet bijgehouden)"]);
+  feiten.push(["Laatst goed opgehaald", b.meldtLijst ? (b.laatsteLijstGelezen ? formatteerDatum(b.laatsteLijstGelezen) : "nog nooit gelukt (sinds de lijstcontrole)") : b.laatsteSucces ? formatteerDatum(b.laatsteSucces) : "onbekend (nog niet bijgehouden)"]);
+  if (b.meldtLijst) feiten.push(["Rijen in de lijst (laatste poging)", String(b.gezien || 0)]);
   feiten.push(["Laatste poging", formatteerDatum(b.laatsteScrape)]);
   const lb = b.laatsteBericht;
   const berichtHtml = lb && lb.kop

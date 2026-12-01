@@ -30,6 +30,7 @@ const fs = require("fs");
 const path = require("path");
 const cheerio = require("cheerio");
 const { oorzaakTekst, kalenderdagAmsterdam, vandaagAmsterdam } = require("../basis/hulpmiddelen");
+const { meldGelezen } = require("../basis/leesverslag");
 const { bouwReeksen, locatieNaam, plaatsUit, soortVanTitel, volgendeDagVan } = require("../verwerking/camera-reeks");
 
 // Zelfde map als gedeeld.js (hier niet geïmporteerd: gedeeld.js laadt het register, dat deze scraper).
@@ -228,6 +229,7 @@ async function scrapeCamera(bron) {
   let feed = [];
   try {
     feed = leesFeed(await haalTekst(bron.url));
+    meldGelezen(bron.id, feed.length); // de feed is gelezen: ook zonder nieuwe besluiten werkt de bron
   } catch (fout) {
     console.error(`[${bron.id}] RSS-feed ophalen mislukt: ${fout.message}${oorzaakTekst(fout)}`);
   }

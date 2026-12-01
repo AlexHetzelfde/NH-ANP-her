@@ -30,6 +30,7 @@
 
 const cheerio = require("cheerio");
 const { binnenLeeftijdsgrens, vandaagAmsterdam, oorzaakTekst } = require("../basis/hulpmiddelen");
+const { meldGelezen } = require("../basis/leesverslag");
 
 let pdfParse;
 try {
@@ -337,6 +338,7 @@ async function verrijkMetDetail(item, bron) {
 async function scrapeIbabsDashboard(bron) {
   const html = await haalOp(bron.url);
   const rijen = parseerDashboard(html, bron.url);
+  meldGelezen(bron.id, rijen.length); // dashboard gelezen, vóór het filter op leeftijd
   console.log(`[${bron.id}] ${rijen.length} rij(en) in het dashboard.`);
 
   const onleesbaar = rijen.filter((r) => !r.gepubliceerdOp);

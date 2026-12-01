@@ -6,8 +6,14 @@
 //
 // Let op: een bron die steeds niets oplevert wordt minder vaak opgehaald (zie bronInterval in
 // zanp.js). "3 keer achter elkaar" kan dus dagen duren. Aanpassen kan hieronder.
+//
+// Twee manieren om te oordelen:
+//  - Bronnen die hun lijst melden (tellers.meldtLijst, zie basis/leesverslag.js): "geen nieuws" is
+//    gezond zolang de scraper rijen in de lijst blijft zien. Stuk wordt het pas bij fouten, of als
+//    de lijst zelf niet meer te lezen is (geen enkele rij).
+//  - Alle andere bronnen: het aantal lege scrapes achter elkaar, met rustige bronnen apart.
 
-const { classificeer } = require("./classificeer");
+const { classificeer, CATEGORIEEN } = require("./classificeer");
 const { korteFout } = require("./voorbeeld");
 
 const FOUT_STUK = 3; // aantal fouten achter elkaar vanaf waar een bron "stuk" heet
@@ -15,6 +21,10 @@ const LEEG = {
   normaal: { letOp: 3, stuk: 10 }, // aantal lege scrapes achter elkaar
   rustig: { letOp: 14, stuk: 30 }, // rustige bronnen en agenda's publiceren nu eenmaal weinig
 };
+// Bronnen die hun lijst melden (basis/leesverslag.js): daar gaat het niet om nieuws maar om de vraag
+// of de scraper de lijst nog kan lezen. Een lijst zonder één rij is nooit "rustig": de pagina of het
+// rapport is veranderd, of de scraper kwam er niet meer bij. Daarom één drempel, ook voor rustige bronnen.
+const LIJST = { letOp: 3, stuk: 10 }; // aantal scrapes achter elkaar zonder één gelezen rij
 
 // Geeft { status, reden }. status: "gezond", "letop", "stuk" of "onbekend".
 // reden is null bij een gezonde bron, anders { categorie, tekst, tijdelijk, nu?, hint? }.
@@ -31,6 +41,24 @@ function beoordeelBron({ tellers, bron }) {
     return {
       status: fouten >= FOUT_STUK ? "stuk" : "letop",
       reden: { ...c, nu: korteFout(laatsteFout.bericht), aantal: fouten },
+    };
+  }
+  // Bron die zijn lijst meldt: "geen nieuws" is hier gewoon gezond. Alleen een lijst zonder rijen niet.
+  if (tellers.meldtLijst === true) {
+    const zonderLijst = Number(tellers.opeenvolgendZonderLijst) || 0;
+    if (zonderLijst < LIJST.letOp) return { status: "gezond", reden: null };
+    const c = CATEGORIEEN["lijst-leeg"];
+    const hint = laatsteFout ? classificeer(laatsteFout.bericht) : null;
+    return {
+      status: zonderLijst >= LIJST.stuk ? "stuk" : "letop",
+      reden: {
+        categorie: "lijst-leeg",
+        tekst: c.tekst,
+        tijdelijk: c.tijdelijk,
+        aantal: zonderLijst,
+        ...(tellers.laatsteLijstGelezen ? { laatsteLijstGelezen: tellers.laatsteLijstGelezen } : {}),
+        ...(hint && hint.categorie !== "onbekend" ? { hint: { categorie: hint.categorie, tekst: hint.tekst, bericht: korteFout(laatsteFout.bericht), tijd: laatsteFout.tijd || null } } : {}),
+      },
     };
   }
   if (leeg >= drempel.letOp) {
@@ -51,4 +79,4 @@ function beoordeelBron({ tellers, bron }) {
   return { status: "gezond", reden: null };
 }
 
-module.exports = { beoordeelBron, FOUT_STUK, LEEG };
+module.exports = { beoordeelBron, FOUT_STUK, LEEG, LIJST };

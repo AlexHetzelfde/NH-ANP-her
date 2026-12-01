@@ -64,6 +64,15 @@ function bouwBronstatus({ bronnen, status, vorige, records, nu, kan = standaardK
       gevonden: tellers.gevonden || 0,
       opeenvolgendLeeg: tellers.opeenvolgendLeeg || 0,
       opeenvolgendFout: tellers.opeenvolgendFout || 0,
+      // Alleen bij bronnen die hun lijst melden: kon de scraper de lijst lezen, los van of er nieuws was?
+      ...(tellers.meldtLijst === true
+        ? {
+            meldtLijst: true,
+            gezien: tellers.gezien || 0,
+            laatsteLijstGelezen: tellers.laatsteLijstGelezen || null,
+            opeenvolgendZonderLijst: tellers.opeenvolgendZonderLijst || 0,
+          }
+        : {}),
       laatsteBericht: tellers.laatsteBericht || voorbeeldUitRecords(records, bron.id) || null,
       kan: oordeel === "gezond" || oordeel === "onbekend" ? null : kan(bron),
     };

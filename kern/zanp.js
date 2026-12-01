@@ -67,6 +67,7 @@ const {
 const gedeeld = require("./basis/gedeeld");
 const wire = require("./ai/wire");
 const runlog = require("./basis/runlog");
+const leesverslag = require("./basis/leesverslag");
 const bronstatus = require("./bronstatus");
 const { classificeer } = require("./bronstatus/classificeer");
 const { kiesVoorbeeld } = require("./bronstatus/voorbeeld");
@@ -463,6 +464,7 @@ async function draai(deps = {}) {
   // Twee bronnen van informatie: opFout (scrapen gooide een fout of liep op de tijdslimiet)
   // en de console.error-regels van de scrapers zelf (die vangen hun eigen fout vaak op).
   const scrapeFouten = new Map(); // bron-id -> { bericht, duurSec }
+  leesverslag.vergeetGelezen(teScrapen.map((b) => b.id)); // meldingen "lijst gelezen" beginnen elke run leeg
   const { resultaat: ruwe, regelsPerBron: scraperFouten } = teScrapen.length
     ? await vangBronFouten(new Set(teScrapen.map((b) => b.id)), () =>
         scrape(teScrapenEffectief, {
@@ -500,6 +502,7 @@ async function draai(deps = {}) {
       scraperFouten.delete(id);
       pogingenPerBron.set(id, 2);
     }
+    leesverslag.vergeetGelezen(ids);
     const tweede = await vangBronFouten(ids, () =>
       scrape(herprobeer, {
         parallel: SCRAPE_PARALLEL,
@@ -544,13 +547,27 @@ async function draai(deps = {}) {
     else if (gevonden > 0 && eigen && eigen.length) meldingenMetBerichten.push({ id: bron.id, gevonden, bericht: eigen[0] });
   }
 
+  const lijstGezien = {}; // bron-id -> aantal rijen dat de scraper in de lijst zag (alleen bronnen die dat melden)
   for (const bron of teScrapen) {
     const vorig = status.bronnen[bron.id] || {};
     const gevonden = gevondenPerBron[bron.id] || 0;
     const fout = foutPerBron.get(bron.id);
+    // Kon de scraper de lijst lezen? Dat staat los van de vraag of er nieuws was (zie basis/leesverslag.js).
+    // Geen melding (fout, time-out, lege pagina) telt als 0 rijen.
+    const meldtLijst = leesverslag.meldtLijst(bron.type);
+    const gezien = meldtLijst ? leesverslag.neemGelezen(bron.id) || 0 : 0;
+    if (meldtLijst) lijstGezien[bron.id] = gezien;
     status.bronnen[bron.id] = {
       laatsteScrape: nu.toISOString(),
       gevonden,
+      ...(meldtLijst
+        ? {
+            meldtLijst: true,
+            gezien,
+            ...(gezien > 0 ? { laatsteLijstGelezen: nu.toISOString() } : vorig.laatsteLijstGelezen ? { laatsteLijstGelezen: vorig.laatsteLijstGelezen } : {}),
+            opeenvolgendZonderLijst: gezien > 0 ? 0 : (vorig.opeenvolgendZonderLijst || 0) + 1,
+          }
+        : {}),
       // Voor de bronstatus (kern/bronstatus): wanneer het voor het laatst werkte, en met welk bericht.
       // Het bericht blijft bewaard ook als het uit berichten.json is verlopen.
       ...(gevonden > 0
@@ -579,6 +596,8 @@ async function draai(deps = {}) {
   runLog.tel("bronnen", "fout", foutPerBron.size);
   runLog.tel("bronnen", "leegZonderFout", leegZonderFout.length);
   runLog.zet("bronnen", "leegZonderFoutLijst", leegZonderFout);
+  // Van bronnen die hun lijst melden: hoeveel rijen zag de scraper? 0 = de lijst is niet gelezen.
+  runLog.zet("bronnen", "lijstGezien", lijstGezien);
   for (const [id, f] of foutPerBron) {
     if (/^time-?out/i.test(f.bericht)) runLog.tel("bronnen", "timeOut");
     const duur = f.duurSec != null ? ` na ${f.duurSec}s` : "";

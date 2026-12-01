@@ -51,7 +51,7 @@ alleen die aan.
 
 | Map | Inhoud |
 |---|---|
-| `basis/` | de basis die alles gebruikt: `gemeenten.js` (leest `gemeenten/` en bepaalt `data/<gemeente>/`), `gedeeld.js` (scrapen, effectieve bron), `hulpmiddelen.js` (gedeelde functies), `runlog.js` (logboek per run), `rubrieken.js` (instellingen per bron) |
+| `basis/` | de basis die alles gebruikt: `gemeenten.js` (leest `gemeenten/` en bepaalt `data/<gemeente>/`), `gedeeld.js` (scrapen, effectieve bron), `hulpmiddelen.js` (gedeelde functies), `runlog.js` (logboek per run), `leesverslag.js` (scrapers melden hoeveel rijen ze in de lijst zagen), `rubrieken.js` (instellingen per bron) |
 | `scrapers/` | één bestand per brontype (iBabs, RSS, WordPress, TenderNed, moties, camera, stroomstoringen, ...). `scraper-register.js` koppelt een `type` aan zijn scraper |
 | `ai/` | `gemini.js` (alle Gemini-aanroepen, modellen, quotum), `wire.js` (maakt `berichten.json` en `agenda.json`, met de AI-koppen), `agenda-ai.js` (de AI-kant van de agenda-signalering), `brontrouw.js` (klopt de AI-tekst met de bron?), `spelling.js` |
 | `verwerking/` | berichten verwerken zonder AI: `tags.js`, `koppel.js`, `agenda-regels.js`, `agenda-poort.js` (de poort: staat er een toekomstige datum in?), `aanbesteding-regels.js`, `camera-reeks.js`, `patronen.js`, `tekstarchief.js`, `tekstopschoning.js` |
@@ -98,7 +98,7 @@ en is te zien op de tab **Bronstatus** van de website.
 | Onderdeel | Doet |
 |---|---|
 | `classificeer.js` | zet een foutmelding om in een categorie (time-out, serverfout, geblokkeerd, verdwenen, dns, leeg, ...) en zegt of een nieuwe poging zin heeft |
-| `beoordeel.js` | status per bron: **gezond**, **let op** of **stuk**. Drempels bovenaan het bestand: 3 fouten achter elkaar is stuk; lege scrapes 3 / 10 (rustige bronnen en agenda's 14 / 30) |
+| `beoordeel.js` | status per bron: **gezond**, **let op** of **stuk**. Drempels bovenaan het bestand: 3 fouten achter elkaar is stuk; lege scrapes 3 / 10 (rustige bronnen en agenda's 14 / 30). Bronnen die hun lijst melden (zie `basis/leesverslag.js`) worden niet op lege scrapes beoordeeld maar op het kunnen lezen van de lijst: geen enkele rij 3 / 10 scrapes achter elkaar |
 | `voorbeeld.js` | het laatste goede bericht en een korte, schone versie van de foutmelding. Het laatste goede bericht staat ook in `zanp-status.json`, zodat het blijft bestaan als het uit `berichten.json` is verlopen |
 | `index.js` | `bouwBronstatus()`, aangeroepen aan het eind van `zanp.js`. Bepaalt ook per bron wat je ermee kunt (`kan.herstellen`, `kan.verwijderen`), met `bron-verwijderbaar.js` |
 | `melding.js` | losse stap na de run: samenvatting op de Actions-pagina, een issue "Bron kapot: <id>" per kapotte bron, en een herstelpoging |

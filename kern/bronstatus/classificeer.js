@@ -15,6 +15,7 @@ const CATEGORIEEN = {
   dns: { tekst: "Het adres van de site bestaat niet (meer).", tijdelijk: false },
   certificaat: { tekst: "Het beveiligingscertificaat van de site klopt niet.", tijdelijk: false },
   leeg: { tekst: "De site antwoordde, maar er werd niets gevonden. De opbouw van de pagina is misschien veranderd.", tijdelijk: false },
+  "lijst-leeg": { tekst: "De site antwoordde, maar de scraper zag geen enkele rij in de lijst. De opbouw van de pagina of het rapport is waarschijnlijk veranderd.", tijdelijk: false },
   onbekend: { tekst: "Het ophalen mislukte om een reden die we niet herkennen.", tijdelijk: false },
 };
 
