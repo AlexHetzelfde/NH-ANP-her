@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-01T13:27:31.030Z",
+  "gegenereerdOp": "2026-12-01T13:30:41.928Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -515,7 +515,8 @@
       "persType": {
         "soort": "uitkomst",
         "zin": "De rechtbank komt in deze uitspraak tot het oordeel dat het college de omgevingsvergunning mocht verlenen."
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "b050c09c38-v1",
@@ -596,7 +597,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "554e10b31f-v1",

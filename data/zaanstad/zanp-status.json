@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-01T13:27:31.030Z",
+  "gegenereerdOp": "2026-12-01T13:30:41.928Z",
   "alertModus": "log",
   "bronnen": {
     "ibabs-collegeberichten": {
@@ -274,7 +274,7 @@
   "bronnenZonderRubriek": [],
   "gemini": {
     "dag": "2026-12-01",
-    "gebruikt": 28,
+    "gebruikt": 29,
     "wachtTot": null,
     "modellen": {
       "gemini-flash-lite-latest": {
@@ -296,11 +296,15 @@
       "gemini-3.6-flash": {
         "gebruikt": 0,
         "wachtTot": null
+      },
+      "gemini-3-flash-preview": {
+        "gebruikt": 1,
+        "wachtTot": null
       }
     },
     "dagcap": 80,
     "runcap": 25,
-    "verzoekenDezeRun": 5
+    "verzoekenDezeRun": 1
   },
   "clusterBeslissingen": {
     "1fffd00f47|5c0d0b11cc": {
@@ -526,9 +530,9 @@
   },
   "laatsteRun": {
     "agenda": {
-      "nieuw": 11,
-      "bijgewerkt": 111,
-      "behouden": 48,
+      "nieuw": 0,
+      "bijgewerkt": 0,
+      "behouden": 170,
       "verdwenen": 0,
       "verlopen": 0,
       "uitBerichten": 43,
@@ -538,10 +542,10 @@
       "inAfwachting": 0
     },
     "berichten": {
-      "nieuw": 2,
+      "nieuw": 0,
       "update": 0,
       "opnieuw": 0,
-      "ongewijzigd": 3,
+      "ongewijzigd": 0,
       "seed": 0
     },
     "cluster": {
@@ -555,18 +559,18 @@
     },
     "alerts": 0,
     "stroomOpgelost": {
-      "gecontroleerd": 1,
-      "opgelost": 1,
+      "gecontroleerd": 0,
+      "opgelost": 0,
       "teOud": 0,
       "onzeker": 0
     },
     "agendaSignalering": {
-      "nieuw": 2,
-      "metSignaal": 1,
-      "zonderSignaal": 1,
+      "nieuw": 0,
+      "metSignaal": 0,
+      "zonderSignaal": 0,
       "wachtendVooraf": 0,
-      "aanAI": 1,
-      "klaar": 1,
+      "aanAI": 0,
+      "klaar": 0,
       "punten": 0,
       "verledenGefilterd": 0,
       "teruggezet": 0,
@@ -606,9 +610,9 @@
       "formule": "v4-22806000",
       "routes": "r1-d3346bca",
       "tekst": {
-        "werklijst": 13,
-        "lokaal": 1,
-        "opgehaald": 5,
+        "werklijst": 7,
+        "lokaal": 0,
+        "opgehaald": 0,
         "mislukt": 7,
         "uitgesteld": 0
       },
@@ -626,20 +630,20 @@
       "tau": 0.5,
       "besluit": {
         "boven": 1,
-        "wacht": 1,
+        "wacht": 0,
         "onderdrukt": 0,
         "veto": 0,
-        "nieuwRood": 0,
+        "nieuwRood": 1,
         "noodrem": false
       },
-      "rood": 5,
+      "rood": 6,
       "verhalen": {
         "stukken": 968,
         "verhalen": 767,
         "metMeerStukken": 101,
         "bijgesneden": 0,
         "teGroot": 0,
-        "aiGevraagd": 2,
+        "aiGevraagd": 0,
         "aiBanden": 0,
         "metRoute": 4,
         "nieuwRood": 0,
@@ -667,7 +671,7 @@
     },
     "samengesteld": {
       "modus": "schaduw",
-      "stukken": 80,
+      "stukken": 79,
       "groepen": 1,
       "nieuw": 0,
       "bijgewerkt": 0,
@@ -705,33 +709,19 @@
       "fouten": 0
     },
     "dossiers": {
-      "stubsNieuw": 1,
+      "stubsNieuw": 0,
       "stubsVerlopen": 0,
       "stubsTotaal": 519,
       "verhalen": 478,
-      "kandidaten": 1,
-      "aiControles": 1,
+      "kandidaten": 0,
+      "aiControles": 0,
       "aiJa": 0,
-      "aiNee": 1,
+      "aiNee": 0,
       "aiFout": 0,
       "nieuweDossiers": 0,
       "itemsToegevoegd": 0,
       "dossiersVerlopen": 0,
       "dossiersActief": 4
-    },
-    "kwaliteit": {
-      "verzoeken": 2,
-      "berichten": 2,
-      "ok": 1,
-      "analyseOk": 1,
-      "cijfersAfgekeurd": 0,
-      "onvoldoende": 0,
-      "fout": 0,
-      "overgeslagen": 0,
-      "tagAi": 2,
-      "tagTrefwoord": 0,
-      "tagBron": 0,
-      "tagGeen": 0
     }
   }
 }
