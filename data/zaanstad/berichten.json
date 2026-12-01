@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-01T15:45:28.129Z",
+  "gegenereerdOp": "2026-12-01T16:00:50.662Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -557,37 +557,6 @@
       "persType": {
         "soort": "uitkomst",
         "zin": "Noord-Hollandse gemeenten bieden samen 95 procent van gevraagde opvangplekken voor de spreidingswet aan"
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "f606d10448-v1",
-      "groepId": "f606d10448",
-      "versie": 1,
-      "url": "https://www.stroomstoringkaart.nl/storing/2026/volendam-2026-12-01-85182b",
-      "kop": "Stroomstoring in Volendam",
-      "tekst": null,
-      "rubriek": "112",
-      "tagBron": "bron",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-12-01T07:41:00.000Z",
-      "heeftTijd": true,
-      "woorden": 49,
-      "afgekapt": false,
-      "bronId": "stroomstoringkaart",
-      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
-      "ai": false,
-      "controle": "geen-ai",
-      "eerstGezienOp": "2026-12-01T15:30:44.922Z",
-      "gecontroleerdOp": "2026-12-01T15:30:44.922Z",
-      "bronTitel": "Stroomstoring in Volendam",
-      "bronLengte": 378,
-      "huishoudens": 50,
-      "ernst": {
-        "huishoudens": 50,
-        "piek": 200,
-        "percentage": 25
       },
       "tagVersie": 2
     },

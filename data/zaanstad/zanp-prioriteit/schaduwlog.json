@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-01T15:45:28.129Z",
+  "gegenereerdOp": "2026-12-01T16:00:50.662Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -17,13 +17,13 @@
       "uitgesteld": 0
     },
     "bewijsNieuw": 0,
-    "vergeten": 0,
+    "vergeten": 19,
     "tekstenOpgeruimd": 0,
     "tekstDekkingPct": 100,
-    "stukken": 948,
+    "stukken": 929,
     "bewijsStukken": 136,
-    "kandidaten": 121,
-    "metAnker": 120,
+    "kandidaten": 120,
+    "metAnker": 119,
     "zonderAnker": 1,
     "afgelast": 0,
     "dubbel": 0,
@@ -161,8 +161,8 @@
       "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/092e1f4c-2aa8-468e-be97-c9b019f08f6d",
       "soort": "nieuws",
       "kop": "Motie verworpen: vrijwillig blijft vrijwillig",
-      "S": 0.36,
-      "Sa": 0.36,
+      "S": 0.35,
+      "Sa": 0.35,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.83,
@@ -603,7 +603,6 @@
       "ankers": [
         "toekomstbeld",
         "analys",
-        "radzal",
         "grondstoffenplan",
         "centrum",
         "vergaderzal",
@@ -891,6 +890,35 @@
       ]
     },
     {
+      "key": "a:a33fc39dc9",
+      "soort": "agenda",
+      "kop": "EXTRA DATUM VOOR Maling Academie Najaar 2026",
+      "S": 0.02,
+      "Sa": 0.02,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0,
+      "Kp": 0,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "maling",
+        "academi",
+        "najar",
+        "extra"
+      ],
+      "bewijs": [
+        {
+          "bron": "zaanstad-kalender",
+          "datum": "2026-11-05T04:00:52.742Z",
+          "c": 0.64,
+          "plek": "intro",
+          "titel": "Workshop: Participatie bij opvanglocaties en Hoe ga je om met emoties bij participatie"
+        }
+      ]
+    },
+    {
       "key": "a:17ea10e19c",
       "soort": "agenda",
       "kop": "Invordering dwangsom m.b.t. locatie Kopermolenstraat 44 te Zaandam",
@@ -1057,7 +1085,6 @@
         "andelhouder",
         "geheim",
         "sessi",
-        "radzal",
         "verbrakking",
         "delegatiebesluit",
         "vergaderzal",
@@ -1180,27 +1207,6 @@
         "ostpol",
         "chung",
         "shakespear"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:a33fc39dc9",
-      "soort": "agenda",
-      "kop": "EXTRA DATUM VOOR Maling Academie Najaar 2026",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "maling",
-        "academi",
-        "najar",
-        "extra"
       ],
       "bewijs": []
     },
