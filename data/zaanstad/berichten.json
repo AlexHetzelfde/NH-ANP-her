@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-02T06:15:28.122Z",
+  "gegenereerdOp": "2026-12-02T06:30:37.899Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -405,6 +405,66 @@
     }
   ],
   "berichten": [
+    {
+      "id": "807e9879ba-v1",
+      "groepId": "807e9879ba",
+      "versie": 1,
+      "url": "https://www.stroomstoringkaart.nl/storing/2026/den-ilp-2026-12-02-b67682",
+      "kop": "Stroomstoring in Den Ilp en Purmerland",
+      "tekst": null,
+      "rubriek": "112",
+      "tagBron": "bron",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-02T05:50:00.000Z",
+      "heeftTijd": true,
+      "woorden": 52,
+      "afgekapt": false,
+      "bronId": "stroomstoringkaart",
+      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
+      "ai": false,
+      "controle": "geen-ai",
+      "eerstGezienOp": "2026-12-02T06:30:37.899Z",
+      "gecontroleerdOp": "2026-12-02T06:30:37.899Z",
+      "bronTitel": "Stroomstoring in Den Ilp en Purmerland",
+      "bronLengte": 350,
+      "huishoudens": 50,
+      "ernst": {
+        "huishoudens": 50,
+        "piek": 200,
+        "percentage": 25
+      }
+    },
+    {
+      "id": "18c1e724bb-v1",
+      "groepId": "18c1e724bb",
+      "versie": 1,
+      "url": "https://www.stroomstoringkaart.nl/storing/2026/den-ilp-2026-12-02-ca2cac",
+      "kop": "Stroomstoring in Den Ilp en Purmerland",
+      "tekst": null,
+      "rubriek": "112",
+      "tagBron": "bron",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-02T05:49:00.000Z",
+      "heeftTijd": true,
+      "woorden": 52,
+      "afgekapt": false,
+      "bronId": "stroomstoringkaart",
+      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
+      "ai": false,
+      "controle": "geen-ai",
+      "eerstGezienOp": "2026-12-02T06:30:37.899Z",
+      "gecontroleerdOp": "2026-12-02T06:30:37.899Z",
+      "bronTitel": "Stroomstoring in Den Ilp en Purmerland",
+      "bronLengte": 350,
+      "huishoudens": 50,
+      "ernst": {
+        "huishoudens": 50,
+        "piek": 200,
+        "percentage": 25
+      }
+    },
     {
       "id": "32c1a29849-v1",
       "groepId": "32c1a29849",
