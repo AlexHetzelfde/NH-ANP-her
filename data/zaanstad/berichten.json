@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-02T12:00:47.849Z",
+  "gegenereerdOp": "2026-12-02T12:15:30.739Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -620,7 +620,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "b75fdbc724-v1",
@@ -14403,45 +14404,6 @@
         "inRegio": false
       },
       "checklistBron": "ai",
-      "tagVersie": 2
-    },
-    {
-      "id": "8e442b6b76-v2",
-      "groepId": "8e442b6b76",
-      "versie": 2,
-      "url": "https://www.deorkaan.nl/giftige-struiken-op-speelplaats-de-dorpsakker-zaanstad-de-meeste-kinderen-eten-niet-zomaar-bladeren/",
-      "kop": "Giftige struiken bij De Dorpsakker, Zaanstad: ‘meeste kinderen eten niet zomaar bladeren’ 🎧",
-      "tekst": null,
-      "rubriek": "ALG",
-      "tagBron": "geen",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-18T12:00:53.900Z",
-      "heeftTijd": true,
-      "woorden": 898,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": null,
-      "eerstGezienOp": "2026-11-18T12:00:53.900Z",
-      "gecontroleerdOp": "2026-11-18T20:00:46.532Z",
-      "bronTitel": "Giftige struiken bij De Dorpsakker, Zaanstad: ‘meeste kinderen eten niet zomaar bladeren’ 🎧",
-      "bronLengte": 5872,
-      "checklist": {
-        "gevaar": true,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": true,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "patroon",
-      "alleenAgenda": true,
       "tagVersie": 2
     }
   ]
