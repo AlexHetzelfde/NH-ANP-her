@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-02T07:15:30.448Z",
+  "gegenereerdOp": "2026-12-02T07:30:41.365Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -406,6 +406,36 @@
   ],
   "berichten": [
     {
+      "id": "88123c8e8d-v1",
+      "groepId": "88123c8e8d",
+      "versie": 1,
+      "url": "https://www.stroomstoringkaart.nl/storing/2026/amsterdam-2026-12-02-25c903",
+      "kop": "Stroomstoring in Amsterdam en Jisp",
+      "tekst": null,
+      "rubriek": "112",
+      "tagBron": "bron",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-02T06:55:00.000Z",
+      "heeftTijd": true,
+      "woorden": 55,
+      "afgekapt": false,
+      "bronId": "stroomstoringkaart",
+      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
+      "ai": false,
+      "controle": "geen-ai",
+      "eerstGezienOp": "2026-12-02T07:30:41.365Z",
+      "gecontroleerdOp": "2026-12-02T07:30:41.365Z",
+      "bronTitel": "Stroomstoring in Amsterdam en Jisp",
+      "bronLengte": 397,
+      "huishoudens": 100,
+      "ernst": {
+        "huishoudens": 100,
+        "piek": 200,
+        "percentage": 50
+      }
+    },
+    {
       "id": "807e9879ba-v1",
       "groepId": "807e9879ba",
       "versie": 1,
@@ -466,6 +496,45 @@
         "percentage": 25
       },
       "tagVersie": 2
+    },
+    {
+      "id": "66771daeeb-v1",
+      "groepId": "66771daeeb",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/na-bijna-vier-eeuwen-olie-en-vet-terrein-crok-laan-verkocht/",
+      "kop": "Na bijna vier eeuwen olie en vet: terrein Crok & Laan verkocht",
+      "tekst": null,
+      "rubriek": "WON",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-01T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 907,
+      "afgekapt": true,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-12-02T07:30:41.365Z",
+      "gecontroleerdOp": "2026-12-02T07:30:41.365Z",
+      "bronTitel": "Na bijna vier eeuwen olie en vet: terrein Crok & Laan verkocht",
+      "bronLengte": 5999,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": true,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": 300000000,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true
     },
     {
       "id": "32c1a29849-v1",
@@ -739,7 +808,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-01T15:30:44.922Z",
-      "gecontroleerdOp": "2026-12-02T05:30:38.715Z",
+      "gecontroleerdOp": "2026-12-02T07:30:41.365Z",
       "bronTitel": "Merel Kan: het Droste-effect van Krommeniedijk",
       "bronLengte": 2610,
       "checklist": {
@@ -859,7 +928,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-01T13:27:31.030Z",
-      "gecontroleerdOp": "2026-12-02T05:30:38.715Z",
+      "gecontroleerdOp": "2026-12-02T07:30:41.365Z",
       "bronTitel": "Gewonde en aanhouding bij botsing Industrieweg Wormerveer",
       "bronLengte": 1270,
       "checklist": {
@@ -899,7 +968,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-01T13:15:28.155Z",
-      "gecontroleerdOp": "2026-12-02T05:30:38.715Z",
+      "gecontroleerdOp": "2026-12-02T07:30:41.365Z",
       "bronTitel": "Andy en Melisa opnieuw bij Aldi in Assendelft",
       "bronLengte": 1040,
       "checklist": {
@@ -1019,7 +1088,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-01T11:15:28.143Z",
-      "gecontroleerdOp": "2026-12-02T05:30:38.715Z",
+      "gecontroleerdOp": "2026-12-02T07:30:41.365Z",
       "bronTitel": "Mini-fototijdreis: begraafplaats Oostknollendam",
       "bronLengte": 633,
       "checklist": {

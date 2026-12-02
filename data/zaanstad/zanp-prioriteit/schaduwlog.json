@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-02T07:15:30.448Z",
+  "gegenereerdOp": "2026-12-02T07:30:41.365Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -10,9 +10,9 @@
     "formule": "v4-22806000",
     "routes": "r1-d3346bca",
     "tekst": {
-      "werklijst": 0,
-      "lokaal": 0,
-      "opgehaald": 0,
+      "werklijst": 2,
+      "lokaal": 1,
+      "opgehaald": 1,
       "mislukt": 0,
       "uitgesteld": 0
     },
@@ -20,10 +20,10 @@
     "vergeten": 0,
     "tekstenOpgeruimd": 0,
     "tekstDekkingPct": 100,
-    "stukken": 915,
+    "stukken": 917,
     "bewijsStukken": 136,
-    "kandidaten": 124,
-    "metAnker": 123,
+    "kandidaten": 125,
+    "metAnker": 124,
     "zonderAnker": 1,
     "afgelast": 0,
     "dubbel": 0,
@@ -38,12 +38,12 @@
     },
     "rood": 6,
     "verhalen": {
-      "stukken": 962,
-      "verhalen": 762,
+      "stukken": 964,
+      "verhalen": 764,
       "metMeerStukken": 102,
       "bijgesneden": 0,
       "teGroot": 0,
-      "aiGevraagd": 0,
+      "aiGevraagd": 2,
       "aiBanden": 0,
       "metRoute": 2,
       "nieuwRood": 0,
@@ -181,8 +181,8 @@
         "schan",
         "correspondentieadre",
         "inschr",
-        "toegankelijk",
-        "bestursopdracht"
+        "bestursopdracht",
+        "toegankelijk"
       ],
       "bewijs": [
         {
@@ -510,8 +510,7 @@
         "koude",
         "orlog",
         "munitiefabriek",
-        "militair",
-        "industri"
+        "militair"
       ],
       "bewijs": [
         {
@@ -876,7 +875,8 @@
       "ankers": [
         "maling",
         "academi",
-        "najar"
+        "najar",
+        "extra"
       ],
       "bewijs": [
         {

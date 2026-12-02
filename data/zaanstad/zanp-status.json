@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-02T07:15:30.448Z",
+  "gegenereerdOp": "2026-12-02T07:30:41.365Z",
   "alertModus": "log",
   "bronnen": {
     "ibabs-collegeberichten": {
@@ -29,9 +29,9 @@
       "opeenvolgendFout": 0
     },
     "nh-actueel": {
-      "laatsteScrape": "2026-12-02T07:00:51.070Z",
+      "laatsteScrape": "2026-12-02T07:30:41.365Z",
       "gevonden": 15,
-      "laatsteSucces": "2026-12-02T07:00:51.070Z",
+      "laatsteSucces": "2026-12-02T07:30:41.365Z",
       "laatsteBericht": {
         "kop": "Noord-Hollandse gemeenten bieden samen 95 procent van gevraagde opvangplekken voor de spreidingswet aan",
         "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Noord_Hollandse_gemeenten_bieden_samen_95_procent_van_gevraagde_opvangplekken_voor_de_spreidingswet_aan",
@@ -46,13 +46,13 @@
       }
     },
     "nh-cultuur": {
-      "laatsteScrape": "2026-12-02T07:00:51.070Z",
-      "gevonden": 15,
-      "laatsteSucces": "2026-12-02T07:00:51.070Z",
+      "laatsteScrape": "2026-12-02T07:30:41.365Z",
+      "gevonden": 3,
+      "laatsteSucces": "2026-12-02T07:30:41.365Z",
       "laatsteBericht": {
-        "kop": "Noord-Hollandse gemeenten bieden samen 95 procent van gevraagde opvangplekken voor de spreidingswet aan",
-        "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Noord_Hollandse_gemeenten_bieden_samen_95_procent_van_gevraagde_opvangplekken_voor_de_spreidingswet_aan",
-        "tijd": "2026-12-01T09:46:33.000Z"
+        "kop": "Heel Noord-Holland gaat weer schaatsen",
+        "url": "https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Heel_Noord_Holland_gaat_weer_schaatsen",
+        "tijd": "2026-11-26T23:00:00.000Z"
       },
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
@@ -140,13 +140,13 @@
       "opeenvolgendFout": 0
     },
     "vervoerregio-overzichten": {
-      "laatsteScrape": "2026-12-02T07:00:51.070Z",
+      "laatsteScrape": "2026-12-02T07:30:41.365Z",
       "gevonden": 1,
       "meldtLijst": true,
       "gezien": 10,
-      "laatsteLijstGelezen": "2026-12-02T07:00:51.070Z",
+      "laatsteLijstGelezen": "2026-12-02T07:30:41.365Z",
       "opeenvolgendZonderLijst": 0,
-      "laatsteSucces": "2026-12-02T07:00:51.070Z",
+      "laatsteSucces": "2026-12-02T07:30:41.365Z",
       "laatsteBericht": {
         "kop": "Implementatie nieuw metronetwerk en maatregelenpakket",
         "url": "https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/e06ae510-c26b-4cdd-a336-a3cd63625878",
@@ -161,13 +161,14 @@
       }
     },
     "zaanstad-moties": {
-      "laatsteScrape": "2026-12-02T07:00:51.070Z",
+      "laatsteScrape": "2026-12-02T07:30:41.365Z",
       "gevonden": 0,
       "meldtLijst": true,
       "gezien": 500,
-      "laatsteLijstGelezen": "2026-12-02T07:00:51.070Z",
+      "laatsteLijstGelezen": "2026-12-02T07:30:41.365Z",
       "opeenvolgendZonderLijst": 0,
-      "opeenvolgendLeeg": 90,
+      "pogingen": 2,
+      "opeenvolgendLeeg": 91,
       "opeenvolgendFout": 0,
       "laatsteFout": {
         "tijd": "2026-12-01T15:01:06.092Z",
@@ -176,13 +177,13 @@
       }
     },
     "zaanstad-camera": {
-      "laatsteScrape": "2026-12-02T07:00:51.070Z",
+      "laatsteScrape": "2026-12-02T07:30:41.365Z",
       "gevonden": 0,
       "meldtLijst": true,
       "gezien": 85,
-      "laatsteLijstGelezen": "2026-12-02T07:00:51.070Z",
+      "laatsteLijstGelezen": "2026-12-02T07:30:41.365Z",
       "opeenvolgendZonderLijst": 0,
-      "opeenvolgendLeeg": 585,
+      "opeenvolgendLeeg": 586,
       "opeenvolgendFout": 0,
       "laatsteFout": {
         "tijd": "2026-12-02T06:01:03.043Z",
@@ -203,11 +204,11 @@
       "opeenvolgendFout": 0
     },
     "zaanstad-schriftelijke-vragen": {
-      "laatsteScrape": "2026-12-02T07:00:51.070Z",
+      "laatsteScrape": "2026-12-02T07:30:41.365Z",
       "gevonden": 0,
       "meldtLijst": true,
       "gezien": 300,
-      "laatsteLijstGelezen": "2026-12-02T07:00:51.070Z",
+      "laatsteLijstGelezen": "2026-12-02T07:30:41.365Z",
       "opeenvolgendZonderLijst": 0,
       "laatsteSucces": "2026-12-01T17:30:39.258Z",
       "laatsteBericht": {
@@ -215,7 +216,7 @@
         "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/2776fbef-8f04-4fb4-b315-7af669be383a",
         "tijd": "2026-12-01T17:30:41.810Z"
       },
-      "opeenvolgendLeeg": 27,
+      "opeenvolgendLeeg": 28,
       "opeenvolgendFout": 0,
       "laatsteFout": {
         "tijd": "2026-12-01T00:15:27.730Z",
@@ -224,13 +225,13 @@
       }
     },
     "DeOrkaan": {
-      "laatsteScrape": "2026-12-02T07:00:51.070Z",
+      "laatsteScrape": "2026-12-02T07:30:41.365Z",
       "gevonden": 12,
-      "laatsteSucces": "2026-12-02T07:00:51.070Z",
+      "laatsteSucces": "2026-12-02T07:30:41.365Z",
       "laatsteBericht": {
-        "kop": "Het Zaanse voetbalweekend ⚽️ Zaanse ploegen zakken door het ijs🎙",
-        "url": "https://www.deorkaan.nl/het-zaanse-voetbalweekend-%e2%9a%bd%ef%b8%8f-zaanse-ploegen-zakken-door-het-ijs%f0%9f%8e%99/",
-        "tijd": "2026-11-30T23:00:00.000Z"
+        "kop": "Na bijna vier eeuwen olie en vet: terrein Crok & Laan verkocht",
+        "url": "https://www.deorkaan.nl/na-bijna-vier-eeuwen-olie-en-vet-terrein-crok-laan-verkocht/",
+        "tijd": "2026-12-01T23:00:00.000Z"
       },
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
@@ -241,9 +242,9 @@
       }
     },
     "veiligheidsregio-nieuws": {
-      "laatsteScrape": "2026-12-02T07:00:51.070Z",
+      "laatsteScrape": "2026-12-02T07:30:41.365Z",
       "gevonden": 10,
-      "laatsteSucces": "2026-12-02T07:00:51.070Z",
+      "laatsteSucces": "2026-12-02T07:30:41.365Z",
       "laatsteBericht": {
         "kop": "Brand en stroomstoring in Volendam: samen zorgen voor de veiligheid van bewoners",
         "url": "https://www.veiligheidsregiozaanstreekwaterland.nl/nieuws/nieuwsbericht/artikel/brand-en-stroomstoring-in-volendam-samen-zorgen-voor-de-veiligheid-van-bewoners",
@@ -253,13 +254,13 @@
       "opeenvolgendFout": 0
     },
     "stroomstoringkaart": {
-      "laatsteScrape": "2026-12-02T07:00:51.070Z",
-      "gevonden": 2,
-      "laatsteSucces": "2026-12-02T07:00:51.070Z",
+      "laatsteScrape": "2026-12-02T07:30:41.365Z",
+      "gevonden": 3,
+      "laatsteSucces": "2026-12-02T07:30:41.365Z",
       "laatsteBericht": {
-        "kop": "Stroomstoring in Den Ilp en Purmerland",
-        "url": "https://www.stroomstoringkaart.nl/storing/2026/den-ilp-2026-12-02-b67682",
-        "tijd": "2026-12-02T05:50:00.000Z"
+        "kop": "Stroomstoring in Amsterdam en Jisp",
+        "url": "https://www.stroomstoringkaart.nl/storing/2026/amsterdam-2026-12-02-25c903",
+        "tijd": "2026-12-02T06:55:00.000Z"
       },
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0
@@ -280,11 +281,11 @@
   "bronnenZonderRubriek": [],
   "gemini": {
     "dag": "2026-12-01",
-    "gebruikt": 42,
+    "gebruikt": 44,
     "wachtTot": null,
     "modellen": {
       "gemini-flash-lite-latest": {
-        "gebruikt": 41,
+        "gebruikt": 43,
         "wachtTot": null
       },
       "gemini-3.1-flash-lite": {
@@ -310,7 +311,7 @@
     },
     "dagcap": 80,
     "runcap": 25,
-    "verzoekenDezeRun": 0
+    "verzoekenDezeRun": 2
   },
   "clusterBeslissingen": {
     "1fffd00f47|5c0d0b11cc": {
@@ -519,19 +520,19 @@
       "runs": 14
     },
     "2026-12-02": {
-      "verzoeken": 1,
-      "berichten": 1,
+      "verzoeken": 2,
+      "berichten": 2,
       "ok": 0,
-      "analyseOk": 1,
+      "analyseOk": 2,
       "cijfersAfgekeurd": 0,
       "onvoldoende": 0,
       "fout": 0,
       "overgeslagen": 0,
-      "tagAi": 1,
+      "tagAi": 2,
       "tagTrefwoord": 0,
       "tagBron": 0,
       "tagGeen": 0,
-      "runs": 1
+      "runs": 2
     }
   },
   "laatsteRun": {
@@ -548,14 +549,14 @@
       "inAfwachting": 0
     },
     "berichten": {
-      "nieuw": 0,
+      "nieuw": 2,
       "update": 0,
       "opnieuw": 0,
-      "ongewijzigd": 0,
+      "ongewijzigd": 4,
       "seed": 0
     },
     "cluster": {
-      "vergeleken": 231,
+      "vergeleken": 253,
       "automatisch": 0,
       "aiGevraagd": 0,
       "aiJa": 0,
@@ -571,9 +572,9 @@
       "onzeker": 0
     },
     "agendaSignalering": {
-      "nieuw": 0,
+      "nieuw": 1,
       "metSignaal": 0,
-      "zonderSignaal": 0,
+      "zonderSignaal": 1,
       "wachtendVooraf": 0,
       "aanAI": 0,
       "klaar": 0,
@@ -616,9 +617,9 @@
       "formule": "v4-22806000",
       "routes": "r1-d3346bca",
       "tekst": {
-        "werklijst": 0,
-        "lokaal": 0,
-        "opgehaald": 0,
+        "werklijst": 2,
+        "lokaal": 1,
+        "opgehaald": 1,
         "mislukt": 0,
         "uitgesteld": 0
       },
@@ -626,10 +627,10 @@
       "vergeten": 0,
       "tekstenOpgeruimd": 0,
       "tekstDekkingPct": 100,
-      "stukken": 915,
+      "stukken": 917,
       "bewijsStukken": 136,
-      "kandidaten": 124,
-      "metAnker": 123,
+      "kandidaten": 125,
+      "metAnker": 124,
       "zonderAnker": 1,
       "afgelast": 0,
       "dubbel": 0,
@@ -644,12 +645,12 @@
       },
       "rood": 6,
       "verhalen": {
-        "stukken": 962,
-        "verhalen": 762,
+        "stukken": 964,
+        "verhalen": 764,
         "metMeerStukken": 102,
         "bijgesneden": 0,
         "teGroot": 0,
-        "aiGevraagd": 0,
+        "aiGevraagd": 2,
         "aiBanden": 0,
         "metRoute": 2,
         "nieuwRood": 0,
@@ -666,7 +667,7 @@
     },
     "stroomErnst": {
       "rood": 0,
-      "nietRood": 2,
+      "nietRood": 3,
       "onbekend": 0,
       "piek": 200,
       "nieuwePiek": false
@@ -677,8 +678,8 @@
     },
     "samengesteld": {
       "modus": "schaduw",
-      "stukken": 68,
-      "groepen": 0,
+      "stukken": 69,
+      "groepen": 1,
       "nieuw": 0,
       "bijgewerkt": 0,
       "ongewijzigd": 0,
@@ -686,7 +687,7 @@
       "aiGevraagd": 0,
       "aiNee": 0,
       "afgekeurd": 0,
-      "uitgesteld": 0,
+      "uitgesteld": 1,
       "geenAI": 0
     },
     "besluitenlijst": {
@@ -715,10 +716,10 @@
       "fouten": 0
     },
     "dossiers": {
-      "stubsNieuw": 0,
+      "stubsNieuw": 1,
       "stubsVerlopen": 0,
-      "stubsTotaal": 523,
-      "verhalen": 479,
+      "stubsTotaal": 524,
+      "verhalen": 480,
       "kandidaten": 0,
       "aiControles": 0,
       "aiJa": 0,
@@ -728,6 +729,20 @@
       "itemsToegevoegd": 0,
       "dossiersVerlopen": 0,
       "dossiersActief": 4
+    },
+    "kwaliteit": {
+      "verzoeken": 1,
+      "berichten": 1,
+      "ok": 0,
+      "analyseOk": 1,
+      "cijfersAfgekeurd": 0,
+      "onvoldoende": 0,
+      "fout": 0,
+      "overgeslagen": 0,
+      "tagAi": 1,
+      "tagTrefwoord": 0,
+      "tagBron": 0,
+      "tagGeen": 0
     }
   }
 }
