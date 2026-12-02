@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-02T11:00:56.260Z",
+  "gegenereerdOp": "2026-12-02T11:15:39.351Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -444,7 +444,8 @@
       "persType": {
         "soort": "uitkomst",
         "zin": "De provincie Noord-Holland heeft de ontwerp-evaluatie van de Kaderrichtlijn Water vastgesteld en werkt aan een gerichte aanpak voor de periode 2028–2033."
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "97782699b3-v1",
@@ -623,7 +624,8 @@
           "zekerheid": "letterlijk"
         }
       ],
-      "agendapuntenBron": "ai"
+      "agendapuntenBron": "ai",
+      "tagVersie": 2
     },
     {
       "id": "38c8d3d3f2-v1",
