@@ -1,14 +1,14 @@
 {
-  "gegenereerdOp": "2026-12-02T09:15:28.854Z",
+  "gegenereerdOp": "2026-12-02T09:30:40.735Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 967,
-    "verhalen": 766,
-    "metMeerStukken": 102,
+    "stukken": 976,
+    "verhalen": 770,
+    "metMeerStukken": 104,
     "bijgesneden": 0,
     "teGroot": 0,
-    "aiGevraagd": 0,
+    "aiGevraagd": 5,
     "aiBanden": 0,
     "metRoute": 2,
     "nieuwRood": 0,
@@ -754,6 +754,44 @@
       ]
     },
     {
+      "id": "n:https://www.deorkaan.nl/gewapende-beroving-bij-verkoopafspraak-in-krommenie/",
+      "kop": "Gewapende beroving bij verkoopafspraak in Krommenie",
+      "meting": {
+        "stukken": 3,
+        "media": 2,
+        "mediaStukken": 3,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 3,
+        "eerste": "2026-11-26T23:00:00.000Z",
+        "laatste": "2026-12-01T23:00:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/gewapende-beroving-bij-verkoopafspraak-in-krommenie/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-26T23:00:00.000Z",
+          "type": "incident",
+          "titel": "Gewapende beroving bij verkoopafspraak in Krommenie"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/112/gewapende-straatroof-serooskerkestraat-in-krommenie",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-27T09:22:00.000Z",
+          "type": "incident",
+          "titel": "Gewapende straatroof Serooskerkestraat in Krommenie"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/inval-arrestatieteam-na-gewapende-straatroof-en-overvallen-tankstations/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-01T23:00:00.000Z",
+          "type": "incident",
+          "titel": "Inval arrestatieteam na gewapende straatroof en overvallen tankstatio…"
+        }
+      ]
+    },
+    {
       "id": "n:https://www.deorkaan.nl/vuurwerkpost-onderschept-in-wormerveer/",
       "kop": "Vuurwerkpost onderschept in Wormerveer",
       "meting": {
@@ -1109,37 +1147,6 @@
       ]
     },
     {
-      "id": "n:https://www.deorkaan.nl/gewapende-beroving-bij-verkoopafspraak-in-krommenie/",
-      "kop": "Gewapende beroving bij verkoopafspraak in Krommenie",
-      "meting": {
-        "stukken": 2,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 2,
-        "eerste": "2026-11-26T23:00:00.000Z",
-        "laatste": "2026-11-27T09:22:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/gewapende-beroving-bij-verkoopafspraak-in-krommenie/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-26T23:00:00.000Z",
-          "type": "incident",
-          "titel": "Gewapende beroving bij verkoopafspraak in Krommenie"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/112/gewapende-straatroof-serooskerkestraat-in-krommenie",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-27T09:22:00.000Z",
-          "type": "incident",
-          "titel": "Gewapende straatroof Serooskerkestraat in Krommenie"
-        }
-      ]
-    },
-    {
       "id": "n:https://www.deorkaan.nl/twee-roltrappen-station-zaandam-stilgezet-na-ernstig-ongeval-in-amsterdam/",
       "kop": "Twee roltrappen Station Zaandam stilgezet na ernstig ongeval in Amsterdam",
       "meting": {
@@ -1198,6 +1205,37 @@
           "datum": "2026-11-28T14:46:00.000Z",
           "type": null,
           "titel": "Brandweer blust tractor in loods aan Ringweg Zaandam"
+        }
+      ]
+    },
+    {
+      "id": "b:https://www.rodi.nl/zaanstad/nieuws/513720/speelgoed-boeken-en-feestkleding-swapshare-strijkt-neer-in-de-bieb-in-zaandam",
+      "kop": "Speelgoed, boeken en feestkleding: SwapShare strijkt neer in De Bieb in Zaandam",
+      "meting": {
+        "stukken": 2,
+        "media": 2,
+        "mediaStukken": 2,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 2,
+        "eerste": "2026-11-28T08:00:00.000Z",
+        "laatste": "2026-12-02T09:26:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/513720/speelgoed-boeken-en-feestkleding-swapshare-strijkt-neer-in-de-bieb-in-zaandam",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-11-28T08:00:00.000Z",
+          "type": null,
+          "titel": "Speelgoed, boeken en feestkleding: SwapShare strijkt neer in De Bieb…"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/agenda/swapshare-ruilmarkt-in-de-bieb-in-zaandam-op-12-december",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-02T09:26:00.000Z",
+          "type": null,
+          "titel": "SwapShare ruilmarkt in De Bieb in Zaandam op 12 december"
         }
       ]
     }

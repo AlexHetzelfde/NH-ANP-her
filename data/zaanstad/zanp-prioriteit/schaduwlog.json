@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-02T09:15:28.854Z",
+  "gegenereerdOp": "2026-12-02T09:30:40.735Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -10,21 +10,21 @@
     "formule": "v4-22806000",
     "routes": "r1-d3346bca",
     "tekst": {
-      "werklijst": 0,
-      "lokaal": 0,
-      "opgehaald": 0,
+      "werklijst": 15,
+      "lokaal": 8,
+      "opgehaald": 7,
       "mislukt": 0,
       "uitgesteld": 0
     },
-    "bewijsNieuw": 0,
+    "bewijsNieuw": 1,
     "vergeten": 0,
     "tekstenOpgeruimd": 0,
     "tekstDekkingPct": 100,
-    "stukken": 920,
-    "bewijsStukken": 136,
-    "kandidaten": 125,
-    "metAnker": 124,
-    "zonderAnker": 1,
+    "stukken": 935,
+    "bewijsStukken": 137,
+    "kandidaten": 132,
+    "metAnker": 130,
+    "zonderAnker": 2,
     "afgelast": 0,
     "dubbel": 0,
     "tau": 0.5,
@@ -38,12 +38,12 @@
     },
     "rood": 6,
     "verhalen": {
-      "stukken": 967,
-      "verhalen": 766,
-      "metMeerStukken": 102,
+      "stukken": 976,
+      "verhalen": 770,
+      "metMeerStukken": 104,
       "bijgesneden": 0,
       "teGroot": 0,
-      "aiGevraagd": 0,
+      "aiGevraagd": 5,
       "aiBanden": 0,
       "metRoute": 2,
       "nieuwRood": 0,
@@ -158,6 +158,62 @@
       ]
     },
     {
+      "key": "a:522df7bca5",
+      "soort": "agenda",
+      "kop": "Sinterklaas-Kerst Bingo",
+      "S": 0.35,
+      "Sa": 0.35,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0,
+      "Kp": 0,
+      "n": 5,
+      "dagen": 3,
+      "bronnen": 1,
+      "ankers": [
+        "bingo",
+        "kerst",
+        "sinterklas"
+      ],
+      "bewijs": [
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-11-29T21:30:43.091Z",
+          "c": 0.87,
+          "plek": "kop",
+          "titel": "Pepernoten Bingo"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-02T09:30:40.735Z",
+          "c": 0.43,
+          "plek": "tekst",
+          "titel": "Winter-Lichtjes-Wandeling"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-02T09:30:40.735Z",
+          "c": 0.41,
+          "plek": "tekst",
+          "titel": "Winterlichtjeswandeling Krommeniedijk"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-11-30T17:30:40.814Z",
+          "c": 0.36,
+          "plek": "tekst",
+          "titel": "Levende Advent in Zaandam"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-11-30T17:30:40.814Z",
+          "c": 0.32,
+          "plek": "tekst",
+          "titel": "Parkinson Café Zaanstad"
+        }
+      ]
+    },
+    {
       "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/092e1f4c-2aa8-468e-be97-c9b019f08f6d",
       "soort": "nieuws",
       "kop": "Motie verworpen: vrijwillig blijft vrijwillig",
@@ -198,6 +254,50 @@
           "c": 0.87,
           "plek": "kop",
           "titel": "Zaanstad wil vrijwillige bijdragen voor Zaanse Schans"
+        }
+      ]
+    },
+    {
+      "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Noord_Hollandse_gemeenten_bieden_samen_95_procent_van_gevraagde_opvangplekken_voor_de_spreidingswet_aan",
+      "soort": "nieuws",
+      "kop": "Noord-Hollandse gemeenten bieden samen 95 procent van gevraagde opvangplekken voor de spreidingswet aan",
+      "S": 0.31,
+      "Sa": 0.31,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.25,
+      "Kp": 0.16,
+      "n": 2,
+      "dagen": 2,
+      "bronnen": 2,
+      "ankers": [
+        "opvangplek",
+        "hollands",
+        "spreidingswet",
+        "asiel",
+        "migrati",
+        "gevragd",
+        "brink",
+        "commissaris",
+        "arthur",
+        "procent",
+        "koning",
+        "asielzoeker"
+      ],
+      "bewijs": [
+        {
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-11-30T23:00:00.000Z",
+          "c": 0.96,
+          "plek": "kop",
+          "titel": "Aanbieding provinciaal verslag asielopvang NH - tweede cyclus spreidingswet"
+        },
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-11-17T23:00:00.000Z",
+          "c": 0.31,
+          "plek": "tekst",
+          "titel": "De dag die je wist dat zou komen: Noord-Holland krijgt eigen lied"
         }
       ]
     },
@@ -260,44 +360,39 @@
       ]
     },
     {
-      "key": "a:522df7bca5",
-      "soort": "agenda",
-      "kop": "Sinterklaas-Kerst Bingo",
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/a6b5defe-1075-4427-a368-4d6a1ecb0b39",
+      "soort": "nieuws",
+      "kop": "Aanbieding provinciaal verslag asielopvang NH - tweede cyclus spreidingswet",
       "S": 0.25,
       "Sa": 0.25,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0,
-      "Kp": 0,
-      "n": 3,
-      "dagen": 2,
+      "K": 0.24,
+      "Kp": 0.14,
+      "n": 1,
+      "dagen": 1,
       "bronnen": 1,
       "ankers": [
-        "bingo",
-        "kerst",
-        "sinterklas"
+        "anbieding",
+        "asielopvang",
+        "cyclus",
+        "spreidingswet",
+        "verzenddatum",
+        "houtplein",
+        "verslag",
+        "college",
+        "commissaris",
+        "provincial",
+        "koning",
+        "secretariatprt"
       ],
       "bewijs": [
         {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-11-29T21:30:43.091Z",
-          "c": 0.87,
+          "bron": "nh-actueel",
+          "datum": "2026-12-01T09:46:33.000Z",
+          "c": 0.94,
           "plek": "kop",
-          "titel": "Pepernoten Bingo"
-        },
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-11-30T17:30:40.814Z",
-          "c": 0.36,
-          "plek": "tekst",
-          "titel": "Levende Advent in Zaandam"
-        },
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-11-30T17:30:40.814Z",
-          "c": 0.33,
-          "plek": "tekst",
-          "titel": "Parkinson Café Zaanstad"
+          "titel": "Noord-Hollandse gemeenten bieden samen 95 procent van gevraagde opvangplekken voor de spreidingswet aan"
         }
       ]
     },
@@ -560,6 +655,35 @@
       ]
     },
     {
+      "key": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-557870.html",
+      "soort": "nieuws",
+      "kop": "Melding toepassen grond en baggerspecie - Nabij Molenwerf 98 Koog aan de Zaan , 7 meter richting oosten",
+      "S": 0.07,
+      "Sa": 0.07,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.18,
+      "Kp": 0.18,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "molenwerf",
+        "veken",
+        "toepas",
+        "baggerspeci"
+      ],
+      "bewijs": [
+        {
+          "bron": "bekendmakingen",
+          "datum": "2026-11-23T23:00:00.000Z",
+          "c": 0.97,
+          "plek": "kop",
+          "titel": "Melding toepassen grond en baggerspecie - Nabij Clusiusstraat 165 Zaandam , 46 meter richting zuidwesten"
+        }
+      ]
+    },
+    {
       "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/e24741ff-6abd-493a-8f8e-5b25e6b62082",
       "soort": "nieuws",
       "kop": "Motie aangenomen: Herziene Participatieverordening",
@@ -702,39 +826,43 @@
       ]
     },
     {
-      "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Noord_Hollandse_gemeenten_bieden_samen_95_procent_van_gevraagde_opvangplekken_voor_de_spreidingswet_aan",
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/39d03aed-627f-4ce0-ba50-0464473011a0",
       "soort": "nieuws",
-      "kop": "Noord-Hollandse gemeenten bieden samen 95 procent van gevraagde opvangplekken voor de spreidingswet aan",
-      "S": 0.04,
-      "Sa": 0.04,
+      "kop": "Kennisgeving burgemeester Hamming: Raad en bewonersbrief verlenging maatregelen Elzenstraat",
+      "S": 0.05,
+      "Sa": 0.05,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.17,
-      "Kp": 0.16,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
+      "K": 0.21,
+      "Kp": 0.06,
+      "n": 3,
+      "dagen": 2,
+      "bronnen": 3,
       "ankers": [
-        "opvangplek",
-        "spreidingswet",
-        "hollands",
-        "asiel",
-        "migrati",
-        "gevragd",
-        "brink",
-        "commissaris",
-        "arthur",
-        "procent",
-        "koning",
-        "asielzoeker"
+        "elzenstrat",
+        "bewonersbrief"
       ],
       "bewijs": [
         {
           "bron": "DeOrkaan",
-          "datum": "2026-11-17T23:00:00.000Z",
-          "c": 0.31,
-          "plek": "tekst",
-          "titel": "De dag die je wist dat zou komen: Noord-Holland krijgt eigen lied"
+          "datum": "2026-11-02T23:00:00.000Z",
+          "c": 0.88,
+          "plek": "kop",
+          "titel": "Cameratoezicht Elzenstraat wéér verlengd"
+        },
+        {
+          "bron": "bekendmakingen",
+          "datum": "2026-11-02T23:00:00.000Z",
+          "c": 0.86,
+          "plek": "kop",
+          "titel": "Aanwijzingsbesluit verlenging tijdelijk cameratoezicht Elzenstraat in Wormerveer"
+        },
+        {
+          "bron": "ibabs-collegeberichten",
+          "datum": "2026-11-04T23:00:00.000Z",
+          "c": 0.65,
+          "plek": "intro",
+          "titel": "Kennisgeving burgemeester Hamming: incident Jaspersstraat"
         }
       ]
     },
@@ -771,6 +899,37 @@
           "c": 0.88,
           "plek": "kop",
           "titel": "Sluiting woning Nienke van Hichtumstraat 4 te Zaandam"
+        }
+      ]
+    },
+    {
+      "key": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-560787.html",
+      "soort": "nieuws",
+      "kop": "Melding verrichten milieubelastende activiteit - Grote Tocht 27, Zaandam - Plaatsen stikstof opslagtank",
+      "S": 0.02,
+      "Sa": 0.02,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.16,
+      "Kp": 0.16,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "tocht",
+        "opslagtank",
+        "verricht",
+        "milieubelastend",
+        "laverman",
+        "stikstof"
+      ],
+      "bewijs": [
+        {
+          "bron": "bekendmakingen",
+          "datum": "2026-11-09T23:00:00.000Z",
+          "c": 0.89,
+          "plek": "kop",
+          "titel": "Melding verrichten milieubelastende activiteit - Grote Steng 10, Westzaan - Regelen en meten aardgas"
         }
       ]
     },
@@ -1037,12 +1196,12 @@
         "kwast",
         "nikolasvorstelling",
         "nikolasavond",
-        "brethuis",
         "humor",
         "honig",
+        "brethuis",
         "historisch",
-        "theater",
-        "grachtenpand"
+        "grachtenpand",
+        "onvervalst"
       ],
       "bewijs": []
     },
@@ -1064,7 +1223,9 @@
         "taylor",
         "mclean",
         "singer",
-        "dylan"
+        "dylan",
+        "songwriter",
+        "diamond"
       ],
       "bewijs": []
     },
@@ -1172,83 +1333,6 @@
         "pepernot",
         "carolin",
         "maike"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:3708c76ab0",
-      "soort": "agenda",
-      "kop": "Seniorenbingo De Vuister",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "seniorenbingo",
-        "vuister"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:0c7d0fb79c",
-      "soort": "agenda",
-      "kop": "Sinterklaasfeest in De Vuister",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "vuister",
-        "sinterklasfest"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:5dd43fb620",
-      "soort": "agenda",
-      "kop": "Tim Kroezen",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "kroez"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:1d8547d302",
-      "soort": "agenda",
-      "kop": "Tis hier Geen Hotel 3",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "hotel",
-        "drenth",
-        "liesker",
-        "tishiergenhotel"
       ],
       "bewijs": []
     }
@@ -3949,6 +4033,14 @@
         "n": 2,
         "bronnen": 1
       },
+      "a:522df7bca5": {
+        "kop": "Sinterklaas-Kerst Bingo",
+        "S": 0.35,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 5,
+        "bronnen": 1
+      },
       "a:aea0d9f918": {
         "kop": "Last onder bestuursdwang sluiting bedrijfspand Rak 39 te Westzaan",
         "S": 0.32,
@@ -3957,12 +4049,20 @@
         "n": 9,
         "bronnen": 1
       },
-      "a:522df7bca5": {
-        "kop": "Sinterklaas-Kerst Bingo",
+      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Noord_Hollandse_gemeenten_bieden_samen_95_procent_van_gevraagde_opvangplekken_voor_de_spreidingswet_aan": {
+        "kop": "Noord-Hollandse gemeenten bieden samen 95 procent van gevraagde opvangplekken voor de spreidingswet aan",
+        "S": 0.31,
+        "route": "aanhoudend",
+        "K": 0.25,
+        "n": 2,
+        "bronnen": 2
+      },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/a6b5defe-1075-4427-a368-4d6a1ecb0b39": {
+        "kop": "Aanbieding provinciaal verslag asielopvang NH - tweede cyclus spreidingswet",
         "S": 0.25,
         "route": "aanhoudend",
-        "K": 0,
-        "n": 3,
+        "K": 0.24,
+        "n": 1,
         "bronnen": 1
       },
       "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/aa4d222f-e2fc-4fa9-b8a0-062cba136ad4": {
@@ -4045,6 +4145,14 @@
         "n": 1,
         "bronnen": 1
       },
+      "n:https://zoek.officielebekendmakingen.nl/gmb-2026-557870.html": {
+        "kop": "Melding toepassen grond en baggerspecie - Nabij Molenwerf 98 Koog aan de Zaan , 7 meter richting oosten",
+        "S": 0.07,
+        "route": "aanhoudend",
+        "K": 0.18,
+        "n": 1,
+        "bronnen": 1
+      },
       "a:3616a13544": {
         "kop": "Sinterklaasmuseum Westzaan",
         "S": 0.06,
@@ -4069,13 +4177,13 @@
         "n": 1,
         "bronnen": 1
       },
-      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Noord_Hollandse_gemeenten_bieden_samen_95_procent_van_gevraagde_opvangplekken_voor_de_spreidingswet_aan": {
-        "kop": "Noord-Hollandse gemeenten bieden samen 95 procent van gevraagde opvangplekken voor de spreidingswet aan",
-        "S": 0.04,
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/39d03aed-627f-4ce0-ba50-0464473011a0": {
+        "kop": "Kennisgeving burgemeester Hamming: Raad en bewonersbrief verlenging maatregelen Elzenstraat",
+        "S": 0.05,
         "route": "aanhoudend",
-        "K": 0.17,
-        "n": 1,
-        "bronnen": 1
+        "K": 0.21,
+        "n": 3,
+        "bronnen": 3
       },
       "a:e694b9a1f5": {
         "kop": "Sluiting woning i.v.m. overtreding Opiumwet Parkrijklaan 101 te Assendelft",
@@ -4098,30 +4206,6 @@
         "S": 0.02,
         "route": "aanhoudend",
         "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:d168d461ce": {
-        "kop": "Maling Academie Najaar 2026 - Schrijf u in!!",
-        "S": 0.02,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:a33fc39dc9": {
-        "kop": "EXTRA DATUM VOOR Maling Academie Najaar 2026",
-        "S": 0.02,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:17ea10e19c": {
-        "kop": "Invordering dwangsom m.b.t. locatie Kopermolenstraat 44 te Zaandam",
-        "S": 0.02,
-        "route": "aanhoudend",
-        "K": 0.15,
         "n": 1,
         "bronnen": 1
       }
