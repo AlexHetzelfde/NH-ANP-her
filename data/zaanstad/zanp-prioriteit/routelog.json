@@ -1,21 +1,72 @@
 {
-  "gegenereerdOp": "2026-12-02T22:45:28.300Z",
+  "gegenereerdOp": "2026-12-02T23:00:50.216Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 1000,
-    "verhalen": 783,
-    "metMeerStukken": 107,
+    "stukken": 985,
+    "verhalen": 775,
+    "metMeerStukken": 105,
     "bijgesneden": 0,
     "teGroot": 0,
     "aiGevraagd": 0,
     "aiBanden": 0,
-    "metRoute": 4,
+    "metRoute": 1,
     "nieuwRood": 0,
     "zonderDoel": 0,
     "routeRood": 3
   },
   "verhalen": [
+    {
+      "id": "n:https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Werkzaamheden_aan_viaduct_N244_bij_Middenbeemster_starten_in_augustus",
+      "kop": "Werkzaamheden aan viaduct N244 bij Middenbeemster starten in augustus",
+      "meting": {
+        "stukken": 4,
+        "media": 0,
+        "mediaStukken": 0,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 3,
+        "eerste": "2026-11-24T13:12:03.000Z",
+        "laatste": "2026-12-02T12:33:00.000Z"
+      },
+      "routes": [
+        {
+          "route": "vervolg",
+          "reden": "Vervolg: verhaal van 8 dagen met stukken op 3 dagen en een nieuw stuk",
+          "doel": null
+        }
+      ],
+      "leden": [
+        {
+          "k": "n:https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Werkzaamheden_aan_viaduct_N244_bij_Middenbeemster_starten_in_augustus",
+          "bron": "nh-actueel",
+          "datum": "2026-11-24T13:12:03.000Z",
+          "type": "gepland",
+          "titel": "Werkzaamheden aan viaduct N244 bij Middenbeemster starten in augustus"
+        },
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/middenbeemster-2026-11-30-c4893a",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-11-30T17:53:00.000Z",
+          "type": null,
+          "titel": "Stroomstoring in Middenbeemster"
+        },
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/middenbeemster-2026-12-01-89e007",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-11-30T23:48:00.000Z",
+          "type": null,
+          "titel": "Stroomstoring in Middenbeemster"
+        },
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/middenbeemster-2026-12-02-0632a4",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-12-02T12:33:00.000Z",
+          "type": null,
+          "titel": "Stroomstoring in Middenbeemster"
+        }
+      ]
+    },
     {
       "id": "n:https://www.deorkaan.nl/volgend-weekend-den-uylbrug-afgesloten/",
       "kop": "Volgend weekend (13-16 november) Den Uylbrug afgesloten",
@@ -29,13 +80,7 @@
         "eerste": "2026-11-05T23:00:00.000Z",
         "laatste": "2026-12-01T23:00:00.000Z"
       },
-      "routes": [
-        {
-          "route": "vervolg",
-          "reden": "Vervolg: verhaal van 26 dagen met stukken op 10 dagen en een nieuw stuk",
-          "doel": null
-        }
-      ],
+      "routes": [],
       "leden": [
         {
           "k": "n:https://www.deorkaan.nl/volgend-weekend-den-uylbrug-afgesloten/",
@@ -120,194 +165,6 @@
           "datum": "2026-12-01T23:00:00.000Z",
           "type": null,
           "titel": "Den Uylbrug dicht, Frankentunnel open, kruising Wibautstraat 4 maande…"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.deorkaan.nl/de-duinkaart-is-terug-vanaf-maart-2027-vrijwillige-bijdrage-voor-zaanse-schans/",
-      "kop": "De Duinkaart is terug! Vanaf maart 2027 ‘vrijwillige bijdrage’ voor Zaanse Schans",
-      "meting": {
-        "stukken": 10,
-        "media": 1,
-        "mediaStukken": 5,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 5,
-        "eerste": "2026-11-12T23:00:00.000Z",
-        "laatste": "2026-12-01T23:00:00.000Z"
-      },
-      "routes": [
-        {
-          "route": "vervolg",
-          "reden": "Vervolg: verhaal van 19 dagen met stukken op 5 dagen en een nieuw stuk",
-          "doel": null
-        }
-      ],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/de-duinkaart-is-terug-vanaf-maart-2027-vrijwillige-bijdrage-voor-zaanse-schans/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-12T23:00:00.000Z",
-          "type": null,
-          "titel": "De Duinkaart is terug! Vanaf maart 2027 ‘vrijwillige bijdrage’ voor Z…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/de-orkaan-in-2-minuten-13-november-%f0%9f%8e%a7/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-12T23:00:00.000Z",
-          "type": null,
-          "titel": "De Orkaan in 2 minuten: 13 november 🎧"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/wethouder-karst-onderworpen-aan-vragenvuur-over-zaanse-schans/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-19T23:00:00.000Z",
-          "type": null,
-          "titel": "Wethouder Karst onderworpen aan vragenvuur over Zaanse Schans"
-        },
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/3b1075f5-0b74-46b9-a005-3ea55b7a5249",
-          "bron": "zaanstad-moties",
-          "datum": "2026-11-26T20:15:30.029Z",
-          "type": "uitkomst",
-          "titel": "Motie verworpen: Verbreed de commitmentmatrix: neem wijken, buurten e…"
-        },
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/b8de4ab0-799c-47ab-a539-bca0d23252a6",
-          "bron": "zaanstad-moties",
-          "datum": "2026-11-26T20:15:30.029Z",
-          "type": "uitkomst",
-          "titel": "Motie verworpen: vrijwillig blijft vrijwillig"
-        },
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/c10b884e-a835-46d5-a7f4-824ffb421179",
-          "bron": "zaanstad-moties",
-          "datum": "2026-11-26T20:15:30.029Z",
-          "type": "uitkomst",
-          "titel": "Motie verworpen: Volg de visie op participatie, ook voor de Zaanse Sc…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/raad-kiest-voor-nieuwe-koers-zaanse-schans/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-26T23:00:00.000Z",
-          "type": null,
-          "titel": "Zaanstad wil vrijwillige bijdragen voor Zaanse Schans"
-        },
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/092e1f4c-2aa8-468e-be97-c9b019f08f6d",
-          "bron": "zaanstad-moties",
-          "datum": "2026-11-30T09:45:28.423Z",
-          "type": "uitkomst",
-          "titel": "Motie verworpen: vrijwillig blijft vrijwillig"
-        },
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/be99a1b2-447b-460a-bf7f-3d32d7af8589",
-          "bron": "zaanstad-moties",
-          "datum": "2026-11-30T09:45:28.423Z",
-          "type": "uitkomst",
-          "titel": "Motie verworpen: Volg de visie op participatie, ook voor de Zaanse Sc…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/beloofd-is-beloofd-zaanstad-negeert-participatieverordening-en-bij-plan-zaanse-schans/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-01T23:00:00.000Z",
-          "type": null,
-          "titel": "Beloofd is beloofd: Zaanstad negeert participatieverordening en bij p…"
-        }
-      ]
-    },
-    {
-      "id": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-523105.html",
-      "kop": "Melding graven bodem - Nabij Gedempte Gracht 9 Zaandam , 4 meter richting zuidwesten",
-      "meting": {
-        "stukken": 3,
-        "media": 1,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 3,
-        "eerste": "2026-11-09T23:00:00.000Z",
-        "laatste": "2026-12-01T23:00:00.000Z"
-      },
-      "routes": [
-        {
-          "route": "vervolg",
-          "reden": "Vervolg: verhaal van 22 dagen met stukken op 3 dagen en een nieuw stuk",
-          "doel": null
-        }
-      ],
-      "leden": [
-        {
-          "k": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-523105.html",
-          "bron": "bekendmakingen",
-          "datum": "2026-11-09T23:00:00.000Z",
-          "type": null,
-          "titel": "Melding graven bodem - Nabij Gedempte Gracht 9 Zaandam , 4 meter rich…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/snoep-voor-het-oog-gedempte-gracht-by-night-%e2%9c%a8%f0%9f%93%b8/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-23T23:00:00.000Z",
-          "type": null,
-          "titel": "Snoep voor het oog: Gedempte Gracht by night ✨📸"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/zaanstad-schijnt-een-lichtje-op-jou/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-01T23:00:00.000Z",
-          "type": null,
-          "titel": "Zaanstad schijnt een lichtje op jou"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Werkzaamheden_aan_viaduct_N244_bij_Middenbeemster_starten_in_augustus",
-      "kop": "Werkzaamheden aan viaduct N244 bij Middenbeemster starten in augustus",
-      "meting": {
-        "stukken": 4,
-        "media": 0,
-        "mediaStukken": 0,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 3,
-        "eerste": "2026-11-24T13:12:03.000Z",
-        "laatste": "2026-12-02T12:33:00.000Z"
-      },
-      "routes": [
-        {
-          "route": "vervolg",
-          "reden": "Vervolg: verhaal van 8 dagen met stukken op 3 dagen en een nieuw stuk",
-          "doel": null
-        }
-      ],
-      "leden": [
-        {
-          "k": "n:https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Werkzaamheden_aan_viaduct_N244_bij_Middenbeemster_starten_in_augustus",
-          "bron": "nh-actueel",
-          "datum": "2026-11-24T13:12:03.000Z",
-          "type": "gepland",
-          "titel": "Werkzaamheden aan viaduct N244 bij Middenbeemster starten in augustus"
-        },
-        {
-          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/middenbeemster-2026-11-30-c4893a",
-          "bron": "stroomstoringkaart",
-          "datum": "2026-11-30T17:53:00.000Z",
-          "type": null,
-          "titel": "Stroomstoring in Middenbeemster"
-        },
-        {
-          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/middenbeemster-2026-12-01-89e007",
-          "bron": "stroomstoringkaart",
-          "datum": "2026-11-30T23:48:00.000Z",
-          "type": null,
-          "titel": "Stroomstoring in Middenbeemster"
-        },
-        {
-          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/middenbeemster-2026-12-02-0632a4",
-          "bron": "stroomstoringkaart",
-          "datum": "2026-12-02T12:33:00.000Z",
-          "type": null,
-          "titel": "Stroomstoring in Middenbeemster"
         }
       ]
     },
@@ -850,7 +707,7 @@
           "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/f3c2e31e-a45b-49b8-8da5-c7fed64fbc10",
           "bron": "ibabs-collegeberichten",
           "datum": "2026-11-18T23:00:00.000Z",
-          "type": "uitkomst",
+          "type": null,
           "titel": "Indienen zienswijzen en lobbybrief aanvragen nieuwe scholen PO en VO"
         },
         {
@@ -1361,6 +1218,37 @@
           "titel": "Brandweer blust tractor in loods aan Ringweg Zaandam"
         }
       ]
+    },
+    {
+      "id": "b:https://www.rodi.nl/zaanstad/nieuws/513720/speelgoed-boeken-en-feestkleding-swapshare-strijkt-neer-in-de-bieb-in-zaandam",
+      "kop": "Speelgoed, boeken en feestkleding: SwapShare strijkt neer in De Bieb in Zaandam",
+      "meting": {
+        "stukken": 2,
+        "media": 2,
+        "mediaStukken": 2,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 2,
+        "eerste": "2026-11-28T08:00:00.000Z",
+        "laatste": "2026-12-02T09:26:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/513720/speelgoed-boeken-en-feestkleding-swapshare-strijkt-neer-in-de-bieb-in-zaandam",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-11-28T08:00:00.000Z",
+          "type": null,
+          "titel": "Speelgoed, boeken en feestkleding: SwapShare strijkt neer in De Bieb…"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/agenda/swapshare-ruilmarkt-in-de-bieb-in-zaandam-op-12-december",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-02T09:26:00.000Z",
+          "type": null,
+          "titel": "SwapShare ruilmarkt in De Bieb in Zaandam op 12 december"
+        }
+      ]
     }
   ],
   "aiVeto": {},
@@ -1427,10 +1315,6 @@
     "logDagen": 14
   },
   "dagen": {
-    "2026-11-19": {
-      "nieuwRood": [],
-      "zonderDoel": []
-    },
     "2026-11-20": {
       "nieuwRood": [],
       "zonderDoel": [
@@ -1531,6 +1415,10 @@
       "zonderDoel": []
     },
     "2026-12-02": {
+      "nieuwRood": [],
+      "zonderDoel": []
+    },
+    "2026-12-03": {
       "nieuwRood": [],
       "zonderDoel": []
     }
