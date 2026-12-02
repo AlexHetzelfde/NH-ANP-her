@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-02T09:45:37.340Z",
+  "gegenereerdOp": "2026-12-02T10:00:49.276Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -10,27 +10,27 @@
     "formule": "v4-22806000",
     "routes": "r1-d3346bca",
     "tekst": {
-      "werklijst": 0,
+      "werklijst": 1,
       "lokaal": 0,
-      "opgehaald": 0,
+      "opgehaald": 1,
       "mislukt": 0,
       "uitgesteld": 0
     },
-    "bewijsNieuw": 0,
+    "bewijsNieuw": 1,
     "vergeten": 0,
     "tekstenOpgeruimd": 0,
     "tekstDekkingPct": 100,
-    "stukken": 935,
-    "bewijsStukken": 137,
-    "kandidaten": 125,
-    "metAnker": 123,
+    "stukken": 936,
+    "bewijsStukken": 138,
+    "kandidaten": 124,
+    "metAnker": 122,
     "zonderAnker": 2,
     "afgelast": 0,
     "dubbel": 0,
     "tau": 0.5,
     "besluit": {
-      "boven": 0,
-      "wacht": 0,
+      "boven": 1,
+      "wacht": 1,
       "onderdrukt": 0,
       "veto": 0,
       "nieuwRood": 0,
@@ -38,12 +38,12 @@
     },
     "rood": 6,
     "verhalen": {
-      "stukken": 976,
+      "stukken": 978,
       "verhalen": 770,
-      "metMeerStukken": 104,
+      "metMeerStukken": 105,
       "bijgesneden": 0,
       "teGroot": 0,
-      "aiGevraagd": 0,
+      "aiGevraagd": 1,
       "aiBanden": 0,
       "metRoute": 2,
       "nieuwRood": 0,
@@ -52,6 +52,64 @@
     }
   },
   "top": [
+    {
+      "key": "a:aea0d9f918",
+      "soort": "agenda",
+      "kop": "Last onder bestuursdwang sluiting bedrijfspand Rak 39 te Westzaan",
+      "S": 0.62,
+      "Sa": 0.62,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.65,
+      "Kp": 0.43,
+      "n": 10,
+      "dagen": 8,
+      "bronnen": 2,
+      "ankers": [
+        "bedrijfspand",
+        "sluiting",
+        "last",
+        "stadhuis",
+        "afgegev"
+      ],
+      "bewijs": [
+        {
+          "bron": "zaanstad-hoorzittingen",
+          "datum": "2026-11-23T23:00:45.239Z",
+          "c": 1,
+          "plek": "kop",
+          "titel": "Sluiting woning i.v.m. overtreding Opiumwet Parkrijklaan 101 te Assendelft"
+        },
+        {
+          "bron": "zaanstad-hoorzittingen",
+          "datum": "2026-11-17T03:00:56.935Z",
+          "c": 0.98,
+          "plek": "kop",
+          "titel": "Last onder dwangsom m.b.t. schuttingen locatie Fluitekruidweg 1 Zaandam"
+        },
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-12-01T23:00:00.000Z",
+          "c": 0.95,
+          "plek": "kop",
+          "titel": "14 miljoen pillen in Westzaanse loods: verhuurder vecht sluiting aan 📸 🎥"
+        },
+        {
+          "bron": "zaanstad-hoorzittingen",
+          "datum": "2026-11-03T12:00:51.615Z",
+          "c": 0.92,
+          "plek": "kop",
+          "titel": "Sluiting woning Nienke van Hichtumstraat 4 te Zaandam"
+        },
+        {
+          "bron": "zaanstad-hoorzittingen",
+          "datum": "2026-11-05T04:00:52.742Z",
+          "c": 0.91,
+          "plek": "kop",
+          "titel": "Besluit tot invordering last onder dwangsom illegale woningsplitsing De Weer 23 Zaandam"
+        }
+      ]
+    },
     {
       "key": "a:053eab63f6",
       "soort": "agenda",
@@ -103,6 +161,49 @@
           "c": 0.64,
           "plek": "intro",
           "titel": "Aanvullende vragen nieuwe ov-abonnementenstructuur"
+        }
+      ]
+    },
+    {
+      "key": "a:e694b9a1f5",
+      "soort": "agenda",
+      "kop": "Sluiting woning i.v.m. overtreding Opiumwet Parkrijklaan 101 te Assendelft",
+      "S": 0.37,
+      "Sa": 0.37,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.5,
+      "Kp": 0.32,
+      "n": 3,
+      "dagen": 3,
+      "bronnen": 2,
+      "ankers": [
+        "opiumwet",
+        "parkrijklan",
+        "sluiting",
+        "overtreding"
+      ],
+      "bewijs": [
+        {
+          "bron": "zaanstad-hoorzittingen",
+          "datum": "2026-11-10T10:00:56.746Z",
+          "c": 0.9,
+          "plek": "kop",
+          "titel": "Last onder bestuursdwang sluiting bedrijfspand Rak 39 te Westzaan"
+        },
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-12-01T23:00:00.000Z",
+          "c": 0.9,
+          "plek": "kop",
+          "titel": "14 miljoen pillen in Westzaanse loods: verhuurder vecht sluiting aan 📸 🎥"
+        },
+        {
+          "bron": "zaanstad-hoorzittingen",
+          "datum": "2026-11-03T12:00:51.615Z",
+          "c": 0.88,
+          "plek": "kop",
+          "titel": "Sluiting woning Nienke van Hichtumstraat 4 te Zaandam"
         }
       ]
     },
@@ -207,64 +308,6 @@
       ]
     },
     {
-      "key": "a:aea0d9f918",
-      "soort": "agenda",
-      "kop": "Last onder bestuursdwang sluiting bedrijfspand Rak 39 te Westzaan",
-      "S": 0.31,
-      "Sa": 0.31,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.32,
-      "Kp": 0.1,
-      "n": 9,
-      "dagen": 7,
-      "bronnen": 1,
-      "ankers": [
-        "bedrijfspand",
-        "sluiting",
-        "last",
-        "stadhuis",
-        "afgegev"
-      ],
-      "bewijs": [
-        {
-          "bron": "zaanstad-hoorzittingen",
-          "datum": "2026-11-23T23:00:45.239Z",
-          "c": 1,
-          "plek": "kop",
-          "titel": "Sluiting woning i.v.m. overtreding Opiumwet Parkrijklaan 101 te Assendelft"
-        },
-        {
-          "bron": "zaanstad-hoorzittingen",
-          "datum": "2026-11-17T03:00:56.935Z",
-          "c": 0.98,
-          "plek": "kop",
-          "titel": "Last onder dwangsom m.b.t. schuttingen locatie Fluitekruidweg 1 Zaandam"
-        },
-        {
-          "bron": "zaanstad-hoorzittingen",
-          "datum": "2026-11-03T12:00:51.615Z",
-          "c": 0.92,
-          "plek": "kop",
-          "titel": "Sluiting woning Nienke van Hichtumstraat 4 te Zaandam"
-        },
-        {
-          "bron": "zaanstad-hoorzittingen",
-          "datum": "2026-11-05T04:00:52.742Z",
-          "c": 0.91,
-          "plek": "kop",
-          "titel": "Besluit tot invordering last onder dwangsom illegale woningsplitsing De Weer 23 Zaandam"
-        },
-        {
-          "bron": "zaanstad-hoorzittingen",
-          "datum": "2026-11-17T23:00:51.705Z",
-          "c": 0.74,
-          "plek": "intro",
-          "titel": "Afwijzing verzoek tot handhaving verwijderen laadpaal Leverkruidweg t.h.v. Fluitekruidweg 1."
-        }
-      ]
-    },
-    {
       "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/a6b5defe-1075-4427-a368-4d6a1ecb0b39",
       "soort": "nieuws",
       "kop": "Aanbieding provinciaal verslag asielopvang NH - tweede cyclus spreidingswet",
@@ -362,8 +405,8 @@
       "key": "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/e06ae510-c26b-4cdd-a336-a3cd63625878",
       "soort": "nieuws",
       "kop": "Implementatie nieuw metronetwerk en maatregelenpakket",
-      "S": 0.13,
-      "Sa": 0.13,
+      "S": 0.12,
+      "Sa": 0.12,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 1,
@@ -436,8 +479,8 @@
       "key": "a:013c8c7800",
       "soort": "agenda",
       "kop": "Winter bij de Poelboerderij",
-      "S": 0.11,
-      "Sa": 0.11,
+      "S": 0.1,
+      "Sa": 0.1,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
@@ -550,8 +593,8 @@
       "key": "a:462a1ee306",
       "soort": "agenda",
       "kop": "Zaanstad Beraad",
-      "S": 0.07,
-      "Sa": 0.07,
+      "S": 0.06,
+      "Sa": 0.06,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.25,
@@ -699,42 +742,6 @@
           "c": 0.65,
           "plek": "intro",
           "titel": "Kennisgeving burgemeester Hamming: incident Jaspersstraat"
-        }
-      ]
-    },
-    {
-      "key": "a:e694b9a1f5",
-      "soort": "agenda",
-      "kop": "Sluiting woning i.v.m. overtreding Opiumwet Parkrijklaan 101 te Assendelft",
-      "S": 0.03,
-      "Sa": 0.03,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.16,
-      "Kp": 0,
-      "n": 2,
-      "dagen": 2,
-      "bronnen": 1,
-      "ankers": [
-        "opiumwet",
-        "parkrijklan",
-        "sluiting",
-        "overtreding"
-      ],
-      "bewijs": [
-        {
-          "bron": "zaanstad-hoorzittingen",
-          "datum": "2026-11-10T10:00:56.746Z",
-          "c": 0.9,
-          "plek": "kop",
-          "titel": "Last onder bestuursdwang sluiting bedrijfspand Rak 39 te Westzaan"
-        },
-        {
-          "bron": "zaanstad-hoorzittingen",
-          "datum": "2026-11-03T12:00:51.615Z",
-          "c": 0.88,
-          "plek": "kop",
-          "titel": "Sluiting woning Nienke van Hichtumstraat 4 te Zaandam"
         }
       ]
     },
@@ -3922,6 +3929,14 @@
       }
     },
     "2026-12-02": {
+      "a:aea0d9f918": {
+        "kop": "Last onder bestuursdwang sluiting bedrijfspand Rak 39 te Westzaan",
+        "S": 0.62,
+        "route": "aanhoudend",
+        "K": 0.65,
+        "n": 10,
+        "bronnen": 2
+      },
       "a:053eab63f6": {
         "kop": "Regioraad",
         "S": 0.58,
@@ -3938,6 +3953,14 @@
         "n": 4,
         "bronnen": 2
       },
+      "a:e694b9a1f5": {
+        "kop": "Sluiting woning i.v.m. overtreding Opiumwet Parkrijklaan 101 te Assendelft",
+        "S": 0.37,
+        "route": "aanhoudend",
+        "K": 0.5,
+        "n": 3,
+        "bronnen": 2
+      },
       "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/092e1f4c-2aa8-468e-be97-c9b019f08f6d": {
         "kop": "Motie verworpen: vrijwillig blijft vrijwillig",
         "S": 0.35,
@@ -3952,14 +3975,6 @@
         "route": "aanhoudend",
         "K": 0,
         "n": 5,
-        "bronnen": 1
-      },
-      "a:aea0d9f918": {
-        "kop": "Last onder bestuursdwang sluiting bedrijfspand Rak 39 te Westzaan",
-        "S": 0.32,
-        "route": "aanhoudend",
-        "K": 0.32,
-        "n": 9,
         "bronnen": 1
       },
       "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Noord_Hollandse_gemeenten_bieden_samen_95_procent_van_gevraagde_opvangplekken_voor_de_spreidingswet_aan": {
@@ -4097,14 +4112,6 @@
         "K": 0.21,
         "n": 3,
         "bronnen": 3
-      },
-      "a:e694b9a1f5": {
-        "kop": "Sluiting woning i.v.m. overtreding Opiumwet Parkrijklaan 101 te Assendelft",
-        "S": 0.03,
-        "route": "aanhoudend",
-        "K": 0.16,
-        "n": 2,
-        "bronnen": 1
       },
       "a:1e60368618": {
         "kop": "United We Shine",
