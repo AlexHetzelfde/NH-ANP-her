@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-02T10:00:49.276Z",
+  "gegenereerdOp": "2026-12-02T10:15:38.961Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -602,7 +602,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "13a44ad5a4-v1",
@@ -14291,44 +14292,6 @@
       },
       "checklistBron": "patroon",
       "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "a2ba122ae1-v1",
-      "groepId": "a2ba122ae1",
-      "versie": 1,
-      "url": "https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/PAS_melders_op_Texel_kunnen_natuurvergunning_aanvragen",
-      "kop": "PAS-melders op Texel kunnen natuurvergunning aanvragen",
-      "tekst": null,
-      "rubriek": "PRV",
-      "tagBron": "trefwoord",
-      "herkomst": "officieel",
-      "prio": 3,
-      "tijd": "2026-11-18T10:09:20.000Z",
-      "heeftTijd": true,
-      "woorden": 719,
-      "afgekapt": false,
-      "bronId": "nh-actueel",
-      "bronNaam": "Provincie Noord-Holland — Actueel",
-      "ai": false,
-      "controle": null,
-      "eerstGezienOp": "2026-11-18T14:00:46.005Z",
-      "gecontroleerdOp": "2026-11-18T14:00:46.005Z",
-      "bronTitel": "PAS-melders op Texel kunnen natuurvergunning aanvragen",
-      "bronLengte": 4819,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": false
-      },
-      "checklistBron": "patroon",
       "tagVersie": 2
     }
   ]
