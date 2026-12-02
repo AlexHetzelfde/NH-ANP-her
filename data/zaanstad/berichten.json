@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-01T23:45:26.436Z",
+  "gegenereerdOp": "2026-12-02T00:00:50.319Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -473,7 +473,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-01T10:45:27.983Z",
-      "gecontroleerdOp": "2026-12-01T22:00:48.247Z",
+      "gecontroleerdOp": "2026-12-02T00:00:50.319Z",
       "bronTitel": "17 (nee! 21!) Zaanse PS-kandidaten Noord-Holland (PvdD, CU & VVD aan kop",
       "bronLengte": 2021,
       "checklist": {
@@ -597,7 +597,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-01T17:30:39.258Z",
-      "gecontroleerdOp": "2026-12-01T22:00:48.247Z",
+      "gecontroleerdOp": "2026-12-02T00:00:50.319Z",
       "bronTitel": "Cameratoezicht Elzenstraat voor vierde keer verlengd",
       "bronLengte": 1556,
       "checklist": {
@@ -677,7 +677,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-01T15:01:06.092Z",
-      "gecontroleerdOp": "2026-12-01T22:00:48.247Z",
+      "gecontroleerdOp": "2026-12-02T00:00:50.319Z",
       "bronTitel": "Busstakingen donderdag en vrijdag van de baan",
       "bronLengte": 1761,
       "checklist": {
@@ -837,7 +837,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-01T12:45:33.895Z",
-      "gecontroleerdOp": "2026-12-01T22:00:48.247Z",
+      "gecontroleerdOp": "2026-12-02T00:00:50.319Z",
       "bronTitel": "AM hervat werk Eilanden van Hain na vergunning",
       "bronLengte": 4029,
       "checklist": {
@@ -957,7 +957,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-01T10:45:27.983Z",
-      "gecontroleerdOp": "2026-12-01T22:00:48.247Z",
+      "gecontroleerdOp": "2026-12-02T00:00:50.319Z",
       "bronTitel": "Buurtbewoonster: als poller verdwijnt moet Hogendijk echt veiliger",
       "bronLengte": 2850,
       "checklist": {
@@ -997,7 +997,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2026-12-01T10:45:27.983Z",
-      "gecontroleerdOp": "2026-12-01T22:00:48.247Z",
+      "gecontroleerdOp": "2026-12-02T00:00:50.319Z",
       "bronTitel": "Implementatie nieuw metronetwerk en maatregelenpakket",
       "bronLengte": 5998,
       "checklist": {
@@ -1038,7 +1038,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-01T09:45:31.539Z",
-      "gecontroleerdOp": "2026-12-01T22:00:48.247Z",
+      "gecontroleerdOp": "2026-12-02T00:00:50.319Z",
       "bronTitel": "Snoep voor het oog: vijftig tinten roze",
       "bronLengte": 640,
       "checklist": {
@@ -13709,45 +13709,6 @@
         "inRegio": false
       },
       "checklistBron": "patroon",
-      "tagVersie": 2
-    },
-    {
-      "id": "536360693f-v2",
-      "groepId": "536360693f",
-      "versie": 2,
-      "url": "https://www.deorkaan.nl/vermiste-zeiler-uit-zaandam-dood-gevonden-op-duits-waddeneiland/",
-      "kop": "Vermiste zeiler uit Zaandam dood gevonden op Duits Waddeneiland",
-      "tekst": null,
-      "rubriek": "112",
-      "tagBron": "trefwoord",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-18T00:00:49.197Z",
-      "heeftTijd": true,
-      "woorden": 634,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": null,
-      "eerstGezienOp": "2026-11-18T00:00:49.197Z",
-      "gecontroleerdOp": "2026-11-18T22:00:53.211Z",
-      "bronTitel": "Vermiste zeiler uit Zaandam dood gevonden op Duits Waddeneiland",
-      "bronLengte": 4023,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": true,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": true,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "patroon",
-      "alleenAgenda": true,
       "tagVersie": 2
     }
   ]
