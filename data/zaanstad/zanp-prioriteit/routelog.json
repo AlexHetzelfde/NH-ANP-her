@@ -1,16 +1,16 @@
 {
-  "gegenereerdOp": "2026-12-02T18:45:33.670Z",
+  "gegenereerdOp": "2026-12-02T19:00:56.040Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 999,
+    "stukken": 1000,
     "verhalen": 783,
     "metMeerStukken": 107,
     "bijgesneden": 0,
     "teGroot": 0,
     "aiGevraagd": 0,
     "aiBanden": 0,
-    "metRoute": 3,
+    "metRoute": 4,
     "nieuwRood": 0,
     "zonderDoel": 0,
     "routeRood": 3
@@ -213,6 +213,50 @@
           "datum": "2026-12-01T23:00:00.000Z",
           "type": null,
           "titel": "Beloofd is beloofd: Zaanstad negeert participatieverordening en bij p…"
+        }
+      ]
+    },
+    {
+      "id": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-523105.html",
+      "kop": "Melding graven bodem - Nabij Gedempte Gracht 9 Zaandam , 4 meter richting zuidwesten",
+      "meting": {
+        "stukken": 3,
+        "media": 1,
+        "mediaStukken": 2,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 3,
+        "eerste": "2026-11-09T23:00:00.000Z",
+        "laatste": "2026-12-01T23:00:00.000Z"
+      },
+      "routes": [
+        {
+          "route": "vervolg",
+          "reden": "Vervolg: verhaal van 22 dagen met stukken op 3 dagen en een nieuw stuk",
+          "doel": null
+        }
+      ],
+      "leden": [
+        {
+          "k": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-523105.html",
+          "bron": "bekendmakingen",
+          "datum": "2026-11-09T23:00:00.000Z",
+          "type": null,
+          "titel": "Melding graven bodem - Nabij Gedempte Gracht 9 Zaandam , 4 meter rich…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/snoep-voor-het-oog-gedempte-gracht-by-night-%e2%9c%a8%f0%9f%93%b8/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-23T23:00:00.000Z",
+          "type": null,
+          "titel": "Snoep voor het oog: Gedempte Gracht by night ✨📸"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/zaanstad-schijnt-een-lichtje-op-jou/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-01T23:00:00.000Z",
+          "type": null,
+          "titel": "Zaanstad schijnt een lichtje op jou"
         }
       ]
     },
@@ -1315,37 +1359,6 @@
           "datum": "2026-11-28T14:46:00.000Z",
           "type": null,
           "titel": "Brandweer blust tractor in loods aan Ringweg Zaandam"
-        }
-      ]
-    },
-    {
-      "id": "b:https://www.rodi.nl/zaanstad/nieuws/513720/speelgoed-boeken-en-feestkleding-swapshare-strijkt-neer-in-de-bieb-in-zaandam",
-      "kop": "Speelgoed, boeken en feestkleding: SwapShare strijkt neer in De Bieb in Zaandam",
-      "meting": {
-        "stukken": 2,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 2,
-        "eerste": "2026-11-28T08:00:00.000Z",
-        "laatste": "2026-12-02T09:26:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/513720/speelgoed-boeken-en-feestkleding-swapshare-strijkt-neer-in-de-bieb-in-zaandam",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-11-28T08:00:00.000Z",
-          "type": null,
-          "titel": "Speelgoed, boeken en feestkleding: SwapShare strijkt neer in De Bieb…"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/agenda/swapshare-ruilmarkt-in-de-bieb-in-zaandam-op-12-december",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-02T09:26:00.000Z",
-          "type": null,
-          "titel": "SwapShare ruilmarkt in De Bieb in Zaandam op 12 december"
         }
       ]
     }
