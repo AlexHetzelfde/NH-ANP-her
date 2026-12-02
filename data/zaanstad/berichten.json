@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-02T10:45:37.902Z",
+  "gegenereerdOp": "2026-12-02T11:00:56.260Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -406,6 +406,47 @@
   ],
   "berichten": [
     {
+      "id": "566c5538b0-v1",
+      "groepId": "566c5538b0",
+      "versie": 1,
+      "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Noord_Holland_zet_extra_stappen_voor_schoon_en_gezond_water",
+      "kop": "Provincie Noord-Holland stelt ontwerp-evaluatie Kaderrichtlijn Water vast voor periode 2028-2033",
+      "tekst": null,
+      "rubriek": "PRV",
+      "tagBron": "ai",
+      "herkomst": "officieel",
+      "prio": 4,
+      "tijd": "2026-12-02T11:17:00.000Z",
+      "heeftTijd": true,
+      "woorden": 486,
+      "afgekapt": false,
+      "bronId": "nh-actueel",
+      "bronNaam": "Provincie Noord-Holland — Actueel",
+      "ai": true,
+      "controle": "cijfers-ok",
+      "eerstGezienOp": "2026-12-02T11:00:56.260Z",
+      "gecontroleerdOp": "2026-12-02T11:00:56.260Z",
+      "bronTitel": "Noord-Holland zet extra stappen voor schoon en gezond water",
+      "bronLengte": 3370,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": false
+      },
+      "checklistBron": "ai",
+      "persType": {
+        "soort": "uitkomst",
+        "zin": "De provincie Noord-Holland heeft de ontwerp-evaluatie van de Kaderrichtlijn Water vastgesteld en werkt aan een gerichte aanpak voor de periode 2028–2033."
+      }
+    },
+    {
       "id": "97782699b3-v1",
       "groepId": "97782699b3",
       "versie": 1,
@@ -523,7 +564,7 @@
       "ai": false,
       "controle": "geen-ai",
       "eerstGezienOp": "2026-12-02T08:30:47.123Z",
-      "gecontroleerdOp": "2026-12-02T08:30:47.123Z",
+      "gecontroleerdOp": "2026-12-02T11:00:56.260Z",
       "bronTitel": "Stroomstoring in Zaandam",
       "bronLengte": 433,
       "huishoudens": 100,
@@ -533,6 +574,56 @@
         "percentage": 50
       },
       "tagVersie": 2
+    },
+    {
+      "id": "b75fdbc724-v1",
+      "groepId": "b75fdbc724",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/megabatterij-in-wijdewormer-provincie-wil-afzien-van-landschapscompensatie/",
+      "kop": "Megabatterij in Wijdewormer: provincie wil afzien van landschapscompensatie",
+      "tekst": null,
+      "rubriek": "PRV",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-01T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 682,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-12-02T11:00:56.260Z",
+      "gecontroleerdOp": "2026-12-02T11:00:56.260Z",
+      "bronTitel": "Megabatterij in Wijdewormer: provincie wil afzien van landschapscompensatie",
+      "bronLengte": 4863,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": true,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true,
+      "agendapunten": [
+        {
+          "titel": "De provinciale Commissie Ruimte bespreekt de voorgenomen ontheffing",
+          "dag": "2027-01-11",
+          "start": null,
+          "eind": null,
+          "plaats": null,
+          "zekerheid": "letterlijk"
+        }
+      ],
+      "agendapuntenBron": "ai"
     },
     {
       "id": "38c8d3d3f2-v1",
@@ -675,7 +766,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-02T08:30:47.123Z",
-      "gecontroleerdOp": "2026-12-02T08:30:47.123Z",
+      "gecontroleerdOp": "2026-12-02T11:00:56.260Z",
       "bronTitel": "Parkeren, het favoriete onderwerp van de Zaanse gemeenteraad",
       "bronLengte": 5987,
       "checklist": {
@@ -715,7 +806,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-02T08:30:47.123Z",
-      "gecontroleerdOp": "2026-12-02T08:30:47.123Z",
+      "gecontroleerdOp": "2026-12-02T11:00:56.260Z",
       "bronTitel": "Beloofd is beloofd: Zaanstad negeert participatieverordening en bij plan Zaanse Schans",
       "bronLengte": 5999,
       "checklist": {
@@ -1189,7 +1280,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-02T06:01:03.043Z",
-      "gecontroleerdOp": "2026-12-02T08:30:47.123Z",
+      "gecontroleerdOp": "2026-12-02T11:00:56.260Z",
       "bronTitel": "Het Zaanse voetbalweekend ⚽️ Zaanse ploegen zakken door het ijs🎙",
       "bronLengte": 1280,
       "checklist": {
@@ -1349,7 +1440,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-01T14:00:53.228Z",
-      "gecontroleerdOp": "2026-12-02T08:30:47.123Z",
+      "gecontroleerdOp": "2026-12-02T11:00:56.260Z",
       "bronTitel": "Scheefwoners Brandaris voor eind 2026 huis uit",
       "bronLengte": 2083,
       "checklist": {

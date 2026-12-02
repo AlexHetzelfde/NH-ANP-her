@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-02T10:45:37.902Z",
+  "gegenereerdOp": "2026-12-02T11:00:56.260Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -10,20 +10,20 @@
     "formule": "v4-22806000",
     "routes": "r1-d3346bca",
     "tekst": {
-      "werklijst": 0,
-      "lokaal": 0,
+      "werklijst": 2,
+      "lokaal": 2,
       "opgehaald": 0,
       "mislukt": 0,
       "uitgesteld": 0
     },
-    "bewijsNieuw": 0,
+    "bewijsNieuw": 1,
     "vergeten": 0,
     "tekstenOpgeruimd": 0,
     "tekstDekkingPct": 100,
-    "stukken": 937,
-    "bewijsStukken": 138,
-    "kandidaten": 123,
-    "metAnker": 121,
+    "stukken": 939,
+    "bewijsStukken": 139,
+    "kandidaten": 124,
+    "metAnker": 122,
     "zonderAnker": 2,
     "afgelast": 0,
     "dubbel": 0,
@@ -38,12 +38,12 @@
     },
     "rood": 6,
     "verhalen": {
-      "stukken": 979,
-      "verhalen": 771,
-      "metMeerStukken": 105,
+      "stukken": 982,
+      "verhalen": 772,
+      "metMeerStukken": 106,
       "bijgesneden": 0,
       "teGroot": 0,
-      "aiGevraagd": 0,
+      "aiGevraagd": 1,
       "aiBanden": 0,
       "metRoute": 2,
       "nieuwRood": 0,
@@ -304,6 +304,35 @@
           "c": 0.31,
           "plek": "tekst",
           "titel": "De dag die je wist dat zou komen: Noord-Holland krijgt eigen lied"
+        }
+      ]
+    },
+    {
+      "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Gedeputeerde_Staten_willen_ontheffing_verlenen_voor_batterijopslag_in_Wijdewormer",
+      "soort": "nieuws",
+      "kop": "Gedeputeerde Staten willen ontheffing verlenen voor batterijopslag in Wijdewormer",
+      "S": 0.3,
+      "Sa": 0.3,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.48,
+      "Kp": 0.15,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "wijdewormer",
+        "gedeputerd",
+        "batterijopslag",
+        "norderweg"
+      ],
+      "bewijs": [
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-12-01T23:00:00.000Z",
+          "c": 0.99,
+          "plek": "kop",
+          "titel": "Megabatterij in Wijdewormer: provincie wil afzien van landschapscompensatie"
         }
       ]
     },
@@ -686,7 +715,7 @@
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.21,
-      "Kp": 0.06,
+      "Kp": 0.05,
       "n": 3,
       "dagen": 2,
       "bronnen": 3,
@@ -1226,30 +1255,6 @@
         "drenth",
         "liesker",
         "tishiergenhotel"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:ae37100ef7",
-      "soort": "agenda",
-      "kop": "Zaansessions bij Podium de Flux",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "podium",
-        "zansession",
-        "desert",
-        "colossus",
-        "creativ",
-        "factory",
-        "flux"
       ],
       "bewijs": []
     }
@@ -3982,6 +3987,14 @@
         "n": 2,
         "bronnen": 2
       },
+      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Gedeputeerde_Staten_willen_ontheffing_verlenen_voor_batterijopslag_in_Wijdewormer": {
+        "kop": "Gedeputeerde Staten willen ontheffing verlenen voor batterijopslag in Wijdewormer",
+        "S": 0.3,
+        "route": "aanhoudend",
+        "K": 0.48,
+        "n": 1,
+        "bronnen": 1
+      },
       "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/a6b5defe-1075-4427-a368-4d6a1ecb0b39": {
         "kop": "Aanbieding provinciaal verslag asielopvang NH - tweede cyclus spreidingswet",
         "S": 0.25,
@@ -4115,14 +4128,6 @@
         "S": 0.02,
         "route": "aanhoudend",
         "K": 0.04,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:0918079e80": {
-        "kop": "Garage Uitverkoop",
-        "S": 0.02,
-        "route": "aanhoudend",
-        "K": 0,
         "n": 1,
         "bronnen": 1
       }
