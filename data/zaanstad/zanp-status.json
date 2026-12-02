@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-02T16:00:54.595Z",
+  "gegenereerdOp": "2026-12-02T16:04:57.301Z",
   "alertModus": "log",
   "bronnen": {
     "ibabs-collegeberichten": {
@@ -322,7 +322,7 @@
     },
     "dagcap": 80,
     "runcap": 25,
-    "verzoekenDezeRun": 1
+    "verzoekenDezeRun": 0
   },
   "clusterBeslissingen": {
     "1d9d2b24c1|5c0d0b11cc": {
@@ -604,7 +604,7 @@
       "bronnen": {
         "rodi-zaanstad": {
           "gevonden": 11,
-          "nieuw": 1,
+          "nieuw": 0,
           "fouten": []
         },
         "zaanstad-nieuws": {
@@ -613,8 +613,8 @@
           "fouten": []
         }
       },
-      "nieuw": 1,
-      "artikelen": 1,
+      "nieuw": 0,
+      "artikelen": 0,
       "artikelFouten": 0
     },
     "prioriteit": {
@@ -630,7 +630,7 @@
         "mislukt": 0,
         "uitgesteld": 0
       },
-      "bewijsNieuw": 1,
+      "bewijsNieuw": 0,
       "vergeten": 0,
       "tekstenOpgeruimd": 0,
       "tekstDekkingPct": 100,
@@ -657,7 +657,7 @@
         "metMeerStukken": 107,
         "bijgesneden": 0,
         "teGroot": 0,
-        "aiGevraagd": 1,
+        "aiGevraagd": 0,
         "aiBanden": 0,
         "metRoute": 3,
         "nieuwRood": 0,
@@ -712,7 +712,7 @@
     "verslag": {
       "modus": "schaduw",
       "vergaderingen": 4,
-      "gecontroleerd": 2,
+      "gecontroleerd": 0,
       "verslagGevonden": 0,
       "aiGevraagd": 0,
       "onderwerpen": 0,
