@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-02T19:15:30.241Z",
+  "gegenereerdOp": "2026-12-02T19:30:52.500Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -406,35 +406,45 @@
   ],
   "berichten": [
     {
-      "id": "cecf596391-v1",
-      "groepId": "cecf596391",
-      "versie": 1,
-      "url": "https://www.stroomstoringkaart.nl/storing/2026/ilpendam-2026-12-02-e23b59",
-      "kop": "Stroomstoring in Ilpendam",
+      "id": "dbb0fa7aad-v2",
+      "groepId": "dbb0fa7aad",
+      "versie": 2,
+      "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Vervolgonderzoek_naar_verbindingen_over_het_Noordhollandsch_Kanaal",
+      "kop": "Provincie Noord-Holland start vervolgonderzoek naar verbindingen over het Noordhollandsch Kanaal",
       "tekst": null,
-      "rubriek": "112",
-      "tagBron": "bron",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-12-02T15:15:00.000Z",
+      "rubriek": "PRV",
+      "tagBron": "ai",
+      "herkomst": "officieel",
+      "prio": 2,
+      "tijd": "2026-12-02T19:30:52.500Z",
       "heeftTijd": true,
-      "woorden": 47,
+      "woorden": 351,
       "afgekapt": false,
-      "bronId": "stroomstoringkaart",
-      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
-      "ai": false,
-      "controle": "geen-ai",
-      "eerstGezienOp": "2026-12-02T15:30:51.855Z",
-      "gecontroleerdOp": "2026-12-02T18:00:51.265Z",
-      "bronTitel": "Stroomstoring in Ilpendam",
-      "bronLengte": 331,
-      "huishoudens": 50,
-      "ernst": {
-        "huishoudens": 50,
-        "piek": 200,
-        "percentage": 25
+      "bronId": "nh-actueel",
+      "bronNaam": "Provincie Noord-Holland — Actueel",
+      "ai": true,
+      "controle": "cijfers-ok",
+      "eerstGezienOp": "2026-12-02T19:30:52.500Z",
+      "gecontroleerdOp": "2026-12-02T19:30:52.500Z",
+      "bronTitel": "Vervolgonderzoek naar verbindingen over het Noordhollandsch Kanaal",
+      "bronLengte": 2388,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": false
       },
-      "tagVersie": 2
+      "checklistBron": "ai",
+      "persType": {
+        "soort": "gepland",
+        "zin": "De provincie Noord-Holland gaat een vervolgonderzoek doen naar mogelijkheden om de verbindingen over het Noordhollandsch Kanaal betrouwbaarder en veiliger te maken."
+      }
     },
     {
       "id": "9ea5f7d166-v1",
@@ -456,7 +466,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2026-12-02T12:30:45.208Z",
-      "gecontroleerdOp": "2026-12-02T17:30:39.588Z",
+      "gecontroleerdOp": "2026-12-02T19:30:52.500Z",
       "bronTitel": "Provincie verleent ontheffing voor datacenter in Aalsmeer",
       "bronLengte": 1703,
       "checklist": {
@@ -600,7 +610,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2026-12-02T15:00:52.573Z",
-      "gecontroleerdOp": "2026-12-02T17:30:39.588Z",
+      "gecontroleerdOp": "2026-12-02T19:30:52.500Z",
       "bronTitel": "Provincie Noord-Holland werkt mogelijkheden voor warmtefonds en expertteam verder uit",
       "bronLengte": 3017,
       "checklist": {
@@ -721,7 +731,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-02T15:00:52.573Z",
-      "gecontroleerdOp": "2026-12-02T17:30:39.588Z",
+      "gecontroleerdOp": "2026-12-02T19:30:52.500Z",
       "bronTitel": "Raad van State: Zaans Blauw krijgt groen licht",
       "bronLengte": 3641,
       "checklist": {
@@ -801,7 +811,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-02T13:00:49.946Z",
-      "gecontroleerdOp": "2026-12-02T17:30:39.588Z",
+      "gecontroleerdOp": "2026-12-02T19:30:52.500Z",
       "bronTitel": "Den Uylbrug dicht, Frankentunnel open, kruising Wibautstraat 4 maanden afgesloten",
       "bronLengte": 2374,
       "checklist": {
@@ -946,7 +956,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-02T10:00:49.276Z",
-      "gecontroleerdOp": "2026-12-02T17:30:39.588Z",
+      "gecontroleerdOp": "2026-12-02T19:30:52.500Z",
       "bronTitel": "14 miljoen pillen in Westzaanse loods: verhuurder vecht sluiting aan 📸 🎥",
       "bronLengte": 5997,
       "checklist": {
@@ -1147,7 +1157,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-02T07:30:41.365Z",
-      "gecontroleerdOp": "2026-12-02T17:30:39.588Z",
+      "gecontroleerdOp": "2026-12-02T19:30:52.500Z",
       "bronTitel": "Na bijna vier eeuwen olie en vet: terrein Crok & Laan verkocht",
       "bronLengte": 5999,
       "checklist": {
