@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-02T09:30:40.735Z",
+  "gegenereerdOp": "2026-12-02T09:45:37.340Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -456,6 +456,7 @@
         }
       ],
       "agendapuntenBron": "ai",
+      "tagVersie": 2,
       "alertKandidaat": {
         "niveau": "oranje",
         "categorie": "bestuur",
@@ -493,6 +494,7 @@
         "piek": 200,
         "percentage": 100
       },
+      "tagVersie": 2,
       "rood": {
         "sinds": "2026-12-02T09:30:40.735Z",
         "score": 1,
@@ -632,7 +634,8 @@
       "checklistBron": "ai",
       "persType": {
         "soort": "overig"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "ab8b86ca67-v1",
@@ -671,7 +674,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "ba9a850412-v1",
@@ -1005,6 +1009,7 @@
         "soort": "uitkomst",
         "zin": "Daarom heb ik besloten de sluiting van de woning en het cameratoezicht opnieuw met vier weken te verlengen, tot en met 29 december 2026."
       },
+      "tagVersie": 2,
       "alertKandidaat": {
         "niveau": "oranje",
         "categorie": "bestuur",
@@ -1053,6 +1058,7 @@
         "soort": "uitkomst",
         "zin": "In de regio Zaanstreek-Waterland hebben gemeenten de diverse opvangopgaven onderling verdeeld, waarbij de regionale opvangopgave volledig wordt ingevuld door de gemeenten Zaanstad (1.550 plaatsen) en Waterland (251 plaatsen)."
       },
+      "tagVersie": 2,
       "alertKandidaat": {
         "niveau": "oranje",
         "categorie": "bestuur",
@@ -1099,7 +1105,8 @@
       "checklistBron": "ai",
       "persType": {
         "soort": "overig"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "132a9028de-v1",
@@ -1139,7 +1146,8 @@
       "checklistBron": "ai",
       "persType": {
         "soort": "overig"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "f8d2f30bd2-v1",
