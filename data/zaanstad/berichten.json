@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-03T12:00:53.465Z",
+  "gegenereerdOp": "2026-12-03T12:15:44.169Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -560,7 +560,8 @@
         "huishoudens": 50,
         "piek": 200,
         "percentage": 25
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "7897d543ba-v1",
@@ -672,7 +673,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "6799e1b61e-v1",
@@ -13882,49 +13884,6 @@
       "persType": {
         "soort": "uitkomst",
         "zin": "Soort: Aangenomen moties."
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "c5005dbdac-v1",
-      "groepId": "c5005dbdac",
-      "versie": 1,
-      "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/6e6d7ec1-c2c8-4e03-a4ef-372db1058e89",
-      "kop": "Antwoord op schriftelijke vragen: Artikel 51 vragen DZ inzake Archivering bestuurlijke whatsapp- en tekstberichten collegeleden",
-      "tekst": null,
-      "rubriek": "GEM",
-      "tagBron": "bron",
-      "herkomst": "officieel",
-      "prio": 3,
-      "tijd": "2026-11-19T12:00:55.757Z",
-      "heeftTijd": true,
-      "woorden": 2012,
-      "afgekapt": true,
-      "bronId": "zaanstad-schriftelijke-vragen",
-      "bronNaam": "Gemeente Zaanstad: schriftelijke vragen (iBabs)",
-      "ai": false,
-      "controle": "geen-ai",
-      "eerstGezienOp": "2026-11-19T12:00:53.705Z",
-      "gecontroleerdOp": "2026-11-19T12:00:53.705Z",
-      "bronTitel": "Antwoord op schriftelijke vragen: Artikel 51 vragen DZ inzake Archivering bestuurlijke whatsapp- en tekstberichten collegeleden",
-      "bronLengte": 14997,
-      "vraag": {
-        "status": "beantwoord",
-        "nummer": "1025",
-        "onderwerp": "Artikel 51 vragen DZ inzake Archivering bestuurlijke whatsapp- en tekstberichten collegeleden",
-        "datumVraag": "2026-07-31",
-        "datumAntwoord": "2026-11-19",
-        "verwachteAfdoening": "2026-10-02",
-        "raadsleden": [
-          "Rot, Juliette"
-        ],
-        "steunfractieleden": [],
-        "partijen": [
-          "DZ"
-        ],
-        "portefeuillehouders": [
-          "Groenewoud, S."
-        ]
       },
       "tagVersie": 2
     }
