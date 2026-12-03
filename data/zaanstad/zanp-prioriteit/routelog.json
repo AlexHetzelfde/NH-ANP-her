@@ -1,18 +1,18 @@
 {
-  "gegenereerdOp": "2026-12-03T18:45:30.027Z",
+  "gegenereerdOp": "2026-12-03T19:00:54.864Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 1024,
-    "verhalen": 801,
+    "stukken": 1025,
+    "verhalen": 802,
     "metMeerStukken": 109,
     "bijgesneden": 0,
     "teGroot": 0,
-    "aiGevraagd": 0,
-    "aiBanden": 0,
-    "metRoute": 6,
+    "aiGevraagd": 1,
+    "aiBanden": 1,
+    "metRoute": 7,
     "nieuwRood": 0,
-    "zonderDoel": 0,
+    "zonderDoel": 1,
     "routeRood": 3
   },
   "verhalen": [
@@ -71,6 +71,57 @@
           "datum": "2026-12-02T23:00:00.000Z",
           "type": "incident",
           "titel": "Ramen ingegooid bij galerie UNKnowN in Zaandam"
+        }
+      ]
+    },
+    {
+      "id": "b:https://zaanstad.nieuws.nl/bedrijvigheid/oplevering-46-huurwoningen-parteon-anna-de-waalstraat-zaandam",
+      "kop": "Oplevering 46 huurwoningen Parteon Anna de Waalstraat Zaandam",
+      "meting": {
+        "stukken": 4,
+        "media": 3,
+        "mediaStukken": 4,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 3,
+        "eerste": "2026-11-26T12:00:00.000Z",
+        "laatste": "2026-12-03T11:21:00.000Z"
+      },
+      "routes": [
+        {
+          "route": "breed",
+          "reden": "Breed opgepikt: 3 media in 12 uur (De Orkaan, Zaanstad.nieuws.nl, Rodi (Zaanstad))",
+          "doel": null
+        }
+      ],
+      "leden": [
+        {
+          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/oplevering-46-huurwoningen-parteon-anna-de-waalstraat-zaandam",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-26T12:00:00.000Z",
+          "type": null,
+          "titel": "Oplevering 46 huurwoningen Parteon Anna de Waalstraat Zaandam"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/peertjes-aan-het-plafond-nog-geen-gordijnen-en-ikea-kasten-knutselen/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-02T23:00:00.000Z",
+          "type": null,
+          "titel": "Peertje aan plafond, nog geen gordijnen, Ikea-kasten knutselen…"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/dertig-sociale-huurwoningen-er-bij-aan-de-houthavenkade",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-03T10:19:00.000Z",
+          "type": null,
+          "titel": "Dertig sociale huurwoningen er bij aan de Houthavenkade"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/514517/zaandam-krijgt-30-nieuwe-sociale-huurwoningen-voor-jongeren-en-starters-aan-houthavenkade",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-03T11:21:00.000Z",
+          "type": null,
+          "titel": "Zaandam krijgt 30 nieuwe sociale huurwoningen voor jongeren en starte…"
         }
       ]
     },
@@ -1146,44 +1197,6 @@
       ]
     },
     {
-      "id": "b:https://zaanstad.nieuws.nl/bedrijvigheid/oplevering-46-huurwoningen-parteon-anna-de-waalstraat-zaandam",
-      "kop": "Oplevering 46 huurwoningen Parteon Anna de Waalstraat Zaandam",
-      "meting": {
-        "stukken": 3,
-        "media": 2,
-        "mediaStukken": 3,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 2,
-        "eerste": "2026-11-26T12:00:00.000Z",
-        "laatste": "2026-12-03T11:21:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/oplevering-46-huurwoningen-parteon-anna-de-waalstraat-zaandam",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-26T12:00:00.000Z",
-          "type": null,
-          "titel": "Oplevering 46 huurwoningen Parteon Anna de Waalstraat Zaandam"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/dertig-sociale-huurwoningen-er-bij-aan-de-houthavenkade",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-03T10:19:00.000Z",
-          "type": null,
-          "titel": "Dertig sociale huurwoningen er bij aan de Houthavenkade"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/514517/zaandam-krijgt-30-nieuwe-sociale-huurwoningen-voor-jongeren-en-starters-aan-houthavenkade",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-03T11:21:00.000Z",
-          "type": null,
-          "titel": "Zaandam krijgt 30 nieuwe sociale huurwoningen voor jongeren en starte…"
-        }
-      ]
-    },
-    {
       "id": "n:https://www.deorkaan.nl/vuurwerkpost-onderschept-in-wormerveer/",
       "kop": "Vuurwerkpost onderschept in Wormerveer",
       "meting": {
@@ -1691,7 +1704,15 @@
     },
     "2026-12-03": {
       "nieuwRood": [],
-      "zonderDoel": []
+      "zonderDoel": [
+        {
+          "verhaal": "b:https://zaanstad.nieuws.nl/bedrijvigheid/oplevering-46-huurwoningen-parteon-anna-de-waalstraat-zaandam",
+          "kop": "Oplevering 46 huurwoningen Parteon Anna de Waalstraat Zaandam",
+          "route": "breed",
+          "reden": "Breed opgepikt: 3 media in 12 uur (De Orkaan, Zaanstad.nieuws.nl, Rodi (Zaanstad))",
+          "sinds": "2026-12-03T19:00:54.864Z"
+        }
+      ]
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-03T18:45:30.027Z",
+  "gegenereerdOp": "2026-12-03T19:00:54.864Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -450,37 +450,6 @@
       "tagVersie": 2
     },
     {
-      "id": "fb59c633aa-v1",
-      "groepId": "fb59c633aa",
-      "versie": 1,
-      "url": "https://www.stroomstoringkaart.nl/storing/2026/krommenie-2026-12-03-881fe8",
-      "kop": "Stroomstoring in Krommenie en Westzaan",
-      "tekst": null,
-      "rubriek": "112",
-      "tagBron": "bron",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-12-03T16:44:00.000Z",
-      "heeftTijd": true,
-      "woorden": 55,
-      "afgekapt": false,
-      "bronId": "stroomstoringkaart",
-      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
-      "ai": false,
-      "controle": "geen-ai",
-      "eerstGezienOp": "2026-12-03T17:00:53.719Z",
-      "gecontroleerdOp": "2026-12-03T17:00:53.719Z",
-      "bronTitel": "Stroomstoring in Krommenie en Westzaan",
-      "bronLengte": 376,
-      "huishoudens": 25,
-      "ernst": {
-        "huishoudens": 25,
-        "piek": 200,
-        "percentage": 13
-      },
-      "tagVersie": 2
-    },
-    {
       "id": "aa09696db6-v1",
       "groepId": "aa09696db6",
       "versie": 1,
@@ -549,7 +518,7 @@
       "ai": false,
       "controle": "geen-ai",
       "eerstGezienOp": "2026-12-03T17:00:53.719Z",
-      "gecontroleerdOp": "2026-12-03T17:00:53.719Z",
+      "gecontroleerdOp": "2026-12-03T19:00:54.864Z",
       "bronTitel": "Stroomstoring in Beets",
       "bronLengte": 305,
       "huishoudens": 50,
@@ -739,7 +708,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2026-12-03T10:00:59.325Z",
-      "gecontroleerdOp": "2026-12-03T17:00:53.719Z",
+      "gecontroleerdOp": "2026-12-03T19:00:54.864Z",
       "bronTitel": "Toekomstbeeld Economie: richting voor een sterk en weerbaar Noord-Holland",
       "bronLengte": 2692,
       "checklist": {
@@ -791,7 +760,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2026-12-03T08:00:55.871Z",
-      "gecontroleerdOp": "2026-12-03T17:00:53.719Z",
+      "gecontroleerdOp": "2026-12-03T19:00:54.864Z",
       "bronTitel": "Nachtbus N50 blijft rijden",
       "bronLengte": 1650,
       "checklist": {
@@ -812,6 +781,45 @@
         "zin": "De nachtbus N50 van station Alkmaar via Langedijk naar Den Oever blijft definitief rijden."
       },
       "tagVersie": 2
+    },
+    {
+      "id": "684cb24974-v1",
+      "groepId": "684cb24974",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/peertjes-aan-het-plafond-nog-geen-gordijnen-en-ikea-kasten-knutselen/",
+      "kop": "Peertje aan plafond, nog geen gordijnen, Ikea-kasten knutselen…",
+      "tekst": null,
+      "rubriek": "WON",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-02T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 301,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-12-03T19:00:54.864Z",
+      "gecontroleerdOp": "2026-12-03T19:00:54.864Z",
+      "bronTitel": "Peertje aan plafond, nog geen gordijnen, Ikea-kasten knutselen…",
+      "bronLengte": 1923,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true
     },
     {
       "id": "c8f24186b6-v1",
@@ -873,7 +881,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-03T16:30:43.079Z",
-      "gecontroleerdOp": "2026-12-03T16:30:43.079Z",
+      "gecontroleerdOp": "2026-12-03T19:00:54.864Z",
       "bronTitel": "Ramen ingegooid bij galerie UNKnowN in Zaandam",
       "bronLengte": 1577,
       "checklist": {
@@ -1047,7 +1055,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-03T12:00:53.465Z",
-      "gecontroleerdOp": "2026-12-03T17:00:53.719Z",
+      "gecontroleerdOp": "2026-12-03T19:00:54.864Z",
       "bronTitel": "De Orkaan in 2 minuten: 3 december 🎧",
       "bronLengte": 308,
       "checklist": {
@@ -1167,7 +1175,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-03T09:30:44.122Z",
-      "gecontroleerdOp": "2026-12-03T17:00:53.719Z",
+      "gecontroleerdOp": "2026-12-03T19:00:54.864Z",
       "bronTitel": "Pact: bijna helft controles Interventieteam gericht op glazenwassers",
       "bronLengte": 5999,
       "checklist": {
@@ -1207,7 +1215,7 @@
       "ai": false,
       "controle": "geen-ai",
       "eerstGezienOp": "2026-12-03T09:30:44.122Z",
-      "gecontroleerdOp": "2026-12-03T17:00:53.719Z",
+      "gecontroleerdOp": "2026-12-03T19:00:54.864Z",
       "bronTitel": "Aanwijzingsbesluit verlenging tijdelijk cameratoezicht Elzenstraat in Wormerveer",
       "bronLengte": 366,
       "camera": {
