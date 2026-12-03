@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-03T16:45:29.835Z",
+  "gegenereerdOp": "2026-12-03T17:00:53.719Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -419,6 +419,36 @@
   ],
   "berichten": [
     {
+      "id": "fb59c633aa-v1",
+      "groepId": "fb59c633aa",
+      "versie": 1,
+      "url": "https://www.stroomstoringkaart.nl/storing/2026/krommenie-2026-12-03-881fe8",
+      "kop": "Stroomstoring in Krommenie en Westzaan",
+      "tekst": null,
+      "rubriek": "112",
+      "tagBron": "bron",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-03T16:44:00.000Z",
+      "heeftTijd": true,
+      "woorden": 55,
+      "afgekapt": false,
+      "bronId": "stroomstoringkaart",
+      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
+      "ai": false,
+      "controle": "geen-ai",
+      "eerstGezienOp": "2026-12-03T17:00:53.719Z",
+      "gecontroleerdOp": "2026-12-03T17:00:53.719Z",
+      "bronTitel": "Stroomstoring in Krommenie en Westzaan",
+      "bronLengte": 376,
+      "huishoudens": 25,
+      "ernst": {
+        "huishoudens": 25,
+        "piek": 200,
+        "percentage": 13
+      }
+    },
+    {
       "id": "aa09696db6-v1",
       "groepId": "aa09696db6",
       "versie": 1,
@@ -465,6 +495,36 @@
         "reden": "besluit met groot gevolg (officiële bron)",
         "aangemaaktOp": "2026-12-03T15:30:44.037Z",
         "tot": "2026-12-04T15:30:44.037Z"
+      }
+    },
+    {
+      "id": "41ad1ebf54-v1",
+      "groepId": "41ad1ebf54",
+      "versie": 1,
+      "url": "https://www.stroomstoringkaart.nl/storing/2026/beets-2026-12-03-9771ad",
+      "kop": "Stroomstoring in Beets",
+      "tekst": null,
+      "rubriek": "112",
+      "tagBron": "bron",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-03T15:34:00.000Z",
+      "heeftTijd": true,
+      "woorden": 44,
+      "afgekapt": false,
+      "bronId": "stroomstoringkaart",
+      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
+      "ai": false,
+      "controle": "geen-ai",
+      "eerstGezienOp": "2026-12-03T17:00:53.719Z",
+      "gecontroleerdOp": "2026-12-03T17:00:53.719Z",
+      "bronTitel": "Stroomstoring in Beets",
+      "bronLengte": 305,
+      "huishoudens": 50,
+      "ernst": {
+        "huishoudens": 50,
+        "piek": 200,
+        "percentage": 25
       }
     },
     {
@@ -646,7 +706,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2026-12-03T10:00:59.325Z",
-      "gecontroleerdOp": "2026-12-03T14:30:44.473Z",
+      "gecontroleerdOp": "2026-12-03T17:00:53.719Z",
       "bronTitel": "Toekomstbeeld Economie: richting voor een sterk en weerbaar Noord-Holland",
       "bronLengte": 2692,
       "checklist": {
@@ -698,7 +758,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2026-12-03T08:00:55.871Z",
-      "gecontroleerdOp": "2026-12-03T14:30:44.473Z",
+      "gecontroleerdOp": "2026-12-03T17:00:53.719Z",
       "bronTitel": "Nachtbus N50 blijft rijden",
       "bronLengte": 1650,
       "checklist": {
@@ -914,7 +974,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-03T12:00:53.465Z",
-      "gecontroleerdOp": "2026-12-03T14:30:44.473Z",
+      "gecontroleerdOp": "2026-12-03T17:00:53.719Z",
       "bronTitel": "De Orkaan in 2 minuten: 3 december 🎧",
       "bronLengte": 308,
       "checklist": {
@@ -1034,7 +1094,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-03T09:30:44.122Z",
-      "gecontroleerdOp": "2026-12-03T14:30:44.473Z",
+      "gecontroleerdOp": "2026-12-03T17:00:53.719Z",
       "bronTitel": "Pact: bijna helft controles Interventieteam gericht op glazenwassers",
       "bronLengte": 5999,
       "checklist": {
@@ -1074,7 +1134,7 @@
       "ai": false,
       "controle": "geen-ai",
       "eerstGezienOp": "2026-12-03T09:30:44.122Z",
-      "gecontroleerdOp": "2026-12-03T14:30:44.473Z",
+      "gecontroleerdOp": "2026-12-03T17:00:53.719Z",
       "bronTitel": "Aanwijzingsbesluit verlenging tijdelijk cameratoezicht Elzenstraat in Wormerveer",
       "bronLengte": 366,
       "camera": {
@@ -1537,7 +1597,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-02T19:00:56.040Z",
-      "gecontroleerdOp": "2026-12-03T14:30:44.473Z",
+      "gecontroleerdOp": "2026-12-03T17:00:53.719Z",
       "bronTitel": "Zaanstad schijnt een lichtje op jou",
       "bronLengte": 708,
       "checklist": {
