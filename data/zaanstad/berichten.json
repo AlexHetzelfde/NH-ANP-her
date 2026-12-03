@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-03T09:30:44.122Z",
+  "gegenereerdOp": "2026-12-03T09:45:30.769Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -721,7 +721,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "2d9db2cded-v1",
@@ -756,7 +757,8 @@
           "Overlast"
         ],
         "redenSamenvatting": "het incident heeft plaatsgevonden midden in een woonwijk en heeft geleid tot gevoelens van angst en onrust in de gemeente in het algemeen en in de Elzenstraat en de omliggende omgeving in het bijzonder;"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "064c274f05-v1",
@@ -1015,7 +1017,14 @@
         }
       ],
       "agendapuntenBron": "ai",
-      "tagVersie": 2
+      "tagVersie": 2,
+      "alertKandidaat": {
+        "niveau": "oranje",
+        "categorie": "bestuur",
+        "reden": "besluit met groot gevolg (officiële bron)",
+        "aangemaaktOp": "2026-12-03T09:45:30.769Z",
+        "tot": "2026-12-04T09:45:30.769Z"
+      }
     },
     {
       "id": "6303ad9675-v1",
