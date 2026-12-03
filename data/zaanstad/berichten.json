@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-03T09:45:30.769Z",
+  "gegenereerdOp": "2026-12-03T10:00:59.325Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -419,6 +419,57 @@
   ],
   "berichten": [
     {
+      "id": "97ceebf2fb-v1",
+      "groepId": "97ceebf2fb",
+      "versie": 1,
+      "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Toekomstbeeld_Economie_richting_voor_een_sterk_en_weerbaar_Noord_Holland",
+      "kop": "Provincie Noord-Holland presenteert toekomstbeeld voor een sterke en weerbare economie",
+      "tekst": null,
+      "rubriek": "PRV",
+      "tagBron": "ai",
+      "herkomst": "officieel",
+      "prio": 4,
+      "tijd": "2026-12-03T10:25:47.000Z",
+      "heeftTijd": true,
+      "woorden": 373,
+      "afgekapt": false,
+      "bronId": "nh-actueel",
+      "bronNaam": "Provincie Noord-Holland — Actueel",
+      "ai": true,
+      "controle": "cijfers-ok",
+      "eerstGezienOp": "2026-12-03T10:00:59.325Z",
+      "gecontroleerdOp": "2026-12-03T10:00:59.325Z",
+      "bronTitel": "Toekomstbeeld Economie: richting voor een sterk en weerbaar Noord-Holland",
+      "bronLengte": 2692,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": false
+      },
+      "checklistBron": "ai",
+      "persType": {
+        "soort": "overig"
+      },
+      "agendapunten": [
+        {
+          "titel": "Bespreking van het toekomstbeeld in Provinciale Staten",
+          "dag": "2027-02-01",
+          "start": null,
+          "eind": null,
+          "plaats": null,
+          "zekerheid": "letterlijk"
+        }
+      ],
+      "agendapuntenBron": "ai"
+    },
+    {
       "id": "e42b53e27a-v1",
       "groepId": "e42b53e27a",
       "versie": 1,
@@ -531,7 +582,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2026-12-03T08:00:55.871Z",
-      "gecontroleerdOp": "2026-12-03T08:00:55.871Z",
+      "gecontroleerdOp": "2026-12-03T10:00:59.325Z",
       "bronTitel": "Nachtbus N50 blijft rijden",
       "bronLengte": 1650,
       "checklist": {
@@ -612,37 +663,6 @@
         "huishoudens": 100,
         "piek": 200,
         "percentage": 50
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "624b625e7e-v1",
-      "groepId": "624b625e7e",
-      "versie": 1,
-      "url": "https://www.stroomstoringkaart.nl/storing/2026/beets-2026-12-03-6870fa",
-      "kop": "Stroomstoring in Beets",
-      "tekst": null,
-      "rubriek": "112",
-      "tagBron": "bron",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-12-03T06:56:00.000Z",
-      "heeftTijd": true,
-      "woorden": 44,
-      "afgekapt": false,
-      "bronId": "stroomstoringkaart",
-      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
-      "ai": false,
-      "controle": "geen-ai",
-      "eerstGezienOp": "2026-12-03T07:30:40.731Z",
-      "gecontroleerdOp": "2026-12-03T09:30:44.122Z",
-      "bronTitel": "Stroomstoring in Beets",
-      "bronLengte": 329,
-      "huishoudens": 25,
-      "ernst": {
-        "huishoudens": 25,
-        "piek": 200,
-        "percentage": 13
       },
       "tagVersie": 2
     },
@@ -944,7 +964,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2026-12-02T11:00:56.260Z",
-      "gecontroleerdOp": "2026-12-03T08:00:55.871Z",
+      "gecontroleerdOp": "2026-12-03T10:00:59.325Z",
       "bronTitel": "Noord-Holland zet extra stappen voor schoon en gezond water",
       "bronLengte": 3370,
       "checklist": {
@@ -1064,37 +1084,6 @@
       "checklistBron": "ai",
       "persType": {
         "soort": "overig"
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "9ae1807933-v1",
-      "groepId": "9ae1807933",
-      "versie": 1,
-      "url": "https://www.stroomstoringkaart.nl/storing/2026/krommenie-2026-12-02-fe246b",
-      "kop": "Stroomstoring in Krommenie",
-      "tekst": null,
-      "rubriek": "112",
-      "tagBron": "bron",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-12-02T08:34:00.000Z",
-      "heeftTijd": true,
-      "woorden": 44,
-      "afgekapt": false,
-      "bronId": "stroomstoringkaart",
-      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
-      "ai": false,
-      "controle": "geen-ai",
-      "eerstGezienOp": "2026-12-03T09:00:53.037Z",
-      "gecontroleerdOp": "2026-12-03T09:00:53.037Z",
-      "bronTitel": "Stroomstoring in Krommenie",
-      "bronLengte": 318,
-      "huishoudens": 25,
-      "ernst": {
-        "huishoudens": 25,
-        "piek": 200,
-        "percentage": 13
       },
       "tagVersie": 2
     },
@@ -1238,7 +1227,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-02T19:00:56.040Z",
-      "gecontroleerdOp": "2026-12-03T08:00:55.871Z",
+      "gecontroleerdOp": "2026-12-03T10:00:59.325Z",
       "bronTitel": "Zaanstad schijnt een lichtje op jou",
       "bronLengte": 708,
       "checklist": {
@@ -1278,7 +1267,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-02T16:30:41.264Z",
-      "gecontroleerdOp": "2026-12-03T08:00:55.871Z",
+      "gecontroleerdOp": "2026-12-03T10:00:59.325Z",
       "bronTitel": "Zaanstad trekt noodzaak hoogspanningsproject in twijfel: voor wie is al die stroom nodig?",
       "bronLengte": 5993,
       "checklist": {
@@ -1358,7 +1347,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-02T14:01:01.980Z",
-      "gecontroleerdOp": "2026-12-03T08:00:55.871Z",
+      "gecontroleerdOp": "2026-12-03T10:00:59.325Z",
       "bronTitel": "Platform voor reserveren tafels in restaurants gehackt",
       "bronLengte": 1143,
       "checklist": {
@@ -1452,7 +1441,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-02T12:00:47.849Z",
-      "gecontroleerdOp": "2026-12-03T08:00:55.871Z",
+      "gecontroleerdOp": "2026-12-03T10:00:59.325Z",
       "bronTitel": "De Orkaan in 2 minuten: 2 december 🎧",
       "bronLengte": 349,
       "checklist": {
@@ -1492,7 +1481,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-02T11:00:56.260Z",
-      "gecontroleerdOp": "2026-12-03T08:00:55.871Z",
+      "gecontroleerdOp": "2026-12-03T10:00:59.325Z",
       "bronTitel": "Megabatterij in Wijdewormer: provincie wil afzien van landschapscompensatie",
       "bronLengte": 4863,
       "checklist": {
