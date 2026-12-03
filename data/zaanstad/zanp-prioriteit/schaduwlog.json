@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-03T05:15:27.020Z",
+  "gegenereerdOp": "2026-12-03T05:30:43.336Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -10,8 +10,8 @@
     "formule": "v4-22806000",
     "routes": "r1-d3346bca",
     "tekst": {
-      "werklijst": 0,
-      "lokaal": 0,
+      "werklijst": 2,
+      "lokaal": 2,
       "opgehaald": 0,
       "mislukt": 0,
       "uitgesteld": 0
@@ -20,10 +20,10 @@
     "vergeten": 0,
     "tekstenOpgeruimd": 0,
     "tekstDekkingPct": 100,
-    "stukken": 933,
+    "stukken": 935,
     "bewijsStukken": 147,
-    "kandidaten": 118,
-    "metAnker": 116,
+    "kandidaten": 119,
+    "metAnker": 117,
     "zonderAnker": 2,
     "afgelast": 0,
     "dubbel": 0,
@@ -38,12 +38,12 @@
     },
     "rood": 6,
     "verhalen": {
-      "stukken": 987,
-      "verhalen": 777,
-      "metMeerStukken": 105,
+      "stukken": 988,
+      "verhalen": 776,
+      "metMeerStukken": 106,
       "bijgesneden": 0,
       "teGroot": 0,
-      "aiGevraagd": 0,
+      "aiGevraagd": 1,
       "aiBanden": 0,
       "metRoute": 1,
       "nieuwRood": 0,
@@ -447,6 +447,40 @@
       ]
     },
     {
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/6bfaf369-b501-4255-9d04-d33b9859753f",
+      "soort": "nieuws",
+      "kop": "Bestuursmededeling raden en Staten nav vergadering Algemeen Bestuur recreatieschap Twiske-Waterland",
+      "S": 0.1,
+      "Sa": 0.1,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.15,
+      "Kp": 0,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "bestursmededeling",
+        "recreatieschap",
+        "twisk",
+        "algeme",
+        "bestur",
+        "raden",
+        "revisi",
+        "ontwikkelprogramma",
+        "waterland"
+      ],
+      "bewijs": [
+        {
+          "bron": "zaanstad-schriftelijke-vragen",
+          "datum": "2026-11-23T16:00:54.475Z",
+          "c": 0.88,
+          "plek": "kop",
+          "titel": "Schriftelijke vragen: Artikel 51-vragen POV inzake Opname Jagersveld in de Gemeenschappelijke Regeling (GR) Twiske-Waterland (TW-WL)"
+        }
+      ]
+    },
+    {
       "key": "a:013c8c7800",
       "soort": "agenda",
       "kop": "Winter bij de Poelboerderij",
@@ -498,7 +532,7 @@
         {
           "bron": "waarheen-deorkaan-agenda",
           "datum": "2026-11-29T21:30:43.091Z",
-          "c": 0.7,
+          "c": 0.71,
           "plek": "intro",
           "titel": "Hembrug bij Nacht"
         }
@@ -740,8 +774,8 @@
       "key": "a:d168d461ce",
       "soort": "agenda",
       "kop": "Maling Academie Najaar 2026 - Schrijf u in!!",
-      "S": 0.02,
-      "Sa": 0.02,
+      "S": 0.01,
+      "Sa": 0.01,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
@@ -790,33 +824,6 @@
           "c": 0.64,
           "plek": "intro",
           "titel": "Workshop: Participatie bij opvanglocaties en Hoe ga je om met emoties bij participatie"
-        }
-      ]
-    },
-    {
-      "key": "a:17ea10e19c",
-      "soort": "agenda",
-      "kop": "Invordering dwangsom m.b.t. locatie Kopermolenstraat 44 te Zaandam",
-      "S": 0.01,
-      "Sa": 0.01,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.15,
-      "Kp": 0,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "kopermolenstrat",
-        "invordering"
-      ],
-      "bewijs": [
-        {
-          "bron": "zaanstad-hoorzittingen",
-          "datum": "2026-11-05T04:00:52.742Z",
-          "c": 1,
-          "plek": "kop",
-          "titel": "Besluit tot invordering last onder dwangsom illegale woningsplitsing De Weer 23 Zaandam"
         }
       ]
     },
@@ -3973,6 +3980,14 @@
         "n": 1,
         "bronnen": 1
       },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/6bfaf369-b501-4255-9d04-d33b9859753f": {
+        "kop": "Bestuursmededeling raden en Staten nav vergadering Algemeen Bestuur recreatieschap Twiske-Waterland",
+        "S": 0.1,
+        "route": "aanhoudend",
+        "K": 0.15,
+        "n": 1,
+        "bronnen": 1
+      },
       "n:https://zoek.officielebekendmakingen.nl/gmb-2026-557870.html": {
         "kop": "Melding toepassen grond en baggerspecie - Nabij Molenwerf 98 Koog aan de Zaan , 7 meter richting oosten",
         "S": 0.07,
@@ -4066,14 +4081,6 @@
         "S": 0.01,
         "route": "aanhoudend",
         "K": 0.17,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:ea17f0694b": {
-        "kop": "BOERenMARKT",
-        "S": 0.01,
-        "route": "aanhoudend",
-        "K": 0,
         "n": 1,
         "bronnen": 1
       }
