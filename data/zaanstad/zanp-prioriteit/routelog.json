@@ -1,21 +1,79 @@
 {
-  "gegenereerdOp": "2026-12-03T16:15:30.203Z",
+  "gegenereerdOp": "2026-12-03T16:30:43.079Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 1019,
+    "stukken": 1020,
     "verhalen": 797,
     "metMeerStukken": 109,
     "bijgesneden": 0,
     "teGroot": 0,
     "aiGevraagd": 0,
     "aiBanden": 0,
-    "metRoute": 5,
+    "metRoute": 6,
     "nieuwRood": 0,
     "zonderDoel": 0,
     "routeRood": 3
   },
   "verhalen": [
+    {
+      "id": "b:https://www.rodi.nl/zaanstad/nieuws/512983/appartementen-vervangen-kunstgalerie-unknown-zaandam-viert-afscheid-met-feest",
+      "kop": "Appartementen vervangen kunstgalerie UNKnowN: Zaandam viert afscheid met feest",
+      "meting": {
+        "stukken": 5,
+        "media": 3,
+        "mediaStukken": 5,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 3,
+        "eerste": "2026-11-19T08:39:00.000Z",
+        "laatste": "2026-12-02T23:00:00.000Z"
+      },
+      "routes": [
+        {
+          "route": "vervolg",
+          "reden": "Vervolg: verhaal van 14 dagen met stukken op 3 dagen en een nieuw stuk",
+          "doel": null
+        }
+      ],
+      "leden": [
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/512983/appartementen-vervangen-kunstgalerie-unknown-zaandam-viert-afscheid-met-feest",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-11-19T08:39:00.000Z",
+          "type": null,
+          "titel": "Appartementen vervangen kunstgalerie UNKnowN: Zaandam viert afscheid…"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/agenda/unknown-art-gallery-zaandam-sluit-af-met-daverend-feest",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-19T09:49:00.000Z",
+          "type": null,
+          "titel": "UnKnown Art Gallery Zaandam sluit af met daverend feest"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/kunstgalerie-unknown-moet-wijken-voor-nieuwbouw-oostkade/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-19T23:00:00.000Z",
+          "type": null,
+          "titel": "Kunstgalerie UNKnowN moet wijken voor nieuwbouw Oostkade"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/513696/kunstgalerie-unknown-in-zaandam-sluit-het-is-jammer-dat-we-weg-moeten",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-11-26T08:18:00.000Z",
+          "type": null,
+          "titel": "Kunstgalerie UNKnowN in Zaandam sluit: ‘Het is jammer dat we weg moet…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/ramen-ingegooid-bij-galerie-unknown-in-zaandam/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-02T23:00:00.000Z",
+          "type": "incident",
+          "titel": "Ramen ingegooid bij galerie UNKnowN in Zaandam"
+        }
+      ]
+    },
     {
       "id": "n:https://www.deorkaan.nl/vanaf-13-december-nieuwe-dienstregeling-voor-bussen-in-zaanstad/",
       "kop": "Vanaf 13 december rijden sommige Zaanse bussen anders",
@@ -547,51 +605,6 @@
           "datum": "2026-12-01T12:27:00.000Z",
           "type": null,
           "titel": "CAO-akkoord streekvervoer: stakingen van de baan"
-        }
-      ]
-    },
-    {
-      "id": "b:https://www.rodi.nl/zaanstad/nieuws/512983/appartementen-vervangen-kunstgalerie-unknown-zaandam-viert-afscheid-met-feest",
-      "kop": "Appartementen vervangen kunstgalerie UNKnowN: Zaandam viert afscheid met feest",
-      "meting": {
-        "stukken": 4,
-        "media": 3,
-        "mediaStukken": 4,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 2,
-        "eerste": "2026-11-19T08:39:00.000Z",
-        "laatste": "2026-11-26T08:18:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/512983/appartementen-vervangen-kunstgalerie-unknown-zaandam-viert-afscheid-met-feest",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-11-19T08:39:00.000Z",
-          "type": null,
-          "titel": "Appartementen vervangen kunstgalerie UNKnowN: Zaandam viert afscheid…"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/agenda/unknown-art-gallery-zaandam-sluit-af-met-daverend-feest",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-19T09:49:00.000Z",
-          "type": null,
-          "titel": "UnKnown Art Gallery Zaandam sluit af met daverend feest"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/kunstgalerie-unknown-moet-wijken-voor-nieuwbouw-oostkade/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-19T23:00:00.000Z",
-          "type": null,
-          "titel": "Kunstgalerie UNKnowN moet wijken voor nieuwbouw Oostkade"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/513696/kunstgalerie-unknown-in-zaandam-sluit-het-is-jammer-dat-we-weg-moeten",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-11-26T08:18:00.000Z",
-          "type": null,
-          "titel": "Kunstgalerie UNKnowN in Zaandam sluit: ‘Het is jammer dat we weg moet…"
         }
       ]
     },
