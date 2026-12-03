@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-03T18:15:29.032Z",
+  "gegenereerdOp": "2026-12-03T18:30:41.205Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -418,6 +418,36 @@
     }
   ],
   "berichten": [
+    {
+      "id": "a1f6cdc119-v1",
+      "groepId": "a1f6cdc119",
+      "versie": 1,
+      "url": "https://www.stroomstoringkaart.nl/storing/2026/warder-2026-12-03-aba905",
+      "kop": "Stroomstoring in Warder",
+      "tekst": null,
+      "rubriek": "112",
+      "tagBron": "bron",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-03T17:58:00.000Z",
+      "heeftTijd": true,
+      "woorden": 44,
+      "afgekapt": false,
+      "bronId": "stroomstoringkaart",
+      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
+      "ai": false,
+      "controle": "geen-ai",
+      "eerstGezienOp": "2026-12-03T18:30:41.205Z",
+      "gecontroleerdOp": "2026-12-03T18:30:41.205Z",
+      "bronTitel": "Stroomstoring in Warder",
+      "bronLengte": 307,
+      "huishoudens": 25,
+      "ernst": {
+        "huishoudens": 25,
+        "piek": 200,
+        "percentage": 13
+      }
+    },
     {
       "id": "fb59c633aa-v1",
       "groepId": "fb59c633aa",
