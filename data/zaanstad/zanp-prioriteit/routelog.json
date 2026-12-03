@@ -1,38 +1,168 @@
 {
-  "gegenereerdOp": "2026-12-03T08:45:28.255Z",
+  "gegenereerdOp": "2026-12-03T09:00:53.037Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 996,
-    "verhalen": 782,
+    "stukken": 1000,
+    "verhalen": 780,
     "metMeerStukken": 108,
     "bijgesneden": 0,
     "teGroot": 0,
-    "aiGevraagd": 0,
+    "aiGevraagd": 1,
     "aiBanden": 0,
-    "metRoute": 1,
+    "metRoute": 3,
     "nieuwRood": 0,
     "zonderDoel": 0,
     "routeRood": 3
   },
   "verhalen": [
     {
-      "id": "n:https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Werkzaamheden_aan_viaduct_N244_bij_Middenbeemster_starten_in_augustus",
-      "kop": "Werkzaamheden aan viaduct N244 bij Middenbeemster starten in augustus",
+      "id": "n:https://www.deorkaan.nl/vanaf-13-december-nieuwe-dienstregeling-voor-bussen-in-zaanstad/",
+      "kop": "Vanaf 13 december rijden sommige Zaanse bussen anders",
       "meting": {
-        "stukken": 4,
-        "media": 0,
-        "mediaStukken": 0,
+        "stukken": 5,
+        "media": 2,
+        "mediaStukken": 4,
         "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 3,
-        "eerste": "2026-11-24T13:12:03.000Z",
-        "laatste": "2026-12-02T12:33:00.000Z"
+        "onafhankelijk": 3,
+        "dagen": 4,
+        "eerste": "2026-11-17T23:00:00.000Z",
+        "laatste": "2026-12-03T08:43:00.000Z"
       },
       "routes": [
         {
           "route": "vervolg",
-          "reden": "Vervolg: verhaal van 8 dagen met stukken op 3 dagen en een nieuw stuk",
+          "reden": "Vervolg: verhaal van 15 dagen met stukken op 4 dagen en een nieuw stuk",
+          "doel": null
+        }
+      ],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/vanaf-13-december-nieuwe-dienstregeling-voor-bussen-in-zaanstad/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-17T23:00:00.000Z",
+          "type": null,
+          "titel": "Vanaf 13 december rijden sommige Zaanse bussen anders"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/512921/het-plein-is-van-ons-studenten-van-hva-organiseren-voetbalmiddag-in-poelenburg-zaandam",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-11-18T10:50:00.000Z",
+          "type": null,
+          "titel": "‘Het Plein Is Van Ons’: Studenten van HvA organiseren voetbalmiddag i…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/streep-door-gta-vi-en-weer-de-pleintjes-op-wij-zetten-de-eerste-stap/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-18T23:00:00.000Z",
+          "type": null,
+          "titel": "Streep door GTA VI en weer de pleintjes op: “Wij zetten de eerste sta…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/help-juf-rubia-is-haar-benen-kwijt-brommer-gestolen-in-westerkoog/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-24T23:00:00.000Z",
+          "type": "incident",
+          "titel": "Help! Juf Rubia is haar ‘benen’ kwijt: brommer gestolen in Westerkoog"
+        },
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-12-03-a56292",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-12-03T08:43:00.000Z",
+          "type": "incident",
+          "titel": "Stroomstoring in Zaandam"
+        }
+      ]
+    },
+    {
+      "id": "n:https://www.stroomstoringkaart.nl/storing/2026/broek-in-waterland-2026-11-18-293fb9",
+      "kop": "Stroomstoring in Broek in Waterland",
+      "meting": {
+        "stukken": 7,
+        "media": 0,
+        "mediaStukken": 0,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 5,
+        "eerste": "2026-11-18T04:11:00.000Z",
+        "laatste": "2026-12-03T09:00:57.874Z"
+      },
+      "routes": [
+        {
+          "route": "vervolg",
+          "reden": "Vervolg: verhaal van 15 dagen met stukken op 5 dagen en een nieuw stuk",
+          "doel": null
+        }
+      ],
+      "leden": [
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/broek-in-waterland-2026-11-18-293fb9",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-11-18T04:11:00.000Z",
+          "type": null,
+          "titel": "Stroomstoring in Broek in Waterland"
+        },
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/broek-in-waterland-2026-11-18-ace54d",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-11-18T10:30:00.000Z",
+          "type": null,
+          "titel": "Stroomstoring in Broek in Waterland"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/5950d2cb-5396-4073-a381-5ce977a34c40",
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-11-18T23:00:00.000Z",
+          "type": null,
+          "titel": "Besluit AB l Stichting KCR2"
+        },
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/broek-in-waterland-2026-11-20-bb8497",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-11-20T10:10:00.000Z",
+          "type": null,
+          "titel": "Stroomstoring in Broek in Waterland"
+        },
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/broek-in-waterland-2026-11-23-9db834",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-11-23T15:50:00.000Z",
+          "type": null,
+          "titel": "Stroomstoring in Broek in Waterland"
+        },
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/broek-in-waterland-2026-11-24-79d24f",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-11-24T08:33:00.000Z",
+          "type": null,
+          "titel": "Stroomstoring in Broek in Waterland"
+        },
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/broek-in-waterland-2026-12-03-affe1f",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-12-03T09:00:57.874Z",
+          "type": "incident",
+          "titel": "Stroomstoring in Broek in Waterland"
+        }
+      ]
+    },
+    {
+      "id": "n:https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Werkzaamheden_aan_viaduct_N244_bij_Middenbeemster_starten_in_augustus",
+      "kop": "Werkzaamheden aan viaduct N244 bij Middenbeemster starten in augustus",
+      "meting": {
+        "stukken": 5,
+        "media": 0,
+        "mediaStukken": 0,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 4,
+        "eerste": "2026-11-24T13:12:03.000Z",
+        "laatste": "2026-12-03T08:37:00.000Z"
+      },
+      "routes": [
+        {
+          "route": "vervolg",
+          "reden": "Vervolg: verhaal van 9 dagen met stukken op 4 dagen en een nieuw stuk",
           "doel": null
         }
       ],
@@ -63,6 +193,13 @@
           "bron": "stroomstoringkaart",
           "datum": "2026-12-02T12:33:00.000Z",
           "type": null,
+          "titel": "Stroomstoring in Middenbeemster"
+        },
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/middenbeemster-2026-12-03-9e724f",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-12-03T08:37:00.000Z",
+          "type": "incident",
           "titel": "Stroomstoring in Middenbeemster"
         }
       ]
@@ -727,6 +864,44 @@
       ]
     },
     {
+      "id": "n:https://www.stroomstoringkaart.nl/storing/2026/wormer-2026-11-24-54437e",
+      "kop": "Stroomstoring in Wormer",
+      "meting": {
+        "stukken": 3,
+        "media": 2,
+        "mediaStukken": 2,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 3,
+        "eerste": "2026-11-24T12:00:45.965Z",
+        "laatste": "2026-11-29T23:00:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/wormer-2026-11-24-54437e",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-11-24T12:00:45.965Z",
+          "type": null,
+          "titel": "Stroomstoring in Wormer"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/actueel/regionale-stroomstoring-trof-ruim-27000-aansluitingen",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-26T15:16:00.000Z",
+          "type": null,
+          "titel": "Regionale stroomstoring trof ruim 27.000 aansluitingen"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/brand-in-appartement-boven-obs-de-eendragt-in-wormer/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-29T23:00:00.000Z",
+          "type": "incident",
+          "titel": "Brand in appartement boven OBS De Eendragt in Wormer"
+        }
+      ]
+    },
+    {
       "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/a639c4a4-62ad-4be1-b4de-b527055da407",
       "kop": "Verzoek om beroep in te stellen tegen het Luchthavenverkeerbesluit Schiphol (LVB)",
       "meting": {
@@ -906,37 +1081,6 @@
           "datum": "2026-11-29T21:30:43.091Z",
           "type": null,
           "titel": "Sinterklaasmuseum Westzaan"
-        }
-      ]
-    },
-    {
-      "id": "b:https://www.rodi.nl/zaanstad/nieuws/512921/het-plein-is-van-ons-studenten-van-hva-organiseren-voetbalmiddag-in-poelenburg-zaandam",
-      "kop": "‘Het Plein Is Van Ons’: Studenten van HvA organiseren voetbalmiddag in Poelenburg Zaandam",
-      "meting": {
-        "stukken": 2,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 1,
-        "eerste": "2026-11-18T10:50:00.000Z",
-        "laatste": "2026-11-18T23:00:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/512921/het-plein-is-van-ons-studenten-van-hva-organiseren-voetbalmiddag-in-poelenburg-zaandam",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-11-18T10:50:00.000Z",
-          "type": null,
-          "titel": "‘Het Plein Is Van Ons’: Studenten van HvA organiseren voetbalmiddag i…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/streep-door-gta-vi-en-weer-de-pleintjes-op-wij-zetten-de-eerste-stap/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-18T23:00:00.000Z",
-          "type": null,
-          "titel": "Streep door GTA VI en weer de pleintjes op: “Wij zetten de eerste sta…"
         }
       ]
     },
@@ -1216,37 +1360,6 @@
           "datum": "2026-11-28T14:46:00.000Z",
           "type": null,
           "titel": "Brandweer blust tractor in loods aan Ringweg Zaandam"
-        }
-      ]
-    },
-    {
-      "id": "b:https://www.rodi.nl/zaanstad/nieuws/513720/speelgoed-boeken-en-feestkleding-swapshare-strijkt-neer-in-de-bieb-in-zaandam",
-      "kop": "Speelgoed, boeken en feestkleding: SwapShare strijkt neer in De Bieb in Zaandam",
-      "meting": {
-        "stukken": 2,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 2,
-        "eerste": "2026-11-28T08:00:00.000Z",
-        "laatste": "2026-12-02T09:26:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/513720/speelgoed-boeken-en-feestkleding-swapshare-strijkt-neer-in-de-bieb-in-zaandam",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-11-28T08:00:00.000Z",
-          "type": null,
-          "titel": "Speelgoed, boeken en feestkleding: SwapShare strijkt neer in De Bieb…"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/agenda/swapshare-ruilmarkt-in-de-bieb-in-zaandam-op-12-december",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-02T09:26:00.000Z",
-          "type": null,
-          "titel": "SwapShare ruilmarkt in De Bieb in Zaandam op 12 december"
         }
       ]
     }

@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-03T08:45:28.255Z",
+  "gegenereerdOp": "2026-12-03T09:00:53.037Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -10,8 +10,8 @@
     "formule": "v4-22806000",
     "routes": "r1-d3346bca",
     "tekst": {
-      "werklijst": 0,
-      "lokaal": 0,
+      "werklijst": 4,
+      "lokaal": 4,
       "opgehaald": 0,
       "mislukt": 0,
       "uitgesteld": 0
@@ -20,17 +20,17 @@
     "vergeten": 0,
     "tekstenOpgeruimd": 0,
     "tekstDekkingPct": 100,
-    "stukken": 942,
+    "stukken": 946,
     "bewijsStukken": 148,
-    "kandidaten": 123,
-    "metAnker": 120,
+    "kandidaten": 127,
+    "metAnker": 124,
     "zonderAnker": 3,
     "afgelast": 0,
     "dubbel": 0,
     "tau": 0.5,
     "besluit": {
-      "boven": 0,
-      "wacht": 0,
+      "boven": 1,
+      "wacht": 1,
       "onderdrukt": 0,
       "veto": 0,
       "nieuwRood": 0,
@@ -38,20 +38,75 @@
     },
     "rood": 6,
     "verhalen": {
-      "stukken": 996,
-      "verhalen": 782,
+      "stukken": 1000,
+      "verhalen": 780,
       "metMeerStukken": 108,
       "bijgesneden": 0,
       "teGroot": 0,
-      "aiGevraagd": 0,
+      "aiGevraagd": 1,
       "aiBanden": 0,
-      "metRoute": 1,
+      "metRoute": 3,
       "nieuwRood": 0,
       "zonderDoel": 0,
       "routeRood": 3
     }
   },
   "top": [
+    {
+      "key": "n:https://www.stroomstoringkaart.nl/storing/2026/broek-in-waterland-2026-12-03-affe1f",
+      "soort": "nieuws",
+      "kop": "Stroomstoring in Broek in Waterland",
+      "S": 0.87,
+      "Sa": 0.87,
+      "Sp": 0.67,
+      "route": "aanhoudend",
+      "K": 1,
+      "Kp": 0.67,
+      "n": 14,
+      "dagen": 8,
+      "bronnen": 6,
+      "ankers": [
+        "broek",
+        "waterland"
+      ],
+      "bewijs": [
+        {
+          "bron": "zaanstad-ted",
+          "datum": "2026-11-08T23:00:00.000Z",
+          "c": 0.89,
+          "plek": "kop",
+          "titel": "Aanbesteding afgerond zonder gunning: specialistische Jeugdhulp Segment B 2027 Zaanstreek-Waterland"
+        },
+        {
+          "bron": "zaanstad-schriftelijke-vragen",
+          "datum": "2026-11-23T16:00:54.475Z",
+          "c": 0.89,
+          "plek": "kop",
+          "titel": "Schriftelijke vragen: Artikel 51-vragen POV inzake Opname Jagersveld in de Gemeenschappelijke Regeling (GR) Twiske-Waterland (TW-WL)"
+        },
+        {
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-12-01T23:00:00.000Z",
+          "c": 0.89,
+          "plek": "kop",
+          "titel": "Bestuursmededeling raden en Staten nav vergadering Algemeen Bestuur recreatieschap Twiske-Waterland"
+        },
+        {
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-11-18T23:00:00.000Z",
+          "c": 0.78,
+          "plek": "intro",
+          "titel": "Besluit AB l Stichting KCR2"
+        },
+        {
+          "bron": "vervoerregio-overzichten",
+          "datum": "2026-11-03T11:00:54.646Z",
+          "c": 0.71,
+          "plek": "intro",
+          "titel": "Inzicht in rituitval EBS en de verdeling daarvan over buslijnen"
+        }
+      ]
+    },
     {
       "key": "a:053eab63f6",
       "soort": "agenda",
@@ -316,6 +371,73 @@
       ]
     },
     {
+      "key": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-12-03-a56292",
+      "soort": "nieuws",
+      "kop": "Stroomstoring in Zaandam",
+      "S": 0.18,
+      "Sa": 0.18,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.59,
+      "Kp": 0.44,
+      "n": 3,
+      "dagen": 3,
+      "bronnen": 1,
+      "ankers": [
+        "poelenburg"
+      ],
+      "bewijs": [
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-11-24T23:00:00.000Z",
+          "c": 0.75,
+          "plek": "intro",
+          "titel": "Help! Juf Rubia is haar ‘benen’ kwijt: brommer gestolen in Westerkoog"
+        },
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-11-17T23:00:00.000Z",
+          "c": 0.74,
+          "plek": "intro",
+          "titel": "Vanaf 13 december rijden sommige Zaanse bussen anders"
+        },
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-11-18T23:00:00.000Z",
+          "c": 0.25,
+          "plek": "tekst",
+          "titel": "Streep door GTA VI en weer de pleintjes op: “Wij zetten de eerste stap”⚽️🎙"
+        }
+      ]
+    },
+    {
+      "key": "n:https://www.stroomstoringkaart.nl/storing/2026/middenbeemster-2026-12-03-9e724f",
+      "soort": "nieuws",
+      "kop": "Stroomstoring in Middenbeemster",
+      "S": 0.15,
+      "Sa": 0.15,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.77,
+      "Kp": 0.6,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "middenbemster",
+        "middenweg"
+      ],
+      "bewijs": [
+        {
+          "bron": "nh-actueel",
+          "datum": "2026-11-24T13:12:03.000Z",
+          "c": 1,
+          "plek": "kop",
+          "titel": "Werkzaamheden aan viaduct N244 bij Middenbeemster starten in augustus"
+        }
+      ]
+    },
+    {
       "key": "a:0ab37c4d5c",
       "soort": "agenda",
       "kop": "Boban Braspenning",
@@ -466,9 +588,9 @@
         "algeme",
         "bestur",
         "raden",
-        "waterland",
         "revisi",
-        "ontwikkelprogramma"
+        "ontwikkelprogramma",
+        "waterland"
       ],
       "bewijs": [
         {
@@ -1141,73 +1263,6 @@
         "creativ",
         "factory",
         "flux"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:614b41100d",
-      "soort": "agenda",
-      "kop": "2de Kans Kunst",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "kunst"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:54b8e151c4",
-      "soort": "agenda",
-      "kop": "Hans van de Stadt verkoopt",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "stadt",
-        "verkopt",
-        "kankerbestrijding"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:00513ed5b7",
-      "soort": "agenda",
-      "kop": "Show Yours Skills",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "your",
-        "skil",
-        "hiphop",
-        "zantj",
-        "shadowfac",
-        "studio",
-        "verdieping",
-        "show",
-        "your_skil",
-        "muziekfanat",
-        "connectie",
-        "crowd"
       ],
       "bewijs": []
     }
@@ -3884,6 +3939,14 @@
       }
     },
     "2026-12-03": {
+      "n:https://www.stroomstoringkaart.nl/storing/2026/broek-in-waterland-2026-12-03-affe1f": {
+        "kop": "Stroomstoring in Broek in Waterland",
+        "S": 0.87,
+        "route": "aanhoudend",
+        "K": 1,
+        "n": 14,
+        "bronnen": 6
+      },
       "a:053eab63f6": {
         "kop": "Regioraad",
         "S": 0.54,
@@ -3929,6 +3992,22 @@
         "S": 0.23,
         "route": "aanhoudend",
         "K": 0.23,
+        "n": 1,
+        "bronnen": 1
+      },
+      "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-12-03-a56292": {
+        "kop": "Stroomstoring in Zaandam",
+        "S": 0.18,
+        "route": "aanhoudend",
+        "K": 0.59,
+        "n": 3,
+        "bronnen": 1
+      },
+      "n:https://www.stroomstoringkaart.nl/storing/2026/middenbeemster-2026-12-03-9e724f": {
+        "kop": "Stroomstoring in Middenbeemster",
+        "S": 0.15,
+        "route": "aanhoudend",
+        "K": 0.77,
         "n": 1,
         "bronnen": 1
       },
@@ -4057,30 +4136,6 @@
         "S": 0.02,
         "route": "aanhoudend",
         "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:a33fc39dc9": {
-        "kop": "EXTRA DATUM VOOR Maling Academie Najaar 2026",
-        "S": 0.02,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:17ea10e19c": {
-        "kop": "Invordering dwangsom m.b.t. locatie Kopermolenstraat 44 te Zaandam",
-        "S": 0.01,
-        "route": "aanhoudend",
-        "K": 0.15,
-        "n": 1,
-        "bronnen": 1
-      },
-      "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/39d03aed-627f-4ce0-ba50-0464473011a0": {
-        "kop": "Kennisgeving burgemeester Hamming: Raad en bewonersbrief verlenging maatregelen Elzenstraat",
-        "S": 0.01,
-        "route": "aanhoudend",
-        "K": 0.17,
         "n": 1,
         "bronnen": 1
       }
