@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-03T10:00:59.325Z",
+  "gegenereerdOp": "2026-12-03T10:15:29.572Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -467,7 +467,8 @@
           "zekerheid": "letterlijk"
         }
       ],
-      "agendapuntenBron": "ai"
+      "agendapuntenBron": "ai",
+      "tagVersie": 2
     },
     {
       "id": "e42b53e27a-v1",
@@ -13939,44 +13940,6 @@
       "gecontroleerdOp": "2026-11-20T09:00:48.422Z",
       "bronTitel": "Provincie laat onafhankelijk onderzoek doen naar Leimuiderbrug",
       "bronLengte": 1837,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": false
-      },
-      "checklistBron": "ai",
-      "tagVersie": 2
-    },
-    {
-      "id": "a32ccfa762-v1",
-      "groepId": "a32ccfa762",
-      "versie": 1,
-      "url": "https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Grote_betrokkenheid_tijdens_ambtsbezoek_aan_Opmeer",
-      "kop": "Commissaris van de Koning Arthur van Dijk brengt ambtsbezoek aan Opmeer",
-      "tekst": null,
-      "rubriek": "GEM",
-      "tagBron": "ai",
-      "herkomst": "officieel",
-      "prio": 4,
-      "tijd": "2026-11-19T10:10:15.000Z",
-      "heeftTijd": true,
-      "woorden": 509,
-      "afgekapt": false,
-      "bronId": "nh-actueel",
-      "bronNaam": "Provincie Noord-Holland — Actueel",
-      "ai": true,
-      "controle": "cijfers-ok",
-      "eerstGezienOp": "2026-11-19T10:00:45.333Z",
-      "gecontroleerdOp": "2026-11-20T09:00:48.422Z",
-      "bronTitel": "Grote betrokkenheid tijdens ambtsbezoek aan Opmeer",
-      "bronLengte": 3427,
       "checklist": {
         "gevaar": false,
         "evacuatieOfNlAlert": false,
