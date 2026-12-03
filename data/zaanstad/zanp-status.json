@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-03T11:30:41.116Z",
+  "gegenereerdOp": "2026-12-03T11:45:29.375Z",
   "alertModus": "log",
   "bronnen": {
     "ibabs-collegeberichten": {
@@ -563,9 +563,9 @@
     },
     "berichten": {
       "nieuw": 0,
-      "update": 1,
+      "update": 0,
       "opnieuw": 0,
-      "ongewijzigd": 9,
+      "ongewijzigd": 0,
       "seed": 0
     },
     "cluster": {
@@ -615,12 +615,12 @@
         },
         "zaanstad-nieuws": {
           "gevonden": 13,
-          "nieuw": 1,
+          "nieuw": 0,
           "fouten": []
         }
       },
-      "nieuw": 1,
-      "artikelen": 1,
+      "nieuw": 0,
+      "artikelen": 0,
       "artikelFouten": 0
     },
     "prioriteit": {
@@ -630,13 +630,13 @@
       "formule": "v4-22806000",
       "routes": "r1-d3346bca",
       "tekst": {
-        "werklijst": 1,
-        "lokaal": 1,
+        "werklijst": 0,
+        "lokaal": 0,
         "opgehaald": 0,
         "mislukt": 0,
         "uitgesteld": 0
       },
-      "bewijsNieuw": 1,
+      "bewijsNieuw": 0,
       "vergeten": 0,
       "tekstenOpgeruimd": 0,
       "tekstDekkingPct": 100,
@@ -718,7 +718,7 @@
     "verslag": {
       "modus": "schaduw",
       "vergaderingen": 4,
-      "gecontroleerd": 0,
+      "gecontroleerd": 1,
       "verslagGevonden": 0,
       "aiGevraagd": 0,
       "onderwerpen": 0,
