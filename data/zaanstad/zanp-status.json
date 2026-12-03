@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-03T16:00:53.753Z",
+  "gegenereerdOp": "2026-12-03T16:15:30.203Z",
   "alertModus": "log",
   "bronnen": {
     "ibabs-collegeberichten": {
@@ -571,7 +571,7 @@
       "seed": 0
     },
     "cluster": {
-      "vergeleken": 351,
+      "vergeleken": 325,
       "automatisch": 0,
       "aiGevraagd": 0,
       "aiJa": 0,
@@ -611,8 +611,8 @@
     "bewijs": {
       "bronnen": {
         "rodi-zaanstad": {
-          "gevonden": 9,
-          "nieuw": 0,
+          "gevonden": 10,
+          "nieuw": 1,
           "fouten": []
         },
         "zaanstad-nieuws": {
@@ -621,8 +621,8 @@
           "fouten": []
         }
       },
-      "nieuw": 0,
-      "artikelen": 0,
+      "nieuw": 1,
+      "artikelen": 1,
       "artikelFouten": 0
     },
     "prioriteit": {
@@ -638,12 +638,12 @@
         "mislukt": 0,
         "uitgesteld": 0
       },
-      "bewijsNieuw": 0,
+      "bewijsNieuw": 1,
       "vergeten": 0,
       "tekstenOpgeruimd": 0,
       "tekstDekkingPct": 100,
       "stukken": 952,
-      "bewijsStukken": 156,
+      "bewijsStukken": 157,
       "kandidaten": 122,
       "metAnker": 120,
       "zonderAnker": 2,
@@ -660,7 +660,7 @@
       },
       "rood": 6,
       "verhalen": {
-        "stukken": 1018,
+        "stukken": 1019,
         "verhalen": 797,
         "metMeerStukken": 109,
         "bijgesneden": 0,
@@ -693,8 +693,8 @@
     },
     "samengesteld": {
       "modus": "schaduw",
-      "stukken": 82,
-      "groepen": 1,
+      "stukken": 83,
+      "groepen": 2,
       "nieuw": 0,
       "bijgewerkt": 0,
       "ongewijzigd": 0,
@@ -702,7 +702,7 @@
       "aiGevraagd": 0,
       "aiNee": 0,
       "afgekeurd": 0,
-      "uitgesteld": 1,
+      "uitgesteld": 2,
       "geenAI": 0
     },
     "besluitenlijst": {
