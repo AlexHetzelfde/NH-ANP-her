@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-03T17:45:27.920Z",
+  "gegenereerdOp": "2026-12-03T18:00:51.947Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -781,6 +781,45 @@
         "zin": "De nachtbus N50 van station Alkmaar via Langedijk naar Den Oever blijft definitief rijden."
       },
       "tagVersie": 2
+    },
+    {
+      "id": "c8f24186b6-v1",
+      "groepId": "c8f24186b6",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/opnieuw-ongeluk-op-kolkweg-in-oostzaan/",
+      "kop": "Opnieuw ongeluk op Kolkweg in Oostzaan",
+      "tekst": null,
+      "rubriek": "112",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-02T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 98,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-12-03T18:00:51.947Z",
+      "gecontroleerdOp": "2026-12-03T18:00:51.947Z",
+      "bronTitel": "Opnieuw ongeluk op Kolkweg in Oostzaan",
+      "bronLengte": 594,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": true,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true
     },
     {
       "id": "9ba68c6670-v1",
