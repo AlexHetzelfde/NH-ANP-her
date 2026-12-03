@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-03T21:15:30.725Z",
+  "gegenereerdOp": "2026-12-03T21:30:44.567Z",
   "alertModus": "log",
   "bronnen": {
     "ibabs-collegeberichten": {
@@ -35,9 +35,9 @@
       "opeenvolgendFout": 0
     },
     "nh-actueel": {
-      "laatsteScrape": "2026-12-03T21:00:54.052Z",
+      "laatsteScrape": "2026-12-03T21:30:44.567Z",
       "gevonden": 15,
-      "laatsteSucces": "2026-12-03T21:00:54.052Z",
+      "laatsteSucces": "2026-12-03T21:30:44.567Z",
       "laatsteBericht": {
         "kop": "Provincie vraagt om zorgvuldige inpassing nieuwe hoogspanningsverbinding Noord-Holland Noord",
         "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Provincie_vraagt_om_zorgvuldige_inpassing_nieuwe_hoogspanningsverbinding_Noord_Holland_Noord",
@@ -52,9 +52,9 @@
       }
     },
     "nh-cultuur": {
-      "laatsteScrape": "2026-12-03T21:00:54.052Z",
+      "laatsteScrape": "2026-12-03T21:30:44.567Z",
       "gevonden": 15,
-      "laatsteSucces": "2026-12-03T21:00:54.052Z",
+      "laatsteSucces": "2026-12-03T21:30:44.567Z",
       "laatsteBericht": {
         "kop": "Provincie vraagt om zorgvuldige inpassing nieuwe hoogspanningsverbinding Noord-Holland Noord",
         "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Provincie_vraagt_om_zorgvuldige_inpassing_nieuwe_hoogspanningsverbinding_Noord_Holland_Noord",
@@ -152,11 +152,11 @@
       "opeenvolgendFout": 0
     },
     "vervoerregio-overzichten": {
-      "laatsteScrape": "2026-12-03T21:00:54.052Z",
+      "laatsteScrape": "2026-12-03T21:30:44.567Z",
       "gevonden": 0,
       "meldtLijst": true,
       "gezien": 10,
-      "laatsteLijstGelezen": "2026-12-03T21:00:54.052Z",
+      "laatsteLijstGelezen": "2026-12-03T21:30:44.567Z",
       "opeenvolgendZonderLijst": 0,
       "laatsteSucces": "2026-12-02T23:30:45.923Z",
       "laatsteBericht": {
@@ -164,7 +164,7 @@
         "url": "https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/e06ae510-c26b-4cdd-a336-a3cd63625878",
         "tijd": "2026-12-01T23:00:00.000Z"
       },
-      "opeenvolgendLeeg": 43,
+      "opeenvolgendLeeg": 44,
       "opeenvolgendFout": 0,
       "laatsteFout": {
         "tijd": "2026-11-30T09:15:29.558Z",
@@ -173,28 +173,29 @@
       }
     },
     "zaanstad-moties": {
-      "laatsteScrape": "2026-12-03T21:00:54.052Z",
+      "laatsteScrape": "2026-12-03T21:30:44.567Z",
       "gevonden": 0,
       "meldtLijst": true,
-      "gezien": 500,
+      "gezien": 0,
       "laatsteLijstGelezen": "2026-12-03T21:00:54.052Z",
-      "opeenvolgendZonderLijst": 0,
-      "opeenvolgendLeeg": 166,
-      "opeenvolgendFout": 0,
+      "opeenvolgendZonderLijst": 1,
+      "pogingen": 2,
+      "opeenvolgendLeeg": 167,
+      "opeenvolgendFout": 1,
       "laatsteFout": {
-        "tijd": "2026-12-03T18:00:51.947Z",
+        "tijd": "2026-12-03T21:30:44.567Z",
         "bericht": "Lijst ophalen mislukt: This operation was aborted",
         "duurSec": null
       }
     },
     "zaanstad-camera": {
-      "laatsteScrape": "2026-12-03T21:00:54.052Z",
+      "laatsteScrape": "2026-12-03T21:30:44.567Z",
       "gevonden": 1,
       "meldtLijst": true,
       "gezien": 86,
-      "laatsteLijstGelezen": "2026-12-03T21:00:54.052Z",
+      "laatsteLijstGelezen": "2026-12-03T21:30:44.567Z",
       "opeenvolgendZonderLijst": 0,
-      "laatsteSucces": "2026-12-03T21:00:54.052Z",
+      "laatsteSucces": "2026-12-03T21:30:44.567Z",
       "laatsteBericht": {
         "kop": "Aanwijzingsbesluit verlenging tijdelijk cameratoezicht Elzenstraat in Wormerveer",
         "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-567768.html",
@@ -221,11 +222,11 @@
       "opeenvolgendFout": 0
     },
     "zaanstad-schriftelijke-vragen": {
-      "laatsteScrape": "2026-12-03T21:00:54.052Z",
+      "laatsteScrape": "2026-12-03T21:30:44.567Z",
       "gevonden": 0,
       "meldtLijst": true,
       "gezien": 300,
-      "laatsteLijstGelezen": "2026-12-03T21:00:54.052Z",
+      "laatsteLijstGelezen": "2026-12-03T21:30:44.567Z",
       "opeenvolgendZonderLijst": 0,
       "laatsteSucces": "2026-12-03T14:00:51.650Z",
       "laatsteBericht": {
@@ -233,7 +234,7 @@
         "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/5c3626f1-e06d-41ac-b03d-759663b86088",
         "tijd": "2026-12-03T14:01:38.592Z"
       },
-      "opeenvolgendLeeg": 14,
+      "opeenvolgendLeeg": 15,
       "opeenvolgendFout": 0,
       "laatsteFout": {
         "tijd": "2026-12-03T15:00:59.191Z",
@@ -242,9 +243,9 @@
       }
     },
     "DeOrkaan": {
-      "laatsteScrape": "2026-12-03T21:00:54.052Z",
+      "laatsteScrape": "2026-12-03T21:30:44.567Z",
       "gevonden": 12,
-      "laatsteSucces": "2026-12-03T21:00:54.052Z",
+      "laatsteSucces": "2026-12-03T21:30:44.567Z",
       "laatsteBericht": {
         "kop": "Peertje aan plafond, nog geen gordijnen, Ikea-kasten knutselen…",
         "url": "https://www.deorkaan.nl/peertjes-aan-het-plafond-nog-geen-gordijnen-en-ikea-kasten-knutselen/",
@@ -259,9 +260,9 @@
       }
     },
     "veiligheidsregio-nieuws": {
-      "laatsteScrape": "2026-12-03T21:00:54.052Z",
+      "laatsteScrape": "2026-12-03T21:30:44.567Z",
       "gevonden": 10,
-      "laatsteSucces": "2026-12-03T21:00:54.052Z",
+      "laatsteSucces": "2026-12-03T21:30:44.567Z",
       "laatsteBericht": {
         "kop": "Brand en stroomstoring in Volendam: samen zorgen voor de veiligheid van bewoners",
         "url": "https://www.veiligheidsregiozaanstreekwaterland.nl/nieuws/nieuwsbericht/artikel/brand-en-stroomstoring-in-volendam-samen-zorgen-voor-de-veiligheid-van-bewoners",
@@ -271,9 +272,9 @@
       "opeenvolgendFout": 0
     },
     "stroomstoringkaart": {
-      "laatsteScrape": "2026-12-03T21:00:54.052Z",
+      "laatsteScrape": "2026-12-03T21:30:44.567Z",
       "gevonden": 3,
-      "laatsteSucces": "2026-12-03T21:00:54.052Z",
+      "laatsteSucces": "2026-12-03T21:30:44.567Z",
       "laatsteBericht": {
         "kop": "Stroomstoring in Warder",
         "url": "https://www.stroomstoringkaart.nl/storing/2026/warder-2026-12-03-aba905",
@@ -560,7 +561,7 @@
       "nieuw": 0,
       "update": 0,
       "opnieuw": 0,
-      "ongewijzigd": 0,
+      "ongewijzigd": 8,
       "seed": 0
     },
     "cluster": {
