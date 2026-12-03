@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-03T06:15:34.844Z",
+  "gegenereerdOp": "2026-12-03T06:30:48.094Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -669,6 +669,45 @@
         "soort": "overig"
       },
       "tagVersie": 2
+    },
+    {
+      "id": "6824113177-v1",
+      "groepId": "6824113177",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/flinke-schade-na-botsing-op-guisweg/",
+      "kop": "Flinke schade na botsing op Guisweg",
+      "tekst": null,
+      "rubriek": "112",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-01T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 187,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-12-03T06:30:48.094Z",
+      "gecontroleerdOp": "2026-12-03T06:30:48.094Z",
+      "bronTitel": "Flinke schade na botsing op Guisweg",
+      "bronLengte": 1090,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": true,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true
     },
     {
       "id": "6b0ccc3376-v1",
