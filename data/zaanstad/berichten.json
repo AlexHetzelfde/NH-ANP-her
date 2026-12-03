@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-03T20:00:48.661Z",
+  "gegenereerdOp": "2026-12-03T20:15:28.639Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -14205,48 +14205,6 @@
       "checklistBron": "ai",
       "analyse": true,
       "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "071b337972-v2",
-      "groepId": "071b337972",
-      "versie": 2,
-      "url": "https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/033800bb-4736-4659-acc0-c408aa3899e0",
-      "kop": "Regioraad neemt motie aan om tarieven openbaar vervoer te verlagen",
-      "tekst": null,
-      "rubriek": "PRV",
-      "tagBron": "ai",
-      "herkomst": "officieel",
-      "prio": 3,
-      "tijd": "2026-11-19T20:00:48.743Z",
-      "heeftTijd": true,
-      "woorden": 374,
-      "afgekapt": false,
-      "bronId": "vervoerregio-overzichten",
-      "bronNaam": "Vervoerregio: Overzichten (iBabs)",
-      "ai": true,
-      "controle": "cijfers-ok",
-      "eerstGezienOp": "2026-11-19T20:00:48.743Z",
-      "gecontroleerdOp": "2026-11-19T20:00:48.743Z",
-      "bronTitel": "Verlaag tarieven OV",
-      "bronLengte": 2419,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": false
-      },
-      "checklistBron": "ai",
-      "persType": {
-        "soort": "uitkomst",
-        "zin": "Soort: Aangenomen moties."
-      },
       "tagVersie": 2
     }
   ]
