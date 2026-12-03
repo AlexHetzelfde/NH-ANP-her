@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-03T10:45:27.778Z",
+  "gegenereerdOp": "2026-12-03T11:00:51.458Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -10,8 +10,8 @@
     "formule": "v4-22806000",
     "routes": "r1-d3346bca",
     "tekst": {
-      "werklijst": 0,
-      "lokaal": 0,
+      "werklijst": 1,
+      "lokaal": 1,
       "opgehaald": 0,
       "mislukt": 0,
       "uitgesteld": 0
@@ -20,10 +20,10 @@
     "vergeten": 0,
     "tekstenOpgeruimd": 0,
     "tekstDekkingPct": 100,
-    "stukken": 949,
+    "stukken": 950,
     "bewijsStukken": 150,
-    "kandidaten": 125,
-    "metAnker": 123,
+    "kandidaten": 123,
+    "metAnker": 121,
     "zonderAnker": 2,
     "afgelast": 0,
     "dubbel": 0,
@@ -38,12 +38,12 @@
     },
     "rood": 6,
     "verhalen": {
-      "stukken": 1005,
-      "verhalen": 780,
+      "stukken": 1006,
+      "verhalen": 781,
       "metMeerStukken": 109,
       "bijgesneden": 0,
       "teGroot": 0,
-      "aiGevraagd": 0,
+      "aiGevraagd": 1,
       "aiBanden": 0,
       "metRoute": 4,
       "nieuwRood": 0,
@@ -435,6 +435,40 @@
       ]
     },
     {
+      "key": "a:9717cd0b6b",
+      "soort": "agenda",
+      "kop": "De Fabriek: Royal Opera House 26/27 Carmen",
+      "S": 0.12,
+      "Sa": 0.12,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0,
+      "Kp": 0,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "opera",
+        "royal",
+        "house",
+        "ballet",
+        "damiano",
+        "michieletto",
+        "bizet",
+        "carm",
+        "spans"
+      ],
+      "bewijs": [
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-12-02T23:00:00.000Z",
+          "c": 0.45,
+          "plek": "tekst",
+          "titel": "Waarheen: Sinterklaasmuseum, Tim Kroezen, kerstmarkt"
+        }
+      ]
+    },
+    {
       "key": "a:0ab37c4d5c",
       "soort": "agenda",
       "kop": "Boban Braspenning",
@@ -459,50 +493,6 @@
           "c": 0.85,
           "plek": "kop",
           "titel": "Waarheen: trimloop, Boban Benjamin Braspenning, Franks & Maddogs 🎙"
-        }
-      ]
-    },
-    {
-      "key": "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/e06ae510-c26b-4cdd-a336-a3cd63625878",
-      "soort": "nieuws",
-      "kop": "Implementatie nieuw metronetwerk en maatregelenpakket",
-      "S": 0.11,
-      "Sa": 0.11,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 1,
-      "Kp": 0.72,
-      "n": 2,
-      "dagen": 2,
-      "bronnen": 1,
-      "ankers": [
-        "implementati",
-        "matregelenpakket",
-        "metronetwerk",
-        "reizigersgroei",
-        "eindrapportag",
-        "goudappel",
-        "impactanalys",
-        "madeweg",
-        "verschijning",
-        "bedrijfsgevoelig",
-        "drese",
-        "metrostation"
-      ],
-      "bewijs": [
-        {
-          "bron": "vervoerregio-overzichten",
-          "datum": "2026-11-12T23:00:00.000Z",
-          "c": 0.86,
-          "plek": "kop",
-          "titel": "Proefweekend nieuw metronetwerk en onveiligheid Van der Madeweg"
-        },
-        {
-          "bron": "vervoerregio-overzichten",
-          "datum": "2026-11-09T23:00:00.000Z",
-          "c": 0.86,
-          "plek": "kop",
-          "titel": "Nieuw metronetwerk Amsterdam"
         }
       ]
     },
@@ -4031,6 +4021,14 @@
         "n": 1,
         "bronnen": 1
       },
+      "a:9717cd0b6b": {
+        "kop": "De Fabriek: Royal Opera House 26/27 Carmen",
+        "S": 0.12,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
       "a:567263ea05": {
         "kop": "Winterse vaartocht door het Wormer- en Jisperveld",
         "S": 0.11,
@@ -4116,14 +4114,6 @@
         "S": 0.02,
         "route": "aanhoudend",
         "K": 0.03,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:0918079e80": {
-        "kop": "Garage Uitverkoop",
-        "S": 0.02,
-        "route": "aanhoudend",
-        "K": 0,
         "n": 1,
         "bronnen": 1
       }
