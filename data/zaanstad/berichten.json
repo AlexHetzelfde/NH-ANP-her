@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-03T11:15:35.564Z",
+  "gegenereerdOp": "2026-12-03T11:30:41.116Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -419,6 +419,36 @@
   ],
   "berichten": [
     {
+      "id": "e42b53e27a-v2",
+      "groepId": "e42b53e27a",
+      "versie": 2,
+      "url": "https://www.stroomstoringkaart.nl/storing/2026/broek-in-waterland-2026-12-03-affe1f",
+      "kop": "Stroomstoring in Broek in Waterland",
+      "tekst": null,
+      "rubriek": "112",
+      "tagBron": "bron",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-03T11:30:41.116Z",
+      "heeftTijd": true,
+      "woorden": 46,
+      "afgekapt": false,
+      "bronId": "stroomstoringkaart",
+      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
+      "ai": false,
+      "controle": "geen-ai",
+      "eerstGezienOp": "2026-12-03T11:30:41.116Z",
+      "gecontroleerdOp": "2026-12-03T11:30:41.116Z",
+      "bronTitel": "Stroomstoring in Broek in Waterland",
+      "bronLengte": 346,
+      "huishoudens": 25,
+      "ernst": {
+        "huishoudens": 25,
+        "piek": 200,
+        "percentage": 13
+      }
+    },
+    {
       "id": "97ceebf2fb-v1",
       "groepId": "97ceebf2fb",
       "versie": 1,
@@ -521,7 +551,7 @@
       "ai": false,
       "controle": "geen-ai",
       "eerstGezienOp": "2026-12-03T09:00:53.037Z",
-      "gecontroleerdOp": "2026-12-03T09:00:53.037Z",
+      "gecontroleerdOp": "2026-12-03T11:30:41.116Z",
       "bronTitel": "Stroomstoring in Zaandam",
       "bronLengte": 312,
       "huishoudens": 25,
@@ -552,7 +582,7 @@
       "ai": false,
       "controle": "geen-ai",
       "eerstGezienOp": "2026-12-03T09:00:53.037Z",
-      "gecontroleerdOp": "2026-12-03T09:00:53.037Z",
+      "gecontroleerdOp": "2026-12-03T11:30:41.116Z",
       "bronTitel": "Stroomstoring in Middenbeemster",
       "bronLengte": 318,
       "huishoudens": 25,
@@ -656,7 +686,7 @@
       "ai": false,
       "controle": "geen-ai",
       "eerstGezienOp": "2026-12-03T00:00:58.500Z",
-      "gecontroleerdOp": "2026-12-03T09:00:53.037Z",
+      "gecontroleerdOp": "2026-12-03T11:30:41.116Z",
       "bronTitel": "Stroomstoring in Purmerend",
       "bronLengte": 336,
       "huishoudens": 200,
@@ -890,7 +920,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-03T07:00:50.066Z",
-      "gecontroleerdOp": "2026-12-03T09:00:53.037Z",
+      "gecontroleerdOp": "2026-12-03T11:30:41.116Z",
       "bronTitel": "Bewoners-alternatief voor Guiswegtunnel: onderdoorgang meer naar het noorden 📸 🎥",
       "bronLengte": 5990,
       "checklist": {
@@ -972,7 +1002,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2026-12-02T12:30:45.208Z",
-      "gecontroleerdOp": "2026-12-03T09:00:53.037Z",
+      "gecontroleerdOp": "2026-12-03T11:30:41.116Z",
       "bronTitel": "Provincie verleent ontheffing voor datacenter in Aalsmeer",
       "bronLengte": 1703,
       "checklist": {
@@ -1116,7 +1146,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2026-12-02T15:00:52.573Z",
-      "gecontroleerdOp": "2026-12-03T09:00:53.037Z",
+      "gecontroleerdOp": "2026-12-03T11:30:41.116Z",
       "bronTitel": "Provincie Noord-Holland werkt mogelijkheden voor warmtefonds en expertteam verder uit",
       "bronLengte": 3017,
       "checklist": {
@@ -1157,7 +1187,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-03T06:30:48.094Z",
-      "gecontroleerdOp": "2026-12-03T09:00:53.037Z",
+      "gecontroleerdOp": "2026-12-03T11:30:41.116Z",
       "bronTitel": "Flinke schade na botsing op Guisweg",
       "bronLengte": 1090,
       "checklist": {
@@ -1357,7 +1387,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-02T15:00:52.573Z",
-      "gecontroleerdOp": "2026-12-03T09:00:53.037Z",
+      "gecontroleerdOp": "2026-12-03T11:30:41.116Z",
       "bronTitel": "Raad van State: Zaans Blauw krijgt groen licht",
       "bronLengte": 3641,
       "checklist": {
@@ -1437,7 +1467,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-02T13:00:49.946Z",
-      "gecontroleerdOp": "2026-12-03T09:00:53.037Z",
+      "gecontroleerdOp": "2026-12-03T11:30:41.116Z",
       "bronTitel": "Den Uylbrug dicht, Frankentunnel open, kruising Wibautstraat 4 maanden afgesloten",
       "bronLengte": 2374,
       "checklist": {
@@ -13926,44 +13956,6 @@
           "Groenewoud, S."
         ]
       },
-      "tagVersie": 2
-    },
-    {
-      "id": "40f03c0acc-v1",
-      "groepId": "40f03c0acc",
-      "versie": 1,
-      "url": "https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Eerste_bomen_voor_dorpsbos_Ursem",
-      "kop": "Ursem krijgt nieuw dorpsbos met subsidie van provincie en gemeente",
-      "tekst": null,
-      "rubriek": "PRV",
-      "tagBron": "ai",
-      "herkomst": "officieel",
-      "prio": 3,
-      "tijd": "2026-11-19T11:16:28.000Z",
-      "heeftTijd": true,
-      "woorden": 320,
-      "afgekapt": false,
-      "bronId": "nh-actueel",
-      "bronNaam": "Provincie Noord-Holland — Actueel",
-      "ai": true,
-      "controle": "cijfers-ok",
-      "eerstGezienOp": "2026-11-19T11:00:50.515Z",
-      "gecontroleerdOp": "2026-11-20T09:00:48.422Z",
-      "bronTitel": "Eerste bomen voor dorpsbos Ursem",
-      "bronLengte": 2026,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": false
-      },
-      "checklistBron": "ai",
       "tagVersie": 2
     }
   ]

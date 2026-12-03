@@ -1,10 +1,10 @@
 {
-  "gegenereerdOp": "2026-12-03T11:15:35.564Z",
+  "gegenereerdOp": "2026-12-03T11:30:41.116Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 1004,
-    "verhalen": 787,
+    "stukken": 1005,
+    "verhalen": 788,
     "metMeerStukken": 109,
     "bijgesneden": 0,
     "teGroot": 0,
@@ -213,7 +213,7 @@
         "onafhankelijk": 2,
         "dagen": 5,
         "eerste": "2026-11-18T04:11:00.000Z",
-        "laatste": "2026-12-03T09:00:57.874Z"
+        "laatste": "2026-12-03T11:30:41.116Z"
       },
       "routes": [
         {
@@ -268,7 +268,7 @@
         {
           "k": "n:https://www.stroomstoringkaart.nl/storing/2026/broek-in-waterland-2026-12-03-affe1f",
           "bron": "stroomstoringkaart",
-          "datum": "2026-12-03T09:00:57.874Z",
+          "datum": "2026-12-03T11:30:41.116Z",
           "type": "incident",
           "titel": "Stroomstoring in Broek in Waterland"
         }
@@ -992,44 +992,6 @@
       ]
     },
     {
-      "id": "n:https://www.stroomstoringkaart.nl/storing/2026/wormer-2026-11-24-54437e",
-      "kop": "Stroomstoring in Wormer",
-      "meting": {
-        "stukken": 3,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 3,
-        "eerste": "2026-11-24T12:00:45.965Z",
-        "laatste": "2026-11-29T23:00:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/wormer-2026-11-24-54437e",
-          "bron": "stroomstoringkaart",
-          "datum": "2026-11-24T12:00:45.965Z",
-          "type": null,
-          "titel": "Stroomstoring in Wormer"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/actueel/regionale-stroomstoring-trof-ruim-27000-aansluitingen",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-26T15:16:00.000Z",
-          "type": null,
-          "titel": "Regionale stroomstoring trof ruim 27.000 aansluitingen"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/brand-in-appartement-boven-obs-de-eendragt-in-wormer/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-29T23:00:00.000Z",
-          "type": "incident",
-          "titel": "Brand in appartement boven OBS De Eendragt in Wormer"
-        }
-      ]
-    },
-    {
       "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/a639c4a4-62ad-4be1-b4de-b527055da407",
       "kop": "Verzoek om beroep in te stellen tegen het Luchthavenverkeerbesluit Schiphol (LVB)",
       "meting": {
@@ -1102,6 +1064,44 @@
           "datum": "2026-11-28T23:00:00.000Z",
           "type": "incident",
           "titel": "De Facebook AI-robot van het padje…"
+        }
+      ]
+    },
+    {
+      "id": "n:https://www.deorkaan.nl/rechter-zet-huurders-met-35-miljoen-aan-vastgoed-uit-sociale-huurwoning/",
+      "kop": "Rechter zet huurders met 3,5 miljoen aan vastgoed uit sociale huurwoning",
+      "meting": {
+        "stukken": 3,
+        "media": 2,
+        "mediaStukken": 3,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 3,
+        "eerste": "2026-11-29T23:00:00.000Z",
+        "laatste": "2026-12-03T11:29:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/rechter-zet-huurders-met-35-miljoen-aan-vastgoed-uit-sociale-huurwoning/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-29T23:00:00.000Z",
+          "type": null,
+          "titel": "Rechter zet huurders met 3,5 miljoen aan vastgoed uit sociale huurwon…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/scheefwoners-brandaris-voor-eind-2026-huis-uit/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-30T23:00:00.000Z",
+          "type": null,
+          "titel": "Scheefwoners Brandaris voor eind 2026 huis uit"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/stel-met-voor-35-miljoen-aan-vastgoed-moet-sociale-huurflat-uit",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-03T11:29:00.000Z",
+          "type": null,
+          "titel": "Stel met voor 3,5 miljoen aan vastgoed moet sociale huurflat uit"
         }
       ]
     },
