@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-03T21:45:27.355Z",
+  "gegenereerdOp": "2026-12-03T22:00:48.751Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -419,37 +419,6 @@
   ],
   "berichten": [
     {
-      "id": "a1f6cdc119-v1",
-      "groepId": "a1f6cdc119",
-      "versie": 1,
-      "url": "https://www.stroomstoringkaart.nl/storing/2026/warder-2026-12-03-aba905",
-      "kop": "Stroomstoring in Warder",
-      "tekst": null,
-      "rubriek": "112",
-      "tagBron": "bron",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-12-03T17:58:00.000Z",
-      "heeftTijd": true,
-      "woorden": 44,
-      "afgekapt": false,
-      "bronId": "stroomstoringkaart",
-      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
-      "ai": false,
-      "controle": "geen-ai",
-      "eerstGezienOp": "2026-12-03T18:30:41.205Z",
-      "gecontroleerdOp": "2026-12-03T21:00:54.052Z",
-      "bronTitel": "Stroomstoring in Warder",
-      "bronLengte": 307,
-      "huishoudens": 25,
-      "ernst": {
-        "huishoudens": 25,
-        "piek": 200,
-        "percentage": 13
-      },
-      "tagVersie": 2
-    },
-    {
       "id": "c53e73fc84-v1",
       "groepId": "c53e73fc84",
       "versie": 1,
@@ -500,7 +469,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2026-12-03T15:30:44.037Z",
-      "gecontroleerdOp": "2026-12-03T20:00:48.661Z",
+      "gecontroleerdOp": "2026-12-03T22:00:48.751Z",
       "bronTitel": "Provincie vraagt om zorgvuldige inpassing nieuwe hoogspanningsverbinding Noord-Holland Noord",
       "bronLengte": 3809,
       "checklist": {
@@ -528,37 +497,6 @@
         "aangemaaktOp": "2026-12-03T15:30:44.037Z",
         "tot": "2026-12-04T15:30:44.037Z"
       }
-    },
-    {
-      "id": "41ad1ebf54-v1",
-      "groepId": "41ad1ebf54",
-      "versie": 1,
-      "url": "https://www.stroomstoringkaart.nl/storing/2026/beets-2026-12-03-9771ad",
-      "kop": "Stroomstoring in Beets",
-      "tekst": null,
-      "rubriek": "112",
-      "tagBron": "bron",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-12-03T15:34:00.000Z",
-      "heeftTijd": true,
-      "woorden": 44,
-      "afgekapt": false,
-      "bronId": "stroomstoringkaart",
-      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
-      "ai": false,
-      "controle": "geen-ai",
-      "eerstGezienOp": "2026-12-03T17:00:53.719Z",
-      "gecontroleerdOp": "2026-12-03T21:30:44.567Z",
-      "bronTitel": "Stroomstoring in Beets",
-      "bronLengte": 305,
-      "huishoudens": 50,
-      "ernst": {
-        "huishoudens": 50,
-        "piek": 200,
-        "percentage": 25
-      },
-      "tagVersie": 2
     },
     {
       "id": "a611cd41ca-v1",
@@ -884,7 +822,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-03T15:00:59.191Z",
-      "gecontroleerdOp": "2026-12-03T20:00:48.661Z",
+      "gecontroleerdOp": "2026-12-03T22:00:48.751Z",
       "bronTitel": "Zaanse Olifantenpaadjes XXXI: Kalf-Kuil, Zaandam",
       "bronLengte": 1883,
       "checklist": {
@@ -924,7 +862,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-03T15:00:59.191Z",
-      "gecontroleerdOp": "2026-12-03T20:00:48.661Z",
+      "gecontroleerdOp": "2026-12-03T22:00:48.751Z",
       "bronTitel": "Oostzaan schrijft brieven voor gevangenen: kleine moeite, groot verschil",
       "bronLengte": 2899,
       "checklist": {
@@ -978,7 +916,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-03T13:00:54.453Z",
-      "gecontroleerdOp": "2026-12-03T20:00:48.661Z",
+      "gecontroleerdOp": "2026-12-03T22:00:48.751Z",
       "bronTitel": "Wordt Calffhuis ook beetje ‘Monet museum’?",
       "bronLengte": 1923,
       "checklist": {
@@ -1058,7 +996,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-03T11:00:51.458Z",
-      "gecontroleerdOp": "2026-12-03T20:00:48.661Z",
+      "gecontroleerdOp": "2026-12-03T22:00:48.751Z",
       "bronTitel": "Waarheen: Sinterklaasmuseum, Tim Kroezen, kerstmarkt",
       "bronLengte": 1135,
       "checklist": {
@@ -1098,7 +1036,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-03T10:30:49.732Z",
-      "gecontroleerdOp": "2026-12-03T20:00:48.661Z",
+      "gecontroleerdOp": "2026-12-03T22:00:48.751Z",
       "bronTitel": "50woordenfoto: O kom er eens kijken…",
       "bronLengte": 543,
       "checklist": {
@@ -1214,7 +1152,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-03T08:30:45.928Z",
-      "gecontroleerdOp": "2026-12-03T20:00:48.661Z",
+      "gecontroleerdOp": "2026-12-03T22:00:48.751Z",
       "bronTitel": "Acht woningen ontruimd bij aanhoudende brand in Koog aan de Zaan 📸 🎥",
       "bronLengte": 2391,
       "checklist": {
@@ -1254,7 +1192,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-03T07:00:50.066Z",
-      "gecontroleerdOp": "2026-12-03T20:00:48.661Z",
+      "gecontroleerdOp": "2026-12-03T22:00:48.751Z",
       "bronTitel": "Bewoners-alternatief voor Guiswegtunnel: onderdoorgang meer naar het noorden 📸 🎥",
       "bronLengte": 5990,
       "checklist": {
