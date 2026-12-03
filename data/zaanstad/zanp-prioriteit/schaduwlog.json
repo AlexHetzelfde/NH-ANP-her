@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-03T11:00:51.458Z",
+  "gegenereerdOp": "2026-12-03T11:15:35.564Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -10,17 +10,17 @@
     "formule": "v4-22806000",
     "routes": "r1-d3346bca",
     "tekst": {
-      "werklijst": 1,
-      "lokaal": 1,
+      "werklijst": 0,
+      "lokaal": 0,
       "opgehaald": 0,
       "mislukt": 0,
       "uitgesteld": 0
     },
     "bewijsNieuw": 0,
-    "vergeten": 0,
+    "vergeten": 2,
     "tekstenOpgeruimd": 0,
     "tekstDekkingPct": 100,
-    "stukken": 950,
+    "stukken": 948,
     "bewijsStukken": 150,
     "kandidaten": 123,
     "metAnker": 121,
@@ -38,12 +38,12 @@
     },
     "rood": 6,
     "verhalen": {
-      "stukken": 1006,
-      "verhalen": 781,
+      "stukken": 1004,
+      "verhalen": 787,
       "metMeerStukken": 109,
       "bijgesneden": 0,
       "teGroot": 0,
-      "aiGevraagd": 1,
+      "aiGevraagd": 0,
       "aiBanden": 0,
       "metRoute": 4,
       "nieuwRood": 0,
@@ -62,7 +62,7 @@
       "route": "aanhoudend",
       "K": 1,
       "Kp": 0.67,
-      "n": 14,
+      "n": 13,
       "dagen": 8,
       "bronnen": 6,
       "ankers": [
@@ -99,11 +99,11 @@
           "titel": "Besluit AB l Stichting KCR2"
         },
         {
-          "bron": "vervoerregio-overzichten",
-          "datum": "2026-11-03T11:00:54.646Z",
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-11-08T23:00:00.000Z",
           "c": 0.71,
           "plek": "intro",
-          "titel": "Inzicht in rituitval EBS en de verdeling daarvan over buslijnen"
+          "titel": "VrZW Bestuursmededeling - oktober 2026"
         }
       ]
     },
@@ -117,8 +117,8 @@
       "route": "aanhoudend",
       "K": 0.56,
       "Kp": 0.26,
-      "n": 9,
-      "dagen": 9,
+      "n": 8,
+      "dagen": 8,
       "bronnen": 3,
       "ankers": [
         "regiorad"
@@ -140,13 +140,6 @@
         },
         {
           "bron": "vervoerregio-overzichten",
-          "datum": "2026-11-03T11:00:54.646Z",
-          "c": 0.67,
-          "plek": "intro",
-          "titel": "Dienstregeling en rituitval EBS"
-        },
-        {
-          "bron": "vervoerregio-overzichten",
           "datum": "2026-11-19T23:00:44.960Z",
           "c": 0.67,
           "plek": "intro",
@@ -158,6 +151,13 @@
           "c": 0.64,
           "plek": "intro",
           "titel": "Aanvullende vragen nieuwe ov-abonnementenstructuur"
+        },
+        {
+          "bron": "vervoerregio-overzichten",
+          "datum": "2026-11-29T23:00:00.000Z",
+          "c": 0.63,
+          "plek": "intro",
+          "titel": "Vervoerplan 2027 Amstelland-Meerlanden (voortgang uitbreiding bushalte Ouderkerk-West)"
         }
       ]
     },
@@ -216,7 +216,7 @@
       "Sa": 0.35,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.49,
+      "K": 0.48,
       "Kp": 0.31,
       "n": 3,
       "dagen": 3,
@@ -377,8 +377,8 @@
       "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/39d03aed-627f-4ce0-ba50-0464473011a0",
       "soort": "nieuws",
       "kop": "Kennisgeving burgemeester Hamming: Raad en bewonersbrief verlenging maatregelen Elzenstraat",
-      "S": 0.16,
-      "Sa": 0.16,
+      "S": 0.15,
+      "Sa": 0.15,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.3,
@@ -575,15 +575,15 @@
         "algeme",
         "bestur",
         "raden",
+        "waterland",
         "revisi",
-        "ontwikkelprogramma",
-        "waterland"
+        "ontwikkelprogramma"
       ],
       "bewijs": [
         {
           "bron": "zaanstad-schriftelijke-vragen",
           "datum": "2026-11-23T16:00:54.475Z",
-          "c": 0.88,
+          "c": 0.89,
           "plek": "kop",
           "titel": "Schriftelijke vragen: Artikel 51-vragen POV inzake Opname Jagersveld in de Gemeenschappelijke Regeling (GR) Twiske-Waterland (TW-WL)"
         }
@@ -651,8 +651,8 @@
       "key": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-557870.html",
       "soort": "nieuws",
       "kop": "Melding toepassen grond en baggerspecie - Nabij Molenwerf 98 Koog aan de Zaan , 7 meter richting oosten",
-      "S": 0.07,
-      "Sa": 0.07,
+      "S": 0.06,
+      "Sa": 0.06,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.17,

@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-03T11:00:51.458Z",
+  "gegenereerdOp": "2026-12-03T11:15:35.564Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -711,7 +711,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "acb02e06c9-v1",
@@ -13950,44 +13951,6 @@
       "gecontroleerdOp": "2026-11-20T09:00:48.422Z",
       "bronTitel": "Eerste bomen voor dorpsbos Ursem",
       "bronLengte": 2026,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": false
-      },
-      "checklistBron": "ai",
-      "tagVersie": 2
-    },
-    {
-      "id": "66568c2e7b-v1",
-      "groepId": "66568c2e7b",
-      "versie": 1,
-      "url": "https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Provincie_laat_onafhankelijk_onderzoek_doen_naar_Leimuiderbrug",
-      "kop": "Provincie laat onafhankelijk onderzoek doen naar functioneren Leimuiderbrug",
-      "tekst": null,
-      "rubriek": "VER",
-      "tagBron": "ai",
-      "herkomst": "officieel",
-      "prio": 2,
-      "tijd": "2026-11-19T11:05:37.000Z",
-      "heeftTijd": true,
-      "woorden": 270,
-      "afgekapt": false,
-      "bronId": "nh-actueel",
-      "bronNaam": "Provincie Noord-Holland — Actueel",
-      "ai": true,
-      "controle": "cijfers-ok",
-      "eerstGezienOp": "2026-11-19T11:00:50.515Z",
-      "gecontroleerdOp": "2026-11-20T09:00:48.422Z",
-      "bronTitel": "Provincie laat onafhankelijk onderzoek doen naar Leimuiderbrug",
-      "bronLengte": 1837,
       "checklist": {
         "gevaar": false,
         "evacuatieOfNlAlert": false,
