@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-03T13:45:29.267Z",
+  "gegenereerdOp": "2026-12-03T14:00:51.650Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -10,8 +10,8 @@
     "formule": "v4-22806000",
     "routes": "r1-d3346bca",
     "tekst": {
-      "werklijst": 0,
-      "lokaal": 0,
+      "werklijst": 2,
+      "lokaal": 2,
       "opgehaald": 0,
       "mislukt": 0,
       "uitgesteld": 0
@@ -20,10 +20,10 @@
     "vergeten": 0,
     "tekstenOpgeruimd": 0,
     "tekstDekkingPct": 100,
-    "stukken": 945,
+    "stukken": 947,
     "bewijsStukken": 153,
-    "kandidaten": 120,
-    "metAnker": 118,
+    "kandidaten": 121,
+    "metAnker": 119,
     "zonderAnker": 2,
     "afgelast": 0,
     "dubbel": 0,
@@ -38,14 +38,14 @@
     },
     "rood": 6,
     "verhalen": {
-      "stukken": 1008,
-      "verhalen": 791,
+      "stukken": 1010,
+      "verhalen": 792,
       "metMeerStukken": 109,
       "bijgesneden": 0,
       "teGroot": 0,
-      "aiGevraagd": 0,
+      "aiGevraagd": 1,
       "aiBanden": 0,
-      "metRoute": 4,
+      "metRoute": 5,
       "nieuwRood": 0,
       "zonderDoel": 0,
       "routeRood": 3
@@ -56,8 +56,8 @@
       "key": "a:053eab63f6",
       "soort": "agenda",
       "kop": "Regioraad",
-      "S": 0.52,
-      "Sa": 0.52,
+      "S": 0.51,
+      "Sa": 0.51,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.56,
@@ -157,8 +157,8 @@
       "key": "a:e694b9a1f5",
       "soort": "agenda",
       "kop": "Sluiting woning i.v.m. overtreding Opiumwet Parkrijklaan 101 te Assendelft",
-      "S": 0.34,
-      "Sa": 0.34,
+      "S": 0.33,
+      "Sa": 0.33,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.48,
@@ -249,8 +249,8 @@
       "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Gedeputeerde_Staten_willen_ontheffing_verlenen_voor_batterijopslag_in_Wijdewormer",
       "soort": "nieuws",
       "kop": "Gedeputeerde Staten willen ontheffing verlenen voor batterijopslag in Wijdewormer",
-      "S": 0.28,
-      "Sa": 0.28,
+      "S": 0.27,
+      "Sa": 0.27,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.47,
@@ -271,6 +271,45 @@
           "c": 0.99,
           "plek": "kop",
           "titel": "Megabatterij in Wijdewormer: provincie wil afzien van landschapscompensatie"
+        }
+      ]
+    },
+    {
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/5c3626f1-e06d-41ac-b03d-759663b86088",
+      "soort": "nieuws",
+      "kop": "Schriftelijke vragen: Artikel 51 vragen DZ Vertrek programmadirecteuren Pact Zaandam-Oost bestuurlijke verantwoordelijkheid en functioneren van de samenwerking",
+      "S": 0.26,
+      "Sa": 0.26,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.31,
+      "Kp": 0.15,
+      "n": 2,
+      "dagen": 2,
+      "bronnen": 2,
+      "ankers": [
+        "vertrek",
+        "functioner",
+        "programmadirecteur",
+        "schriftelijk",
+        "verantwordelijkheid",
+        "pact",
+        "juliet"
+      ],
+      "bewijs": [
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-11-25T23:00:00.000Z",
+          "c": 1,
+          "plek": "kop",
+          "titel": "Beide directeuren Pact Zaandam-Oost stoppen: DZ stelt 35 raadsvragen"
+        },
+        {
+          "bron": "ibabs-collegeberichten",
+          "datum": "2026-11-23T23:00:00.000Z",
+          "c": 0.95,
+          "plek": "kop",
+          "titel": "Kennisgeving wethouder Sahin: Vertrek programmadirecteuren Pact Zaandam Oost"
         }
       ]
     },
@@ -1196,30 +1235,6 @@
         "drenth",
         "liesker",
         "tishiergenhotel"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:ae37100ef7",
-      "soort": "agenda",
-      "kop": "Zaansessions bij Podium de Flux",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "podium",
-        "zansession",
-        "desert",
-        "colossus",
-        "creativ",
-        "factory",
-        "flux"
       ],
       "bewijs": []
     }
@@ -3952,6 +3967,14 @@
         "n": 1,
         "bronnen": 1
       },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/5c3626f1-e06d-41ac-b03d-759663b86088": {
+        "kop": "Schriftelijke vragen: Artikel 51 vragen DZ Vertrek programmadirecteuren Pact Zaandam-Oost bestuurlijke verantwoordelijkheid en functioneren van de samenwerking",
+        "S": 0.26,
+        "route": "aanhoudend",
+        "K": 0.31,
+        "n": 2,
+        "bronnen": 2
+      },
       "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/a6b5defe-1075-4427-a368-4d6a1ecb0b39": {
         "kop": "Aanbieding provinciaal verslag asielopvang NH - tweede cyclus spreidingswet",
         "S": 0.23,
@@ -4085,14 +4108,6 @@
         "S": 0.05,
         "route": "aanhoudend",
         "K": 0.31,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:e38b5e1899": {
-        "kop": "Last onder dwangsom m.b.t. schuttingen locatie Fluitekruidweg 1 Zaandam",
-        "S": 0.05,
-        "route": "aanhoudend",
-        "K": 0.16,
         "n": 1,
         "bronnen": 1
       }

@@ -1,16 +1,16 @@
 {
-  "gegenereerdOp": "2026-12-03T13:45:29.267Z",
+  "gegenereerdOp": "2026-12-03T14:00:51.650Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 1008,
-    "verhalen": 791,
+    "stukken": 1010,
+    "verhalen": 792,
     "metMeerStukken": 109,
     "bijgesneden": 0,
     "teGroot": 0,
-    "aiGevraagd": 0,
+    "aiGevraagd": 1,
     "aiBanden": 0,
-    "metRoute": 4,
+    "metRoute": 5,
     "nieuwRood": 0,
     "zonderDoel": 0,
     "routeRood": 3
@@ -199,6 +199,50 @@
           "datum": "2026-12-02T23:00:00.000Z",
           "type": null,
           "titel": "Aanwijzingsbesluit verlenging tijdelijk cameratoezicht Elzenstraat in…"
+        }
+      ]
+    },
+    {
+      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/f3618e7b-a471-457c-bf28-97e387fb3800",
+      "kop": "Kennisgeving wethouder Sahin: Vertrek programmadirecteuren Pact Zaandam Oost",
+      "meting": {
+        "stukken": 3,
+        "media": 1,
+        "mediaStukken": 1,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 3,
+        "eerste": "2026-11-23T23:00:00.000Z",
+        "laatste": "2026-12-03T14:01:38.592Z"
+      },
+      "routes": [
+        {
+          "route": "vervolg",
+          "reden": "Vervolg: verhaal van 10 dagen met stukken op 3 dagen en een nieuw stuk",
+          "doel": null
+        }
+      ],
+      "leden": [
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/f3618e7b-a471-457c-bf28-97e387fb3800",
+          "bron": "ibabs-collegeberichten",
+          "datum": "2026-11-23T23:00:00.000Z",
+          "type": null,
+          "titel": "Kennisgeving wethouder Sahin: Vertrek programmadirecteuren Pact Zaand…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/beide-directeuren-pact-zaandam-oost-stoppen-dz-stelt-35-raadsvragen/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-25T23:00:00.000Z",
+          "type": null,
+          "titel": "Beide directeuren Pact Zaandam-Oost stoppen: DZ stelt 35 raadsvragen"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/5c3626f1-e06d-41ac-b03d-759663b86088",
+          "bron": "zaanstad-schriftelijke-vragen",
+          "datum": "2026-12-03T14:01:38.592Z",
+          "type": "overig",
+          "titel": "Schriftelijke vragen: Artikel 51 vragen DZ Vertrek programmadirecteur…"
         }
       ]
     },
@@ -1426,37 +1470,6 @@
           "datum": "2026-11-27T07:32:00.000Z",
           "type": null,
           "titel": "Nieuw Grondstoffenplan: Zaanstad stapt bij flats over op nascheiding…"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.deorkaan.nl/twee-roltrappen-station-zaandam-stilgezet-na-ernstig-ongeval-in-amsterdam/",
-      "kop": "Twee roltrappen Station Zaandam stilgezet na ernstig ongeval in Amsterdam",
-      "meting": {
-        "stukken": 2,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 2,
-        "eerste": "2026-11-27T23:00:00.000Z",
-        "laatste": "2026-11-28T12:28:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/twee-roltrappen-station-zaandam-stilgezet-na-ernstig-ongeval-in-amsterdam/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-27T23:00:00.000Z",
-          "type": null,
-          "titel": "Twee roltrappen Station Zaandam stilgezet na ernstig ongeval in Amste…"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/roltrappen-station-zaandam-preventief-uit-vanwege-veiligheid",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-28T12:28:00.000Z",
-          "type": null,
-          "titel": "Roltrappen station Zaandam preventief uit vanwege veiligheid"
         }
       ]
     }
