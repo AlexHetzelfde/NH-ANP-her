@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-03T07:45:33.610Z",
+  "gegenereerdOp": "2026-12-03T08:00:55.871Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -406,6 +406,47 @@
   ],
   "berichten": [
     {
+      "id": "7897d543ba-v1",
+      "groepId": "7897d543ba",
+      "versie": 1,
+      "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Nachtbus_N50_blijft_rijden",
+      "kop": "Nachtbus N50 van Alkmaar naar Den Oever blijft definitief rijden",
+      "tekst": null,
+      "rubriek": "PRV",
+      "tagBron": "ai",
+      "herkomst": "officieel",
+      "prio": 3,
+      "tijd": "2026-12-03T08:01:46.000Z",
+      "heeftTijd": true,
+      "woorden": 278,
+      "afgekapt": false,
+      "bronId": "nh-actueel",
+      "bronNaam": "Provincie Noord-Holland — Actueel",
+      "ai": true,
+      "controle": "cijfers-ok",
+      "eerstGezienOp": "2026-12-03T08:00:55.871Z",
+      "gecontroleerdOp": "2026-12-03T08:00:55.871Z",
+      "bronTitel": "Nachtbus N50 blijft rijden",
+      "bronLengte": 1650,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": 200,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": false
+      },
+      "checklistBron": "ai",
+      "persType": {
+        "soort": "uitkomst",
+        "zin": "De nachtbus N50 van station Alkmaar via Langedijk naar Den Oever blijft definitief rijden."
+      }
+    },
+    {
       "id": "973aa8ad8a-v1",
       "groepId": "973aa8ad8a",
       "versie": 1,
@@ -649,7 +690,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2026-12-02T11:00:56.260Z",
-      "gecontroleerdOp": "2026-12-03T05:30:43.336Z",
+      "gecontroleerdOp": "2026-12-03T08:00:55.871Z",
       "bronTitel": "Noord-Holland zet extra stappen voor schoon en gezond water",
       "bronLengte": 3370,
       "checklist": {
@@ -691,7 +732,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2026-12-02T09:30:40.735Z",
-      "gecontroleerdOp": "2026-12-03T05:30:43.336Z",
+      "gecontroleerdOp": "2026-12-03T08:00:55.871Z",
       "bronTitel": "Gedeputeerde Staten willen ontheffing verlenen voor batterijopslag in Wijdewormer",
       "bronLengte": 2432,
       "checklist": {
@@ -912,7 +953,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-02T19:00:56.040Z",
-      "gecontroleerdOp": "2026-12-03T06:00:54.958Z",
+      "gecontroleerdOp": "2026-12-03T08:00:55.871Z",
       "bronTitel": "Zaanstad schijnt een lichtje op jou",
       "bronLengte": 708,
       "checklist": {
@@ -952,7 +993,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-02T16:30:41.264Z",
-      "gecontroleerdOp": "2026-12-03T06:00:54.958Z",
+      "gecontroleerdOp": "2026-12-03T08:00:55.871Z",
       "bronTitel": "Zaanstad trekt noodzaak hoogspanningsproject in twijfel: voor wie is al die stroom nodig?",
       "bronLengte": 5993,
       "checklist": {
@@ -1032,7 +1073,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-02T14:01:01.980Z",
-      "gecontroleerdOp": "2026-12-03T06:00:54.958Z",
+      "gecontroleerdOp": "2026-12-03T08:00:55.871Z",
       "bronTitel": "Platform voor reserveren tafels in restaurants gehackt",
       "bronLengte": 1143,
       "checklist": {
@@ -1126,7 +1167,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-02T12:00:47.849Z",
-      "gecontroleerdOp": "2026-12-03T06:00:54.958Z",
+      "gecontroleerdOp": "2026-12-03T08:00:55.871Z",
       "bronTitel": "De Orkaan in 2 minuten: 2 december 🎧",
       "bronLengte": 349,
       "checklist": {
@@ -1166,7 +1207,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-02T11:00:56.260Z",
-      "gecontroleerdOp": "2026-12-03T05:30:43.336Z",
+      "gecontroleerdOp": "2026-12-03T08:00:55.871Z",
       "bronTitel": "Megabatterij in Wijdewormer: provincie wil afzien van landschapscompensatie",
       "bronLengte": 4863,
       "checklist": {
@@ -1298,7 +1339,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-02T09:30:40.735Z",
-      "gecontroleerdOp": "2026-12-03T05:30:43.336Z",
+      "gecontroleerdOp": "2026-12-03T08:00:55.871Z",
       "bronTitel": "Inval arrestatieteam na gewapende straatroof en overvallen tankstations",
       "bronLengte": 2511,
       "checklist": {
@@ -1338,7 +1379,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-02T08:30:47.123Z",
-      "gecontroleerdOp": "2026-12-03T05:30:43.336Z",
+      "gecontroleerdOp": "2026-12-03T08:00:55.871Z",
       "bronTitel": "Parkeren, het favoriete onderwerp van de Zaanse gemeenteraad",
       "bronLengte": 5987,
       "checklist": {
