@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-03T22:15:29.175Z",
+  "gegenereerdOp": "2026-12-03T22:30:44.669Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -419,37 +419,6 @@
   ],
   "berichten": [
     {
-      "id": "c53e73fc84-v1",
-      "groepId": "c53e73fc84",
-      "versie": 1,
-      "url": "https://www.stroomstoringkaart.nl/storing/2026/wormerveer-2026-12-03-b7d8ab",
-      "kop": "Stroomstoring in Wormerveer",
-      "tekst": null,
-      "rubriek": "112",
-      "tagBron": "bron",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-12-03T17:36:00.000Z",
-      "heeftTijd": true,
-      "woorden": 45,
-      "afgekapt": false,
-      "bronId": "stroomstoringkaart",
-      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
-      "ai": false,
-      "controle": "geen-ai",
-      "eerstGezienOp": "2026-12-03T21:00:54.052Z",
-      "gecontroleerdOp": "2026-12-03T21:00:54.052Z",
-      "bronTitel": "Stroomstoring in Wormerveer",
-      "bronLengte": 324,
-      "huishoudens": 50,
-      "ernst": {
-        "huishoudens": 50,
-        "piek": 200,
-        "percentage": 25
-      },
-      "tagVersie": 2
-    },
-    {
       "id": "aa09696db6-v1",
       "groepId": "aa09696db6",
       "versie": 1,
@@ -742,7 +711,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-03T18:00:51.947Z",
-      "gecontroleerdOp": "2026-12-03T20:30:40.388Z",
+      "gecontroleerdOp": "2026-12-03T22:30:44.669Z",
       "bronTitel": "Opnieuw ongeluk op Kolkweg in Oostzaan",
       "bronLengte": 594,
       "checklist": {
