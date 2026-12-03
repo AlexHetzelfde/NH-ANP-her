@@ -1,14 +1,14 @@
 {
-  "gegenereerdOp": "2026-12-03T15:15:35.723Z",
+  "gegenereerdOp": "2026-12-03T15:30:44.037Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 1015,
-    "verhalen": 796,
+    "stukken": 1018,
+    "verhalen": 797,
     "metMeerStukken": 109,
     "bijgesneden": 0,
     "teGroot": 0,
-    "aiGevraagd": 0,
+    "aiGevraagd": 1,
     "aiBanden": 0,
     "metRoute": 5,
     "nieuwRood": 0,
@@ -20,19 +20,19 @@
       "id": "n:https://www.deorkaan.nl/vanaf-13-december-nieuwe-dienstregeling-voor-bussen-in-zaanstad/",
       "kop": "Vanaf 13 december rijden sommige Zaanse bussen anders",
       "meting": {
-        "stukken": 6,
+        "stukken": 7,
         "media": 2,
         "mediaStukken": 5,
         "echo": 0,
         "onafhankelijk": 3,
         "dagen": 5,
         "eerste": "2026-11-17T23:00:00.000Z",
-        "laatste": "2026-12-03T08:43:00.000Z"
+        "laatste": "2026-12-03T15:07:00.000Z"
       },
       "routes": [
         {
           "route": "vervolg",
-          "reden": "Vervolg: verhaal van 15 dagen met stukken op 5 dagen en een nieuw stuk",
+          "reden": "Vervolg: verhaal van 16 dagen met stukken op 5 dagen en een nieuw stuk",
           "doel": null
         }
       ],
@@ -78,6 +78,64 @@
           "datum": "2026-12-03T08:43:00.000Z",
           "type": null,
           "titel": "Stroomstoring in Zaandam"
+        },
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-12-03-37bef6",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-12-03T15:07:00.000Z",
+          "type": "incident",
+          "titel": "Stroomstoring in Zaandam"
+        }
+      ]
+    },
+    {
+      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/f3618e7b-a471-457c-bf28-97e387fb3800",
+      "kop": "Kennisgeving wethouder Sahin: Vertrek programmadirecteuren Pact Zaandam Oost",
+      "meting": {
+        "stukken": 4,
+        "media": 2,
+        "mediaStukken": 2,
+        "echo": 0,
+        "onafhankelijk": 4,
+        "dagen": 3,
+        "eerste": "2026-11-23T23:00:00.000Z",
+        "laatste": "2026-12-03T15:30:00.000Z"
+      },
+      "routes": [
+        {
+          "route": "vervolg",
+          "reden": "Vervolg: verhaal van 10 dagen met stukken op 3 dagen en een nieuw stuk",
+          "doel": null
+        }
+      ],
+      "leden": [
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/f3618e7b-a471-457c-bf28-97e387fb3800",
+          "bron": "ibabs-collegeberichten",
+          "datum": "2026-11-23T23:00:00.000Z",
+          "type": null,
+          "titel": "Kennisgeving wethouder Sahin: Vertrek programmadirecteuren Pact Zaand…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/beide-directeuren-pact-zaandam-oost-stoppen-dz-stelt-35-raadsvragen/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-25T23:00:00.000Z",
+          "type": null,
+          "titel": "Beide directeuren Pact Zaandam-Oost stoppen: DZ stelt 35 raadsvragen"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/5c3626f1-e06d-41ac-b03d-759663b86088",
+          "bron": "zaanstad-schriftelijke-vragen",
+          "datum": "2026-12-03T14:01:38.592Z",
+          "type": "overig",
+          "titel": "Schriftelijke vragen: Artikel 51 vragen DZ Vertrek programmadirecteur…"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/rosa-en-dz-ongerust-over-gerommel-binnen-pact-zaandam-oost",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-03T15:30:00.000Z",
+          "type": null,
+          "titel": "Rosa en DZ ongerust over gerommel binnen Pact Zaandam Oost"
         }
       ]
     },
@@ -199,50 +257,6 @@
           "datum": "2026-12-02T23:00:00.000Z",
           "type": null,
           "titel": "Aanwijzingsbesluit verlenging tijdelijk cameratoezicht Elzenstraat in…"
-        }
-      ]
-    },
-    {
-      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/f3618e7b-a471-457c-bf28-97e387fb3800",
-      "kop": "Kennisgeving wethouder Sahin: Vertrek programmadirecteuren Pact Zaandam Oost",
-      "meting": {
-        "stukken": 3,
-        "media": 1,
-        "mediaStukken": 1,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 3,
-        "eerste": "2026-11-23T23:00:00.000Z",
-        "laatste": "2026-12-03T14:01:38.592Z"
-      },
-      "routes": [
-        {
-          "route": "vervolg",
-          "reden": "Vervolg: verhaal van 10 dagen met stukken op 3 dagen en een nieuw stuk",
-          "doel": null
-        }
-      ],
-      "leden": [
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/f3618e7b-a471-457c-bf28-97e387fb3800",
-          "bron": "ibabs-collegeberichten",
-          "datum": "2026-11-23T23:00:00.000Z",
-          "type": null,
-          "titel": "Kennisgeving wethouder Sahin: Vertrek programmadirecteuren Pact Zaand…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/beide-directeuren-pact-zaandam-oost-stoppen-dz-stelt-35-raadsvragen/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-25T23:00:00.000Z",
-          "type": null,
-          "titel": "Beide directeuren Pact Zaandam-Oost stoppen: DZ stelt 35 raadsvragen"
-        },
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/5c3626f1-e06d-41ac-b03d-759663b86088",
-          "bron": "zaanstad-schriftelijke-vragen",
-          "datum": "2026-12-03T14:01:38.592Z",
-          "type": "overig",
-          "titel": "Schriftelijke vragen: Artikel 51 vragen DZ Vertrek programmadirecteur…"
         }
       ]
     },
@@ -371,7 +385,7 @@
           "k": "n:https://www.stroomstoringkaart.nl/storing/2026/middenbeemster-2026-12-03-9e724f",
           "bron": "stroomstoringkaart",
           "datum": "2026-12-03T08:37:00.000Z",
-          "type": "incident",
+          "type": null,
           "titel": "Stroomstoring in Middenbeemster"
         }
       ]

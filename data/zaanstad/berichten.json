@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-03T15:15:35.723Z",
+  "gegenereerdOp": "2026-12-03T15:30:44.037Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -419,6 +419,84 @@
   ],
   "berichten": [
     {
+      "id": "aa09696db6-v1",
+      "groepId": "aa09696db6",
+      "versie": 1,
+      "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Provincie_vraagt_om_zorgvuldige_inpassing_nieuwe_hoogspanningsverbinding_Noord_Holland_Noord",
+      "kop": "Provincie vraagt om zorgvuldige inpassing nieuwe hoogspanningsverbinding Noord-Holland Noord",
+      "tekst": null,
+      "rubriek": "PRV",
+      "tagBron": "ai",
+      "herkomst": "officieel",
+      "prio": 3,
+      "tijd": "2026-12-03T16:04:37.000Z",
+      "heeftTijd": true,
+      "woorden": 565,
+      "afgekapt": false,
+      "bronId": "nh-actueel",
+      "bronNaam": "Provincie Noord-Holland — Actueel",
+      "ai": true,
+      "controle": "cijfers-ok",
+      "eerstGezienOp": "2026-12-03T15:30:44.037Z",
+      "gecontroleerdOp": "2026-12-03T15:30:44.037Z",
+      "bronTitel": "Provincie vraagt om zorgvuldige inpassing nieuwe hoogspanningsverbinding Noord-Holland Noord",
+      "bronLengte": 3809,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": true,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "persType": {
+        "soort": "uitkomst",
+        "zin": "Noord-Holland dient een zienswijze in op de ontwerp-voorkeursbeslissing voor een nieuwe bovengrondse 380 kilovolt-hoogspanningsverbinding tussen Assendelft en Agriport."
+      },
+      "alertKandidaat": {
+        "niveau": "oranje",
+        "categorie": "bestuur",
+        "reden": "besluit met groot gevolg (officiële bron)",
+        "aangemaaktOp": "2026-12-03T15:30:44.037Z",
+        "tot": "2026-12-04T15:30:44.037Z"
+      }
+    },
+    {
+      "id": "448b7b6267-v1",
+      "groepId": "448b7b6267",
+      "versie": 1,
+      "url": "https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-12-03-37bef6",
+      "kop": "Stroomstoring in Zaandam",
+      "tekst": null,
+      "rubriek": "112",
+      "tagBron": "bron",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-03T15:07:00.000Z",
+      "heeftTijd": true,
+      "woorden": 44,
+      "afgekapt": false,
+      "bronId": "stroomstoringkaart",
+      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
+      "ai": false,
+      "controle": "geen-ai",
+      "eerstGezienOp": "2026-12-03T15:30:44.037Z",
+      "gecontroleerdOp": "2026-12-03T15:30:44.037Z",
+      "bronTitel": "Stroomstoring in Zaandam",
+      "bronLengte": 312,
+      "huishoudens": 25,
+      "ernst": {
+        "huishoudens": 25,
+        "piek": 200,
+        "percentage": 13
+      }
+    },
+    {
       "id": "a81b443295-v1",
       "groepId": "a81b443295",
       "versie": 1,
@@ -596,37 +674,6 @@
         }
       ],
       "agendapuntenBron": "ai",
-      "tagVersie": 2
-    },
-    {
-      "id": "42d0dd0748-v1",
-      "groepId": "42d0dd0748",
-      "versie": 1,
-      "url": "https://www.stroomstoringkaart.nl/storing/2026/middenbeemster-2026-12-03-9e724f",
-      "kop": "Stroomstoring in Middenbeemster",
-      "tekst": null,
-      "rubriek": "112",
-      "tagBron": "bron",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-12-03T08:37:00.000Z",
-      "heeftTijd": true,
-      "woorden": 44,
-      "afgekapt": false,
-      "bronId": "stroomstoringkaart",
-      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
-      "ai": false,
-      "controle": "geen-ai",
-      "eerstGezienOp": "2026-12-03T09:00:53.037Z",
-      "gecontroleerdOp": "2026-12-03T13:30:42.572Z",
-      "bronTitel": "Stroomstoring in Middenbeemster",
-      "bronLengte": 318,
-      "huishoudens": 25,
-      "ernst": {
-        "huishoudens": 25,
-        "piek": 200,
-        "percentage": 13
-      },
       "tagVersie": 2
     },
     {
@@ -1092,7 +1139,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-03T07:00:50.066Z",
-      "gecontroleerdOp": "2026-12-03T13:30:42.572Z",
+      "gecontroleerdOp": "2026-12-03T15:30:44.037Z",
       "bronTitel": "Bewoners-alternatief voor Guiswegtunnel: onderdoorgang meer naar het noorden 📸 🎥",
       "bronLengte": 5990,
       "checklist": {
@@ -1359,7 +1406,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-03T06:30:48.094Z",
-      "gecontroleerdOp": "2026-12-03T13:30:42.572Z",
+      "gecontroleerdOp": "2026-12-03T15:30:44.037Z",
       "bronTitel": "Flinke schade na botsing op Guisweg",
       "bronLengte": 1090,
       "checklist": {
