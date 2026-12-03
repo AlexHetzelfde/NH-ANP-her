@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-02T23:45:28.238Z",
+  "gegenereerdOp": "2026-12-03T00:00:58.500Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -406,6 +406,43 @@
   ],
   "berichten": [
     {
+      "id": "f674c50200-v1",
+      "groepId": "f674c50200",
+      "versie": 1,
+      "url": "https://www.stroomstoringkaart.nl/storing/2026/purmerend-2026-12-03-11704b",
+      "kop": "Stroomstoring in Purmerend",
+      "tekst": null,
+      "rubriek": "112",
+      "tagBron": "bron",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-02T23:44:00.000Z",
+      "heeftTijd": true,
+      "woorden": 47,
+      "afgekapt": false,
+      "bronId": "stroomstoringkaart",
+      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
+      "ai": false,
+      "controle": "geen-ai",
+      "eerstGezienOp": "2026-12-03T00:00:58.500Z",
+      "gecontroleerdOp": "2026-12-03T00:00:58.500Z",
+      "bronTitel": "Stroomstoring in Purmerend",
+      "bronLengte": 336,
+      "huishoudens": 200,
+      "ernst": {
+        "huishoudens": 200,
+        "piek": 200,
+        "percentage": 100
+      },
+      "rood": {
+        "sinds": "2026-12-03T00:00:58.500Z",
+        "score": 1,
+        "route": "stroom-ernst",
+        "reden": "Stroomstoring in Zaanstreek-Waterland: 200 huishoudens, 100% van de grootste storing (200)",
+        "label": "stroomstoring"
+      }
+    },
+    {
       "id": "dbb0fa7aad-v2",
       "groepId": "dbb0fa7aad",
       "versie": 2,
@@ -467,7 +504,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2026-12-02T12:30:45.208Z",
-      "gecontroleerdOp": "2026-12-02T22:00:50.313Z",
+      "gecontroleerdOp": "2026-12-03T00:00:58.500Z",
       "bronTitel": "Provincie verleent ontheffing voor datacenter in Aalsmeer",
       "bronLengte": 1703,
       "checklist": {
@@ -611,7 +648,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2026-12-02T15:00:52.573Z",
-      "gecontroleerdOp": "2026-12-02T22:00:50.313Z",
+      "gecontroleerdOp": "2026-12-03T00:00:58.500Z",
       "bronTitel": "Provincie Noord-Holland werkt mogelijkheden voor warmtefonds en expertteam verder uit",
       "bronLengte": 3017,
       "checklist": {
@@ -732,7 +769,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-02T15:00:52.573Z",
-      "gecontroleerdOp": "2026-12-02T22:00:50.313Z",
+      "gecontroleerdOp": "2026-12-03T00:00:58.500Z",
       "bronTitel": "Raad van State: Zaans Blauw krijgt groen licht",
       "bronLengte": 3641,
       "checklist": {
@@ -812,7 +849,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-02T13:00:49.946Z",
-      "gecontroleerdOp": "2026-12-02T22:00:50.313Z",
+      "gecontroleerdOp": "2026-12-03T00:00:58.500Z",
       "bronTitel": "Den Uylbrug dicht, Frankentunnel open, kruising Wibautstraat 4 maanden afgesloten",
       "bronLengte": 2374,
       "checklist": {
@@ -957,7 +994,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-02T10:00:49.276Z",
-      "gecontroleerdOp": "2026-12-02T22:00:50.313Z",
+      "gecontroleerdOp": "2026-12-03T00:00:58.500Z",
       "bronTitel": "14 miljoen pillen in Westzaanse loods: verhuurder vecht sluiting aan 📸 🎥",
       "bronLengte": 5997,
       "checklist": {
@@ -1158,7 +1195,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-02T07:30:41.365Z",
-      "gecontroleerdOp": "2026-12-02T22:00:50.313Z",
+      "gecontroleerdOp": "2026-12-03T00:00:58.500Z",
       "bronTitel": "Na bijna vier eeuwen olie en vet: terrein Crok & Laan verkocht",
       "bronLengte": 5999,
       "checklist": {
