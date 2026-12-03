@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-03T11:45:29.375Z",
+  "gegenereerdOp": "2026-12-03T12:00:53.465Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -10,20 +10,20 @@
     "formule": "v4-22806000",
     "routes": "r1-d3346bca",
     "tekst": {
-      "werklijst": 0,
-      "lokaal": 0,
+      "werklijst": 2,
+      "lokaal": 2,
       "opgehaald": 0,
       "mislukt": 0,
       "uitgesteld": 0
     },
     "bewijsNieuw": 0,
-    "vergeten": 0,
+    "vergeten": 5,
     "tekstenOpgeruimd": 0,
     "tekstDekkingPct": 100,
-    "stukken": 948,
+    "stukken": 945,
     "bewijsStukken": 151,
-    "kandidaten": 123,
-    "metAnker": 121,
+    "kandidaten": 122,
+    "metAnker": 120,
     "zonderAnker": 2,
     "afgelast": 0,
     "dubbel": 0,
@@ -38,12 +38,12 @@
     },
     "rood": 6,
     "verhalen": {
-      "stukken": 1005,
-      "verhalen": 788,
+      "stukken": 1006,
+      "verhalen": 789,
       "metMeerStukken": 109,
       "bijgesneden": 0,
       "teGroot": 0,
-      "aiGevraagd": 0,
+      "aiGevraagd": 2,
       "aiBanden": 0,
       "metRoute": 4,
       "nieuwRood": 0,
@@ -157,14 +157,14 @@
       "key": "a:e694b9a1f5",
       "soort": "agenda",
       "kop": "Sluiting woning i.v.m. overtreding Opiumwet Parkrijklaan 101 te Assendelft",
-      "S": 0.35,
-      "Sa": 0.35,
+      "S": 0.34,
+      "Sa": 0.34,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.48,
       "Kp": 0.31,
-      "n": 3,
-      "dagen": 3,
+      "n": 2,
+      "dagen": 2,
       "bronnen": 2,
       "ankers": [
         "opiumwet",
@@ -176,7 +176,7 @@
         {
           "bron": "zaanstad-hoorzittingen",
           "datum": "2026-11-10T10:00:56.746Z",
-          "c": 0.9,
+          "c": 0.91,
           "plek": "kop",
           "titel": "Last onder bestuursdwang sluiting bedrijfspand Rak 39 te Westzaan"
         },
@@ -186,13 +186,6 @@
           "c": 0.9,
           "plek": "kop",
           "titel": "14 miljoen pillen in Westzaanse loods: verhuurder vecht sluiting aan 📸 🎥"
-        },
-        {
-          "bron": "zaanstad-hoorzittingen",
-          "datum": "2026-11-03T12:00:51.615Z",
-          "c": 0.88,
-          "plek": "kop",
-          "titel": "Sluiting woning Nienke van Hichtumstraat 4 te Zaandam"
         }
       ]
     },
@@ -285,8 +278,8 @@
       "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/a6b5defe-1075-4427-a368-4d6a1ecb0b39",
       "soort": "nieuws",
       "kop": "Aanbieding provinciaal verslag asielopvang NH - tweede cyclus spreidingswet",
-      "S": 0.23,
-      "Sa": 0.23,
+      "S": 0.22,
+      "Sa": 0.22,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.23,
@@ -376,6 +369,33 @@
           "c": 1,
           "plek": "kop",
           "titel": "Werkzaamheden aan viaduct N244 bij Middenbeemster starten in augustus"
+        }
+      ]
+    },
+    {
+      "key": "n:https://www.stroomstoringkaart.nl/storing/2026/landsmeer-2026-12-03-7139a5",
+      "soort": "nieuws",
+      "kop": "Stroomstoring in Landsmeer",
+      "S": 0.13,
+      "Sa": 0.13,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.61,
+      "Kp": 0.44,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "landsmer",
+        "bekstrat"
+      ],
+      "bewijs": [
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-11-25T23:00:00.000Z",
+          "c": 0.69,
+          "plek": "intro",
+          "titel": "Identiteit en voorzieningen centraal in verder overleg Oostzaan – Purmerend"
         }
       ]
     },
@@ -589,34 +609,6 @@
           "c": 0.71,
           "plek": "intro",
           "titel": "Hembrug bij Nacht"
-        }
-      ]
-    },
-    {
-      "key": "n:https://www.stroomstoringkaart.nl/storing/2026/broek-in-waterland-2026-12-03-affe1f",
-      "soort": "nieuws",
-      "kop": "Stroomstoring in Broek in Waterland",
-      "S": 0.08,
-      "Sa": 0.08,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.63,
-      "Kp": 0.44,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "broek",
-        "waterland",
-        "eilandweg"
-      ],
-      "bewijs": [
-        {
-          "bron": "ibabs-ingekomen-stukken",
-          "datum": "2026-11-18T23:00:00.000Z",
-          "c": 0.78,
-          "plek": "intro",
-          "titel": "Besluit AB l Stichting KCR2"
         }
       ]
     },
@@ -3978,6 +3970,14 @@
         "n": 1,
         "bronnen": 1
       },
+      "n:https://www.stroomstoringkaart.nl/storing/2026/landsmeer-2026-12-03-7139a5": {
+        "kop": "Stroomstoring in Landsmeer",
+        "S": 0.13,
+        "route": "aanhoudend",
+        "K": 0.61,
+        "n": 1,
+        "bronnen": 1
+      },
       "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/e06ae510-c26b-4cdd-a336-a3cd63625878": {
         "kop": "Implementatie nieuw metronetwerk en maatregelenpakket",
         "S": 0.12,
@@ -4079,14 +4079,6 @@
         "S": 0.02,
         "route": "aanhoudend",
         "K": 0.16,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:1e60368618": {
-        "kop": "United We Shine",
-        "S": 0.02,
-        "route": "aanhoudend",
-        "K": 0.03,
         "n": 1,
         "bronnen": 1
       }
