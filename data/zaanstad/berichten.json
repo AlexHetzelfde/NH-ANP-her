@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-03T07:15:30.701Z",
+  "gegenereerdOp": "2026-12-03T07:30:40.731Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -405,6 +405,66 @@
     }
   ],
   "berichten": [
+    {
+      "id": "973aa8ad8a-v1",
+      "groepId": "973aa8ad8a",
+      "versie": 1,
+      "url": "https://www.stroomstoringkaart.nl/storing/2026/volendam-2026-12-03-0ad55d",
+      "kop": "Stroomstoring in Volendam",
+      "tekst": null,
+      "rubriek": "112",
+      "tagBron": "bron",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-03T07:13:00.000Z",
+      "heeftTijd": true,
+      "woorden": 51,
+      "afgekapt": false,
+      "bronId": "stroomstoringkaart",
+      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
+      "ai": false,
+      "controle": "geen-ai",
+      "eerstGezienOp": "2026-12-03T07:30:40.731Z",
+      "gecontroleerdOp": "2026-12-03T07:30:40.731Z",
+      "bronTitel": "Stroomstoring in Volendam",
+      "bronLengte": 374,
+      "huishoudens": 100,
+      "ernst": {
+        "huishoudens": 100,
+        "piek": 200,
+        "percentage": 50
+      }
+    },
+    {
+      "id": "624b625e7e-v1",
+      "groepId": "624b625e7e",
+      "versie": 1,
+      "url": "https://www.stroomstoringkaart.nl/storing/2026/beets-2026-12-03-6870fa",
+      "kop": "Stroomstoring in Beets",
+      "tekst": null,
+      "rubriek": "112",
+      "tagBron": "bron",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-03T06:56:00.000Z",
+      "heeftTijd": true,
+      "woorden": 44,
+      "afgekapt": false,
+      "bronId": "stroomstoringkaart",
+      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
+      "ai": false,
+      "controle": "geen-ai",
+      "eerstGezienOp": "2026-12-03T07:30:40.731Z",
+      "gecontroleerdOp": "2026-12-03T07:30:40.731Z",
+      "bronTitel": "Stroomstoring in Beets",
+      "bronLengte": 329,
+      "huishoudens": 25,
+      "ernst": {
+        "huishoudens": 25,
+        "piek": 200,
+        "percentage": 13
+      }
+    },
     {
       "id": "f674c50200-v1",
       "groepId": "f674c50200",
