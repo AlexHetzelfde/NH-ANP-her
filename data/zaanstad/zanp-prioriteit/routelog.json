@@ -1,14 +1,14 @@
 {
-  "gegenereerdOp": "2026-12-04T21:15:29.237Z",
+  "gegenereerdOp": "2026-12-04T21:30:38.308Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 1030,
-    "verhalen": 795,
+    "stukken": 1051,
+    "verhalen": 814,
     "metMeerStukken": 109,
     "bijgesneden": 0,
     "teGroot": 0,
-    "aiGevraagd": 0,
+    "aiGevraagd": 11,
     "aiBanden": 0,
     "metRoute": 4,
     "nieuwRood": 0,
@@ -112,10 +112,10 @@
       ]
     },
     {
-      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/249a96a7-738c-4ec8-9b71-d4674ddb9e1c",
-      "kop": "Verzoek om spreektijd en verspreiding stukken TAETS – Zaanstad Beraad 17 november, agendapunt 5",
+      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/d39bb1f7-1061-4d1c-8ee5-da7a05ef8d09",
+      "kop": "Schriftelijke inspraak agenda-initiatief Evenementen op de Hemkade en het Hembrugterrein",
       "meting": {
-        "stukken": 6,
+        "stukken": 5,
         "media": 2,
         "mediaStukken": 3,
         "echo": 0,
@@ -132,13 +132,6 @@
         }
       ],
       "leden": [
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/249a96a7-738c-4ec8-9b71-d4674ddb9e1c",
-          "bron": "ibabs-ingekomen-stukken",
-          "datum": "2026-11-16T23:00:00.000Z",
-          "type": null,
-          "titel": "Verzoek om spreektijd en verspreiding stukken TAETS – Zaanstad Beraad…"
-        },
         {
           "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/d39bb1f7-1061-4d1c-8ee5-da7a05ef8d09",
           "bron": "ibabs-ingekomen-stukken",
@@ -180,7 +173,7 @@
       "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/27931bc8-9e76-438d-82ba-f51af593bb38",
       "kop": "Kennisgeving burgemeester Hamming: incident Jaspersstraat",
       "meting": {
-        "stukken": 13,
+        "stukken": 14,
         "media": 1,
         "mediaStukken": 3,
         "echo": 0,
@@ -273,6 +266,13 @@
           "datum": "2026-11-30T23:00:00.000Z",
           "type": null,
           "titel": "Cameratoezicht Elzenstraat voor vierde keer verlengd"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/5e03b2ce-1594-448a-9fd4-6a7bcec59bc6",
+          "bron": "ibabs-collegeberichten",
+          "datum": "2026-12-02T23:00:00.000Z",
+          "type": "uitkomst",
+          "titel": "Kennisgeving van Burgemeester Hamming: Verlenging sluiting woning Zui…"
         },
         {
           "k": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-567768.html",
@@ -930,6 +930,58 @@
       ]
     },
     {
+      "id": "n:https://www.deorkaan.nl/coenbrug-minder-sterk-dan-verwacht-maximaal-70-km-u/",
+      "kop": "Coenbrug minder sterk dan verwacht: maximaal 70 km/u",
+      "meting": {
+        "stukken": 5,
+        "media": 2,
+        "mediaStukken": 4,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 3,
+        "eerste": "2026-11-26T23:00:00.000Z",
+        "laatste": "2026-11-30T13:00:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/coenbrug-minder-sterk-dan-verwacht-maximaal-70-km-u/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-26T23:00:00.000Z",
+          "type": null,
+          "titel": "Coenbrug minder sterk dan verwacht: maximaal 70 km/u"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/98fa0674-7cb4-4b75-959b-08b5585e743b",
+          "bron": "ibabs-collegeberichten",
+          "datum": "2026-11-26T23:00:00.000Z",
+          "type": "gepland",
+          "titel": "Kennisgeving wethouder De Boer: Maatregelen Coenbrug A8 Rijkswatersta…"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/coenbrug-verzwakt-smallere-rijstroken-en-langzamer-rijden",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-27T10:46:00.000Z",
+          "type": null,
+          "titel": "Coenbrug verzwakt: smallere rijstroken en langzamer rijden"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/coenbrug-verzwakt-smallere-rijstroken-en-langzamer-rijden",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-27T10:46:00.000Z",
+          "type": null,
+          "titel": "Coenbrug verzwakt: smallere rijstroken en langzamer rijden"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/mr-coenbrug-jan-broersma-lid-in-de-orde-van-oranje-nassau",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-30T13:00:00.000Z",
+          "type": null,
+          "titel": "'Mr Coenbrug' Jan Broersma Lid in de Orde van Oranje-Nassau"
+        }
+      ]
+    },
+    {
       "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/f3618e7b-a471-457c-bf28-97e387fb3800",
       "kop": "Kennisgeving wethouder Sahin: Vertrek programmadirecteuren Pact Zaandam Oost",
       "meting": {
@@ -975,47 +1027,47 @@
       ]
     },
     {
-      "id": "n:https://www.deorkaan.nl/coenbrug-minder-sterk-dan-verwacht-maximaal-70-km-u/",
-      "kop": "Coenbrug minder sterk dan verwacht: maximaal 70 km/u",
+      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/a639c4a4-62ad-4be1-b4de-b527055da407",
+      "kop": "Verzoek om beroep in te stellen tegen het Luchthavenverkeerbesluit Schiphol (LVB)",
       "meting": {
         "stukken": 4,
         "media": 2,
-        "mediaStukken": 3,
+        "mediaStukken": 2,
         "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 2,
-        "eerste": "2026-11-26T23:00:00.000Z",
-        "laatste": "2026-11-27T10:46:00.000Z"
+        "onafhankelijk": 4,
+        "dagen": 4,
+        "eerste": "2026-11-24T23:00:00.000Z",
+        "laatste": "2026-12-02T23:00:00.000Z"
       },
       "routes": [],
       "leden": [
         {
-          "k": "n:https://www.deorkaan.nl/coenbrug-minder-sterk-dan-verwacht-maximaal-70-km-u/",
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/a639c4a4-62ad-4be1-b4de-b527055da407",
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-11-24T23:00:00.000Z",
+          "type": "overig",
+          "titel": "Verzoek om beroep in te stellen tegen het Luchthavenverkeerbesluit Sc…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/zaanstad-tegen-schiphol-plannen-stop-nachtvluchten/",
           "bron": "DeOrkaan",
           "datum": "2026-11-26T23:00:00.000Z",
           "type": null,
-          "titel": "Coenbrug minder sterk dan verwacht: maximaal 70 km/u"
+          "titel": "Zaanstad tegen Schiphol-plannen: stop nachtvluchten"
         },
         {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/98fa0674-7cb4-4b75-959b-08b5585e743b",
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/zaanstad-wil-nog-steeds-van-nachtvluchten-schiphol-af",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-29T15:00:00.000Z",
+          "type": null,
+          "titel": "Zaanstad wil nog steeds van nachtvluchten Schiphol af"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/7cdca2b5-afde-413d-b46f-2a82d9b0ef46",
           "bron": "ibabs-collegeberichten",
-          "datum": "2026-11-26T23:00:00.000Z",
+          "datum": "2026-12-02T23:00:00.000Z",
           "type": "gepland",
-          "titel": "Kennisgeving wethouder De Boer: Maatregelen Coenbrug A8 Rijkswatersta…"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/coenbrug-verzwakt-smallere-rijstroken-en-langzamer-rijden",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-27T10:46:00.000Z",
-          "type": null,
-          "titel": "Coenbrug verzwakt: smallere rijstroken en langzamer rijden"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/coenbrug-verzwakt-smallere-rijstroken-en-langzamer-rijden",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-27T10:46:00.000Z",
-          "type": null,
-          "titel": "Coenbrug verzwakt: smallere rijstroken en langzamer rijden"
+          "titel": "Beroep op het toestaan van nachtvluchten in het Luchthavenverkeersbes…"
         }
       ]
     },
@@ -1137,44 +1189,6 @@
           "datum": "2026-11-19T23:00:00.000Z",
           "type": null,
           "titel": "Zaanstad wil islamitische scholen weren én de wet veranderen"
-        }
-      ]
-    },
-    {
-      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/a639c4a4-62ad-4be1-b4de-b527055da407",
-      "kop": "Verzoek om beroep in te stellen tegen het Luchthavenverkeerbesluit Schiphol (LVB)",
-      "meting": {
-        "stukken": 3,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 3,
-        "eerste": "2026-11-24T23:00:00.000Z",
-        "laatste": "2026-11-29T15:00:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/a639c4a4-62ad-4be1-b4de-b527055da407",
-          "bron": "ibabs-ingekomen-stukken",
-          "datum": "2026-11-24T23:00:00.000Z",
-          "type": "overig",
-          "titel": "Verzoek om beroep in te stellen tegen het Luchthavenverkeerbesluit Sc…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/zaanstad-tegen-schiphol-plannen-stop-nachtvluchten/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-26T23:00:00.000Z",
-          "type": null,
-          "titel": "Zaanstad tegen Schiphol-plannen: stop nachtvluchten"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/zaanstad-wil-nog-steeds-van-nachtvluchten-schiphol-af",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-29T15:00:00.000Z",
-          "type": null,
-          "titel": "Zaanstad wil nog steeds van nachtvluchten Schiphol af"
         }
       ]
     },
