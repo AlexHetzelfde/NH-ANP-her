@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-04T09:00:49.978Z",
+  "gegenereerdOp": "2026-12-04T09:15:31.965Z",
   "alertModus": "log",
   "bronnen": {
     "ibabs-collegeberichten": {
@@ -340,7 +340,7 @@
     },
     "dagcap": 80,
     "runcap": 25,
-    "verzoekenDezeRun": 6
+    "verzoekenDezeRun": 0
   },
   "clusterBeslissingen": {},
   "kwaliteit": {
@@ -569,10 +569,10 @@
       "inAfwachting": 0
     },
     "berichten": {
-      "nieuw": 4,
+      "nieuw": 0,
       "update": 0,
       "opnieuw": 0,
-      "ongewijzigd": 9,
+      "ongewijzigd": 0,
       "seed": 0
     },
     "cluster": {
@@ -592,12 +592,12 @@
       "onzeker": 0
     },
     "agendaSignalering": {
-      "nieuw": 3,
-      "metSignaal": 3,
+      "nieuw": 0,
+      "metSignaal": 0,
       "zonderSignaal": 0,
       "wachtendVooraf": 0,
-      "aanAI": 3,
-      "klaar": 3,
+      "aanAI": 0,
+      "klaar": 0,
       "punten": 0,
       "verledenGefilterd": 0,
       "teruggezet": 0,
@@ -637,8 +637,8 @@
       "formule": "v4-22806000",
       "routes": "r1-d3346bca",
       "tekst": {
-        "werklijst": 4,
-        "lokaal": 4,
+        "werklijst": 0,
+        "lokaal": 0,
         "opgehaald": 0,
         "mislukt": 0,
         "uitgesteld": 0
@@ -670,7 +670,7 @@
         "metMeerStukken": 108,
         "bijgesneden": 0,
         "teGroot": 0,
-        "aiGevraagd": 2,
+        "aiGevraagd": 0,
         "aiBanden": 0,
         "metRoute": 7,
         "nieuwRood": 0,
@@ -736,33 +736,19 @@
       "fouten": 0
     },
     "dossiers": {
-      "stubsNieuw": 3,
+      "stubsNieuw": 0,
       "stubsVerlopen": 0,
       "stubsTotaal": 563,
       "verhalen": 512,
-      "kandidaten": 2,
-      "aiControles": 2,
+      "kandidaten": 0,
+      "aiControles": 0,
       "aiJa": 0,
-      "aiNee": 2,
+      "aiNee": 0,
       "aiFout": 0,
       "nieuweDossiers": 0,
       "itemsToegevoegd": 0,
       "dossiersVerlopen": 0,
       "dossiersActief": 4
-    },
-    "kwaliteit": {
-      "verzoeken": 2,
-      "berichten": 3,
-      "ok": 2,
-      "analyseOk": 1,
-      "cijfersAfgekeurd": 0,
-      "onvoldoende": 0,
-      "fout": 0,
-      "overgeslagen": 0,
-      "tagAi": 3,
-      "tagTrefwoord": 0,
-      "tagBron": 0,
-      "tagGeen": 0
     }
   }
 }
