@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-04T08:15:38.585Z",
+  "gegenereerdOp": "2026-12-04T08:30:39.414Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -10,17 +10,17 @@
     "formule": "v4-22806000",
     "routes": "r1-d3346bca",
     "tekst": {
-      "werklijst": 0,
-      "lokaal": 0,
+      "werklijst": 2,
+      "lokaal": 2,
       "opgehaald": 0,
       "mislukt": 0,
       "uitgesteld": 0
     },
-    "bewijsNieuw": 1,
-    "vergeten": 1,
+    "bewijsNieuw": 0,
+    "vergeten": 0,
     "tekstenOpgeruimd": 0,
     "tekstDekkingPct": 100,
-    "stukken": 945,
+    "stukken": 947,
     "bewijsStukken": 158,
     "kandidaten": 132,
     "metAnker": 130,
@@ -38,14 +38,14 @@
     },
     "rood": 6,
     "verhalen": {
-      "stukken": 1008,
-      "verhalen": 782,
+      "stukken": 1010,
+      "verhalen": 785,
       "metMeerStukken": 108,
       "bijgesneden": 0,
       "teGroot": 0,
-      "aiGevraagd": 0,
-      "aiBanden": 0,
-      "metRoute": 6,
+      "aiGevraagd": 2,
+      "aiBanden": 1,
+      "metRoute": 7,
       "nieuwRood": 0,
       "zonderDoel": 1,
       "routeRood": 3
@@ -107,6 +107,52 @@
       ]
     },
     {
+      "key": "a:ee28225c21",
+      "soort": "agenda",
+      "kop": "Aanwijzingsbesluit verlenging tijdelijk cameratoezicht Zuiddijk te Zaandam",
+      "S": 0.36,
+      "Sa": 0.36,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.81,
+      "Kp": 0.57,
+      "n": 3,
+      "dagen": 3,
+      "bronnen": 3,
+      "ankers": [
+        "zuiddijk",
+        "cvdr771550",
+        "anwijzingsbesluit",
+        "cameratoezicht",
+        "tijdelijk",
+        "veiligheidsdriehoek",
+        "algemen"
+      ],
+      "bewijs": [
+        {
+          "bron": "wetenregelgeving",
+          "datum": "2026-11-26T18:23:04.904Z",
+          "c": 0.92,
+          "plek": "kop",
+          "titel": "Aanwijzingsbesluit verblijfsontzegging omgeving De Tref te Zaandam"
+        },
+        {
+          "bron": "zaanstad-camera",
+          "datum": "2026-12-03T23:00:00.000Z",
+          "c": 0.9,
+          "plek": "kop",
+          "titel": "Aanwijzingsbesluit verlenging tijdelijk cameratoezicht Zuiddijk te Zaandam"
+        },
+        {
+          "bron": "ibabs-collegeberichten",
+          "datum": "2026-11-05T23:00:00.000Z",
+          "c": 0.85,
+          "plek": "kop",
+          "titel": "Kennisgeving burgemeester Hamming: Verlenging sluiting woning Zuiddijk 172 en cameratoezicht"
+        }
+      ]
+    },
+    {
       "key": "a:e694b9a1f5",
       "soort": "agenda",
       "kop": "Sluiting woning i.v.m. overtreding Opiumwet Parkrijklaan 101 te Assendelft",
@@ -114,7 +160,7 @@
       "Sa": 0.32,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.48,
+      "K": 0.47,
       "Kp": 0.31,
       "n": 2,
       "dagen": 2,
@@ -214,8 +260,8 @@
       "key": "a:cd966aa1cd",
       "soort": "agenda",
       "kop": "Kerstfeest bij Café Lamers",
-      "S": 0.22,
-      "Sa": 0.22,
+      "S": 0.21,
+      "Sa": 0.21,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.12,
@@ -250,8 +296,8 @@
       "key": "a:b8e141a77f",
       "soort": "agenda",
       "kop": "Kerstfeest bij Café Lamers",
-      "S": 0.22,
-      "Sa": 0.22,
+      "S": 0.21,
+      "Sa": 0.21,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.12,
@@ -286,8 +332,8 @@
       "key": "a:5214392445",
       "soort": "agenda",
       "kop": "Kerstfeest bij Café Lamers",
-      "S": 0.22,
-      "Sa": 0.22,
+      "S": 0.21,
+      "Sa": 0.21,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.12,
@@ -352,45 +398,6 @@
           "c": 0.94,
           "plek": "kop",
           "titel": "Noord-Hollandse gemeenten bieden samen 95 procent van gevraagde opvangplekken voor de spreidingswet aan"
-        }
-      ]
-    },
-    {
-      "key": "a:ee28225c21",
-      "soort": "agenda",
-      "kop": "Aanwijzingsbesluit verlenging tijdelijk cameratoezicht Zuiddijk te Zaandam",
-      "S": 0.19,
-      "Sa": 0.19,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.78,
-      "Kp": 0.54,
-      "n": 2,
-      "dagen": 2,
-      "bronnen": 2,
-      "ankers": [
-        "zuiddijk",
-        "cvdr771550",
-        "anwijzingsbesluit",
-        "cameratoezicht",
-        "tijdelijk",
-        "veiligheidsdriehoek",
-        "algemen"
-      ],
-      "bewijs": [
-        {
-          "bron": "wetenregelgeving",
-          "datum": "2026-11-26T18:23:04.904Z",
-          "c": 0.92,
-          "plek": "kop",
-          "titel": "Aanwijzingsbesluit verblijfsontzegging omgeving De Tref te Zaandam"
-        },
-        {
-          "bron": "ibabs-collegeberichten",
-          "datum": "2026-11-05T23:00:00.000Z",
-          "c": 0.85,
-          "plek": "kop",
-          "titel": "Kennisgeving burgemeester Hamming: Verlenging sluiting woning Zuiddijk 172 en cameratoezicht"
         }
       ]
     },
@@ -629,8 +636,8 @@
       "key": "a:567263ea05",
       "soort": "agenda",
       "kop": "Winterse vaartocht door het Wormer- en Jisperveld",
-      "S": 0.1,
-      "Sa": 0.1,
+      "S": 0.09,
+      "Sa": 0.09,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
@@ -3963,6 +3970,14 @@
         "n": 8,
         "bronnen": 3
       },
+      "a:ee28225c21": {
+        "kop": "Aanwijzingsbesluit verlenging tijdelijk cameratoezicht Zuiddijk te Zaandam",
+        "S": 0.36,
+        "route": "aanhoudend",
+        "K": 0.81,
+        "n": 3,
+        "bronnen": 3
+      },
       "a:e694b9a1f5": {
         "kop": "Sluiting woning i.v.m. overtreding Opiumwet Parkrijklaan 101 te Assendelft",
         "S": 0.33,
@@ -4018,14 +4033,6 @@
         "K": 0.12,
         "n": 2,
         "bronnen": 1
-      },
-      "a:ee28225c21": {
-        "kop": "Aanwijzingsbesluit verlenging tijdelijk cameratoezicht Zuiddijk te Zaandam",
-        "S": 0.19,
-        "route": "aanhoudend",
-        "K": 0.78,
-        "n": 2,
-        "bronnen": 2
       },
       "a:ae37100ef7": {
         "kop": "Zaansessions bij Podium de Flux",

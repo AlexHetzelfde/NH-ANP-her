@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-04T08:15:38.585Z",
+  "gegenereerdOp": "2026-12-04T08:30:39.414Z",
   "alertModus": "log",
   "bronnen": {
     "ibabs-collegeberichten": {
@@ -47,9 +47,9 @@
       }
     },
     "nh-actueel": {
-      "laatsteScrape": "2026-12-04T08:00:47.358Z",
+      "laatsteScrape": "2026-12-04T08:30:39.414Z",
       "gevonden": 15,
-      "laatsteSucces": "2026-12-04T08:00:47.358Z",
+      "laatsteSucces": "2026-12-04T08:30:39.414Z",
       "laatsteBericht": {
         "kop": "Provincie vraagt om zorgvuldige inpassing nieuwe hoogspanningsverbinding Noord-Holland Noord",
         "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Provincie_vraagt_om_zorgvuldige_inpassing_nieuwe_hoogspanningsverbinding_Noord_Holland_Noord",
@@ -64,14 +64,15 @@
       }
     },
     "nh-cultuur": {
-      "laatsteScrape": "2026-12-04T08:00:47.358Z",
+      "laatsteScrape": "2026-12-04T08:30:39.414Z",
       "gevonden": 3,
-      "laatsteSucces": "2026-12-04T08:00:47.358Z",
+      "laatsteSucces": "2026-12-04T08:30:39.414Z",
       "laatsteBericht": {
         "kop": "Heel Noord-Holland gaat weer schaatsen",
         "url": "https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Heel_Noord_Holland_gaat_weer_schaatsen",
         "tijd": "2026-11-26T23:00:00.000Z"
       },
+      "pogingen": 2,
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
       "laatsteFout": {
@@ -164,11 +165,11 @@
       "opeenvolgendFout": 0
     },
     "vervoerregio-overzichten": {
-      "laatsteScrape": "2026-12-04T08:00:47.358Z",
+      "laatsteScrape": "2026-12-04T08:30:39.414Z",
       "gevonden": 0,
       "meldtLijst": true,
       "gezien": 10,
-      "laatsteLijstGelezen": "2026-12-04T08:00:47.358Z",
+      "laatsteLijstGelezen": "2026-12-04T08:30:39.414Z",
       "opeenvolgendZonderLijst": 0,
       "laatsteSucces": "2026-12-02T23:30:45.923Z",
       "laatsteBericht": {
@@ -176,7 +177,7 @@
         "url": "https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/e06ae510-c26b-4cdd-a336-a3cd63625878",
         "tijd": "2026-12-01T23:00:00.000Z"
       },
-      "opeenvolgendLeeg": 65,
+      "opeenvolgendLeeg": 66,
       "opeenvolgendFout": 0,
       "laatsteFout": {
         "tijd": "2026-11-30T09:15:29.558Z",
@@ -185,32 +186,33 @@
       }
     },
     "zaanstad-moties": {
-      "laatsteScrape": "2026-12-04T08:00:47.358Z",
+      "laatsteScrape": "2026-12-04T08:30:39.414Z",
       "gevonden": 0,
       "meldtLijst": true,
-      "gezien": 500,
+      "gezien": 0,
       "laatsteLijstGelezen": "2026-12-04T08:00:47.358Z",
-      "opeenvolgendZonderLijst": 0,
-      "opeenvolgendLeeg": 188,
-      "opeenvolgendFout": 0,
+      "opeenvolgendZonderLijst": 1,
+      "pogingen": 2,
+      "opeenvolgendLeeg": 189,
+      "opeenvolgendFout": 1,
       "laatsteFout": {
-        "tijd": "2026-12-04T03:00:53.884Z",
+        "tijd": "2026-12-04T08:30:39.414Z",
         "bericht": "Lijst ophalen mislukt: This operation was aborted",
         "duurSec": null
       }
     },
     "zaanstad-camera": {
-      "laatsteScrape": "2026-12-04T08:00:47.358Z",
-      "gevonden": 1,
+      "laatsteScrape": "2026-12-04T08:30:39.414Z",
+      "gevonden": 2,
       "meldtLijst": true,
-      "gezien": 86,
-      "laatsteLijstGelezen": "2026-12-04T08:00:47.358Z",
+      "gezien": 87,
+      "laatsteLijstGelezen": "2026-12-04T08:30:39.414Z",
       "opeenvolgendZonderLijst": 0,
-      "laatsteSucces": "2026-12-04T08:00:47.358Z",
+      "laatsteSucces": "2026-12-04T08:30:39.414Z",
       "laatsteBericht": {
-        "kop": "Aanwijzingsbesluit verlenging tijdelijk cameratoezicht Elzenstraat in Wormerveer",
-        "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-567768.html",
-        "tijd": "2026-12-02T23:00:00.000Z"
+        "kop": "Aanwijzingsbesluit verlenging tijdelijk cameratoezicht Zuiddijk te Zaandam",
+        "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-569477.html",
+        "tijd": "2026-12-03T23:00:00.000Z"
       },
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
@@ -233,11 +235,11 @@
       "opeenvolgendFout": 0
     },
     "zaanstad-schriftelijke-vragen": {
-      "laatsteScrape": "2026-12-04T08:00:47.358Z",
+      "laatsteScrape": "2026-12-04T08:30:39.414Z",
       "gevonden": 0,
       "meldtLijst": true,
       "gezien": 300,
-      "laatsteLijstGelezen": "2026-12-04T08:00:47.358Z",
+      "laatsteLijstGelezen": "2026-12-04T08:30:39.414Z",
       "opeenvolgendZonderLijst": 0,
       "laatsteSucces": "2026-12-03T14:00:51.650Z",
       "laatsteBericht": {
@@ -245,7 +247,7 @@
         "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/5c3626f1-e06d-41ac-b03d-759663b86088",
         "tijd": "2026-12-03T14:01:38.592Z"
       },
-      "opeenvolgendLeeg": 36,
+      "opeenvolgendLeeg": 37,
       "opeenvolgendFout": 0,
       "laatsteFout": {
         "tijd": "2026-12-03T15:00:59.191Z",
@@ -254,12 +256,12 @@
       }
     },
     "DeOrkaan": {
-      "laatsteScrape": "2026-12-04T08:00:47.358Z",
+      "laatsteScrape": "2026-12-04T08:30:39.414Z",
       "gevonden": 12,
-      "laatsteSucces": "2026-12-04T08:00:47.358Z",
+      "laatsteSucces": "2026-12-04T08:30:39.414Z",
       "laatsteBericht": {
-        "kop": "De slijptol erin: Zaanstad maakt werk van fietswrakken",
-        "url": "https://www.deorkaan.nl/de-slijptol-erin-zaanstad-maakt-werk-van-fietswrakken/",
+        "kop": "Waarheen: Zaansessions, seniorenbingo, kerstfeest 🎙",
+        "url": "https://www.deorkaan.nl/waarheen-zaansessions-seniorenbingo-kerstfeest-%f0%9f%8e%99/",
         "tijd": "2026-12-03T23:00:00.000Z"
       },
       "opeenvolgendLeeg": 0,
@@ -271,9 +273,9 @@
       }
     },
     "veiligheidsregio-nieuws": {
-      "laatsteScrape": "2026-12-04T08:00:47.358Z",
+      "laatsteScrape": "2026-12-04T08:30:39.414Z",
       "gevonden": 10,
-      "laatsteSucces": "2026-12-04T08:00:47.358Z",
+      "laatsteSucces": "2026-12-04T08:30:39.414Z",
       "laatsteBericht": {
         "kop": "Brand en stroomstoring in Volendam: samen zorgen voor de veiligheid van bewoners",
         "url": "https://www.veiligheidsregiozaanstreekwaterland.nl/nieuws/nieuwsbericht/artikel/brand-en-stroomstoring-in-volendam-samen-zorgen-voor-de-veiligheid-van-bewoners",
@@ -283,9 +285,9 @@
       "opeenvolgendFout": 0
     },
     "stroomstoringkaart": {
-      "laatsteScrape": "2026-12-04T08:00:47.358Z",
+      "laatsteScrape": "2026-12-04T08:30:39.414Z",
       "gevonden": 1,
-      "laatsteSucces": "2026-12-04T08:00:47.358Z",
+      "laatsteSucces": "2026-12-04T08:30:39.414Z",
       "laatsteBericht": {
         "kop": "Stroomstoring in Purmerend",
         "url": "https://www.stroomstoringkaart.nl/storing/2026/purmerend-2026-12-04-3d6be9",
@@ -310,11 +312,11 @@
   "bronnenZonderRubriek": [],
   "gemini": {
     "dag": "2026-12-04",
-    "gebruikt": 0,
+    "gebruikt": 3,
     "wachtTot": null,
     "modellen": {
       "gemini-flash-lite-latest": {
-        "gebruikt": 0,
+        "gebruikt": 3,
         "wachtTot": null
       },
       "gemini-3.1-flash-lite": {
@@ -340,7 +342,7 @@
     },
     "dagcap": 80,
     "runcap": 25,
-    "verzoekenDezeRun": 0
+    "verzoekenDezeRun": 3
   },
   "clusterBeslissingen": {},
   "kwaliteit": {
@@ -540,19 +542,19 @@
       "runs": 17
     },
     "2026-12-04": {
-      "verzoeken": 2,
-      "berichten": 2,
+      "verzoeken": 3,
+      "berichten": 3,
       "ok": 0,
-      "analyseOk": 2,
+      "analyseOk": 3,
       "cijfersAfgekeurd": 0,
       "onvoldoende": 0,
       "fout": 0,
       "overgeslagen": 0,
-      "tagAi": 2,
+      "tagAi": 3,
       "tagTrefwoord": 0,
       "tagBron": 0,
       "tagGeen": 0,
-      "runs": 2
+      "runs": 3
     }
   },
   "laatsteRun": {
@@ -563,20 +565,20 @@
       "verdwenen": 0,
       "verlopen": 0,
       "uitBerichten": 40,
-      "uitCamera": 2,
-      "zichtbaar": 208,
+      "uitCamera": 1,
+      "zichtbaar": 207,
       "verborgen": 4,
       "inAfwachting": 0
     },
     "berichten": {
-      "nieuw": 0,
+      "nieuw": 2,
       "update": 0,
       "opnieuw": 0,
-      "ongewijzigd": 0,
+      "ongewijzigd": 1,
       "seed": 0
     },
     "cluster": {
-      "vergeleken": 153,
+      "vergeleken": 171,
       "automatisch": 0,
       "aiGevraagd": 0,
       "aiJa": 0,
@@ -592,12 +594,12 @@
       "onzeker": 0
     },
     "agendaSignalering": {
-      "nieuw": 0,
-      "metSignaal": 0,
+      "nieuw": 1,
+      "metSignaal": 1,
       "zonderSignaal": 0,
       "wachtendVooraf": 0,
-      "aanAI": 0,
-      "klaar": 0,
+      "aanAI": 1,
+      "klaar": 1,
       "punten": 0,
       "verledenGefilterd": 0,
       "teruggezet": 0,
@@ -617,7 +619,7 @@
       "bronnen": {
         "rodi-zaanstad": {
           "gevonden": 10,
-          "nieuw": 1,
+          "nieuw": 0,
           "fouten": []
         },
         "zaanstad-nieuws": {
@@ -626,8 +628,8 @@
           "fouten": []
         }
       },
-      "nieuw": 1,
-      "artikelen": 1,
+      "nieuw": 0,
+      "artikelen": 0,
       "artikelFouten": 0
     },
     "prioriteit": {
@@ -637,17 +639,17 @@
       "formule": "v4-22806000",
       "routes": "r1-d3346bca",
       "tekst": {
-        "werklijst": 0,
-        "lokaal": 0,
+        "werklijst": 2,
+        "lokaal": 2,
         "opgehaald": 0,
         "mislukt": 0,
         "uitgesteld": 0
       },
-      "bewijsNieuw": 1,
-      "vergeten": 1,
+      "bewijsNieuw": 0,
+      "vergeten": 0,
       "tekstenOpgeruimd": 0,
       "tekstDekkingPct": 100,
-      "stukken": 945,
+      "stukken": 947,
       "bewijsStukken": 158,
       "kandidaten": 132,
       "metAnker": 130,
@@ -665,19 +667,19 @@
       },
       "rood": 6,
       "verhalen": {
-        "stukken": 1008,
-        "verhalen": 782,
+        "stukken": 1010,
+        "verhalen": 785,
         "metMeerStukken": 108,
         "bijgesneden": 0,
         "teGroot": 0,
-        "aiGevraagd": 0,
-        "aiBanden": 0,
-        "metRoute": 6,
+        "aiGevraagd": 2,
+        "aiBanden": 1,
+        "metRoute": 7,
         "nieuwRood": 0,
         "zonderDoel": 1,
         "routeRood": 3
       },
-      "regelRood": 1
+      "regelRood": 2
     },
     "jubileum": {
       "nieuwsRood": 0,
@@ -698,7 +700,7 @@
     },
     "samengesteld": {
       "modus": "schaduw",
-      "stukken": 77,
+      "stukken": 78,
       "groepen": 2,
       "nieuw": 0,
       "bijgewerkt": 0,
@@ -713,7 +715,7 @@
     "besluitenlijst": {
       "modus": "schaduw",
       "vergaderingen": 4,
-      "gecontroleerd": 1,
+      "gecontroleerd": 0,
       "besluitenlijstGevonden": 0,
       "aiGevraagd": 0,
       "alineasAI": 0,
@@ -749,6 +751,20 @@
       "itemsToegevoegd": 0,
       "dossiersVerlopen": 0,
       "dossiersActief": 4
+    },
+    "kwaliteit": {
+      "verzoeken": 1,
+      "berichten": 1,
+      "ok": 0,
+      "analyseOk": 1,
+      "cijfersAfgekeurd": 0,
+      "onvoldoende": 0,
+      "fout": 0,
+      "overgeslagen": 0,
+      "tagAi": 1,
+      "tagTrefwoord": 0,
+      "tagBron": 0,
+      "tagGeen": 0
     }
   }
 }
