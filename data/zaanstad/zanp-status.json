@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-04T15:15:28.518Z",
+  "gegenereerdOp": "2026-12-04T15:30:43.680Z",
   "alertModus": "log",
   "bronnen": {
     "ibabs-collegeberichten": {
@@ -47,9 +47,9 @@
       }
     },
     "nh-actueel": {
-      "laatsteScrape": "2026-12-04T15:00:57.392Z",
+      "laatsteScrape": "2026-12-04T15:30:43.680Z",
       "gevonden": 15,
-      "laatsteSucces": "2026-12-04T15:00:57.392Z",
+      "laatsteSucces": "2026-12-04T15:30:43.680Z",
       "laatsteBericht": {
         "kop": "Ruimte voor wonen op vrijkomende agrarische erven",
         "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Ruimte_voor_wonen_op_vrijkomende_agrarische_erven",
@@ -64,18 +64,19 @@
       }
     },
     "nh-cultuur": {
-      "laatsteScrape": "2026-12-04T15:00:57.392Z",
-      "gevonden": 3,
+      "laatsteScrape": "2026-12-04T15:30:43.680Z",
+      "gevonden": 0,
       "laatsteSucces": "2026-12-04T15:00:57.392Z",
       "laatsteBericht": {
         "kop": "Heel Noord-Holland gaat weer schaatsen",
         "url": "https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Heel_Noord_Holland_gaat_weer_schaatsen",
         "tijd": "2026-11-26T23:00:00.000Z"
       },
-      "opeenvolgendLeeg": 0,
-      "opeenvolgendFout": 0,
+      "pogingen": 2,
+      "opeenvolgendLeeg": 1,
+      "opeenvolgendFout": 1,
       "laatsteFout": {
-        "tijd": "2026-12-04T09:30:41.260Z",
+        "tijd": "2026-12-04T15:30:43.680Z",
         "bericht": "time-out na 45.0s bij nh-cultuur",
         "duurSec": 45
       }
@@ -164,13 +165,13 @@
       "opeenvolgendFout": 0
     },
     "vervoerregio-overzichten": {
-      "laatsteScrape": "2026-12-04T15:00:57.392Z",
+      "laatsteScrape": "2026-12-04T15:30:43.680Z",
       "gevonden": 1,
       "meldtLijst": true,
       "gezien": 10,
-      "laatsteLijstGelezen": "2026-12-04T15:00:57.392Z",
+      "laatsteLijstGelezen": "2026-12-04T15:30:43.680Z",
       "opeenvolgendZonderLijst": 0,
-      "laatsteSucces": "2026-12-04T15:00:57.392Z",
+      "laatsteSucces": "2026-12-04T15:30:43.680Z",
       "laatsteBericht": {
         "kop": "Metrostoring 2 oktober 2026",
         "url": "https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/d1430b3a-769e-4d35-987b-1393371007fa",
@@ -185,15 +186,15 @@
       }
     },
     "zaanstad-moties": {
-      "laatsteScrape": "2026-12-04T15:00:57.392Z",
+      "laatsteScrape": "2026-12-04T15:30:43.680Z",
       "gevonden": 0,
       "meldtLijst": true,
-      "gezien": 0,
-      "laatsteLijstGelezen": "2026-12-04T14:30:40.970Z",
-      "opeenvolgendZonderLijst": 1,
+      "gezien": 500,
+      "laatsteLijstGelezen": "2026-12-04T15:30:43.680Z",
+      "opeenvolgendZonderLijst": 0,
       "pogingen": 2,
-      "opeenvolgendLeeg": 202,
-      "opeenvolgendFout": 1,
+      "opeenvolgendLeeg": 203,
+      "opeenvolgendFout": 0,
       "laatsteFout": {
         "tijd": "2026-12-04T15:00:57.392Z",
         "bericht": "Lijst ophalen mislukt: This operation was aborted",
@@ -201,17 +202,17 @@
       }
     },
     "zaanstad-camera": {
-      "laatsteScrape": "2026-12-04T15:00:57.392Z",
+      "laatsteScrape": "2026-12-04T15:30:43.680Z",
       "gevonden": 2,
       "meldtLijst": true,
-      "gezien": 0,
-      "laatsteLijstGelezen": "2026-12-04T14:30:40.970Z",
-      "opeenvolgendZonderLijst": 1,
-      "laatsteSucces": "2026-12-04T15:00:57.392Z",
+      "gezien": 87,
+      "laatsteLijstGelezen": "2026-12-04T15:30:43.680Z",
+      "opeenvolgendZonderLijst": 0,
+      "laatsteSucces": "2026-12-04T15:30:43.680Z",
       "laatsteBericht": {
         "kop": "Aanwijzingsbesluit verlenging tijdelijk cameratoezicht Zuiddijk te Zaandam",
         "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-569477.html",
-        "tijd": "2026-12-04"
+        "tijd": "2026-12-03T23:00:00.000Z"
       },
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
@@ -234,11 +235,11 @@
       "opeenvolgendFout": 0
     },
     "zaanstad-schriftelijke-vragen": {
-      "laatsteScrape": "2026-12-04T15:00:57.392Z",
+      "laatsteScrape": "2026-12-04T15:30:43.680Z",
       "gevonden": 0,
       "meldtLijst": true,
       "gezien": 300,
-      "laatsteLijstGelezen": "2026-12-04T15:00:57.392Z",
+      "laatsteLijstGelezen": "2026-12-04T15:30:43.680Z",
       "opeenvolgendZonderLijst": 0,
       "laatsteSucces": "2026-12-03T14:00:51.650Z",
       "laatsteBericht": {
@@ -246,8 +247,7 @@
         "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/5c3626f1-e06d-41ac-b03d-759663b86088",
         "tijd": "2026-12-03T14:01:38.592Z"
       },
-      "pogingen": 2,
-      "opeenvolgendLeeg": 50,
+      "opeenvolgendLeeg": 51,
       "opeenvolgendFout": 0,
       "laatsteFout": {
         "tijd": "2026-12-04T11:00:50.474Z",
@@ -256,9 +256,9 @@
       }
     },
     "DeOrkaan": {
-      "laatsteScrape": "2026-12-04T15:00:57.392Z",
+      "laatsteScrape": "2026-12-04T15:30:43.680Z",
       "gevonden": 12,
-      "laatsteSucces": "2026-12-04T15:00:57.392Z",
+      "laatsteSucces": "2026-12-04T15:30:43.680Z",
       "laatsteBericht": {
         "kop": "Regen van bezwaren tegen project Silhouet in Wormer (maar veel ligt al vast)",
         "url": "https://www.deorkaan.nl/regen-van-bezwaren-tegen-project-silhouet-in-wormer-maar-veel-ligt-al-vast/",
@@ -273,9 +273,9 @@
       }
     },
     "veiligheidsregio-nieuws": {
-      "laatsteScrape": "2026-12-04T15:00:57.392Z",
+      "laatsteScrape": "2026-12-04T15:30:43.680Z",
       "gevonden": 10,
-      "laatsteSucces": "2026-12-04T15:00:57.392Z",
+      "laatsteSucces": "2026-12-04T15:30:43.680Z",
       "laatsteBericht": {
         "kop": "Brand en stroomstoring in Volendam: samen zorgen voor de veiligheid van bewoners",
         "url": "https://www.veiligheidsregiozaanstreekwaterland.nl/nieuws/nieuwsbericht/artikel/brand-en-stroomstoring-in-volendam-samen-zorgen-voor-de-veiligheid-van-bewoners",
@@ -285,7 +285,7 @@
       "opeenvolgendFout": 0
     },
     "stroomstoringkaart": {
-      "laatsteScrape": "2026-12-04T15:00:57.392Z",
+      "laatsteScrape": "2026-12-04T15:30:43.680Z",
       "gevonden": 0,
       "laatsteSucces": "2026-12-04T13:00:57.839Z",
       "laatsteBericht": {
@@ -293,7 +293,7 @@
         "url": "https://www.stroomstoringkaart.nl/storing/2026/zuidoostbeemster-2026-12-04-3fe53c",
         "tijd": "2026-12-04T11:41:00.000Z"
       },
-      "opeenvolgendLeeg": 4,
+      "opeenvolgendLeeg": 5,
       "opeenvolgendFout": 0
     },
     "waarheen-deorkaan-agenda": {
@@ -574,7 +574,7 @@
       "nieuw": 0,
       "update": 0,
       "opnieuw": 0,
-      "ongewijzigd": 0,
+      "ongewijzigd": 10,
       "seed": 0
     },
     "cluster": {
@@ -674,7 +674,7 @@
         "teGroot": 0,
         "aiGevraagd": 0,
         "aiBanden": 0,
-        "metRoute": 5,
+        "metRoute": 4,
         "nieuwRood": 0,
         "zonderDoel": 1,
         "routeRood": 3
