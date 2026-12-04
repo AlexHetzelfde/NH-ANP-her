@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-04T09:30:41.260Z",
+  "gegenereerdOp": "2026-12-04T09:45:31.546Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -544,7 +544,8 @@
       "persType": {
         "soort": "uitkomst",
         "zin": "Op 2 oktober is het metroverkeer uitgevallen als gevolg van een systeemfout, met grote hinder voor reizigers."
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "ef4f65fa7e-v1",
@@ -1738,14 +1739,7 @@
         }
       ],
       "agendapuntenBron": "ai",
-      "tagVersie": 2,
-      "alertKandidaat": {
-        "niveau": "oranje",
-        "categorie": "bestuur",
-        "reden": "besluit met groot gevolg (officiële bron)",
-        "aangemaaktOp": "2026-12-03T09:45:30.769Z",
-        "tot": "2026-12-04T09:45:30.769Z"
-      }
+      "tagVersie": 2
     },
     {
       "id": "6303ad9675-v1",
