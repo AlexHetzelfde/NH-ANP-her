@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-04T10:15:28.034Z",
+  "gegenereerdOp": "2026-12-04T10:30:38.301Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -433,6 +433,47 @@
   ],
   "berichten": [
     {
+      "id": "9357659b4b-v1",
+      "groepId": "9357659b4b",
+      "versie": 1,
+      "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Ruimte_voor_wonen_op_vrijkomende_agrarische_erven",
+      "kop": "Provincie Noord-Holland start pilot voor wonen op vrijkomende agrarische erven",
+      "tekst": null,
+      "rubriek": "PRV",
+      "tagBron": "ai",
+      "herkomst": "officieel",
+      "prio": 3,
+      "tijd": "2026-12-04T10:52:11.000Z",
+      "heeftTijd": true,
+      "woorden": 364,
+      "afgekapt": false,
+      "bronId": "nh-actueel",
+      "bronNaam": "Provincie Noord-Holland — Actueel",
+      "ai": true,
+      "controle": "cijfers-ok",
+      "eerstGezienOp": "2026-12-04T10:30:38.301Z",
+      "gecontroleerdOp": "2026-12-04T10:30:38.301Z",
+      "bronTitel": "Ruimte voor wonen op vrijkomende agrarische erven",
+      "bronLengte": 2512,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": false
+      },
+      "checklistBron": "ai",
+      "persType": {
+        "soort": "gepland",
+        "zin": "Gemeenten kunnen meedoen aan een pilot en samen met initiatiefnemers een plan uitwerken."
+      }
+    },
+    {
       "id": "2955c2cbc6-v1",
       "groepId": "2955c2cbc6",
       "versie": 1,
@@ -504,6 +545,59 @@
         "percentage": 25
       },
       "tagVersie": 2
+    },
+    {
+      "id": "2cbc36a42b-v1",
+      "groepId": "2cbc36a42b",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/rekenfouten-zetten-fusiedebat-oostzaan-op-scherp/",
+      "kop": "Rekenfouten zetten fusiedebat Oostzaan op scherp",
+      "tekst": null,
+      "rubriek": "GEM",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-03T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 751,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-12-04T10:30:38.301Z",
+      "gecontroleerdOp": "2026-12-04T10:30:38.301Z",
+      "bronTitel": "Rekenfouten zetten fusiedebat Oostzaan op scherp",
+      "bronLengte": 5125,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": true,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": 740000,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true,
+      "agendapunten": [
+        {
+          "titel": "Raadsvergadering Oostzaan over fusieonderzoek",
+          "dag": "2026-12-10",
+          "start": null,
+          "eind": null,
+          "plaats": null,
+          "zekerheid": "afgeleid"
+        }
+      ],
+      "agendapuntenBron": "ai",
+      "agendaIds": [
+        "1f9b1e1de1"
+      ]
     },
     {
       "id": "40ce485663-v1",
