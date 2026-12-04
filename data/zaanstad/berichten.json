@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-04T13:15:27.917Z",
+  "gegenereerdOp": "2026-12-04T13:30:40.885Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -433,37 +433,6 @@
   ],
   "berichten": [
     {
-      "id": "b3ee08aa71-v1",
-      "groepId": "b3ee08aa71",
-      "versie": 1,
-      "url": "https://www.stroomstoringkaart.nl/storing/2026/zuidoostbeemster-2026-12-04-3fe53c",
-      "kop": "Stroomstoring in Zuidoostbeemster",
-      "tekst": null,
-      "rubriek": "112",
-      "tagBron": "bron",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-12-04T11:41:00.000Z",
-      "heeftTijd": true,
-      "woorden": 50,
-      "afgekapt": false,
-      "bronId": "stroomstoringkaart",
-      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
-      "ai": false,
-      "controle": "geen-ai",
-      "eerstGezienOp": "2026-12-04T12:00:50.309Z",
-      "gecontroleerdOp": "2026-12-04T12:00:50.309Z",
-      "bronTitel": "Stroomstoring in Zuidoostbeemster",
-      "bronLengte": 389,
-      "huishoudens": 50,
-      "ernst": {
-        "huishoudens": 50,
-        "piek": 200,
-        "percentage": 25
-      },
-      "tagVersie": 2
-    },
-    {
       "id": "9357659b4b-v1",
       "groepId": "9357659b4b",
       "versie": 1,
@@ -546,6 +515,56 @@
         "zin": "Dat schrijft het Rijk in een reactie op de motie van de provincie om netcongestie als nationale crisis te behandelen."
       },
       "tagVersie": 2
+    },
+    {
+      "id": "f0d91dc86f-v1",
+      "groepId": "f0d91dc86f",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/napoleon-even-terug-in-zaandam-%f0%9f%8e%a5/",
+      "kop": "Napoleon even terug in Zaandam… 🎥",
+      "tekst": null,
+      "rubriek": "CUL",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-03T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 263,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-12-04T13:30:40.885Z",
+      "gecontroleerdOp": "2026-12-04T13:30:40.885Z",
+      "bronTitel": "Napoleon even terug in Zaandam… 🎥",
+      "bronLengte": 1646,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true,
+      "agendapunten": [
+        {
+          "titel": "Uitzending achtdelige serie over Napoleon",
+          "dag": "2027-01-07",
+          "start": null,
+          "eind": null,
+          "plaats": null,
+          "zekerheid": "letterlijk"
+        }
+      ],
+      "agendapuntenBron": "ai"
     },
     {
       "id": "dfd3e2cb92-v1",
