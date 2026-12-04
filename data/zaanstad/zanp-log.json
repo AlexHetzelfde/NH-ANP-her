@@ -1,274 +1,7 @@
 {
-  "gegenereerdOp": "2026-12-04T01:15:28.411Z",
+  "gegenereerdOp": "2026-12-04T01:30:36.377Z",
   "uitleg": "Per run per onderdeel: tellers (optellend), waarden (meting van die run), voorbeelden en regels. De laatste 24 runs hebben voorbeelden en regels; 'dagen' telt de tellers per dag op.",
   "runs": [
-    {
-      "tijd": "2026-12-03T07:45:33.610Z",
-      "duurMs": 4769,
-      "onderdelen": {
-        "spelling": {
-          "tellers": {},
-          "waarden": {}
-        },
-        "ai": {
-          "tellers": {},
-          "waarden": {
-            "modellenBeschikbaar": [
-              "gemini-2.5-flash",
-              "gemini-2.5-flash-lite",
-              "gemini-2.5-pro",
-              "gemini-3-flash-preview",
-              "gemini-3.1-flash-lite",
-              "gemini-3.1-flash-lite-preview",
-              "gemini-3.1-pro-preview",
-              "gemini-3.1-pro-preview-customtools",
-              "gemini-3.5-flash",
-              "gemini-3.5-flash-lite",
-              "gemini-3.6-flash",
-              "gemini-3.7-flash",
-              "gemini-3.8-flash",
-              "gemini-flash-latest",
-              "gemini-flash-lite-latest",
-              "gemini-pro-latest",
-              "nano-banana-pro-preview"
-            ],
-            "perModelVandaag": {
-              "gemini-flash-lite-latest": 50,
-              "gemini-3.1-flash-lite": 0,
-              "gemini-2.5-flash-lite": 0,
-              "gemini-flash-latest": 0,
-              "gemini-3.6-flash": 0,
-              "gemini-3-flash-preview": 0
-            }
-          }
-        },
-        "bronnen": {
-          "tellers": {
-            "gescrapet": 0,
-            "fout": 0,
-            "leegZonderFout": 0
-          },
-          "waarden": {
-            "leegZonderFoutLijst": [],
-            "lijstGezien": {},
-            "bronstatus": {
-              "totaal": 20,
-              "gezond": 19,
-              "letOp": 0,
-              "stuk": 1,
-              "onbekend": 0
-            }
-          }
-        },
-        "agenda-stap": {
-          "tellers": {},
-          "waarden": {
-            "nieuw": 0,
-            "metSignaal": 0,
-            "zonderSignaal": 0,
-            "wachtendVooraf": 0,
-            "aanAI": 0,
-            "klaar": 0,
-            "punten": 0,
-            "verledenGefilterd": 0,
-            "teruggezet": 0,
-            "fouten": 0,
-            "mislukt": 0,
-            "geenTekst": 0,
-            "verlopen": 0,
-            "aiReden": null,
-            "nogOpen": 0
-          }
-        },
-        "tekst": {
-          "tellers": {
-            "oudeBestandenOvergezet": 0,
-            "dagbestandenVerwijderd": 0,
-            "bytesVerwijderd": 0
-          },
-          "waarden": {
-            "oudsteDagbestand": "2026-11-19",
-            "dekkingPct": 100,
-            "berichtenZonderTekst": 0,
-            "dekkingPerBron": {
-              "stroomstoringkaart": {
-                "berichten": 3,
-                "metTekst": 3,
-                "pct": 100,
-                "gemTekens": 320
-              },
-              "DeOrkaan": {
-                "berichten": 161,
-                "metTekst": 161,
-                "pct": 100,
-                "gemTekens": 2651
-              },
-              "nh-actueel": {
-                "berichten": 34,
-                "metTekst": 34,
-                "pct": 100,
-                "gemTekens": 2766
-              },
-              "ibabs-ingekomen-stukken": {
-                "berichten": 24,
-                "metTekst": 24,
-                "pct": 100,
-                "gemTekens": 4042
-              },
-              "bekendmakingen": {
-                "berichten": 24,
-                "metTekst": 24,
-                "pct": 100,
-                "gemTekens": 5605
-              },
-              "zaanstad-schriftelijke-vragen": {
-                "berichten": 5,
-                "metTekst": 5,
-                "pct": 100,
-                "gemTekens": 6299
-              },
-              "rechtspraak-noord-holland": {
-                "berichten": 1,
-                "metTekst": 1,
-                "pct": 100,
-                "gemTekens": 27118
-              },
-              "ibabs-collegeberichten": {
-                "berichten": 9,
-                "metTekst": 9,
-                "pct": 100,
-                "gemTekens": 5089
-              },
-              "vervoerregio-overzichten": {
-                "berichten": 6,
-                "metTekst": 6,
-                "pct": 100,
-                "gemTekens": 7107
-              },
-              "zaanstad-moties": {
-                "berichten": 16,
-                "metTekst": 16,
-                "pct": 100,
-                "gemTekens": 1055
-              },
-              "omgevingsdienstnoordzeekanaal": {
-                "berichten": 3,
-                "metTekst": 3,
-                "pct": 100,
-                "gemTekens": 2005
-              }
-            }
-          }
-        },
-        "jubileum": {
-          "tellers": {
-            "nieuwsRood": 0,
-            "agendaRood": 0,
-            "uitgesloten": 0,
-            "alRoodDoorPrioriteit": 0
-          },
-          "waarden": {}
-        },
-        "bronRood": {
-          "tellers": {
-            "rood": 0,
-            "alRood": 0
-          },
-          "waarden": {}
-        },
-        "samengesteld": {
-          "tellers": {},
-          "waarden": {
-            "modus": "schaduw",
-            "stats": {
-              "stukken": 71,
-              "groepen": 1,
-              "nieuw": 0,
-              "bijgewerkt": 0,
-              "ongewijzigd": 0,
-              "afgewezenEerder": 0,
-              "aiGevraagd": 0,
-              "aiNee": 0,
-              "afgekeurd": 0,
-              "uitgesteld": 1,
-              "geenAI": 0
-            }
-          }
-        },
-        "besluitenlijst": {
-          "tellers": {},
-          "waarden": {
-            "modus": "schaduw",
-            "stats": {
-              "vergaderingen": 4,
-              "gecontroleerd": 0,
-              "besluitenlijstGevonden": 0,
-              "aiGevraagd": 0,
-              "alineasAI": 0,
-              "alineasCode": 0,
-              "afgekeurd": 0,
-              "klaar": 0,
-              "fouten": 0
-            }
-          }
-        },
-        "verslag": {
-          "tellers": {},
-          "waarden": {
-            "modus": "schaduw",
-            "stats": {
-              "vergaderingen": 4,
-              "gecontroleerd": 0,
-              "verslagGevonden": 0,
-              "aiGevraagd": 0,
-              "onderwerpen": 0,
-              "berichten": 0,
-              "overgeslagen": 0,
-              "afgekeurd": 0,
-              "klaar": 0,
-              "fouten": 0
-            }
-          }
-        },
-        "dossiers": {
-          "tellers": {
-            "stubsNieuw": 0,
-            "stubsVerlopen": 0,
-            "aiControles": 0,
-            "aiJa": 0,
-            "aiNee": 0,
-            "aiFout": 0,
-            "nieuweDossiers": 0,
-            "itemsToegevoegd": 0,
-            "dossiersVerlopen": 0
-          },
-          "waarden": {
-            "kandidatenDezeRun": [],
-            "stubsTotaal": 542,
-            "verhalen": 495,
-            "kandidaten": 0,
-            "dossiersActief": 4,
-            "modus": "aan",
-            "dossiers": [
-              "Implementatie nieuw metronetwerk Vervoerregio (5)",
-              "Ontwikkelingen en bestuur Zaanse Schans (11)",
-              "Participatiebeleid Zaanse Schans en bouwplannen (5)",
-              "Busbrug De Binding (13)"
-            ]
-          }
-        },
-        "run": {
-          "tellers": {},
-          "waarden": {
-            "berichten": 302,
-            "agendaItems": 207,
-            "aiVerzoeken": 0,
-            "geminiDagGebruikt": "50/80",
-            "duurSeconden": 5
-          }
-        }
-      }
-    },
     {
       "tijd": "2026-12-03T08:00:55.871Z",
       "duurMs": 44402,
@@ -13475,11 +13208,7 @@
       "onderdelen": {
         "spelling": {
           "tellers": {},
-          "waarden": {},
-          "voorbeelden": [],
-          "regels": [
-            "Nederlands woordenboek geladen."
-          ]
+          "waarden": {}
         },
         "ai": {
           "tellers": {},
@@ -13511,11 +13240,7 @@
               "gemini-3.6-flash": 0,
               "gemini-3-flash-preview": 1
             }
-          },
-          "voorbeelden": [],
-          "regels": [
-            "Google kent 50 modellen; Flash/Pro: gemini-2.5-flash, gemini-2.5-flash-lite, gemini-2.5-pro, gemini-3-flash-preview, gemini-3.1-flash-lite, gemini-3.1-flash-lite-preview, gemini-3.1-pro-preview, gemini-3.1-pro-preview-customtools, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.6-flash, gemini-3.…"
-          ]
+          }
         },
         "bronnen": {
           "tellers": {
@@ -13542,9 +13267,7 @@
               "stuk": 1,
               "onbekend": 0
             }
-          },
-          "voorbeelden": [],
-          "regels": []
+          }
         },
         "agenda-stap": {
           "tellers": {},
@@ -13564,9 +13287,7 @@
             "verlopen": 0,
             "aiReden": null,
             "nogOpen": 0
-          },
-          "voorbeelden": [],
-          "regels": []
+          }
         },
         "tekst": {
           "tellers": {
@@ -13652,11 +13373,7 @@
                 "gemTekens": 2005
               }
             }
-          },
-          "voorbeelden": [],
-          "regels": [
-            "Dekking volledige tekst: 299/299 berichten (100%)."
-          ]
+          }
         },
         "jubileum": {
           "tellers": {
@@ -13665,18 +13382,14 @@
             "uitgesloten": 0,
             "alRoodDoorPrioriteit": 0
           },
-          "waarden": {},
-          "voorbeelden": [],
-          "regels": []
+          "waarden": {}
         },
         "bronRood": {
           "tellers": {
             "rood": 0,
             "alRood": 0
           },
-          "waarden": {},
-          "voorbeelden": [],
-          "regels": []
+          "waarden": {}
         },
         "samengesteld": {
           "tellers": {},
@@ -13695,9 +13408,7 @@
               "uitgesteld": 2,
               "geenAI": 0
             }
-          },
-          "voorbeelden": [],
-          "regels": []
+          }
         },
         "besluitenlijst": {
           "tellers": {},
@@ -13714,9 +13425,7 @@
               "klaar": 0,
               "fouten": 0
             }
-          },
-          "voorbeelden": [],
-          "regels": []
+          }
         },
         "verslag": {
           "tellers": {},
@@ -13734,9 +13443,7 @@
               "klaar": 0,
               "fouten": 0
             }
-          },
-          "voorbeelden": [],
-          "regels": []
+          }
         },
         "dossiers": {
           "tellers": {
@@ -13763,9 +13470,7 @@
               "Participatiebeleid Zaanse Schans en bouwplannen (5)",
               "Busbrug De Binding (13)"
             ]
-          },
-          "voorbeelden": [],
-          "regels": []
+          }
         },
         "run": {
           "tellers": {},
@@ -13775,9 +13480,7 @@
             "aiVerzoeken": 0,
             "geminiDagGebruikt": "46/80",
             "duurSeconden": 17
-          },
-          "voorbeelden": [],
-          "regels": []
+          }
         }
       }
     },
@@ -20835,6 +20538,375 @@
           "regels": []
         }
       }
+    },
+    {
+      "tijd": "2026-12-04T01:30:36.377Z",
+      "duurMs": 131293,
+      "onderdelen": {
+        "spelling": {
+          "tellers": {},
+          "waarden": {},
+          "voorbeelden": [],
+          "regels": [
+            "Nederlands woordenboek geladen."
+          ]
+        },
+        "ai": {
+          "tellers": {},
+          "waarden": {
+            "modellenBeschikbaar": [
+              "gemini-2.5-flash",
+              "gemini-2.5-flash-lite",
+              "gemini-2.5-pro",
+              "gemini-3-flash-preview",
+              "gemini-3.1-flash-lite",
+              "gemini-3.1-flash-lite-preview",
+              "gemini-3.1-pro-preview",
+              "gemini-3.1-pro-preview-customtools",
+              "gemini-3.5-flash",
+              "gemini-3.5-flash-lite",
+              "gemini-3.6-flash",
+              "gemini-3.7-flash",
+              "gemini-3.8-flash",
+              "gemini-flash-latest",
+              "gemini-flash-lite-latest",
+              "gemini-pro-latest",
+              "nano-banana-pro-preview"
+            ],
+            "perModelVandaag": {
+              "gemini-flash-lite-latest": 46,
+              "gemini-3.1-flash-lite": 0,
+              "gemini-2.5-flash-lite": 0,
+              "gemini-flash-latest": 0,
+              "gemini-3.6-flash": 0,
+              "gemini-3-flash-preview": 1
+            }
+          },
+          "voorbeelden": [],
+          "regels": [
+            "Google kent 50 modellen; Flash/Pro: gemini-2.5-flash, gemini-2.5-flash-lite, gemini-2.5-pro, gemini-3-flash-preview, gemini-3.1-flash-lite, gemini-3.1-flash-lite-preview, gemini-3.1-pro-preview, gemini-3.1-pro-preview-customtools, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.6-flash, gemini-3.…"
+          ]
+        },
+        "bronnen": {
+          "tellers": {
+            "nieuwePoging": 4,
+            "nieuwePogingGelukt": 0,
+            "gescrapet": 20,
+            "fout": 3,
+            "leegZonderFout": 4,
+            "timeOut": 1
+          },
+          "waarden": {
+            "leegZonderFoutLijst": [
+              "vervoerregio-aanbesteding",
+              "vervoerregio-overzichten",
+              "zaanstad-schriftelijke-vragen",
+              "stroomstoringkaart"
+            ],
+            "lijstGezien": {
+              "ibabs-collegeberichten": 0,
+              "ibabs-ingekomen-stukken": 100,
+              "vervoerregio-overzichten": 10,
+              "zaanstad-moties": 0,
+              "zaanstad-schriftelijke-vragen": 300,
+              "zaanstad-camera": 86
+            },
+            "bronstatus": {
+              "totaal": 20,
+              "gezond": 15,
+              "letOp": 4,
+              "stuk": 1,
+              "onbekend": 0
+            }
+          },
+          "voorbeelden": [
+            {
+              "bron": "ibabs-collegeberichten",
+              "bericht": "Lijst ophalen mislukt: This operation was aborted",
+              "duurSec": null,
+              "opeenvolgendFout": 1
+            },
+            {
+              "bron": "ibabs-ingekomen-stukken",
+              "bericht": "time-out na 45.0s bij ibabs-ingekomen-stukken",
+              "duurSec": 45,
+              "opeenvolgendFout": 1
+            },
+            {
+              "bron": "zaanstad-moties",
+              "bericht": "Lijst ophalen mislukt: This operation was aborted",
+              "duurSec": null,
+              "opeenvolgendFout": 2
+            }
+          ],
+          "regels": [
+            "Nieuwe poging na een tijdelijke fout: 0 van 4 bron(nen) leverden nu wel iets op.",
+            "[ibabs-collegeberichten] scrapen mislukt (1x achter elkaar): Lijst ophalen mislukt: This operation was aborted",
+            "[ibabs-ingekomen-stukken] scrapen mislukt na 45s (1x achter elkaar): time-out na 45.0s bij ibabs-ingekomen-stukken",
+            "[zaanstad-moties] scrapen mislukt (2x achter elkaar): Lijst ophalen mislukt: This operation was aborted"
+          ]
+        },
+        "agenda-stap": {
+          "tellers": {},
+          "waarden": {
+            "nieuw": 0,
+            "metSignaal": 0,
+            "zonderSignaal": 0,
+            "wachtendVooraf": 0,
+            "aanAI": 0,
+            "klaar": 0,
+            "punten": 0,
+            "verledenGefilterd": 0,
+            "teruggezet": 0,
+            "fouten": 0,
+            "mislukt": 0,
+            "geenTekst": 0,
+            "verlopen": 0,
+            "aiReden": null,
+            "nogOpen": 0
+          },
+          "voorbeelden": [],
+          "regels": []
+        },
+        "tekst": {
+          "tellers": {
+            "aangeboden": 18,
+            "geschreven": 18,
+            "teOudOvergeslagen": 0,
+            "leegOvergeslagen": 0,
+            "rommelRegelsWeg": 0,
+            "alineasHerleid": 0,
+            "titelHerhalingWeg": 0,
+            "methode-artikel": 18,
+            "oudeBestandenOvergezet": 0,
+            "dagbestandenVerwijderd": 0,
+            "bytesVerwijderd": 0
+          },
+          "waarden": {
+            "oudsteDagbestand": "2026-11-20",
+            "dekkingPct": 100,
+            "berichtenZonderTekst": 0,
+            "dekkingPerBron": {
+              "nh-actueel": {
+                "berichten": 34,
+                "metTekst": 34,
+                "pct": 100,
+                "gemTekens": 2791
+              },
+              "zaanstad-schriftelijke-vragen": {
+                "berichten": 6,
+                "metTekst": 6,
+                "pct": 100,
+                "gemTekens": 6339
+              },
+              "DeOrkaan": {
+                "berichten": 159,
+                "metTekst": 159,
+                "pct": 100,
+                "gemTekens": 2469
+              },
+              "zaanstad-camera": {
+                "berichten": 1,
+                "metTekst": 1,
+                "pct": 100,
+                "gemTekens": 284
+              },
+              "ibabs-ingekomen-stukken": {
+                "berichten": 24,
+                "metTekst": 24,
+                "pct": 100,
+                "gemTekens": 4042
+              },
+              "bekendmakingen": {
+                "berichten": 24,
+                "metTekst": 24,
+                "pct": 100,
+                "gemTekens": 5605
+              },
+              "rechtspraak-noord-holland": {
+                "berichten": 1,
+                "metTekst": 1,
+                "pct": 100,
+                "gemTekens": 27118
+              },
+              "ibabs-collegeberichten": {
+                "berichten": 9,
+                "metTekst": 9,
+                "pct": 100,
+                "gemTekens": 5089
+              },
+              "vervoerregio-overzichten": {
+                "berichten": 5,
+                "metTekst": 5,
+                "pct": 100,
+                "gemTekens": 7562
+              },
+              "zaanstad-moties": {
+                "berichten": 16,
+                "metTekst": 16,
+                "pct": 100,
+                "gemTekens": 1055
+              },
+              "omgevingsdienstnoordzeekanaal": {
+                "berichten": 3,
+                "metTekst": 3,
+                "pct": 100,
+                "gemTekens": 2005
+              }
+            }
+          },
+          "voorbeelden": [
+            {
+              "bron": "wetenregelgeving",
+              "methode": "artikel",
+              "kop": "Aanwijzingsbesluit verlenging tijdelijk cameratoezicht Zuiddijk te Zaandam",
+              "tekensVoor": 5650,
+              "tekensNa": 5650,
+              "alineas": 62,
+              "rommelRegelsWeg": 0,
+              "alineasHerleid": false,
+              "begin": "• Permalink\n\n• Printen\n\nPermanente link\n\nNaar de actuele versie van de regeling\n\nhttps://lokaleregelgeving.overheid.nl/CVDR771550\n\nNaar de door u bekeken versie\n\nhttps://lokaleregelgeving.overheid.nl/CVDR771550/1\n\nRegeli",
+              "eind": "en: organisaties.overheid.nl.\n\nWerkt de website of een link niet goed? Stuur dan een e-mail naar regelgeving@overheid.nl"
+            },
+            {
+              "bron": "waarheen-deorkaan-agenda",
+              "methode": "artikel",
+              "kop": "Kerststallenexpositie",
+              "tekensVoor": 1043,
+              "tekensNa": 1043,
+              "alineas": 31,
+              "rommelRegelsWeg": 0,
+              "alineasHerleid": false,
+              "begin": "Expo's / lezing\n\nMarkt\n\nZaterdag 5 december 2026\n\nSint-Bonifatiuskerk, Oostzijde, Zaandam, Nederland\n\n13:00 - 16:30\n\ngratis\n\nWebsite van het evenement\n\nKerstverhaal uitgestald in Sint-Bonifatiuskerk\n\nIn de Sint-Bonifatiu",
+              "eind": "in Krommenie\n\nSt. Petrusparochie, Snuiverstraat, Krommenie, Nederland\n\n13:30 - 15:30\n\ngratis\n\nBekijk de volledige agenda"
+            }
+          ],
+          "regels": [
+            "Dekking volledige tekst: 282/282 berichten (100%)."
+          ]
+        },
+        "jubileum": {
+          "tellers": {
+            "nieuwsRood": 0,
+            "agendaRood": 0,
+            "uitgesloten": 0,
+            "alRoodDoorPrioriteit": 0
+          },
+          "waarden": {},
+          "voorbeelden": [],
+          "regels": []
+        },
+        "bronRood": {
+          "tellers": {
+            "rood": 0,
+            "alRood": 0
+          },
+          "waarden": {},
+          "voorbeelden": [],
+          "regels": []
+        },
+        "samengesteld": {
+          "tellers": {},
+          "waarden": {
+            "modus": "schaduw",
+            "stats": {
+              "stukken": 74,
+              "groepen": 2,
+              "nieuw": 0,
+              "bijgewerkt": 0,
+              "ongewijzigd": 0,
+              "afgewezenEerder": 0,
+              "aiGevraagd": 0,
+              "aiNee": 0,
+              "afgekeurd": 0,
+              "uitgesteld": 2,
+              "geenAI": 0
+            }
+          },
+          "voorbeelden": [],
+          "regels": []
+        },
+        "besluitenlijst": {
+          "tellers": {},
+          "waarden": {
+            "modus": "schaduw",
+            "stats": {
+              "vergaderingen": 4,
+              "gecontroleerd": 0,
+              "besluitenlijstGevonden": 0,
+              "aiGevraagd": 0,
+              "alineasAI": 0,
+              "alineasCode": 0,
+              "afgekeurd": 0,
+              "klaar": 0,
+              "fouten": 0
+            }
+          },
+          "voorbeelden": [],
+          "regels": []
+        },
+        "verslag": {
+          "tellers": {},
+          "waarden": {
+            "modus": "schaduw",
+            "stats": {
+              "vergaderingen": 4,
+              "gecontroleerd": 0,
+              "verslagGevonden": 0,
+              "aiGevraagd": 0,
+              "onderwerpen": 0,
+              "berichten": 0,
+              "overgeslagen": 0,
+              "afgekeurd": 0,
+              "klaar": 0,
+              "fouten": 0
+            }
+          },
+          "voorbeelden": [],
+          "regels": []
+        },
+        "dossiers": {
+          "tellers": {
+            "stubsNieuw": 0,
+            "stubsVerlopen": 0,
+            "aiControles": 0,
+            "aiJa": 0,
+            "aiNee": 0,
+            "aiFout": 0,
+            "nieuweDossiers": 0,
+            "itemsToegevoegd": 0,
+            "dossiersVerlopen": 0
+          },
+          "waarden": {
+            "kandidatenDezeRun": [],
+            "stubsTotaal": 559,
+            "verhalen": 508,
+            "kandidaten": 0,
+            "dossiersActief": 4,
+            "modus": "aan",
+            "dossiers": [
+              "Implementatie nieuw metronetwerk Vervoerregio (5)",
+              "Ontwikkelingen en bestuur Zaanse Schans (11)",
+              "Participatiebeleid Zaanse Schans en bouwplannen (5)",
+              "Busbrug De Binding (13)"
+            ]
+          },
+          "voorbeelden": [],
+          "regels": []
+        },
+        "run": {
+          "tellers": {},
+          "waarden": {
+            "berichten": 297,
+            "agendaItems": 211,
+            "aiVerzoeken": 0,
+            "geminiDagGebruikt": "47/80",
+            "duurSeconden": 131
+          },
+          "voorbeelden": [],
+          "regels": []
+        }
+      }
     }
   ],
   "dagen": {
@@ -21575,23 +21647,32 @@
       }
     },
     "2026-12-04": {
-      "runs": 6,
+      "runs": 7,
       "tellers": {
         "spelling": {},
         "ai": {},
         "bronnen": {
-          "gescrapet": 27,
-          "fout": 1,
-          "leegZonderFout": 11,
+          "gescrapet": 47,
+          "fout": 4,
+          "leegZonderFout": 15,
           "meldingMetBerichten": 1,
-          "nieuwePoging": 1,
-          "nieuwePogingGelukt": 0
+          "nieuwePoging": 5,
+          "nieuwePogingGelukt": 0,
+          "timeOut": 1
         },
         "agenda-stap": {},
         "tekst": {
           "oudeBestandenOvergezet": 0,
           "dagbestandenVerwijderd": 0,
-          "bytesVerwijderd": 0
+          "bytesVerwijderd": 0,
+          "aangeboden": 18,
+          "geschreven": 18,
+          "teOudOvergeslagen": 0,
+          "leegOvergeslagen": 0,
+          "rommelRegelsWeg": 0,
+          "alineasHerleid": 0,
+          "titelHerhalingWeg": 0,
+          "methode-artikel": 18
         },
         "jubileum": {
           "nieuwsRood": 0,
