@@ -1,16 +1,16 @@
 {
-  "gegenereerdOp": "2026-12-04T11:15:29.195Z",
+  "gegenereerdOp": "2026-12-04T11:30:42.932Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 1021,
-    "verhalen": 791,
+    "stukken": 1020,
+    "verhalen": 790,
     "metMeerStukken": 108,
     "bijgesneden": 0,
     "teGroot": 0,
-    "aiGevraagd": 1,
+    "aiGevraagd": 0,
     "aiBanden": 0,
-    "metRoute": 7,
+    "metRoute": 6,
     "nieuwRood": 0,
     "zonderDoel": 1,
     "routeRood": 3
@@ -417,78 +417,6 @@
           "datum": "2026-12-04T01:30:36.377Z",
           "type": null,
           "titel": "Aanwijzingsbesluit verlenging tijdelijk cameratoezicht Zuiddijk te Za…"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.stroomstoringkaart.nl/storing/2026/broek-in-waterland-2026-11-18-293fb9",
-      "kop": "Stroomstoring in Broek in Waterland",
-      "meting": {
-        "stukken": 7,
-        "media": 0,
-        "mediaStukken": 0,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 5,
-        "eerste": "2026-11-18T04:11:00.000Z",
-        "laatste": "2026-12-03T11:30:41.116Z"
-      },
-      "routes": [
-        {
-          "route": "vervolg",
-          "reden": "Vervolg: verhaal van 15 dagen met stukken op 5 dagen en een nieuw stuk",
-          "doel": null
-        }
-      ],
-      "leden": [
-        {
-          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/broek-in-waterland-2026-11-18-293fb9",
-          "bron": "stroomstoringkaart",
-          "datum": "2026-11-18T04:11:00.000Z",
-          "type": null,
-          "titel": "Stroomstoring in Broek in Waterland"
-        },
-        {
-          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/broek-in-waterland-2026-11-18-ace54d",
-          "bron": "stroomstoringkaart",
-          "datum": "2026-11-18T10:30:00.000Z",
-          "type": null,
-          "titel": "Stroomstoring in Broek in Waterland"
-        },
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/5950d2cb-5396-4073-a381-5ce977a34c40",
-          "bron": "ibabs-ingekomen-stukken",
-          "datum": "2026-11-18T23:00:00.000Z",
-          "type": null,
-          "titel": "Besluit AB l Stichting KCR2"
-        },
-        {
-          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/broek-in-waterland-2026-11-20-bb8497",
-          "bron": "stroomstoringkaart",
-          "datum": "2026-11-20T10:10:00.000Z",
-          "type": null,
-          "titel": "Stroomstoring in Broek in Waterland"
-        },
-        {
-          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/broek-in-waterland-2026-11-23-9db834",
-          "bron": "stroomstoringkaart",
-          "datum": "2026-11-23T15:50:00.000Z",
-          "type": null,
-          "titel": "Stroomstoring in Broek in Waterland"
-        },
-        {
-          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/broek-in-waterland-2026-11-24-79d24f",
-          "bron": "stroomstoringkaart",
-          "datum": "2026-11-24T08:33:00.000Z",
-          "type": null,
-          "titel": "Stroomstoring in Broek in Waterland"
-        },
-        {
-          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/broek-in-waterland-2026-12-03-affe1f",
-          "bron": "stroomstoringkaart",
-          "datum": "2026-12-03T11:30:41.116Z",
-          "type": null,
-          "titel": "Stroomstoring in Broek in Waterland"
         }
       ]
     },
@@ -1531,6 +1459,37 @@
           "datum": "2026-11-24T14:30:00.000Z",
           "type": null,
           "titel": "Vorig jaar in Zaanstad 64 meer ongelukken dan in 2024"
+        }
+      ]
+    },
+    {
+      "id": "b:https://zaanstad.nieuws.nl/gemeente/nascheiding-alleen-bij-hoogbouw-en-later-vrijwillige-recyclekeuze",
+      "kop": "Nascheiding alleen bij hoogbouw en later vrijwillige recyclekeuze",
+      "meting": {
+        "stukken": 2,
+        "media": 2,
+        "mediaStukken": 2,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 2,
+        "eerste": "2026-11-26T11:06:00.000Z",
+        "laatste": "2026-11-27T07:32:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/nascheiding-alleen-bij-hoogbouw-en-later-vrijwillige-recyclekeuze",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-26T11:06:00.000Z",
+          "type": null,
+          "titel": "Nascheiding alleen bij hoogbouw en later vrijwillige recyclekeuze"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/513779/nieuw-grondstoffenplan-zaanstad-stapt-bij-flats-over-op-nascheiding-van-plastic-blik-en-drinkpakken",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-11-27T07:32:00.000Z",
+          "type": null,
+          "titel": "Nieuw Grondstoffenplan: Zaanstad stapt bij flats over op nascheiding…"
         }
       ]
     }
