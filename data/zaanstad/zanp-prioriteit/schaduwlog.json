@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-04T11:00:50.474Z",
+  "gegenereerdOp": "2026-12-04T11:15:29.195Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -10,8 +10,8 @@
     "formule": "v4-22806000",
     "routes": "r1-d3346bca",
     "tekst": {
-      "werklijst": 1,
-      "lokaal": 1,
+      "werklijst": 0,
+      "lokaal": 0,
       "opgehaald": 0,
       "mislukt": 0,
       "uitgesteld": 0
@@ -21,9 +21,9 @@
     "tekstenOpgeruimd": 0,
     "tekstDekkingPct": 100,
     "stukken": 956,
-    "bewijsStukken": 159,
-    "kandidaten": 129,
-    "metAnker": 127,
+    "bewijsStukken": 160,
+    "kandidaten": 128,
+    "metAnker": 126,
     "zonderAnker": 2,
     "afgelast": 0,
     "dubbel": 0,
@@ -38,8 +38,8 @@
     },
     "rood": 6,
     "verhalen": {
-      "stukken": 1020,
-      "verhalen": 790,
+      "stukken": 1021,
+      "verhalen": 791,
       "metMeerStukken": 108,
       "bijgesneden": 0,
       "teGroot": 0,
@@ -497,39 +497,6 @@
           "c": 0.87,
           "plek": "kop",
           "titel": "Jaap Schipperlezing in de Bullekerk"
-        }
-      ]
-    },
-    {
-      "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Noord_Holland_zet_extra_stappen_voor_schoon_en_gezond_water",
-      "soort": "nieuws",
-      "kop": "Noord-Holland zet extra stappen voor schoon en gezond water",
-      "S": 0.1,
-      "Sa": 0.1,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.44,
-      "Kp": 0.21,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "water",
-        "schon",
-        "kaderrichtlijn",
-        "gezond",
-        "actualisert",
-        "oppervlaktewater",
-        "urgent",
-        "extra"
-      ],
-      "bewijs": [
-        {
-          "bron": "nh-actueel",
-          "datum": "2026-11-25T17:00:50.587Z",
-          "c": 0.7,
-          "plek": "intro",
-          "titel": "De Sandvennen versterkt Heemskerk tegen wateroverlast"
         }
       ]
     },
@@ -1246,6 +1213,28 @@
         "connectie",
         "crowd",
         "formul"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "a:3542317e51",
+      "soort": "agenda",
+      "kop": "De Fabriek: Amélie - 25th Anniversary -",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "ameli",
+        "anniversary",
+        "poulain",
+        "parijs",
+        "montmartr"
       ],
       "bewijs": []
     }
