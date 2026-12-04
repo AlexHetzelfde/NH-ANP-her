@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-04T03:15:32.415Z",
+  "gegenereerdOp": "2026-12-04T03:30:45.858Z",
   "alertModus": "log",
   "bronnen": {
     "ibabs-collegeberichten": {
@@ -47,9 +47,9 @@
       }
     },
     "nh-actueel": {
-      "laatsteScrape": "2026-12-04T03:00:53.884Z",
+      "laatsteScrape": "2026-12-04T03:30:45.858Z",
       "gevonden": 15,
-      "laatsteSucces": "2026-12-04T03:00:53.884Z",
+      "laatsteSucces": "2026-12-04T03:30:45.858Z",
       "laatsteBericht": {
         "kop": "Provincie vraagt om zorgvuldige inpassing nieuwe hoogspanningsverbinding Noord-Holland Noord",
         "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Provincie_vraagt_om_zorgvuldige_inpassing_nieuwe_hoogspanningsverbinding_Noord_Holland_Noord",
@@ -64,9 +64,9 @@
       }
     },
     "nh-cultuur": {
-      "laatsteScrape": "2026-12-04T03:00:53.884Z",
+      "laatsteScrape": "2026-12-04T03:30:45.858Z",
       "gevonden": 15,
-      "laatsteSucces": "2026-12-04T03:00:53.884Z",
+      "laatsteSucces": "2026-12-04T03:30:45.858Z",
       "laatsteBericht": {
         "kop": "Provincie vraagt om zorgvuldige inpassing nieuwe hoogspanningsverbinding Noord-Holland Noord",
         "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Provincie_vraagt_om_zorgvuldige_inpassing_nieuwe_hoogspanningsverbinding_Noord_Holland_Noord",
@@ -164,11 +164,11 @@
       "opeenvolgendFout": 0
     },
     "vervoerregio-overzichten": {
-      "laatsteScrape": "2026-12-04T03:00:53.884Z",
+      "laatsteScrape": "2026-12-04T03:30:45.858Z",
       "gevonden": 0,
       "meldtLijst": true,
       "gezien": 10,
-      "laatsteLijstGelezen": "2026-12-04T03:00:53.884Z",
+      "laatsteLijstGelezen": "2026-12-04T03:30:45.858Z",
       "opeenvolgendZonderLijst": 0,
       "laatsteSucces": "2026-12-02T23:30:45.923Z",
       "laatsteBericht": {
@@ -176,7 +176,8 @@
         "url": "https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/e06ae510-c26b-4cdd-a336-a3cd63625878",
         "tijd": "2026-12-01T23:00:00.000Z"
       },
-      "opeenvolgendLeeg": 55,
+      "pogingen": 2,
+      "opeenvolgendLeeg": 56,
       "opeenvolgendFout": 0,
       "laatsteFout": {
         "tijd": "2026-11-30T09:15:29.558Z",
@@ -185,15 +186,15 @@
       }
     },
     "zaanstad-moties": {
-      "laatsteScrape": "2026-12-04T03:00:53.884Z",
+      "laatsteScrape": "2026-12-04T03:30:45.858Z",
       "gevonden": 0,
       "meldtLijst": true,
-      "gezien": 0,
-      "laatsteLijstGelezen": "2026-12-04T02:30:40.036Z",
-      "opeenvolgendZonderLijst": 1,
+      "gezien": 500,
+      "laatsteLijstGelezen": "2026-12-04T03:30:45.858Z",
+      "opeenvolgendZonderLijst": 0,
       "pogingen": 2,
-      "opeenvolgendLeeg": 178,
-      "opeenvolgendFout": 1,
+      "opeenvolgendLeeg": 179,
+      "opeenvolgendFout": 0,
       "laatsteFout": {
         "tijd": "2026-12-04T03:00:53.884Z",
         "bericht": "Lijst ophalen mislukt: This operation was aborted",
@@ -201,17 +202,17 @@
       }
     },
     "zaanstad-camera": {
-      "laatsteScrape": "2026-12-04T03:00:53.884Z",
+      "laatsteScrape": "2026-12-04T03:30:45.858Z",
       "gevonden": 1,
       "meldtLijst": true,
-      "gezien": 86,
+      "gezien": 0,
       "laatsteLijstGelezen": "2026-12-04T03:00:53.884Z",
-      "opeenvolgendZonderLijst": 0,
-      "laatsteSucces": "2026-12-04T03:00:53.884Z",
+      "opeenvolgendZonderLijst": 1,
+      "laatsteSucces": "2026-12-04T03:30:45.858Z",
       "laatsteBericht": {
         "kop": "Aanwijzingsbesluit verlenging tijdelijk cameratoezicht Elzenstraat in Wormerveer",
         "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-567768.html",
-        "tijd": "2026-12-02T23:00:00.000Z"
+        "tijd": "2026-12-03"
       },
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
@@ -234,11 +235,11 @@
       "opeenvolgendFout": 0
     },
     "zaanstad-schriftelijke-vragen": {
-      "laatsteScrape": "2026-12-04T03:00:53.884Z",
+      "laatsteScrape": "2026-12-04T03:30:45.858Z",
       "gevonden": 0,
       "meldtLijst": true,
       "gezien": 300,
-      "laatsteLijstGelezen": "2026-12-04T03:00:53.884Z",
+      "laatsteLijstGelezen": "2026-12-04T03:30:45.858Z",
       "opeenvolgendZonderLijst": 0,
       "laatsteSucces": "2026-12-03T14:00:51.650Z",
       "laatsteBericht": {
@@ -246,8 +247,7 @@
         "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/5c3626f1-e06d-41ac-b03d-759663b86088",
         "tijd": "2026-12-03T14:01:38.592Z"
       },
-      "pogingen": 2,
-      "opeenvolgendLeeg": 26,
+      "opeenvolgendLeeg": 27,
       "opeenvolgendFout": 0,
       "laatsteFout": {
         "tijd": "2026-12-03T15:00:59.191Z",
@@ -256,9 +256,9 @@
       }
     },
     "DeOrkaan": {
-      "laatsteScrape": "2026-12-04T03:00:53.884Z",
+      "laatsteScrape": "2026-12-04T03:30:45.858Z",
       "gevonden": 12,
-      "laatsteSucces": "2026-12-04T03:00:53.884Z",
+      "laatsteSucces": "2026-12-04T03:30:45.858Z",
       "laatsteBericht": {
         "kop": "Peertje aan plafond, nog geen gordijnen, Ikea-kasten knutselen…",
         "url": "https://www.deorkaan.nl/peertjes-aan-het-plafond-nog-geen-gordijnen-en-ikea-kasten-knutselen/",
@@ -273,9 +273,9 @@
       }
     },
     "veiligheidsregio-nieuws": {
-      "laatsteScrape": "2026-12-04T03:00:53.884Z",
+      "laatsteScrape": "2026-12-04T03:30:45.858Z",
       "gevonden": 10,
-      "laatsteSucces": "2026-12-04T03:00:53.884Z",
+      "laatsteSucces": "2026-12-04T03:30:45.858Z",
       "laatsteBericht": {
         "kop": "Brand en stroomstoring in Volendam: samen zorgen voor de veiligheid van bewoners",
         "url": "https://www.veiligheidsregiozaanstreekwaterland.nl/nieuws/nieuwsbericht/artikel/brand-en-stroomstoring-in-volendam-samen-zorgen-voor-de-veiligheid-van-bewoners",
@@ -285,7 +285,7 @@
       "opeenvolgendFout": 0
     },
     "stroomstoringkaart": {
-      "laatsteScrape": "2026-12-04T03:00:53.884Z",
+      "laatsteScrape": "2026-12-04T03:30:45.858Z",
       "gevonden": 0,
       "laatsteSucces": "2026-12-03T22:00:48.751Z",
       "laatsteBericht": {
@@ -293,7 +293,7 @@
         "url": "https://www.stroomstoringkaart.nl/storing/2026/wormerveer-2026-12-03-b7d8ab",
         "tijd": "2026-12-03T17:36:00.000Z"
       },
-      "opeenvolgendLeeg": 10,
+      "opeenvolgendLeeg": 11,
       "opeenvolgendFout": 0
     },
     "waarheen-deorkaan-agenda": {
