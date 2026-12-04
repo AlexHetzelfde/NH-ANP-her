@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-04T10:45:37.622Z",
+  "gegenereerdOp": "2026-12-04T11:00:50.474Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -10,20 +10,20 @@
     "formule": "v4-22806000",
     "routes": "r1-d3346bca",
     "tekst": {
-      "werklijst": 0,
-      "lokaal": 0,
+      "werklijst": 1,
+      "lokaal": 1,
       "opgehaald": 0,
       "mislukt": 0,
       "uitgesteld": 0
     },
-    "bewijsNieuw": 0,
+    "bewijsNieuw": 1,
     "vergeten": 0,
     "tekstenOpgeruimd": 0,
     "tekstDekkingPct": 100,
-    "stukken": 955,
-    "bewijsStukken": 158,
-    "kandidaten": 130,
-    "metAnker": 128,
+    "stukken": 956,
+    "bewijsStukken": 159,
+    "kandidaten": 129,
+    "metAnker": 127,
     "zonderAnker": 2,
     "afgelast": 0,
     "dubbel": 0,
@@ -38,12 +38,12 @@
     },
     "rood": 6,
     "verhalen": {
-      "stukken": 1018,
-      "verhalen": 789,
+      "stukken": 1020,
+      "verhalen": 790,
       "metMeerStukken": 108,
       "bijgesneden": 0,
       "teGroot": 0,
-      "aiGevraagd": 0,
+      "aiGevraagd": 1,
       "aiBanden": 0,
       "metRoute": 7,
       "nieuwRood": 0,
@@ -406,32 +406,6 @@
           "c": 0.69,
           "plek": "intro",
           "titel": "Volkskerstzang"
-        }
-      ]
-    },
-    {
-      "key": "n:https://www.stroomstoringkaart.nl/storing/2026/oostzaan-2026-12-04-98f34b",
-      "soort": "nieuws",
-      "kop": "Stroomstoring in Oostzaan",
-      "S": 0.12,
-      "Sa": 0.12,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.66,
-      "Kp": 0.5,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "kerkstrat"
-      ],
-      "bewijs": [
-        {
-          "bron": "stroomstoringkaart",
-          "datum": "2026-12-02T15:15:00.000Z",
-          "c": 0.78,
-          "plek": "intro",
-          "titel": "Stroomstoring in Ilpendam"
         }
       ]
     },
@@ -1243,6 +1217,35 @@
         "uitgestald",
         "beluister",
         "ankleding"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "a:00513ed5b7",
+      "soort": "agenda",
+      "kop": "Show Yours Skills",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "hiphop",
+        "zantj",
+        "shadowfac",
+        "studio",
+        "verdieping",
+        "your",
+        "skil",
+        "show",
+        "muziekfanat",
+        "connectie",
+        "crowd",
+        "formul"
       ],
       "bewijs": []
     }
