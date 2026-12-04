@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-04T16:45:40.943Z",
+  "gegenereerdOp": "2026-12-04T17:00:55.758Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -515,6 +515,59 @@
         "zin": "Dat schrijft het Rijk in een reactie op de motie van de provincie om netcongestie als nationale crisis te behandelen."
       },
       "tagVersie": 2
+    },
+    {
+      "id": "9c5ac6812d-v1",
+      "groepId": "9c5ac6812d",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/casper-14-uit-zaandam-doet-mee-aan-the-voice-kids/",
+      "kop": "Casper (14) uit Zaandam doet mee aan The Voice Kids",
+      "tekst": null,
+      "rubriek": "CUL",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-03T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 605,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-12-04T17:00:55.758Z",
+      "gecontroleerdOp": "2026-12-04T17:00:55.758Z",
+      "bronTitel": "Casper (14) uit Zaandam doet mee aan The Voice Kids",
+      "bronLengte": 3520,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true,
+      "agendapunten": [
+        {
+          "titel": "Casper (14) uit Zaandam te zien in The Voice Kids",
+          "dag": "2026-12-04",
+          "start": "2026-12-04T19:00:00.000Z",
+          "eind": null,
+          "plaats": "RTL 4",
+          "zekerheid": "afgeleid"
+        }
+      ],
+      "agendapuntenBron": "ai",
+      "agendaIds": [
+        "456c369acd"
+      ]
     },
     {
       "id": "59999ffffa-v1",
