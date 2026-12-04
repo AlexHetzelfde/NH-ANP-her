@@ -1,16 +1,16 @@
 {
-  "gegenereerdOp": "2026-12-04T08:45:28.265Z",
+  "gegenereerdOp": "2026-12-04T09:00:49.978Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 1010,
-    "verhalen": 784,
+    "stukken": 1014,
+    "verhalen": 786,
     "metMeerStukken": 108,
     "bijgesneden": 0,
     "teGroot": 0,
-    "aiGevraagd": 0,
+    "aiGevraagd": 2,
     "aiBanden": 0,
-    "metRoute": 6,
+    "metRoute": 7,
     "nieuwRood": 0,
     "zonderDoel": 1,
     "routeRood": 3
@@ -180,6 +180,71 @@
           "datum": "2026-12-03T15:07:00.000Z",
           "type": null,
           "titel": "Stroomstoring in Zaandam"
+        }
+      ]
+    },
+    {
+      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/249a96a7-738c-4ec8-9b71-d4674ddb9e1c",
+      "kop": "Verzoek om spreektijd en verspreiding stukken TAETS – Zaanstad Beraad 17 november, agendapunt 5",
+      "meting": {
+        "stukken": 6,
+        "media": 2,
+        "mediaStukken": 3,
+        "echo": 0,
+        "onafhankelijk": 4,
+        "dagen": 3,
+        "eerste": "2026-11-16T23:00:00.000Z",
+        "laatste": "2026-12-03T23:00:00.000Z"
+      },
+      "routes": [
+        {
+          "route": "vervolg",
+          "reden": "Vervolg: verhaal van 17 dagen met stukken op 3 dagen en een nieuw stuk",
+          "doel": null
+        }
+      ],
+      "leden": [
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/249a96a7-738c-4ec8-9b71-d4674ddb9e1c",
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-11-16T23:00:00.000Z",
+          "type": null,
+          "titel": "Verzoek om spreektijd en verspreiding stukken TAETS – Zaanstad Beraad…"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/d39bb1f7-1061-4d1c-8ee5-da7a05ef8d09",
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-11-16T23:00:00.000Z",
+          "type": null,
+          "titel": "Schriftelijke inspraak agenda-initiatief Evenementen op de Hemkade en…"
+        },
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-11-18-bbd5c0",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-11-18T08:05:00.000Z",
+          "type": null,
+          "titel": "Stroomstoring in Zaandam"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/evenementen-op-hembrugterrein-niet-ter-discussie-",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-18T14:00:00.000Z",
+          "type": null,
+          "titel": "Evenementen op Hembrugterrein niet ter discussie; afwikkeling wel"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/cda-dz-kan-je-feesten-en-wonen-op-hembrugterrein/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-18T23:00:00.000Z",
+          "type": null,
+          "titel": "Feesten én wonen op Hembrugterrein (met ‘aanvaardbare overlast’)"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/zaanstad-verdedigt-vergunningvrije-status-music-on-by-night/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-03T23:00:00.000Z",
+          "type": null,
+          "titel": "Zaanstad verdedigt vergunningvrije status Music On By Night"
         }
       ]
     },
@@ -820,58 +885,6 @@
           "datum": "2026-11-30T23:00:00.000Z",
           "type": null,
           "titel": "Buurtbewoonster: als poller verdwijnt moet Hogendijk echt veiliger"
-        }
-      ]
-    },
-    {
-      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/249a96a7-738c-4ec8-9b71-d4674ddb9e1c",
-      "kop": "Verzoek om spreektijd en verspreiding stukken TAETS – Zaanstad Beraad 17 november, agendapunt 5",
-      "meting": {
-        "stukken": 5,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 4,
-        "dagen": 2,
-        "eerste": "2026-11-16T23:00:00.000Z",
-        "laatste": "2026-11-18T23:00:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/249a96a7-738c-4ec8-9b71-d4674ddb9e1c",
-          "bron": "ibabs-ingekomen-stukken",
-          "datum": "2026-11-16T23:00:00.000Z",
-          "type": null,
-          "titel": "Verzoek om spreektijd en verspreiding stukken TAETS – Zaanstad Beraad…"
-        },
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/d39bb1f7-1061-4d1c-8ee5-da7a05ef8d09",
-          "bron": "ibabs-ingekomen-stukken",
-          "datum": "2026-11-16T23:00:00.000Z",
-          "type": null,
-          "titel": "Schriftelijke inspraak agenda-initiatief Evenementen op de Hemkade en…"
-        },
-        {
-          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-11-18-bbd5c0",
-          "bron": "stroomstoringkaart",
-          "datum": "2026-11-18T08:05:00.000Z",
-          "type": null,
-          "titel": "Stroomstoring in Zaandam"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/evenementen-op-hembrugterrein-niet-ter-discussie-",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-18T14:00:00.000Z",
-          "type": null,
-          "titel": "Evenementen op Hembrugterrein niet ter discussie; afwikkeling wel"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/cda-dz-kan-je-feesten-en-wonen-op-hembrugterrein/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-18T23:00:00.000Z",
-          "type": null,
-          "titel": "Feesten én wonen op Hembrugterrein (met ‘aanvaardbare overlast’)"
         }
       ]
     },

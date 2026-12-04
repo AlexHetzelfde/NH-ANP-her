@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-04T08:45:28.265Z",
+  "gegenereerdOp": "2026-12-04T09:00:49.978Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -10,8 +10,8 @@
     "formule": "v4-22806000",
     "routes": "r1-d3346bca",
     "tekst": {
-      "werklijst": 0,
-      "lokaal": 0,
+      "werklijst": 4,
+      "lokaal": 4,
       "opgehaald": 0,
       "mislukt": 0,
       "uitgesteld": 0
@@ -20,10 +20,10 @@
     "vergeten": 0,
     "tekstenOpgeruimd": 0,
     "tekstDekkingPct": 100,
-    "stukken": 947,
+    "stukken": 951,
     "bewijsStukken": 158,
-    "kandidaten": 132,
-    "metAnker": 130,
+    "kandidaten": 135,
+    "metAnker": 133,
     "zonderAnker": 2,
     "afgelast": 0,
     "dubbel": 0,
@@ -38,14 +38,14 @@
     },
     "rood": 6,
     "verhalen": {
-      "stukken": 1010,
-      "verhalen": 784,
+      "stukken": 1014,
+      "verhalen": 786,
       "metMeerStukken": 108,
       "bijgesneden": 0,
       "teGroot": 0,
-      "aiGevraagd": 0,
+      "aiGevraagd": 2,
       "aiBanden": 0,
-      "metRoute": 6,
+      "metRoute": 7,
       "nieuwRood": 0,
       "zonderDoel": 1,
       "routeRood": 3
@@ -510,6 +510,32 @@
       ]
     },
     {
+      "key": "n:https://www.stroomstoringkaart.nl/storing/2026/oostzaan-2026-12-04-98f34b",
+      "soort": "nieuws",
+      "kop": "Stroomstoring in Oostzaan",
+      "S": 0.12,
+      "Sa": 0.12,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.66,
+      "Kp": 0.5,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "kerkstrat"
+      ],
+      "bewijs": [
+        {
+          "bron": "stroomstoringkaart",
+          "datum": "2026-12-02T15:15:00.000Z",
+          "c": 0.78,
+          "plek": "intro",
+          "titel": "Stroomstoring in Ilpendam"
+        }
+      ]
+    },
+    {
       "key": "a:9717cd0b6b",
       "soort": "agenda",
       "kop": "De Fabriek: Royal Opera House 26/27 Carmen",
@@ -620,7 +646,8 @@
         "gezond",
         "actualisert",
         "oppervlaktewater",
-        "urgent"
+        "urgent",
+        "extra"
       ],
       "bewijs": [
         {
@@ -1124,6 +1151,7 @@
         "maling",
         "academi",
         "najar",
+        "extra",
         "schrijf"
       ],
       "bewijs": [
@@ -1265,27 +1293,6 @@
       "bronnen": 0,
       "ankers": [
         "kroez"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:1d8547d302",
-      "soort": "agenda",
-      "kop": "Tis hier Geen Hotel 3",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "hotel",
-        "drenth",
-        "liesker",
-        "tishiergenhotel"
       ],
       "bewijs": []
     }
@@ -4066,6 +4073,14 @@
         "n": 1,
         "bronnen": 1
       },
+      "n:https://www.stroomstoringkaart.nl/storing/2026/oostzaan-2026-12-04-98f34b": {
+        "kop": "Stroomstoring in Oostzaan",
+        "S": 0.12,
+        "route": "aanhoudend",
+        "K": 0.66,
+        "n": 1,
+        "bronnen": 1
+      },
       "a:0ab37c4d5c": {
         "kop": "Boban Braspenning",
         "S": 0.11,
@@ -4152,14 +4167,6 @@
         "route": "aanhoudend",
         "K": 0.18,
         "n": 2,
-        "bronnen": 1
-      },
-      "a:462a1ee306": {
-        "kop": "Zaanstad Beraad",
-        "S": 0.06,
-        "route": "aanhoudend",
-        "K": 0.24,
-        "n": 1,
         "bronnen": 1
       }
     }
