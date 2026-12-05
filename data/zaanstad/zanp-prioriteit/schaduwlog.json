@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-05T14:15:27.410Z",
+  "gegenereerdOp": "2026-12-05T14:30:47.501Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -10,14 +10,14 @@
     "formule": "v4-22806000",
     "routes": "r1-d3346bca",
     "tekst": {
-      "werklijst": 0,
-      "lokaal": 0,
+      "werklijst": 1,
+      "lokaal": 1,
       "opgehaald": 0,
       "mislukt": 0,
       "uitgesteld": 0
     },
     "bewijsNieuw": 0,
-    "vergeten": 0,
+    "vergeten": 1,
     "tekstenOpgeruimd": 0,
     "tekstDekkingPct": 100,
     "stukken": 958,
@@ -39,8 +39,8 @@
     "rood": 6,
     "verhalen": {
       "stukken": 1048,
-      "verhalen": 819,
-      "metMeerStukken": 109,
+      "verhalen": 817,
+      "metMeerStukken": 110,
       "bijgesneden": 0,
       "teGroot": 0,
       "aiGevraagd": 0,
@@ -388,6 +388,96 @@
       ]
     },
     {
+      "key": "a:2e1852ae05",
+      "soort": "agenda",
+      "kop": "Kerststallen tentoonstelling",
+      "S": 0.16,
+      "Sa": 0.16,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0,
+      "Kp": 0,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "kerststallenexpositi",
+        "bonifatiuskerk",
+        "ostzijd",
+        "beluister",
+        "ankleding"
+      ],
+      "bewijs": [
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-12-04T23:00:00.000Z",
+          "c": 0.91,
+          "plek": "kop",
+          "titel": "Sint nog in het land, kerststallen al uitgestald in Bonifatiuskerk"
+        }
+      ]
+    },
+    {
+      "key": "a:5fc1529ee0",
+      "soort": "agenda",
+      "kop": "Kerststallen tentoonstelling",
+      "S": 0.16,
+      "Sa": 0.16,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0,
+      "Kp": 0,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "kerststallenexpositi",
+        "bonifatiuskerk",
+        "ostzijd",
+        "beluister",
+        "ankleding"
+      ],
+      "bewijs": [
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-12-04T23:00:00.000Z",
+          "c": 0.91,
+          "plek": "kop",
+          "titel": "Sint nog in het land, kerststallen al uitgestald in Bonifatiuskerk"
+        }
+      ]
+    },
+    {
+      "key": "a:9b509e10b1",
+      "soort": "agenda",
+      "kop": "Kerststallen tentoonstelling",
+      "S": 0.16,
+      "Sa": 0.16,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0,
+      "Kp": 0,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "kerststallenexpositi",
+        "bonifatiuskerk",
+        "ostzijd",
+        "beluister",
+        "ankleding"
+      ],
+      "bewijs": [
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-12-04T23:00:00.000Z",
+          "c": 0.91,
+          "plek": "kop",
+          "titel": "Sint nog in het land, kerststallen al uitgestald in Bonifatiuskerk"
+        }
+      ]
+    },
+    {
       "key": "a:3708c76ab0",
       "soort": "agenda",
       "kop": "Seniorenbingo De Vuister",
@@ -547,8 +637,8 @@
       "key": "a:567263ea05",
       "soort": "agenda",
       "kop": "Winterse vaartocht door het Wormer- en Jisperveld",
-      "S": 0.09,
-      "Sa": 0.09,
+      "S": 0.08,
+      "Sa": 0.08,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
@@ -1011,8 +1101,7 @@
         "sinterklasfest",
         "gelov",
         "opgegev",
-        "mailadre",
-        "sinterklas"
+        "mailadre"
       ],
       "bewijs": []
     },
@@ -1094,29 +1183,6 @@
       "bewijs": []
     },
     {
-      "key": "a:9b509e10b1",
-      "soort": "agenda",
-      "kop": "Kerststallen tentoonstelling",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "kerststallenexpositi",
-        "bonifatiuskerk",
-        "ostzijd",
-        "uitgestald",
-        "beluister",
-        "ankleding"
-      ],
-      "bewijs": []
-    },
-    {
       "key": "a:00513ed5b7",
       "soort": "agenda",
       "kop": "Show Yours Skills",
@@ -1185,52 +1251,6 @@
         "overwinterar",
         "excursi",
         "vartocht"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:cf65980c86",
-      "soort": "agenda",
-      "kop": "Jazz Inverdan: HOT Trio",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "inverdan",
-        "color",
-        "hendrix",
-        "trio",
-        "orgel"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:652bef4b7c",
-      "soort": "agenda",
-      "kop": "Kerstmarkt Krommenie",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "kerstmarkt",
-        "snuister",
-        "kerstgevoel",
-        "cadeaus",
-        "proev",
-        "herlijk",
-        "lekkernij"
       ],
       "bewijs": []
     }
@@ -3979,6 +3999,30 @@
         "n": 1,
         "bronnen": 1
       },
+      "a:2e1852ae05": {
+        "kop": "Kerststallen tentoonstelling",
+        "S": 0.16,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:5fc1529ee0": {
+        "kop": "Kerststallen tentoonstelling",
+        "S": 0.16,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:9b509e10b1": {
+        "kop": "Kerststallen tentoonstelling",
+        "S": 0.16,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
       "a:3708c76ab0": {
         "kop": "Seniorenbingo De Vuister",
         "S": 0.15,
@@ -4080,30 +4124,6 @@
         "S": 0.08,
         "route": "aanhoudend",
         "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:3773e103de": {
-        "kop": "Rondleiding over het Hembrugterrein",
-        "S": 0.08,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/97210eb5-5e73-4692-9680-1bd5771fb249": {
-        "kop": "Ontwikkelingen nieuwkomersonderwijs primair onderwijs in de Zaanstreek",
-        "S": 0.08,
-        "route": "aanhoudend",
-        "K": 0.55,
-        "n": 1,
-        "bronnen": 1
-      },
-      "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/d1430b3a-769e-4d35-987b-1393371007fa": {
-        "kop": "Metrostoring 2 oktober 2026",
-        "S": 0.05,
-        "route": "aanhoudend",
-        "K": 0.7,
         "n": 1,
         "bronnen": 1
       }
