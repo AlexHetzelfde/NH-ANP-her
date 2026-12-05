@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-05T07:45:26.548Z",
+  "gegenereerdOp": "2026-12-05T08:00:48.312Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -432,6 +432,36 @@
     }
   ],
   "berichten": [
+    {
+      "id": "bd878439b1-v1",
+      "groepId": "bd878439b1",
+      "versie": 1,
+      "url": "https://www.stroomstoringkaart.nl/storing/2026/wormerveer-2026-12-05-4f1284",
+      "kop": "Stroomstoring in Wormerveer",
+      "tekst": null,
+      "rubriek": "112",
+      "tagBron": "bron",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-05T07:17:00.000Z",
+      "heeftTijd": true,
+      "woorden": 48,
+      "afgekapt": false,
+      "bronId": "stroomstoringkaart",
+      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
+      "ai": false,
+      "controle": "geen-ai",
+      "eerstGezienOp": "2026-12-05T08:00:48.312Z",
+      "gecontroleerdOp": "2026-12-05T08:00:48.312Z",
+      "bronTitel": "Stroomstoring in Wormerveer",
+      "bronLengte": 336,
+      "huishoudens": 50,
+      "ernst": {
+        "huishoudens": 50,
+        "piek": 200,
+        "percentage": 25
+      }
+    },
     {
       "id": "c80f9d61c4-v1",
       "groepId": "c80f9d61c4",
