@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-05T14:45:25.769Z",
+  "gegenereerdOp": "2026-12-05T15:00:48.400Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -455,13 +455,20 @@
       "gecontroleerdOp": "2026-12-05T14:30:47.501Z",
       "bronTitel": "Stroomstoring in Amsterdam en Landsmeer",
       "bronLengte": 362,
-      "huishoudens": 100,
+      "huishoudens": 200,
       "ernst": {
-        "huishoudens": 100,
+        "huishoudens": 200,
         "piek": 200,
-        "percentage": 50
+        "percentage": 100
       },
-      "tagVersie": 2
+      "tagVersie": 2,
+      "rood": {
+        "sinds": "2026-12-05T12:30:38.664Z",
+        "score": 1,
+        "route": "stroom-ernst",
+        "reden": "Stroomstoring in Zaanstreek-Waterland: 200 huishoudens, 100% van de grootste storing (200)",
+        "label": "stroomstoring"
+      }
     },
     {
       "id": "a4c074c98c-v1",
@@ -634,7 +641,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-05T11:00:45.811Z",
-      "gecontroleerdOp": "2026-12-05T13:00:47.549Z",
+      "gecontroleerdOp": "2026-12-05T15:00:48.400Z",
       "bronTitel": "Sint en de Zaanstreek: een goed stel!",
       "bronLengte": 1491,
       "checklist": {
@@ -714,7 +721,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-05T08:30:47.843Z",
-      "gecontroleerdOp": "2026-12-05T13:00:47.549Z",
+      "gecontroleerdOp": "2026-12-05T15:00:48.400Z",
       "bronTitel": "Purmerend in het vizier, Wormerland en Oostzaan koersen op 2031",
       "bronLengte": 5812,
       "checklist": {
@@ -910,7 +917,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-05T06:30:42.615Z",
-      "gecontroleerdOp": "2026-12-05T13:00:47.549Z",
+      "gecontroleerdOp": "2026-12-05T15:00:48.400Z",
       "bronTitel": "Handhaver mishandeld door scooterrijder in Zaandam",
       "bronLengte": 1350,
       "checklist": {
