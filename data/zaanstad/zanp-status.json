@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-05T05:15:24.329Z",
+  "gegenereerdOp": "2026-12-05T05:30:36.728Z",
   "alertModus": "log",
   "bronnen": {
     "ibabs-collegeberichten": {
@@ -45,9 +45,9 @@
       }
     },
     "nh-actueel": {
-      "laatsteScrape": "2026-12-05T05:00:46.826Z",
+      "laatsteScrape": "2026-12-05T05:30:36.728Z",
       "gevonden": 15,
-      "laatsteSucces": "2026-12-05T05:00:46.826Z",
+      "laatsteSucces": "2026-12-05T05:30:36.728Z",
       "laatsteBericht": {
         "kop": "Ruimte voor wonen op vrijkomende agrarische erven",
         "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Ruimte_voor_wonen_op_vrijkomende_agrarische_erven",
@@ -62,9 +62,9 @@
       }
     },
     "nh-cultuur": {
-      "laatsteScrape": "2026-12-05T05:00:46.826Z",
+      "laatsteScrape": "2026-12-05T05:30:36.728Z",
       "gevonden": 3,
-      "laatsteSucces": "2026-12-05T05:00:46.826Z",
+      "laatsteSucces": "2026-12-05T05:30:36.728Z",
       "laatsteBericht": {
         "kop": "Heel Noord-Holland gaat weer schaatsen",
         "url": "https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Heel_Noord_Holland_gaat_weer_schaatsen",
@@ -162,13 +162,13 @@
       "opeenvolgendFout": 0
     },
     "vervoerregio-overzichten": {
-      "laatsteScrape": "2026-12-05T05:00:46.826Z",
+      "laatsteScrape": "2026-12-05T05:30:36.728Z",
       "gevonden": 1,
       "meldtLijst": true,
       "gezien": 10,
-      "laatsteLijstGelezen": "2026-12-05T05:00:46.826Z",
+      "laatsteLijstGelezen": "2026-12-05T05:30:36.728Z",
       "opeenvolgendZonderLijst": 0,
-      "laatsteSucces": "2026-12-05T05:00:46.826Z",
+      "laatsteSucces": "2026-12-05T05:30:36.728Z",
       "laatsteBericht": {
         "kop": "Metrostoring 2 oktober 2026",
         "url": "https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/d1430b3a-769e-4d35-987b-1393371007fa",
@@ -183,15 +183,14 @@
       }
     },
     "zaanstad-moties": {
-      "laatsteScrape": "2026-12-05T05:00:46.826Z",
+      "laatsteScrape": "2026-12-05T05:30:36.728Z",
       "gevonden": 0,
       "meldtLijst": true,
-      "gezien": 0,
-      "laatsteLijstGelezen": "2026-12-05T04:00:47.036Z",
-      "opeenvolgendZonderLijst": 2,
-      "pogingen": 2,
-      "opeenvolgendLeeg": 230,
-      "opeenvolgendFout": 2,
+      "gezien": 500,
+      "laatsteLijstGelezen": "2026-12-05T05:30:36.728Z",
+      "opeenvolgendZonderLijst": 0,
+      "opeenvolgendLeeg": 231,
+      "opeenvolgendFout": 0,
       "laatsteFout": {
         "tijd": "2026-12-05T05:00:46.826Z",
         "bericht": "Lijst ophalen mislukt: This operation was aborted",
@@ -199,13 +198,13 @@
       }
     },
     "zaanstad-camera": {
-      "laatsteScrape": "2026-12-05T05:00:46.826Z",
+      "laatsteScrape": "2026-12-05T05:30:36.728Z",
       "gevonden": 2,
       "meldtLijst": true,
       "gezien": 87,
-      "laatsteLijstGelezen": "2026-12-05T05:00:46.826Z",
+      "laatsteLijstGelezen": "2026-12-05T05:30:36.728Z",
       "opeenvolgendZonderLijst": 0,
-      "laatsteSucces": "2026-12-05T05:00:46.826Z",
+      "laatsteSucces": "2026-12-05T05:30:36.728Z",
       "laatsteBericht": {
         "kop": "Aanwijzingsbesluit verlenging tijdelijk cameratoezicht Zuiddijk te Zaandam",
         "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-569477.html",
@@ -232,30 +231,31 @@
       "opeenvolgendFout": 0
     },
     "zaanstad-schriftelijke-vragen": {
-      "laatsteScrape": "2026-12-05T05:00:46.826Z",
+      "laatsteScrape": "2026-12-05T05:30:36.728Z",
       "gevonden": 0,
       "meldtLijst": true,
-      "gezien": 300,
+      "gezien": 0,
       "laatsteLijstGelezen": "2026-12-05T05:00:46.826Z",
-      "opeenvolgendZonderLijst": 0,
+      "opeenvolgendZonderLijst": 1,
       "laatsteSucces": "2026-12-03T14:00:51.650Z",
       "laatsteBericht": {
         "kop": "Schriftelijke vragen: Artikel 51 vragen DZ Vertrek programmadirecteuren Pact Zaandam-Oost bestuurlijke verantwoordelijkheid en functioneren van de samenwerking",
         "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/5c3626f1-e06d-41ac-b03d-759663b86088",
         "tijd": "2026-12-03T14:01:38.592Z"
       },
-      "opeenvolgendLeeg": 78,
-      "opeenvolgendFout": 0,
+      "pogingen": 2,
+      "opeenvolgendLeeg": 79,
+      "opeenvolgendFout": 1,
       "laatsteFout": {
-        "tijd": "2026-12-04T11:00:50.474Z",
+        "tijd": "2026-12-05T05:30:36.728Z",
         "bericht": "Lijst ophalen mislukt: This operation was aborted",
         "duurSec": null
       }
     },
     "DeOrkaan": {
-      "laatsteScrape": "2026-12-05T05:00:46.826Z",
+      "laatsteScrape": "2026-12-05T05:30:36.728Z",
       "gevonden": 12,
-      "laatsteSucces": "2026-12-05T05:00:46.826Z",
+      "laatsteSucces": "2026-12-05T05:30:36.728Z",
       "laatsteBericht": {
         "kop": "Snoep voor het oog: Mist, licht en een balletje ⚽ 📸",
         "url": "https://www.deorkaan.nl/snoep-voor-het-oog-mist-licht-en-een-balletje-%e2%9a%bd-%f0%9f%93%b8/",
@@ -270,9 +270,9 @@
       }
     },
     "veiligheidsregio-nieuws": {
-      "laatsteScrape": "2026-12-05T05:00:46.826Z",
+      "laatsteScrape": "2026-12-05T05:30:36.728Z",
       "gevonden": 10,
-      "laatsteSucces": "2026-12-05T05:00:46.826Z",
+      "laatsteSucces": "2026-12-05T05:30:36.728Z",
       "laatsteBericht": {
         "kop": "Brand en stroomstoring in Volendam: samen zorgen voor de veiligheid van bewoners",
         "url": "https://www.veiligheidsregiozaanstreekwaterland.nl/nieuws/nieuwsbericht/artikel/brand-en-stroomstoring-in-volendam-samen-zorgen-voor-de-veiligheid-van-bewoners",
@@ -282,7 +282,7 @@
       "opeenvolgendFout": 0
     },
     "stroomstoringkaart": {
-      "laatsteScrape": "2026-12-05T05:00:46.826Z",
+      "laatsteScrape": "2026-12-05T05:30:36.728Z",
       "gevonden": 0,
       "laatsteSucces": "2026-12-04T23:00:53.701Z",
       "laatsteBericht": {
@@ -290,7 +290,7 @@
         "url": "https://www.stroomstoringkaart.nl/storing/2026/landsmeer-2026-12-04-123b57",
         "tijd": "2026-12-04T19:35:00.000Z"
       },
-      "opeenvolgendLeeg": 12,
+      "opeenvolgendLeeg": 13,
       "opeenvolgendFout": 0
     },
     "waarheen-deorkaan-agenda": {
