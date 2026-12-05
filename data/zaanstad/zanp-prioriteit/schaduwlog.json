@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-05T09:45:27.720Z",
+  "gegenereerdOp": "2026-12-05T10:00:47.923Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -10,8 +10,8 @@
     "formule": "v4-22806000",
     "routes": "r1-d3346bca",
     "tekst": {
-      "werklijst": 0,
-      "lokaal": 0,
+      "werklijst": 1,
+      "lokaal": 1,
       "opgehaald": 0,
       "mislukt": 0,
       "uitgesteld": 0
@@ -20,7 +20,7 @@
     "vergeten": 0,
     "tekstenOpgeruimd": 0,
     "tekstDekkingPct": 100,
-    "stukken": 955,
+    "stukken": 956,
     "bewijsStukken": 165,
     "kandidaten": 155,
     "metAnker": 154,
@@ -38,12 +38,12 @@
     },
     "rood": 6,
     "verhalen": {
-      "stukken": 1043,
-      "verhalen": 814,
+      "stukken": 1044,
+      "verhalen": 815,
       "metMeerStukken": 109,
       "bijgesneden": 0,
       "teGroot": 0,
-      "aiGevraagd": 0,
+      "aiGevraagd": 1,
       "aiBanden": 0,
       "metRoute": 1,
       "nieuwRood": 0,
@@ -430,8 +430,8 @@
       "key": "a:3708c76ab0",
       "soort": "agenda",
       "kop": "Seniorenbingo De Vuister",
-      "S": 0.15,
-      "Sa": 0.15,
+      "S": 0.14,
+      "Sa": 0.14,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
@@ -1215,7 +1215,9 @@
       "ankers": [
         "inverdan",
         "color",
-        "hendrix"
+        "hendrix",
+        "trio",
+        "orgel"
       ],
       "bewijs": []
     },
