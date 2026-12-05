@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-05T10:45:27.042Z",
+  "gegenereerdOp": "2026-12-05T11:00:45.811Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -495,6 +495,45 @@
       "tagVersie": 2
     },
     {
+      "id": "422a9ed5f3-v1",
+      "groepId": "422a9ed5f3",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/sint-en-de-zaanstreek-een-goed-stel/",
+      "kop": "Sint en de Zaanstreek: een goed stel!",
+      "tekst": null,
+      "rubriek": "CUL",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-04T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 245,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-12-05T11:00:45.811Z",
+      "gecontroleerdOp": "2026-12-05T11:00:45.811Z",
+      "bronTitel": "Sint en de Zaanstreek: een goed stel!",
+      "bronLengte": 1491,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true
+    },
+    {
       "id": "8fb7d315b0-v1",
       "groepId": "8fb7d315b0",
       "versie": 1,
@@ -554,7 +593,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-05T08:30:47.843Z",
-      "gecontroleerdOp": "2026-12-05T08:30:47.843Z",
+      "gecontroleerdOp": "2026-12-05T11:00:45.811Z",
       "bronTitel": "Purmerend in het vizier, Wormerland en Oostzaan koersen op 2031",
       "bronLengte": 5812,
       "checklist": {
@@ -750,7 +789,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-05T06:30:42.615Z",
-      "gecontroleerdOp": "2026-12-05T08:30:47.843Z",
+      "gecontroleerdOp": "2026-12-05T11:00:45.811Z",
       "bronTitel": "Handhaver mishandeld door scooterrijder in Zaandam",
       "bronLengte": 1350,
       "checklist": {
@@ -1143,7 +1182,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-04T14:30:40.970Z",
-      "gecontroleerdOp": "2026-12-05T08:30:47.843Z",
+      "gecontroleerdOp": "2026-12-05T11:00:45.811Z",
       "bronTitel": "Regen van bezwaren tegen project Silhouet in Wormer (maar veel ligt al vast)",
       "bronLengte": 5995,
       "checklist": {
@@ -1183,7 +1222,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-04T13:30:40.885Z",
-      "gecontroleerdOp": "2026-12-05T08:30:47.843Z",
+      "gecontroleerdOp": "2026-12-05T11:00:45.811Z",
       "bronTitel": "Napoleon even terug in Zaandam… 🎥",
       "bronLengte": 1646,
       "checklist": {
@@ -1234,7 +1273,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-04T12:00:50.309Z",
-      "gecontroleerdOp": "2026-12-05T08:30:47.843Z",
+      "gecontroleerdOp": "2026-12-05T11:00:45.811Z",
       "bronTitel": "De Orkaan in 2 minuten: 4 december 🎧",
       "bronLengte": 346,
       "checklist": {
@@ -1274,7 +1313,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-04T11:00:50.474Z",
-      "gecontroleerdOp": "2026-12-05T08:30:47.843Z",
+      "gecontroleerdOp": "2026-12-05T11:00:45.811Z",
       "bronTitel": "50woordenfoto: Een gewaarschuwd mens telt voor twee!",
       "bronLengte": 557,
       "checklist": {
