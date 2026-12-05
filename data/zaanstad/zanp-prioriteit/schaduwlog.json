@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-05T04:00:47.036Z",
+  "gegenereerdOp": "2026-12-05T04:15:30.210Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -17,10 +17,10 @@
       "uitgesteld": 0
     },
     "bewijsNieuw": 0,
-    "vergeten": 0,
+    "vergeten": 7,
     "tekstenOpgeruimd": 0,
     "tekstDekkingPct": 100,
-    "stukken": 958,
+    "stukken": 951,
     "bewijsStukken": 164,
     "kandidaten": 157,
     "metAnker": 156,
@@ -968,35 +968,6 @@
       ]
     },
     {
-      "key": "a:d168d461ce",
-      "soort": "agenda",
-      "kop": "Maling Academie Najaar 2026 - Schrijf u in!!",
-      "S": 0.01,
-      "Sa": 0.01,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0,
-      "Kp": 0,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "academi",
-        "schrijf",
-        "najar",
-        "maling"
-      ],
-      "bewijs": [
-        {
-          "bron": "zaanstad-kalender",
-          "datum": "2026-11-05T04:00:52.742Z",
-          "c": 0.66,
-          "plek": "intro",
-          "titel": "Workshop: Participatie bij opvanglocaties en Hoe ga je om met emoties bij participatie"
-        }
-      ]
-    },
-    {
       "key": "a:ea17f0694b",
       "soort": "agenda",
       "kop": "BOERenMARKT",
@@ -1260,6 +1231,26 @@
         "overwinterar",
         "excursi",
         "vartocht"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "a:cf65980c86",
+      "soort": "agenda",
+      "kop": "Jazz Inverdan: HOT Trio",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "inverdan",
+        "color",
+        "hendrix"
       ],
       "bewijs": []
     }
