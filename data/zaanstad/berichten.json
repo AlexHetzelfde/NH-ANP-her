@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-05T08:15:35.435Z",
+  "gegenereerdOp": "2026-12-05T08:30:47.843Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -464,6 +464,77 @@
       "tagVersie": 2
     },
     {
+      "id": "4a3c4beee1-v1",
+      "groepId": "4a3c4beee1",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/purmerend-in-het-vizier-wormerland-en-oostzaan-koersen-op-2031/",
+      "kop": "Purmerend in het vizier, Wormerland en Oostzaan koersen op 2031",
+      "tekst": null,
+      "rubriek": "GEM",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-04T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 845,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-12-05T08:30:47.843Z",
+      "gecontroleerdOp": "2026-12-05T08:30:47.843Z",
+      "bronTitel": "Purmerend in het vizier, Wormerland en Oostzaan koersen op 2031",
+      "bronLengte": 5812,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": true,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": 14440000,
+        "banen": 214,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true,
+      "agendapunten": [
+        {
+          "titel": "Politieke voorronde in Wormerland",
+          "dag": "2026-12-07",
+          "start": null,
+          "eind": null,
+          "plaats": "Wormerland",
+          "zekerheid": "afgeleid"
+        },
+        {
+          "titel": "Raadsvergadering in Oostzaan met besluitvorming",
+          "dag": "2026-12-10",
+          "start": null,
+          "eind": null,
+          "plaats": "Oostzaan",
+          "zekerheid": "afgeleid"
+        },
+        {
+          "titel": "Raadsvergadering in Wormerland met besluitvorming",
+          "dag": "2026-12-15",
+          "start": null,
+          "eind": null,
+          "plaats": "Wormerland",
+          "zekerheid": "afgeleid"
+        }
+      ],
+      "agendapuntenBron": "ai",
+      "agendaIds": [
+        "e733699eb2",
+        "8a54646595",
+        "da5981bf2b"
+      ]
+    },
+    {
       "id": "c80f9d61c4-v1",
       "groepId": "c80f9d61c4",
       "versie": 1,
@@ -565,7 +636,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2026-12-04T09:00:49.978Z",
-      "gecontroleerdOp": "2026-12-05T06:00:48.608Z",
+      "gecontroleerdOp": "2026-12-05T08:30:47.843Z",
       "bronTitel": "Kabinet wil samen met provincie overvolle stroomnet aanpakken",
       "bronLengte": 1302,
       "checklist": {
@@ -607,7 +678,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-05T06:30:42.615Z",
-      "gecontroleerdOp": "2026-12-05T06:30:42.615Z",
+      "gecontroleerdOp": "2026-12-05T08:30:47.843Z",
       "bronTitel": "Handhaver mishandeld door scooterrijder in Zaandam",
       "bronLengte": 1350,
       "checklist": {
@@ -1000,7 +1071,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-04T14:30:40.970Z",
-      "gecontroleerdOp": "2026-12-05T06:00:48.608Z",
+      "gecontroleerdOp": "2026-12-05T08:30:47.843Z",
       "bronTitel": "Regen van bezwaren tegen project Silhouet in Wormer (maar veel ligt al vast)",
       "bronLengte": 5995,
       "checklist": {
@@ -1040,7 +1111,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-04T13:30:40.885Z",
-      "gecontroleerdOp": "2026-12-05T06:00:48.608Z",
+      "gecontroleerdOp": "2026-12-05T08:30:47.843Z",
       "bronTitel": "Napoleon even terug in Zaandam… 🎥",
       "bronLengte": 1646,
       "checklist": {
@@ -1091,7 +1162,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-04T12:00:50.309Z",
-      "gecontroleerdOp": "2026-12-05T06:00:48.608Z",
+      "gecontroleerdOp": "2026-12-05T08:30:47.843Z",
       "bronTitel": "De Orkaan in 2 minuten: 4 december 🎧",
       "bronLengte": 346,
       "checklist": {
@@ -1131,7 +1202,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-04T11:00:50.474Z",
-      "gecontroleerdOp": "2026-12-05T06:00:48.608Z",
+      "gecontroleerdOp": "2026-12-05T08:30:47.843Z",
       "bronTitel": "50woordenfoto: Een gewaarschuwd mens telt voor twee!",
       "bronLengte": 557,
       "checklist": {
@@ -1200,9 +1271,6 @@
         }
       ],
       "agendapuntenBron": "ai",
-      "agendaIds": [
-        "1f9b1e1de1"
-      ],
       "tagVersie": 2
     },
     {
@@ -1225,7 +1293,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-04T09:55:17.214Z",
-      "gecontroleerdOp": "2026-12-05T06:00:48.608Z",
+      "gecontroleerdOp": "2026-12-05T08:30:47.843Z",
       "bronTitel": "Sinterklaas kan écht toveren 🐴",
       "bronLengte": 621,
       "checklist": {
@@ -1265,7 +1333,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2026-12-04T09:30:41.260Z",
-      "gecontroleerdOp": "2026-12-05T06:00:48.608Z",
+      "gecontroleerdOp": "2026-12-05T08:30:47.843Z",
       "bronTitel": "Metrostoring 2 oktober 2026",
       "bronLengte": 2724,
       "checklist": {
@@ -1307,7 +1375,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-04T09:00:49.978Z",
-      "gecontroleerdOp": "2026-12-05T06:00:48.608Z",
+      "gecontroleerdOp": "2026-12-05T08:30:47.843Z",
       "bronTitel": "Zaanstad verdedigt vergunningvrije status Music On By Night",
       "bronLengte": 2446,
       "checklist": {
