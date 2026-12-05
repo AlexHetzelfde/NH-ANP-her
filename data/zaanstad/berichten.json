@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-05T15:45:36.239Z",
+  "gegenereerdOp": "2026-12-05T16:00:46.794Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -433,44 +433,6 @@
   ],
   "berichten": [
     {
-      "id": "1c20094eb5-v1",
-      "groepId": "1c20094eb5",
-      "versie": 1,
-      "url": "https://www.stroomstoringkaart.nl/storing/2026/amsterdam-2026-12-05-f88a59",
-      "kop": "Stroomstoring in Amsterdam en Landsmeer",
-      "tekst": null,
-      "rubriek": "112",
-      "tagBron": "bron",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-12-05T09:59:00.000Z",
-      "heeftTijd": true,
-      "woorden": 51,
-      "afgekapt": false,
-      "bronId": "stroomstoringkaart",
-      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
-      "ai": false,
-      "controle": "geen-ai",
-      "eerstGezienOp": "2026-12-05T12:30:38.664Z",
-      "gecontroleerdOp": "2026-12-05T14:30:47.501Z",
-      "bronTitel": "Stroomstoring in Amsterdam en Landsmeer",
-      "bronLengte": 362,
-      "huishoudens": 200,
-      "ernst": {
-        "huishoudens": 200,
-        "piek": 200,
-        "percentage": 100
-      },
-      "tagVersie": 2,
-      "rood": {
-        "sinds": "2026-12-05T12:30:38.664Z",
-        "score": 1,
-        "route": "stroom-ernst",
-        "reden": "Stroomstoring in Zaanstreek-Waterland: 200 huishoudens, 100% van de grootste storing (200)",
-        "label": "stroomstoring"
-      }
-    },
-    {
       "id": "a4c074c98c-v1",
       "groepId": "a4c074c98c",
       "versie": 1,
@@ -601,7 +563,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-05T13:30:39.760Z",
-      "gecontroleerdOp": "2026-12-05T13:30:39.760Z",
+      "gecontroleerdOp": "2026-12-05T16:00:46.794Z",
       "bronTitel": "Pakket bezorgen – ‘Een zooitje’",
       "bronLengte": 2893,
       "checklist": {
