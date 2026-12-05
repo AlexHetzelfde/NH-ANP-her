@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-05T11:15:27.761Z",
+  "gegenereerdOp": "2026-12-05T11:30:41.261Z",
   "alertModus": "log",
   "bronnen": {
     "ibabs-collegeberichten": {
@@ -45,9 +45,9 @@
       }
     },
     "nh-actueel": {
-      "laatsteScrape": "2026-12-05T11:00:45.811Z",
+      "laatsteScrape": "2026-12-05T11:30:41.261Z",
       "gevonden": 15,
-      "laatsteSucces": "2026-12-05T11:00:45.811Z",
+      "laatsteSucces": "2026-12-05T11:30:41.261Z",
       "laatsteBericht": {
         "kop": "Ruimte voor wonen op vrijkomende agrarische erven",
         "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Ruimte_voor_wonen_op_vrijkomende_agrarische_erven",
@@ -62,15 +62,14 @@
       }
     },
     "nh-cultuur": {
-      "laatsteScrape": "2026-12-05T11:00:45.811Z",
-      "gevonden": 3,
-      "laatsteSucces": "2026-12-05T11:00:45.811Z",
+      "laatsteScrape": "2026-12-05T11:30:41.261Z",
+      "gevonden": 15,
+      "laatsteSucces": "2026-12-05T11:30:41.261Z",
       "laatsteBericht": {
-        "kop": "Heel Noord-Holland gaat weer schaatsen",
-        "url": "https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Heel_Noord_Holland_gaat_weer_schaatsen",
-        "tijd": "2026-11-26T23:00:00.000Z"
+        "kop": "Ruimte voor wonen op vrijkomende agrarische erven",
+        "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Ruimte_voor_wonen_op_vrijkomende_agrarische_erven",
+        "tijd": "2026-12-04T10:52:11.000Z"
       },
-      "pogingen": 2,
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
       "laatsteFout": {
@@ -163,13 +162,13 @@
       "opeenvolgendFout": 0
     },
     "vervoerregio-overzichten": {
-      "laatsteScrape": "2026-12-05T11:00:45.811Z",
+      "laatsteScrape": "2026-12-05T11:30:41.261Z",
       "gevonden": 1,
       "meldtLijst": true,
       "gezien": 10,
-      "laatsteLijstGelezen": "2026-12-05T11:00:45.811Z",
+      "laatsteLijstGelezen": "2026-12-05T11:30:41.261Z",
       "opeenvolgendZonderLijst": 0,
-      "laatsteSucces": "2026-12-05T11:00:45.811Z",
+      "laatsteSucces": "2026-12-05T11:30:41.261Z",
       "laatsteBericht": {
         "kop": "Metrostoring 2 oktober 2026",
         "url": "https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/d1430b3a-769e-4d35-987b-1393371007fa",
@@ -184,28 +183,29 @@
       }
     },
     "zaanstad-moties": {
-      "laatsteScrape": "2026-12-05T11:00:45.811Z",
+      "laatsteScrape": "2026-12-05T11:30:41.261Z",
       "gevonden": 0,
       "meldtLijst": true,
-      "gezien": 500,
+      "gezien": 0,
       "laatsteLijstGelezen": "2026-12-05T11:00:45.811Z",
-      "opeenvolgendZonderLijst": 0,
-      "opeenvolgendLeeg": 242,
-      "opeenvolgendFout": 0,
+      "opeenvolgendZonderLijst": 1,
+      "pogingen": 2,
+      "opeenvolgendLeeg": 243,
+      "opeenvolgendFout": 1,
       "laatsteFout": {
-        "tijd": "2026-12-05T10:00:47.923Z",
+        "tijd": "2026-12-05T11:30:41.261Z",
         "bericht": "Lijst ophalen mislukt: This operation was aborted",
         "duurSec": null
       }
     },
     "zaanstad-camera": {
-      "laatsteScrape": "2026-12-05T11:00:45.811Z",
+      "laatsteScrape": "2026-12-05T11:30:41.261Z",
       "gevonden": 2,
       "meldtLijst": true,
       "gezien": 87,
-      "laatsteLijstGelezen": "2026-12-05T11:00:45.811Z",
+      "laatsteLijstGelezen": "2026-12-05T11:30:41.261Z",
       "opeenvolgendZonderLijst": 0,
-      "laatsteSucces": "2026-12-05T11:00:45.811Z",
+      "laatsteSucces": "2026-12-05T11:30:41.261Z",
       "laatsteBericht": {
         "kop": "Aanwijzingsbesluit verlenging tijdelijk cameratoezicht Zuiddijk te Zaandam",
         "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-569477.html",
@@ -232,11 +232,11 @@
       "opeenvolgendFout": 0
     },
     "zaanstad-schriftelijke-vragen": {
-      "laatsteScrape": "2026-12-05T11:00:45.811Z",
+      "laatsteScrape": "2026-12-05T11:30:41.261Z",
       "gevonden": 0,
       "meldtLijst": true,
       "gezien": 300,
-      "laatsteLijstGelezen": "2026-12-05T11:00:45.811Z",
+      "laatsteLijstGelezen": "2026-12-05T11:30:41.261Z",
       "opeenvolgendZonderLijst": 0,
       "laatsteSucces": "2026-12-03T14:00:51.650Z",
       "laatsteBericht": {
@@ -244,7 +244,7 @@
         "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/5c3626f1-e06d-41ac-b03d-759663b86088",
         "tijd": "2026-12-03T14:01:38.592Z"
       },
-      "opeenvolgendLeeg": 90,
+      "opeenvolgendLeeg": 91,
       "opeenvolgendFout": 0,
       "laatsteFout": {
         "tijd": "2026-12-05T05:30:36.728Z",
@@ -253,9 +253,9 @@
       }
     },
     "DeOrkaan": {
-      "laatsteScrape": "2026-12-05T11:00:45.811Z",
+      "laatsteScrape": "2026-12-05T11:30:41.261Z",
       "gevonden": 12,
-      "laatsteSucces": "2026-12-05T11:00:45.811Z",
+      "laatsteSucces": "2026-12-05T11:30:41.261Z",
       "laatsteBericht": {
         "kop": "Sint en de Zaanstreek: een goed stel!",
         "url": "https://www.deorkaan.nl/sint-en-de-zaanstreek-een-goed-stel/",
@@ -270,9 +270,9 @@
       }
     },
     "veiligheidsregio-nieuws": {
-      "laatsteScrape": "2026-12-05T11:00:45.811Z",
+      "laatsteScrape": "2026-12-05T11:30:41.261Z",
       "gevonden": 10,
-      "laatsteSucces": "2026-12-05T11:00:45.811Z",
+      "laatsteSucces": "2026-12-05T11:30:41.261Z",
       "laatsteBericht": {
         "kop": "Brand en stroomstoring in Volendam: samen zorgen voor de veiligheid van bewoners",
         "url": "https://www.veiligheidsregiozaanstreekwaterland.nl/nieuws/nieuwsbericht/artikel/brand-en-stroomstoring-in-volendam-samen-zorgen-voor-de-veiligheid-van-bewoners",
@@ -282,9 +282,9 @@
       "opeenvolgendFout": 0
     },
     "stroomstoringkaart": {
-      "laatsteScrape": "2026-12-05T11:00:45.811Z",
+      "laatsteScrape": "2026-12-05T11:30:41.261Z",
       "gevonden": 2,
-      "laatsteSucces": "2026-12-05T11:00:45.811Z",
+      "laatsteSucces": "2026-12-05T11:30:41.261Z",
       "laatsteBericht": {
         "kop": "Stroomstoring in Landsmeer",
         "url": "https://www.stroomstoringkaart.nl/storing/2026/landsmeer-2026-12-05-f88a59",
@@ -571,11 +571,11 @@
       "nieuw": 0,
       "update": 0,
       "opnieuw": 0,
-      "ongewijzigd": 0,
+      "ongewijzigd": 3,
       "seed": 0
     },
     "cluster": {
-      "vergeleken": 406,
+      "vergeleken": 378,
       "automatisch": 0,
       "aiGevraagd": 0,
       "aiJa": 0,
@@ -671,9 +671,9 @@
         "teGroot": 0,
         "aiGevraagd": 0,
         "aiBanden": 0,
-        "metRoute": 1,
+        "metRoute": 0,
         "nieuwRood": 0,
-        "zonderDoel": 1,
+        "zonderDoel": 0,
         "routeRood": 3
       },
       "regelRood": 1

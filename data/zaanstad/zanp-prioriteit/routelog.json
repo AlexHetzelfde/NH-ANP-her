@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-05T11:15:27.761Z",
+  "gegenereerdOp": "2026-12-05T11:30:41.261Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
@@ -10,63 +10,12 @@
     "teGroot": 0,
     "aiGevraagd": 0,
     "aiBanden": 0,
-    "metRoute": 1,
+    "metRoute": 0,
     "nieuwRood": 0,
-    "zonderDoel": 1,
+    "zonderDoel": 0,
     "routeRood": 3
   },
   "verhalen": [
-    {
-      "id": "b:https://zaanstad.nieuws.nl/bedrijvigheid/oplevering-46-huurwoningen-parteon-anna-de-waalstraat-zaandam",
-      "kop": "Oplevering 46 huurwoningen Parteon Anna de Waalstraat Zaandam",
-      "meting": {
-        "stukken": 4,
-        "media": 3,
-        "mediaStukken": 4,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 3,
-        "eerste": "2026-11-26T12:00:00.000Z",
-        "laatste": "2026-12-03T11:21:00.000Z"
-      },
-      "routes": [
-        {
-          "route": "breed",
-          "reden": "Breed opgepikt: 3 media in 12 uur (De Orkaan, Zaanstad.nieuws.nl, Rodi (Zaanstad))",
-          "doel": null
-        }
-      ],
-      "leden": [
-        {
-          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/oplevering-46-huurwoningen-parteon-anna-de-waalstraat-zaandam",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-26T12:00:00.000Z",
-          "type": null,
-          "titel": "Oplevering 46 huurwoningen Parteon Anna de Waalstraat Zaandam"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/peertjes-aan-het-plafond-nog-geen-gordijnen-en-ikea-kasten-knutselen/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-02T23:00:00.000Z",
-          "type": null,
-          "titel": "Peertje aan plafond, nog geen gordijnen, Ikea-kasten knutselen…"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/dertig-sociale-huurwoningen-er-bij-aan-de-houthavenkade",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-03T10:19:00.000Z",
-          "type": null,
-          "titel": "Dertig sociale huurwoningen er bij aan de Houthavenkade"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/514517/zaandam-krijgt-30-nieuwe-sociale-huurwoningen-voor-jongeren-en-starters-aan-houthavenkade",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-03T11:21:00.000Z",
-          "type": null,
-          "titel": "Zaandam krijgt 30 nieuwe sociale huurwoningen voor jongeren en starte…"
-        }
-      ]
-    },
     {
       "id": "n:https://www.deorkaan.nl/volgend-weekend-den-uylbrug-afgesloten/",
       "kop": "Volgend weekend (13-16 november) Den Uylbrug afgesloten",
@@ -321,6 +270,51 @@
           "datum": "2026-11-25T09:55:23.000Z",
           "type": "overig",
           "titel": "Provinciehuis kleurt oranje voor Orange the World"
+        }
+      ]
+    },
+    {
+      "id": "b:https://zaanstad.nieuws.nl/bedrijvigheid/oplevering-46-huurwoningen-parteon-anna-de-waalstraat-zaandam",
+      "kop": "Oplevering 46 huurwoningen Parteon Anna de Waalstraat Zaandam",
+      "meting": {
+        "stukken": 4,
+        "media": 3,
+        "mediaStukken": 4,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 3,
+        "eerste": "2026-11-26T12:00:00.000Z",
+        "laatste": "2026-12-03T11:21:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/oplevering-46-huurwoningen-parteon-anna-de-waalstraat-zaandam",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-26T12:00:00.000Z",
+          "type": null,
+          "titel": "Oplevering 46 huurwoningen Parteon Anna de Waalstraat Zaandam"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/peertjes-aan-het-plafond-nog-geen-gordijnen-en-ikea-kasten-knutselen/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-02T23:00:00.000Z",
+          "type": null,
+          "titel": "Peertje aan plafond, nog geen gordijnen, Ikea-kasten knutselen…"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/dertig-sociale-huurwoningen-er-bij-aan-de-houthavenkade",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-03T10:19:00.000Z",
+          "type": null,
+          "titel": "Dertig sociale huurwoningen er bij aan de Houthavenkade"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/514517/zaandam-krijgt-30-nieuwe-sociale-huurwoningen-voor-jongeren-en-starters-aan-houthavenkade",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-03T11:21:00.000Z",
+          "type": null,
+          "titel": "Zaandam krijgt 30 nieuwe sociale huurwoningen voor jongeren en starte…"
         }
       ]
     },
