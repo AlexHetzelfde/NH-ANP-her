@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-05T12:15:29.003Z",
+  "gegenereerdOp": "2026-12-05T12:30:38.664Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -433,11 +433,11 @@
   ],
   "berichten": [
     {
-      "id": "33a8966616-v1",
-      "groepId": "33a8966616",
+      "id": "1c20094eb5-v1",
+      "groepId": "1c20094eb5",
       "versie": 1,
-      "url": "https://www.stroomstoringkaart.nl/storing/2026/landsmeer-2026-12-05-f88a59",
-      "kop": "Stroomstoring in Landsmeer",
+      "url": "https://www.stroomstoringkaart.nl/storing/2026/amsterdam-2026-12-05-f88a59",
+      "kop": "Stroomstoring in Amsterdam en Landsmeer",
       "tekst": null,
       "rubriek": "112",
       "tagBron": "bron",
@@ -445,23 +445,22 @@
       "prio": 3,
       "tijd": "2026-12-05T09:59:00.000Z",
       "heeftTijd": true,
-      "woorden": 44,
+      "woorden": 51,
       "afgekapt": false,
       "bronId": "stroomstoringkaart",
       "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
       "ai": false,
       "controle": "geen-ai",
-      "eerstGezienOp": "2026-12-05T10:30:43.927Z",
-      "gecontroleerdOp": "2026-12-05T10:30:43.927Z",
-      "bronTitel": "Stroomstoring in Landsmeer",
-      "bronLengte": 317,
+      "eerstGezienOp": "2026-12-05T12:30:38.664Z",
+      "gecontroleerdOp": "2026-12-05T12:30:38.664Z",
+      "bronTitel": "Stroomstoring in Amsterdam en Landsmeer",
+      "bronLengte": 362,
       "huishoudens": 100,
       "ernst": {
         "huishoudens": 100,
         "piek": 200,
         "percentage": 50
-      },
-      "tagVersie": 2
+      }
     },
     {
       "id": "a4c074c98c-v1",
@@ -493,6 +492,45 @@
         "percentage": 25
       },
       "tagVersie": 2
+    },
+    {
+      "id": "3013e5688d-v1",
+      "groepId": "3013e5688d",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/bestuurlijke-toekomst-armoede-en-burgemeesters-in-de-week-van-de-orkaan-%f0%9f%8e%99/",
+      "kop": "Bestuurlijke toekomst, armoede en burgemeesters in De Week van De Orkaan 🎙",
+      "tekst": null,
+      "rubriek": "GEM",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-04T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 169,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-12-05T12:30:38.664Z",
+      "gecontroleerdOp": "2026-12-05T12:30:38.664Z",
+      "bronTitel": "Bestuurlijke toekomst, armoede en burgemeesters in De Week van De Orkaan 🎙",
+      "bronLengte": 1015,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true
     },
     {
       "id": "422a9ed5f3-v1",
@@ -554,7 +592,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-05T10:00:47.923Z",
-      "gecontroleerdOp": "2026-12-05T10:00:47.923Z",
+      "gecontroleerdOp": "2026-12-05T12:30:38.664Z",
       "bronTitel": "Bouw Fort71 gestart (Westzijde, Zaandam) #bouwmarathon",
       "bronLengte": 3599,
       "checklist": {
@@ -666,7 +704,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-05T07:30:37.870Z",
-      "gecontroleerdOp": "2026-12-05T10:00:47.923Z",
+      "gecontroleerdOp": "2026-12-05T12:30:38.664Z",
       "bronTitel": "Waarheen: Show Yours Skills, Hans van der Stadt, 2e Kans Kunst🎙",
       "bronLengte": 1127,
       "checklist": {
