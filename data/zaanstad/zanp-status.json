@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-05T10:30:43.927Z",
+  "gegenereerdOp": "2026-12-05T10:36:22.901Z",
   "alertModus": "log",
   "bronnen": {
     "ibabs-collegeberichten": {
@@ -338,7 +338,7 @@
     },
     "dagcap": 80,
     "runcap": 25,
-    "verzoekenDezeRun": 1
+    "verzoekenDezeRun": 0
   },
   "clusterBeslissingen": {},
   "kwaliteit": {
@@ -567,7 +567,7 @@
       "inAfwachting": 0
     },
     "berichten": {
-      "nieuw": 1,
+      "nieuw": 0,
       "update": 0,
       "opnieuw": 0,
       "ongewijzigd": 0,
@@ -635,17 +635,17 @@
       "formule": "v4-22806000",
       "routes": "r1-d3346bca",
       "tekst": {
-        "werklijst": 1,
-        "lokaal": 1,
+        "werklijst": 0,
+        "lokaal": 0,
         "opgehaald": 0,
         "mislukt": 0,
         "uitgesteld": 0
       },
       "bewijsNieuw": 0,
-      "vergeten": 0,
+      "vergeten": 1,
       "tekstenOpgeruimd": 0,
       "tekstDekkingPct": 100,
-      "stukken": 957,
+      "stukken": 956,
       "bewijsStukken": 165,
       "kandidaten": 155,
       "metAnker": 154,
@@ -663,12 +663,12 @@
       },
       "rood": 6,
       "verhalen": {
-        "stukken": 1045,
+        "stukken": 1044,
         "verhalen": 816,
-        "metMeerStukken": 109,
+        "metMeerStukken": 108,
         "bijgesneden": 0,
         "teGroot": 0,
-        "aiGevraagd": 1,
+        "aiGevraagd": 0,
         "aiBanden": 0,
         "metRoute": 1,
         "nieuwRood": 0,
@@ -734,7 +734,7 @@
       "fouten": 0
     },
     "dossiers": {
-      "stubsNieuw": 1,
+      "stubsNieuw": 0,
       "stubsVerlopen": 0,
       "stubsTotaal": 583,
       "verhalen": 531,
