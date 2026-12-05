@@ -1,16 +1,16 @@
 {
-  "gegenereerdOp": "2026-12-05T08:00:48.312Z",
+  "gegenereerdOp": "2026-12-05T08:15:35.435Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
     "stukken": 1041,
-    "verhalen": 815,
+    "verhalen": 814,
     "metMeerStukken": 108,
     "bijgesneden": 0,
     "teGroot": 0,
-    "aiGevraagd": 1,
-    "aiBanden": 1,
-    "metRoute": 2,
+    "aiGevraagd": 0,
+    "aiBanden": 0,
+    "metRoute": 1,
     "nieuwRood": 0,
     "zonderDoel": 1,
     "routeRood": 3
@@ -64,50 +64,6 @@
           "datum": "2026-12-03T11:21:00.000Z",
           "type": null,
           "titel": "Zaandam krijgt 30 nieuwe sociale huurwoningen voor jongeren en starte…"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.deorkaan.nl/lintjes-voor-fabriek-vrijwilligers/",
-      "kop": "Lintjes voor Fabriek-vrijwilligers",
-      "meting": {
-        "stukken": 3,
-        "media": 3,
-        "mediaStukken": 3,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 3,
-        "eerste": "2026-11-19T23:00:00.000Z",
-        "laatste": "2026-12-04T08:04:00.000Z"
-      },
-      "routes": [
-        {
-          "route": "vervolg",
-          "reden": "Vervolg: verhaal van 14 dagen met stukken op 3 dagen en een nieuw stuk",
-          "doel": null
-        }
-      ],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/lintjes-voor-fabriek-vrijwilligers/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-19T23:00:00.000Z",
-          "type": null,
-          "titel": "Lintjes voor Fabriek-vrijwilligers"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/vier-lintjes-en-twee-erepenningen-van-zaanstad-op-een-dag",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-21T13:00:00.000Z",
-          "type": null,
-          "titel": "Vier lintjes en twee erepenningen van Zaanstad op één dag"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/514583/lange-adem-en-doorzettingsvermogen-leveren-joost-kuipers-en-leon-hamming-uit-wormerveer-erepenning-op",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-04T08:04:00.000Z",
-          "type": null,
-          "titel": "Lange adem en doorzettingsvermogen leveren Joost Kuipers en Léon Hamm…"
         }
       ]
     },
@@ -410,6 +366,44 @@
           "datum": "2026-12-03T16:08:00.000Z",
           "type": null,
           "titel": "Echtpaar met 22 koopwoningen en vastgoed van 3,5 miljoen moet sociale…"
+        }
+      ]
+    },
+    {
+      "id": "n:https://www.deorkaan.nl/lintjes-voor-fabriek-vrijwilligers/",
+      "kop": "Lintjes voor Fabriek-vrijwilligers",
+      "meting": {
+        "stukken": 3,
+        "media": 3,
+        "mediaStukken": 3,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 3,
+        "eerste": "2026-11-19T23:00:00.000Z",
+        "laatste": "2026-12-04T08:04:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/lintjes-voor-fabriek-vrijwilligers/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-19T23:00:00.000Z",
+          "type": null,
+          "titel": "Lintjes voor Fabriek-vrijwilligers"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/vier-lintjes-en-twee-erepenningen-van-zaanstad-op-een-dag",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-21T13:00:00.000Z",
+          "type": null,
+          "titel": "Vier lintjes en twee erepenningen van Zaanstad op één dag"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/514583/lange-adem-en-doorzettingsvermogen-leveren-joost-kuipers-en-leon-hamming-uit-wormerveer-erepenning-op",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-04T08:04:00.000Z",
+          "type": null,
+          "titel": "Lange adem en doorzettingsvermogen leveren Joost Kuipers en Léon Hamm…"
         }
       ]
     },
