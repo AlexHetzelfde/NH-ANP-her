@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-05T17:15:31.003Z",
+  "gegenereerdOp": "2026-12-05T17:30:39.710Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -10,9 +10,9 @@
     "formule": "v4-22806000",
     "routes": "r1-d3346bca",
     "tekst": {
-      "werklijst": 0,
+      "werklijst": 7,
       "lokaal": 0,
-      "opgehaald": 0,
+      "opgehaald": 7,
       "mislukt": 0,
       "uitgesteld": 0
     },
@@ -20,10 +20,10 @@
     "vergeten": 0,
     "tekstenOpgeruimd": 0,
     "tekstDekkingPct": 100,
-    "stukken": 959,
+    "stukken": 966,
     "bewijsStukken": 168,
-    "kandidaten": 152,
-    "metAnker": 151,
+    "kandidaten": 159,
+    "metAnker": 158,
     "zonderAnker": 1,
     "afgelast": 0,
     "dubbel": 1,
@@ -38,8 +38,8 @@
     },
     "rood": 6,
     "verhalen": {
-      "stukken": 1050,
-      "verhalen": 819,
+      "stukken": 1057,
+      "verhalen": 823,
       "metMeerStukken": 110,
       "bijgesneden": 0,
       "teGroot": 0,
@@ -118,7 +118,7 @@
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.5,
-      "Kp": 0.23,
+      "Kp": 0.22,
       "n": 8,
       "dagen": 8,
       "bronnen": 3,
@@ -217,6 +217,62 @@
       ]
     },
     {
+      "key": "a:f22da64e99",
+      "soort": "agenda",
+      "kop": "Zaanse Big Band aan de haven",
+      "S": 0.32,
+      "Sa": 0.32,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0,
+      "Kp": 0,
+      "n": 4,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "haven",
+        "havenrestaurant",
+        "nauerna",
+        "kanaldijk",
+        "melterij",
+        "inverdan",
+        "wandelweg",
+        "sessi",
+        "bigbandmuziek",
+        "bigbandnummer"
+      ],
+      "bewijs": [
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-05T17:30:39.710Z",
+          "c": 1,
+          "plek": "kop",
+          "titel": "Hollands Kerstfeest aan de haven"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-05T17:30:39.710Z",
+          "c": 0.8,
+          "plek": "intro",
+          "titel": "Amsterdam op stap"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-05T17:30:39.710Z",
+          "c": 0.41,
+          "plek": "tekst",
+          "titel": "LA Bluesband in Tapperij De Verwachting"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-05T17:30:39.710Z",
+          "c": 0.41,
+          "plek": "tekst",
+          "titel": "Bel Canto"
+        }
+      ]
+    },
+    {
       "key": "a:e694b9a1f5",
       "soort": "agenda",
       "kop": "Sluiting woning i.v.m. overtreding Opiumwet Parkrijklaan 101 te Assendelft",
@@ -249,6 +305,205 @@
           "c": 0.9,
           "plek": "kop",
           "titel": "14 miljoen pillen in Westzaanse loods: verhuurder vecht sluiting aan 📸 🎥"
+        }
+      ]
+    },
+    {
+      "key": "a:2e1852ae05",
+      "soort": "agenda",
+      "kop": "Kerststallen tentoonstelling",
+      "S": 0.24,
+      "Sa": 0.24,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0,
+      "Kp": 0,
+      "n": 2,
+      "dagen": 1,
+      "bronnen": 2,
+      "ankers": [
+        "kerststallenexpositi",
+        "bonifatiuskerk",
+        "ostzijd",
+        "beluister",
+        "ankleding"
+      ],
+      "bewijs": [
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-12-04T23:00:00.000Z",
+          "c": 0.91,
+          "plek": "kop",
+          "titel": "Sint nog in het land, kerststallen al uitgestald in Bonifatiuskerk"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-05T17:30:39.710Z",
+          "c": 0.41,
+          "plek": "tekst",
+          "titel": "Wintermarkt Kogerkerk"
+        }
+      ]
+    },
+    {
+      "key": "a:5fc1529ee0",
+      "soort": "agenda",
+      "kop": "Kerststallen tentoonstelling",
+      "S": 0.24,
+      "Sa": 0.24,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0,
+      "Kp": 0,
+      "n": 2,
+      "dagen": 1,
+      "bronnen": 2,
+      "ankers": [
+        "kerststallenexpositi",
+        "bonifatiuskerk",
+        "ostzijd",
+        "beluister",
+        "ankleding"
+      ],
+      "bewijs": [
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-12-04T23:00:00.000Z",
+          "c": 0.91,
+          "plek": "kop",
+          "titel": "Sint nog in het land, kerststallen al uitgestald in Bonifatiuskerk"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-05T17:30:39.710Z",
+          "c": 0.41,
+          "plek": "tekst",
+          "titel": "Wintermarkt Kogerkerk"
+        }
+      ]
+    },
+    {
+      "key": "a:9b509e10b1",
+      "soort": "agenda",
+      "kop": "Kerststallen tentoonstelling",
+      "S": 0.24,
+      "Sa": 0.24,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0,
+      "Kp": 0,
+      "n": 2,
+      "dagen": 1,
+      "bronnen": 2,
+      "ankers": [
+        "kerststallenexpositi",
+        "bonifatiuskerk",
+        "ostzijd",
+        "beluister",
+        "ankleding"
+      ],
+      "bewijs": [
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-12-04T23:00:00.000Z",
+          "c": 0.91,
+          "plek": "kop",
+          "titel": "Sint nog in het land, kerststallen al uitgestald in Bonifatiuskerk"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-05T17:30:39.710Z",
+          "c": 0.41,
+          "plek": "tekst",
+          "titel": "Wintermarkt Kogerkerk"
+        }
+      ]
+    },
+    {
+      "key": "a:191700252a",
+      "soort": "agenda",
+      "kop": "Hollands Kerstfeest aan de haven",
+      "S": 0.22,
+      "Sa": 0.22,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0,
+      "Kp": 0,
+      "n": 2,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "edgar",
+        "burgos",
+        "meike",
+        "enthov",
+        "haven",
+        "kerstavond",
+        "nauerna",
+        "kanaldijk",
+        "inverdan",
+        "hollands",
+        "decemberavond",
+        "hemkad"
+      ],
+      "bewijs": [
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-05T17:30:39.710Z",
+          "c": 0.9,
+          "plek": "kop",
+          "titel": "Zaanse Big Band aan de haven"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-05T17:30:39.710Z",
+          "c": 0.78,
+          "plek": "intro",
+          "titel": "Amsterdam op stap"
+        }
+      ]
+    },
+    {
+      "key": "a:1b59958d5a",
+      "soort": "agenda",
+      "kop": "Amsterdam op stap",
+      "S": 0.21,
+      "Sa": 0.21,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0,
+      "Kp": 0,
+      "n": 2,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "enthov",
+        "andre",
+        "nauerna",
+        "kanaldijk",
+        "vrolijk",
+        "barend",
+        "inverdan",
+        "decemberavond",
+        "rijke",
+        "histori",
+        "hemkad",
+        "havenrestaurant"
+      ],
+      "bewijs": [
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-05T17:30:39.710Z",
+          "c": 0.79,
+          "plek": "intro",
+          "titel": "Hollands Kerstfeest aan de haven"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-05T17:30:39.710Z",
+          "c": 0.72,
+          "plek": "intro",
+          "titel": "Zaanse Big Band aan de haven"
         }
       ]
     },
@@ -351,133 +606,6 @@
       ]
     },
     {
-      "key": "a:ae37100ef7",
-      "soort": "agenda",
-      "kop": "Zaansessions bij Podium de Flux",
-      "S": 0.16,
-      "Sa": 0.16,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.13,
-      "Kp": 0.13,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "zansession",
-        "podium",
-        "desert",
-        "colossus",
-        "creativ",
-        "factory",
-        "feral",
-        "makproce",
-        "flux",
-        "muziekavond",
-        "opnem",
-        "sessie"
-      ],
-      "bewijs": [
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-04T01:30:36.377Z",
-          "c": 0.88,
-          "plek": "kop",
-          "titel": "Hete Kerst in The Creative Factory"
-        }
-      ]
-    },
-    {
-      "key": "a:2e1852ae05",
-      "soort": "agenda",
-      "kop": "Kerststallen tentoonstelling",
-      "S": 0.16,
-      "Sa": 0.16,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0,
-      "Kp": 0,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "kerststallenexpositi",
-        "bonifatiuskerk",
-        "ostzijd",
-        "beluister",
-        "ankleding"
-      ],
-      "bewijs": [
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-12-04T23:00:00.000Z",
-          "c": 0.91,
-          "plek": "kop",
-          "titel": "Sint nog in het land, kerststallen al uitgestald in Bonifatiuskerk"
-        }
-      ]
-    },
-    {
-      "key": "a:5fc1529ee0",
-      "soort": "agenda",
-      "kop": "Kerststallen tentoonstelling",
-      "S": 0.16,
-      "Sa": 0.16,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0,
-      "Kp": 0,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "kerststallenexpositi",
-        "bonifatiuskerk",
-        "ostzijd",
-        "beluister",
-        "ankleding"
-      ],
-      "bewijs": [
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-12-04T23:00:00.000Z",
-          "c": 0.91,
-          "plek": "kop",
-          "titel": "Sint nog in het land, kerststallen al uitgestald in Bonifatiuskerk"
-        }
-      ]
-    },
-    {
-      "key": "a:9b509e10b1",
-      "soort": "agenda",
-      "kop": "Kerststallen tentoonstelling",
-      "S": 0.16,
-      "Sa": 0.16,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0,
-      "Kp": 0,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "kerststallenexpositi",
-        "bonifatiuskerk",
-        "ostzijd",
-        "beluister",
-        "ankleding"
-      ],
-      "bewijs": [
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-12-04T23:00:00.000Z",
-          "c": 0.91,
-          "plek": "kop",
-          "titel": "Sint nog in het land, kerststallen al uitgestald in Bonifatiuskerk"
-        }
-      ]
-    },
-    {
       "key": "a:3708c76ab0",
       "soort": "agenda",
       "kop": "Seniorenbingo De Vuister",
@@ -501,6 +629,34 @@
           "c": 0.73,
           "plek": "intro",
           "titel": "Informatieavond energie en salderingsregeling"
+        }
+      ]
+    },
+    {
+      "key": "a:f36dc4fe9d",
+      "soort": "agenda",
+      "kop": "ZaanFolk Sessie",
+      "S": 0.13,
+      "Sa": 0.13,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0,
+      "Kp": 0,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "zanfolk",
+        "sessi",
+        "folksessi"
+      ],
+      "bewijs": [
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-05T17:30:39.710Z",
+          "c": 0.73,
+          "plek": "intro",
+          "titel": "Zaanse Big Band aan de haven"
         }
       ]
     },
@@ -539,6 +695,35 @@
           "c": 0.69,
           "plek": "intro",
           "titel": "Volkskerstzang"
+        }
+      ]
+    },
+    {
+      "key": "a:0ef10919a1",
+      "soort": "agenda",
+      "kop": "Kerstmarkt Torenerf",
+      "S": 0.11,
+      "Sa": 0.11,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0,
+      "Kp": 0,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "torenerf",
+        "atrium",
+        "kerstmarkt",
+        "oranjestrat"
+      ],
+      "bewijs": [
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-05T17:30:39.710Z",
+          "c": 0.43,
+          "plek": "tekst",
+          "titel": "Wintermarkt Kogerkerk"
         }
       ]
     },
@@ -599,9 +784,35 @@
         {
           "bron": "waarheen-deorkaan-agenda",
           "datum": "2026-11-29T21:30:43.091Z",
-          "c": 0.87,
+          "c": 0.88,
           "plek": "kop",
           "titel": "Jaap Schipperlezing in de Bullekerk"
+        }
+      ]
+    },
+    {
+      "key": "a:bd1dee4d0f",
+      "soort": "agenda",
+      "kop": "Jaap Boots – Montagnes-sur-Mer",
+      "S": 0.09,
+      "Sa": 0.09,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0,
+      "Kp": 0,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "montagne"
+      ],
+      "bewijs": [
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-05T17:30:39.710Z",
+          "c": 0.26,
+          "plek": "tekst",
+          "titel": "A Good Ole Country Christmas"
         }
       ]
     },
@@ -842,6 +1053,35 @@
       ]
     },
     {
+      "key": "a:3975eaf271",
+      "soort": "agenda",
+      "kop": "Bel Canto",
+      "S": 0.04,
+      "Sa": 0.04,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0,
+      "Kp": 0,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "canto",
+        "seniorenkor",
+        "popkor",
+        "kerkburt"
+      ],
+      "bewijs": [
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-11-18T23:00:00.000Z",
+          "c": 0.85,
+          "plek": "kop",
+          "titel": "Waarheen: Groot Dictee, Bel Canto Operette, Blues aan de Zaan"
+        }
+      ]
+    },
+    {
       "key": "a:3616a13544",
       "soort": "agenda",
       "kop": "Sinterklaasmuseum Westzaan",
@@ -1027,7 +1267,6 @@
       "bronnen": 0,
       "ankers": [
         "lamer",
-        "kerstfest",
         "telle",
         "heinek",
         "kerstgezelligheid"
@@ -1113,138 +1352,6 @@
         "drenth",
         "liesker",
         "tishiergenhotel"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:614b41100d",
-      "soort": "agenda",
-      "kop": "2de Kans Kunst",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "kunst"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:54b8e151c4",
-      "soort": "agenda",
-      "kop": "Hans van de Stadt verkoopt",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "stadt",
-        "verkopt",
-        "kankerbestrijding"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:00513ed5b7",
-      "soort": "agenda",
-      "kop": "Show Yours Skills",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "hiphop",
-        "zantj",
-        "shadowfac",
-        "studio",
-        "verdieping",
-        "your",
-        "skil",
-        "show",
-        "muziekfanat",
-        "connectie",
-        "crowd",
-        "formul"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:3542317e51",
-      "soort": "agenda",
-      "kop": "De Fabriek: Amélie - 25th Anniversary -",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "ameli",
-        "anniversary",
-        "poulain",
-        "parijs",
-        "montmartr"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:f248af0992",
-      "soort": "agenda",
-      "kop": "Excursie vaartocht ‘Trekvogels en Overwinteraars’",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "trekvogel",
-        "overwinterar",
-        "excursi",
-        "vartocht"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:cf65980c86",
-      "soort": "agenda",
-      "kop": "Jazz Inverdan: HOT Trio",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "inverdan",
-        "color",
-        "hendrix",
-        "trio",
-        "orgel"
       ],
       "bewijs": []
     }
@@ -3945,6 +4052,14 @@
         "n": 4,
         "bronnen": 4
       },
+      "a:f22da64e99": {
+        "kop": "Zaanse Big Band aan de haven",
+        "S": 0.32,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 4,
+        "bronnen": 1
+      },
       "a:e694b9a1f5": {
         "kop": "Sluiting woning i.v.m. overtreding Opiumwet Parkrijklaan 101 te Assendelft",
         "S": 0.3,
@@ -3960,6 +4075,46 @@
         "K": 0.31,
         "n": 2,
         "bronnen": 2
+      },
+      "a:2e1852ae05": {
+        "kop": "Kerststallen tentoonstelling",
+        "S": 0.24,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 2,
+        "bronnen": 2
+      },
+      "a:5fc1529ee0": {
+        "kop": "Kerststallen tentoonstelling",
+        "S": 0.24,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 2,
+        "bronnen": 2
+      },
+      "a:9b509e10b1": {
+        "kop": "Kerststallen tentoonstelling",
+        "S": 0.24,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 2,
+        "bronnen": 2
+      },
+      "a:191700252a": {
+        "kop": "Hollands Kerstfeest aan de haven",
+        "S": 0.22,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 2,
+        "bronnen": 1
+      },
+      "a:1b59958d5a": {
+        "kop": "Amsterdam op stap",
+        "S": 0.21,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 2,
+        "bronnen": 1
       },
       "a:3a12629beb": {
         "kop": "Kerstbuffet United We Shine",
@@ -3993,33 +4148,17 @@
         "n": 1,
         "bronnen": 1
       },
-      "a:2e1852ae05": {
-        "kop": "Kerststallen tentoonstelling",
-        "S": 0.16,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:5fc1529ee0": {
-        "kop": "Kerststallen tentoonstelling",
-        "S": 0.16,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:9b509e10b1": {
-        "kop": "Kerststallen tentoonstelling",
-        "S": 0.16,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
       "a:3708c76ab0": {
         "kop": "Seniorenbingo De Vuister",
         "S": 0.15,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:f36dc4fe9d": {
+        "kop": "ZaanFolk Sessie",
+        "S": 0.13,
         "route": "aanhoudend",
         "K": 0,
         "n": 1,
@@ -4065,6 +4204,14 @@
         "n": 1,
         "bronnen": 1
       },
+      "a:0ef10919a1": {
+        "kop": "Kerstmarkt Torenerf",
+        "S": 0.11,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
       "a:04822ca725": {
         "kop": "Jaap Schipperlezing | De winnaars van de Jonge Maaskantprijs 2026!",
         "S": 0.1,
@@ -4076,46 +4223,6 @@
       "a:567263ea05": {
         "kop": "Winterse vaartocht door het Wormer- en Jisperveld",
         "S": 0.09,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:63e449f881": {
-        "kop": "Hembrug bij Nacht",
-        "S": 0.09,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/6bfaf369-b501-4255-9d04-d33b9859753f": {
-        "kop": "Bestuursmededeling raden en Staten nav vergadering Algemeen Bestuur recreatieschap Twiske-Waterland",
-        "S": 0.09,
-        "route": "aanhoudend",
-        "K": 0.15,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:836a51f23d": {
-        "kop": "Hete Kerst in The Creative Factory",
-        "S": 0.09,
-        "route": "aanhoudend",
-        "K": 0.15,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:013c8c7800": {
-        "kop": "Winter bij de Poelboerderij",
-        "S": 0.08,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:5b112cb824": {
-        "kop": "Adventivent 2026",
-        "S": 0.08,
         "route": "aanhoudend",
         "K": 0,
         "n": 1,
