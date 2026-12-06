@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-06T22:45:32.430Z",
+  "gegenereerdOp": "2026-12-06T23:00:43.952Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -17,13 +17,13 @@
       "uitgesteld": 0
     },
     "bewijsNieuw": 0,
-    "vergeten": 0,
-    "tekstenOpgeruimd": 0,
+    "vergeten": 7,
+    "tekstenOpgeruimd": 1,
     "tekstDekkingPct": 100,
-    "stukken": 956,
+    "stukken": 949,
     "bewijsStukken": 171,
-    "kandidaten": 140,
-    "metAnker": 139,
+    "kandidaten": 136,
+    "metAnker": 135,
     "zonderAnker": 1,
     "afgelast": 0,
     "dubbel": 1,
@@ -38,14 +38,14 @@
     },
     "rood": 6,
     "verhalen": {
-      "stukken": 1046,
-      "verhalen": 816,
+      "stukken": 1035,
+      "verhalen": 807,
       "metMeerStukken": 111,
       "bijgesneden": 0,
       "teGroot": 0,
       "aiGevraagd": 0,
       "aiBanden": 0,
-      "metRoute": 1,
+      "metRoute": 0,
       "nieuwRood": 0,
       "zonderDoel": 0,
       "routeRood": 3
@@ -281,19 +281,20 @@
       "key": "a:2e1852ae05",
       "soort": "agenda",
       "kop": "Kerststallen tentoonstelling",
-      "S": 0.22,
-      "Sa": 0.22,
+      "S": 0.24,
+      "Sa": 0.24,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
       "Kp": 0,
       "n": 2,
-      "dagen": 1,
+      "dagen": 2,
       "bronnen": 2,
       "ankers": [
         "kerststallenexpositi",
         "bonifatiuskerk",
         "ostzijd",
+        "centrum",
         "beluister",
         "ankleding"
       ],
@@ -318,56 +319,20 @@
       "key": "a:5fc1529ee0",
       "soort": "agenda",
       "kop": "Kerststallen tentoonstelling",
-      "S": 0.22,
-      "Sa": 0.22,
+      "S": 0.24,
+      "Sa": 0.24,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
       "Kp": 0,
       "n": 2,
-      "dagen": 1,
+      "dagen": 2,
       "bronnen": 2,
       "ankers": [
         "kerststallenexpositi",
         "bonifatiuskerk",
         "ostzijd",
-        "beluister",
-        "ankleding"
-      ],
-      "bewijs": [
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-12-04T23:00:00.000Z",
-          "c": 0.91,
-          "plek": "kop",
-          "titel": "Sint nog in het land, kerststallen al uitgestald in Bonifatiuskerk"
-        },
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-05T17:30:39.710Z",
-          "c": 0.41,
-          "plek": "tekst",
-          "titel": "Wintermarkt Kogerkerk"
-        }
-      ]
-    },
-    {
-      "key": "a:9b509e10b1",
-      "soort": "agenda",
-      "kop": "Kerststallen tentoonstelling",
-      "S": 0.22,
-      "Sa": 0.22,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0,
-      "Kp": 0,
-      "n": 2,
-      "dagen": 1,
-      "bronnen": 2,
-      "ankers": [
-        "kerststallenexpositi",
-        "bonifatiuskerk",
-        "ostzijd",
+        "centrum",
         "beluister",
         "ankleding"
       ],
@@ -765,6 +730,7 @@
         "opera",
         "house",
         "royal",
+        "fabriek",
         "damiano",
         "michieletto",
         "bizet",
@@ -776,7 +742,7 @@
         {
           "bron": "DeOrkaan",
           "datum": "2026-12-02T23:00:00.000Z",
-          "c": 0.45,
+          "c": 0.47,
           "plek": "tekst",
           "titel": "Waarheen: Sinterklaasmuseum, Tim Kroezen, kerstmarkt"
         }
@@ -859,7 +825,7 @@
         {
           "bron": "waarheen-deorkaan-agenda",
           "datum": "2026-11-29T21:30:43.091Z",
-          "c": 0.87,
+          "c": 0.91,
           "plek": "kop",
           "titel": "Excursie vaartocht ‘Trekvogels en Overwinteraars’"
         }
@@ -1158,73 +1124,6 @@
       ]
     },
     {
-      "key": "a:614b41100d",
-      "soort": "agenda",
-      "kop": "2de Kans Kunst",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "kunst"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:54b8e151c4",
-      "soort": "agenda",
-      "kop": "Hans van de Stadt verkoopt",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "stadt",
-        "verkopt",
-        "kankerbestrijding"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:00513ed5b7",
-      "soort": "agenda",
-      "kop": "Show Yours Skills",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "hiphop",
-        "zantj",
-        "shadowfac",
-        "studio",
-        "verdieping",
-        "muziekfanat",
-        "connectie",
-        "crowd",
-        "your",
-        "skil",
-        "show",
-        "formul"
-      ],
-      "bewijs": []
-    },
-    {
       "key": "a:3542317e51",
       "soort": "agenda",
       "kop": "De Fabriek: Amélie - 25th Anniversary -",
@@ -1240,6 +1139,7 @@
       "ankers": [
         "anniversary",
         "ameli",
+        "fabriek",
         "poulain",
         "parijs",
         "montmartr"
@@ -1343,6 +1243,101 @@
         "koren"
       ],
       "bewijs": []
+    },
+    {
+      "key": "a:539791053e",
+      "soort": "agenda",
+      "kop": "Informatieavond energie en salderingsregeling",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "salderingsregeling",
+        "energi",
+        "informatieavond",
+        "koperati",
+        "saldering",
+        "thuisbatterij",
+        "energiecontract",
+        "betalbarheid"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "a:a25fd07028",
+      "soort": "agenda",
+      "kop": "De Fabriek: Whispers in May",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "whisper",
+        "fabriek",
+        "qihuo",
+        "chines",
+        "gerlinda",
+        "heyweg"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "a:f9bd729761",
+      "soort": "agenda",
+      "kop": "Jaap Schipperlezing in de Bullekerk",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0.23,
+      "Kp": 0.23,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "schipperlezing",
+        "bullekerk",
+        "inscap",
+        "stornebrink",
+        "willi",
+        "leontin",
+        "reinier",
+        "demeijer",
+        "studio"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "a:9809f19eff",
+      "soort": "agenda",
+      "kop": "Zaanlinq Kerstbijeenkomst",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "zanlinq",
+        "kerstbijenkomst",
+        "italians",
+        "gregory"
+      ],
+      "bewijs": []
     }
   ],
   "formule": {
@@ -1390,208 +1385,6 @@
     "aiPerVerzoek": 6
   },
   "dagen": {
-    "2026-11-23": {
-      "a:adb796eec6": {
-        "kop": "Sluiting woning Nienke van Hichtumstraat 4 te Zaandam",
-        "S": 0.34,
-        "route": "aanhoudend",
-        "K": 0.55,
-        "n": 2,
-        "bronnen": 2
-      },
-      "a:a7d8a22d6c": {
-        "kop": "WC-Symposium",
-        "S": 0.28,
-        "route": "aanhoudend",
-        "K": 0.68,
-        "n": 1,
-        "bronnen": 1
-      },
-      "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/77d8b591-f9c6-4a97-b8e1-8139c57042a4": {
-        "kop": "Aanvullende vragen nieuwe ov-abonnementenstructuur",
-        "S": 0.19,
-        "route": "aanhoudend",
-        "K": 0.68,
-        "n": 2,
-        "bronnen": 2
-      },
-      "n:https://www.stroomstoringkaart.nl/storing/2026/broek-in-waterland-2026-11-23-9db834": {
-        "kop": "Stroomstoring in Broek in Waterland",
-        "S": 0.19,
-        "route": "aanhoudend",
-        "K": 0.68,
-        "n": 1,
-        "bronnen": 1
-      },
-      "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-11-21-1011e7": {
-        "kop": "Stroomstoring in Zaandam",
-        "S": 0.1,
-        "route": "aanhoudend",
-        "K": 0.58,
-        "n": 2,
-        "bronnen": 1
-      },
-      "a:504e7d4e30": {
-        "kop": "Jay Jay’s Border Jazzmen",
-        "S": 0.1,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:aea0d9f918": {
-        "kop": "Last onder bestuursdwang sluiting bedrijfspand Rak 39 te Westzaan",
-        "S": 0.09,
-        "route": "aanhoudend",
-        "K": 0.16,
-        "n": 4,
-        "bronnen": 1
-      },
-      "n:https://www.stroomstoringkaart.nl/storing/2026/volendam-2026-11-22-356069": {
-        "kop": "Stroomstoring in Volendam",
-        "S": 0.08,
-        "route": "aanhoudend",
-        "K": 0.7,
-        "n": 1,
-        "bronnen": 1
-      },
-      "n:https://www.stroomstoringkaart.nl/storing/2026/krommenie-2026-11-23-1a1a64": {
-        "kop": "Stroomstoring in Krommenie en Uitgeest",
-        "S": 0.08,
-        "route": "aanhoudend",
-        "K": 0.62,
-        "n": 2,
-        "bronnen": 2
-      },
-      "a:ced2c284f8": {
-        "kop": "Zaanstad Beraad Raadzaal",
-        "S": 0.05,
-        "route": "aanhoudend",
-        "K": 0.16,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:ce4ae67b87": {
-        "kop": "Maling Academie Najaar 2026 - Schrijf u in!!",
-        "S": 0.04,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:4b9ea65ea4": {
-        "kop": "Maling Academie Najaar 2026 - Schrijf u in!!",
-        "S": 0.04,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:022a912b1c": {
-        "kop": "Margriet Eshuijs Popkoor",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:8154ec62c3": {
-        "kop": "Panelgesprek: Het thema van OTW 2026 is : Allemaal in actie – Met mannen en jongens tegen geweld.",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:59c7d5db97": {
-        "kop": "Bijeenkomst 'Samenleven met ratten' Dierenbescherming",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:876bc64aab": {
-        "kop": "Inspiratiesessie Zaans Preventiemodel (ZPM)",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:f14947adc5": {
-        "kop": "Opening Virtueel TIJDmuseum",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:0074fed529": {
-        "kop": "Workshop: Participatie bij opvanglocaties en Hoe ga je om met emoties bij participatie",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:a3ff11919d": {
-        "kop": "Symposium: Een stabielere samenleving begint thuis",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:fc98137cc9": {
-        "kop": "Technische briefing Variantenstudie N203",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:0a443011d0": {
-        "kop": "Raadsvergadering",
-        "S": 0,
-        "route": "geen",
-        "K": 0.15,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:93b5ea70bf": {
-        "kop": "Mini-conferentie Nieuwe Normen, Oude Inzichten",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Nachtelijke_werkzaamheden_N205_voor_proef_met_busvervoer": {
-        "kop": "Nachtelijke werkzaamheden N205 voor proef met busvervoer",
-        "S": 0,
-        "route": "geen",
-        "K": 0.41,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://www.stroomstoringkaart.nl/storing/2026/oosthuizen-2026-11-23-b3d10b": {
-        "kop": "Stroomstoring in Oosthuizen",
-        "S": 0,
-        "route": "geen",
-        "K": 0.56,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://www.stroomstoringkaart.nl/storing/2026/zaandijk-2026-11-23-33064a": {
-        "kop": "Stroomstoring in Zaandijk",
-        "S": 0,
-        "route": "geen",
-        "K": 0.61,
-        "n": 0,
-        "bronnen": 0
-      }
-    },
     "2026-11-24": {
       "n:https://www.stroomstoringkaart.nl/storing/2026/wormer-2026-11-24-54437e": {
         "kop": "Stroomstoring in Wormer",
@@ -4212,6 +4005,208 @@
       "a:63e449f881": {
         "kop": "Hembrug bij Nacht",
         "S": 0.08,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      }
+    },
+    "2026-12-07": {
+      "a:053eab63f6": {
+        "kop": "Regioraad",
+        "S": 0.41,
+        "route": "aanhoudend",
+        "K": 0.47,
+        "n": 8,
+        "bronnen": 3
+      },
+      "a:f22da64e99": {
+        "kop": "Zaanse Big Band aan de haven",
+        "S": 0.38,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 6,
+        "bronnen": 1
+      },
+      "a:3fe418a988": {
+        "kop": "Winter-Lichtjes-Wandeling",
+        "S": 0.3,
+        "route": "aanhoudend",
+        "K": 0.48,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:e694b9a1f5": {
+        "kop": "Sluiting woning i.v.m. overtreding Opiumwet Parkrijklaan 101 te Assendelft",
+        "S": 0.26,
+        "route": "aanhoudend",
+        "K": 0.44,
+        "n": 2,
+        "bronnen": 2
+      },
+      "a:3a12629beb": {
+        "kop": "Kerstbuffet United We Shine",
+        "S": 0.25,
+        "route": "aanhoudend",
+        "K": 0.02,
+        "n": 3,
+        "bronnen": 2
+      },
+      "a:2e1852ae05": {
+        "kop": "Kerststallen tentoonstelling",
+        "S": 0.24,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 2,
+        "bronnen": 2
+      },
+      "a:5fc1529ee0": {
+        "kop": "Kerststallen tentoonstelling",
+        "S": 0.24,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 2,
+        "bronnen": 2
+      },
+      "a:1e60368618": {
+        "kop": "United We Shine",
+        "S": 0.21,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 2,
+        "bronnen": 1
+      },
+      "a:191700252a": {
+        "kop": "Hollands Kerstfeest aan de haven",
+        "S": 0.2,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 2,
+        "bronnen": 1
+      },
+      "a:1b59958d5a": {
+        "kop": "Amsterdam op stap",
+        "S": 0.19,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 2,
+        "bronnen": 1
+      },
+      "a:4b8c6e37fd": {
+        "kop": "SINT in WORMER",
+        "S": 0.17,
+        "route": "aanhoudend",
+        "K": 0.23,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:337e50fe32": {
+        "kop": "The Best of Sven en Matthijs",
+        "S": 0.16,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 2,
+        "bronnen": 1
+      },
+      "a:f36dc4fe9d": {
+        "kop": "ZaanFolk Sessie",
+        "S": 0.12,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:3975eaf271": {
+        "kop": "Bel Canto",
+        "S": 0.11,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 3,
+        "bronnen": 1
+      },
+      "a:a79a7b7685": {
+        "kop": "Boekpresentatie Bert Koene",
+        "S": 0.1,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:875c359ece": {
+        "kop": "Zaans Interkerkelijk Mannenkoor Kerstconcert",
+        "S": 0.1,
+        "route": "aanhoudend",
+        "K": 0.08,
+        "n": 2,
+        "bronnen": 1
+      },
+      "a:0ef10919a1": {
+        "kop": "Kerstmarkt Torenerf",
+        "S": 0.1,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:9717cd0b6b": {
+        "kop": "De Fabriek: Royal Opera House 26/27 Carmen",
+        "S": 0.09,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:04822ca725": {
+        "kop": "Jaap Schipperlezing | De winnaars van de Jonge Maaskantprijs 2026!",
+        "S": 0.08,
+        "route": "aanhoudend",
+        "K": 0.14,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:bd1dee4d0f": {
+        "kop": "Jaap Boots – Montagnes-sur-Mer",
+        "S": 0.08,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:567263ea05": {
+        "kop": "Winterse vaartocht door het Wormer- en Jisperveld",
+        "S": 0.08,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:63e449f881": {
+        "kop": "Hembrug bij Nacht",
+        "S": 0.07,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:836a51f23d": {
+        "kop": "Hete Kerst in The Creative Factory",
+        "S": 0.07,
+        "route": "aanhoudend",
+        "K": 0.15,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:013c8c7800": {
+        "kop": "Winter bij de Poelboerderij",
+        "S": 0.07,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:3773e103de": {
+        "kop": "Rondleiding over het Hembrugterrein",
+        "S": 0.07,
         "route": "aanhoudend",
         "K": 0,
         "n": 1,
