@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-06T09:15:31.210Z",
+  "gegenereerdOp": "2026-12-06T09:30:45.474Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -22,8 +22,8 @@
     "tekstDekkingPct": 100,
     "stukken": 949,
     "bewijsStukken": 168,
-    "kandidaten": 151,
-    "metAnker": 150,
+    "kandidaten": 150,
+    "metAnker": 149,
     "zonderAnker": 1,
     "afgelast": 0,
     "dubbel": 1,
@@ -336,8 +336,8 @@
       "key": "a:9b509e10b1",
       "soort": "agenda",
       "kop": "Kerststallen tentoonstelling",
-      "S": 0.26,
-      "Sa": 0.26,
+      "S": 0.25,
+      "Sa": 0.25,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
@@ -1056,41 +1056,6 @@
       ]
     },
     {
-      "key": "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/d1430b3a-769e-4d35-987b-1393371007fa",
-      "soort": "nieuws",
-      "kop": "Metrostoring 2 oktober 2026",
-      "S": 0.05,
-      "Sa": 0.05,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.7,
-      "Kp": 0.5,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "metrostoring",
-        "koyuncu",
-        "oplegnotiti",
-        "amsterdammer",
-        "dfunction",
-        "vragensteller",
-        "belkasmi",
-        "betrouwbar",
-        "uitgeval",
-        "basisvorziening"
-      ],
-      "bewijs": [
-        {
-          "bron": "vervoerregio-overzichten",
-          "datum": "2026-11-12T23:00:00.000Z",
-          "c": 0.68,
-          "plek": "intro",
-          "titel": "Proefweekend nieuw metronetwerk en onveiligheid Van der Madeweg"
-        }
-      ]
-    },
-    {
       "key": "a:860bf35798",
       "soort": "agenda",
       "kop": "Tegen verkeersbesluit 10407261 plaatsen laadpaal locatie Saendelverlaan Assendelft",
@@ -1363,6 +1328,31 @@
         "hendrix",
         "orgel",
         "trio"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "a:652bef4b7c",
+      "soort": "agenda",
+      "kop": "Kerstmarkt Krommenie",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "kerstmarkt",
+        "snuister",
+        "kerstgevoel",
+        "cadeaus",
+        "proev",
+        "herlijk",
+        "lekkernij",
+        "harte"
       ],
       "bewijs": []
     }
