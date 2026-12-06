@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-06T09:45:27.657Z",
+  "gegenereerdOp": "2026-12-06T10:00:44.730Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -432,6 +432,122 @@
     }
   ],
   "berichten": [
+    {
+      "id": "940917f27c-v1",
+      "groepId": "940917f27c",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/waarheen-kerst-special-december-2026/",
+      "kop": "Waarheen ‘Kerst Special’: December 2026",
+      "tekst": null,
+      "rubriek": "CUL",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-05T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 887,
+      "afgekapt": true,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-12-06T10:00:44.730Z",
+      "gecontroleerdOp": "2026-12-06T10:00:44.730Z",
+      "bronTitel": "Waarheen ‘Kerst Special’: December 2026",
+      "bronLengte": 5997,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true,
+      "agendapunten": [
+        {
+          "titel": "Kerstmarkt Krommenie",
+          "dag": "2026-12-06",
+          "start": "2026-12-06T10:00:00.000Z",
+          "eind": null,
+          "plaats": "centrum van Krommenie",
+          "zekerheid": "afgeleid"
+        },
+        {
+          "titel": "Kerststallententoonstelling in Krommenie",
+          "dag": "2026-12-06",
+          "start": "2026-12-06T12:30:00.000Z",
+          "eind": null,
+          "plaats": "St. Petrus-kerk in Krommenie",
+          "zekerheid": "afgeleid"
+        },
+        {
+          "titel": "Kerstmarkt Torenerf",
+          "dag": "2026-12-09",
+          "start": "2026-12-09T13:00:00.000Z",
+          "eind": "2026-12-09T15:00:00.000Z",
+          "plaats": "Atrium van Torenerf aan de Prins van Oranjestraat in Wormer",
+          "zekerheid": "afgeleid"
+        },
+        {
+          "titel": "Levende Advent in Zaandam",
+          "dag": "2026-12-10",
+          "start": "2026-12-10T13:00:00.000Z",
+          "eind": null,
+          "plaats": "huiskamer van Iris en Eric in de Botenmakersstraat 60, Zaandam",
+          "zekerheid": "afgeleid"
+        },
+        {
+          "titel": "Lichtjesfeest Rooswijk",
+          "dag": "2026-12-11",
+          "start": "2026-12-11T17:15:00.000Z",
+          "eind": null,
+          "plaats": "Rooswijkplein in Zaandijk",
+          "zekerheid": "afgeleid"
+        },
+        {
+          "titel": "Wintermarkt in Dickens Stijl",
+          "dag": "2026-12-11",
+          "start": "2026-12-11T15:00:00.000Z",
+          "eind": "2026-12-11T19:00:00.000Z",
+          "plaats": "Bullekerk",
+          "zekerheid": "afgeleid"
+        },
+        {
+          "titel": "Carols from Scratch",
+          "dag": "2026-12-12",
+          "start": "2026-12-12T08:30:00.000Z",
+          "eind": null,
+          "plaats": "Vinkenstraat 34 te Zaandam",
+          "zekerheid": "afgeleid"
+        },
+        {
+          "titel": "Volkskerstzang",
+          "dag": "2026-12-12",
+          "start": "2026-12-12T18:45:00.000Z",
+          "eind": null,
+          "plaats": "Sint-Bonifatiuskerk in Zaandam",
+          "zekerheid": "afgeleid"
+        }
+      ],
+      "agendapuntenBron": "ai",
+      "agendaIds": [
+        "652bef4b7c",
+        "c9d4267bc6",
+        "0ef10919a1",
+        "2fb42b3db7",
+        "d24d5e2540",
+        "3a3a691eda",
+        "417db9763b",
+        "2b7d79b966"
+      ]
+    },
     {
       "id": "0e8c49fccb-v1",
       "groepId": "0e8c49fccb",
