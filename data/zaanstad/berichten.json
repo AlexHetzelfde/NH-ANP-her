@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-06T10:45:32.545Z",
+  "gegenereerdOp": "2026-12-06T11:00:44.341Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -432,6 +432,45 @@
     }
   ],
   "berichten": [
+    {
+      "id": "8fb4ba3460-v1",
+      "groepId": "8fb4ba3460",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/fototijdreis-tolstoistraat-zaandam/",
+      "kop": "Fototijdreis: Tolstoistraat Zaandam",
+      "tekst": null,
+      "rubriek": "CUL",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-05T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 602,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-12-06T11:00:44.341Z",
+      "gecontroleerdOp": "2026-12-06T11:00:44.341Z",
+      "bronTitel": "Fototijdreis: Tolstoistraat Zaandam",
+      "bronLengte": 3699,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true
+    },
     {
       "id": "940917f27c-v1",
       "groepId": "940917f27c",
