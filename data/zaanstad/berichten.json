@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-06T06:15:34.006Z",
+  "gegenereerdOp": "2026-12-06T06:30:40.274Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -432,6 +432,45 @@
     }
   ],
   "berichten": [
+    {
+      "id": "c3b0c7f282-v1",
+      "groepId": "c3b0c7f282",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/zcfc-vecht-zich-naar-cruciale-driepunter-tegen-purmerland-%e2%9a%bd%ef%b8%8f%f0%9f%8e%a5/",
+      "kop": "ZCFC vecht zich naar cruciale driepunter tegen Purmerland ⚽️ 🎥",
+      "tekst": null,
+      "rubriek": "SPO",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-04T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 452,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-12-06T06:30:40.274Z",
+      "gecontroleerdOp": "2026-12-06T06:30:40.274Z",
+      "bronTitel": "ZCFC vecht zich naar cruciale driepunter tegen Purmerland ⚽️ 🎥",
+      "bronLengte": 2820,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": false
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true
+    },
     {
       "id": "765ec098d6-v1",
       "groepId": "765ec098d6",
