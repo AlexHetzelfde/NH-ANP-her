@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-07T08:45:31.105Z",
+  "gegenereerdOp": "2026-12-07T09:00:48.825Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -432,6 +432,36 @@
     }
   ],
   "berichten": [
+    {
+      "id": "4e35ff5d06-v1",
+      "groepId": "4e35ff5d06",
+      "versie": 1,
+      "url": "https://www.stroomstoringkaart.nl/storing/2026/monnickendam-2026-12-07-374ddb",
+      "kop": "Stroomstoring in Monnickendam",
+      "tekst": null,
+      "rubriek": "112",
+      "tagBron": "bron",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-07T08:12:00.000Z",
+      "heeftTijd": true,
+      "woorden": 47,
+      "afgekapt": false,
+      "bronId": "stroomstoringkaart",
+      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
+      "ai": false,
+      "controle": "geen-ai",
+      "eerstGezienOp": "2026-12-07T09:00:48.825Z",
+      "gecontroleerdOp": "2026-12-07T09:00:48.825Z",
+      "bronTitel": "Stroomstoring in Monnickendam",
+      "bronLengte": 338,
+      "huishoudens": 50,
+      "ernst": {
+        "huishoudens": 50,
+        "piek": 200,
+        "percentage": 25
+      }
+    },
     {
       "id": "6814016ede-v1",
       "groepId": "6814016ede",
@@ -14117,48 +14147,6 @@
       "checklistBron": "ai",
       "analyse": true,
       "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "55e572924a-v1",
-      "groepId": "55e572924a",
-      "versie": 1,
-      "url": "https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Nachtelijke_werkzaamheden_N205_voor_proef_met_busvervoer",
-      "kop": "Nachtelijke werkzaamheden aan N205 voor proef met busvervoer in december",
-      "tekst": null,
-      "rubriek": "PRV",
-      "tagBron": "ai",
-      "herkomst": "officieel",
-      "prio": 3,
-      "tijd": "2026-11-23T08:45:41.000Z",
-      "heeftTijd": true,
-      "woorden": 311,
-      "afgekapt": false,
-      "bronId": "nh-actueel",
-      "bronNaam": "Provincie Noord-Holland — Actueel",
-      "ai": true,
-      "controle": "cijfers-ok",
-      "eerstGezienOp": "2026-11-23T08:00:45.795Z",
-      "gecontroleerdOp": "2026-11-23T08:00:45.795Z",
-      "bronTitel": "Nachtelijke werkzaamheden N205 voor proef met busvervoer",
-      "bronLengte": 1974,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": false
-      },
-      "checklistBron": "ai",
-      "persType": {
-        "soort": "gepland",
-        "zin": "Van maandag 7 december tot en met donderdag 10 december wordt er gewerkt aan de N205 ter hoogte van de tankstations Esso."
-      },
       "tagVersie": 2
     }
   ]
