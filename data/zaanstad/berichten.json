@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-07T08:15:31.836Z",
+  "gegenereerdOp": "2026-12-07T08:30:40.912Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -495,6 +495,95 @@
       "tagVersie": 2
     },
     {
+      "id": "de3c17c834-v1",
+      "groepId": "de3c17c834",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/zaans-voor-t-hekje-ayasofia-moskee-woningsluiting-parkrijklaan/",
+      "kop": "Zaans voor ’t hekje: Ayasofia-moskee & woningsluiting Parkrijklaan",
+      "tekst": null,
+      "rubriek": "REC",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-06T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 736,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-12-07T08:30:40.912Z",
+      "gecontroleerdOp": "2026-12-07T08:30:40.912Z",
+      "bronTitel": "Zaans voor ’t hekje: Ayasofia-moskee & woningsluiting Parkrijklaan",
+      "bronLengte": 4703,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true,
+      "agendapunten": [
+        {
+          "titel": "Zitting politierechter Haarlem: poging zware mishandeling en bedreiging",
+          "dag": "2026-12-08",
+          "start": null,
+          "eind": null,
+          "plaats": "Haarlem",
+          "zekerheid": "afgeleid"
+        },
+        {
+          "titel": "Zitting politierechter Haarlem: rijden zonder rijbewijs",
+          "dag": "2026-12-10",
+          "start": null,
+          "eind": null,
+          "plaats": "Haarlem",
+          "zekerheid": "afgeleid"
+        },
+        {
+          "titel": "Zitting politierechter Alkmaar: dierenverwaarlozing katten en kittens",
+          "dag": "2026-12-09",
+          "start": null,
+          "eind": null,
+          "plaats": "Alkmaar",
+          "zekerheid": "afgeleid"
+        },
+        {
+          "titel": "Zitting politierechter Alkmaar: rijden zonder rijbewijs",
+          "dag": "2026-12-11",
+          "start": null,
+          "eind": null,
+          "plaats": "Alkmaar",
+          "zekerheid": "afgeleid"
+        },
+        {
+          "titel": "Zitting bestuursrechter Haarlem: bedrijf met onjuiste vergunning",
+          "dag": "2026-12-10",
+          "start": null,
+          "eind": null,
+          "plaats": "Haarlem",
+          "zekerheid": "afgeleid"
+        }
+      ],
+      "agendapuntenBron": "ai",
+      "agendaIds": [
+        "fe1e41d5ed",
+        "5852174cf8",
+        "ccfdb0439a",
+        "0bb33e68fd",
+        "e887c390fe"
+      ]
+    },
+    {
       "id": "cf0f09aa9e-v1",
       "groepId": "cf0f09aa9e",
       "versie": 1,
@@ -533,44 +622,6 @@
       "analyse": true,
       "alleenAgenda": true,
       "tagVersie": 2
-    },
-    {
-      "id": "ebfb0add7b-v1",
-      "groepId": "ebfb0add7b",
-      "versie": 1,
-      "url": "https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-12-06-027dfc",
-      "kop": "Stroomstoring in Zaandam",
-      "tekst": null,
-      "rubriek": "112",
-      "tagBron": "bron",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-12-06T21:34:00.000Z",
-      "heeftTijd": true,
-      "woorden": 48,
-      "afgekapt": false,
-      "bronId": "stroomstoringkaart",
-      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
-      "ai": false,
-      "controle": "geen-ai",
-      "eerstGezienOp": "2026-12-06T22:00:51.162Z",
-      "gecontroleerdOp": "2026-12-07T07:30:39.929Z",
-      "bronTitel": "Stroomstoring in Zaandam",
-      "bronLengte": 344,
-      "huishoudens": 200,
-      "ernst": {
-        "huishoudens": 200,
-        "piek": 200,
-        "percentage": 100
-      },
-      "tagVersie": 2,
-      "rood": {
-        "sinds": "2026-12-06T22:00:51.162Z",
-        "score": 1,
-        "route": "stroom-ernst",
-        "reden": "Stroomstoring in Zaanstreek-Waterland: 200 huishoudens, 100% van de grootste storing (200)",
-        "label": "stroomstoring"
-      }
     },
     {
       "id": "c3b0c7f282-v2",
@@ -632,7 +683,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-07T06:30:39.391Z",
-      "gecontroleerdOp": "2026-12-07T06:30:39.391Z",
+      "gecontroleerdOp": "2026-12-07T08:30:40.912Z",
       "bronTitel": "ADE dreunt na: Sona verkocht meer kaarten dan mocht",
       "bronLengte": 4062,
       "checklist": {
@@ -872,7 +923,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-06T10:00:44.730Z",
-      "gecontroleerdOp": "2026-12-07T06:30:39.391Z",
+      "gecontroleerdOp": "2026-12-07T08:30:40.912Z",
       "bronTitel": "Waarheen ‘Kerst Special’: December 2026",
       "bronLengte": 5997,
       "checklist": {

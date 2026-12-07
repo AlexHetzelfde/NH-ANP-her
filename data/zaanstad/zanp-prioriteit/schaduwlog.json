@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-07T08:15:31.836Z",
+  "gegenereerdOp": "2026-12-07T08:30:40.912Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -10,8 +10,8 @@
     "formule": "v4-22806000",
     "routes": "r1-d3346bca",
     "tekst": {
-      "werklijst": 0,
-      "lokaal": 0,
+      "werklijst": 1,
+      "lokaal": 1,
       "opgehaald": 0,
       "mislukt": 0,
       "uitgesteld": 0
@@ -20,10 +20,10 @@
     "vergeten": 0,
     "tekstenOpgeruimd": 0,
     "tekstDekkingPct": 100,
-    "stukken": 949,
+    "stukken": 950,
     "bewijsStukken": 171,
-    "kandidaten": 138,
-    "metAnker": 137,
+    "kandidaten": 137,
+    "metAnker": 136,
     "zonderAnker": 1,
     "afgelast": 0,
     "dubbel": 1,
@@ -38,8 +38,8 @@
     },
     "rood": 6,
     "verhalen": {
-      "stukken": 1040,
-      "verhalen": 811,
+      "stukken": 1041,
+      "verhalen": 810,
       "metMeerStukken": 111,
       "bijgesneden": 0,
       "teGroot": 0,
@@ -52,6 +52,49 @@
     }
   },
   "top": [
+    {
+      "key": "a:e694b9a1f5",
+      "soort": "agenda",
+      "kop": "Sluiting woning i.v.m. overtreding Opiumwet Parkrijklaan 101 te Assendelft",
+      "S": 0.49,
+      "Sa": 0.49,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.78,
+      "Kp": 0.49,
+      "n": 3,
+      "dagen": 3,
+      "bronnen": 2,
+      "ankers": [
+        "opiumwet",
+        "parkrijklan",
+        "sluiting",
+        "overtreding"
+      ],
+      "bewijs": [
+        {
+          "bron": "zaanstad-hoorzittingen",
+          "datum": "2026-11-10T10:00:56.746Z",
+          "c": 0.91,
+          "plek": "kop",
+          "titel": "Last onder bestuursdwang sluiting bedrijfspand Rak 39 te Westzaan"
+        },
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-12-06T23:00:00.000Z",
+          "c": 0.89,
+          "plek": "kop",
+          "titel": "Zaans voor ’t hekje: Ayasofia-moskee & woningsluiting Parkrijklaan"
+        },
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-12-01T23:00:00.000Z",
+          "c": 0.87,
+          "plek": "kop",
+          "titel": "14 miljoen pillen in Westzaanse loods: verhuurder vecht sluiting aan 📸 🎥"
+        }
+      ]
+    },
     {
       "key": "a:053eab63f6",
       "soort": "agenda",
@@ -170,6 +213,33 @@
       ]
     },
     {
+      "key": "a:07b798f88b",
+      "soort": "agenda",
+      "kop": "Omgevingsvergunning bouwen van een moskee locatie Paardebloemweg 21 te Zaandam",
+      "S": 0.3,
+      "Sa": 0.3,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.58,
+      "Kp": 0.25,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "pardebloemweg",
+        "moske"
+      ],
+      "bewijs": [
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-12-06T23:00:00.000Z",
+          "c": 0.89,
+          "plek": "kop",
+          "titel": "Zaans voor ’t hekje: Ayasofia-moskee & woningsluiting Parkrijklaan"
+        }
+      ]
+    },
+    {
       "key": "a:3fe418a988",
       "soort": "agenda",
       "kop": "Winter-Lichtjes-Wandeling",
@@ -199,47 +269,11 @@
       ]
     },
     {
-      "key": "a:e694b9a1f5",
-      "soort": "agenda",
-      "kop": "Sluiting woning i.v.m. overtreding Opiumwet Parkrijklaan 101 te Assendelft",
-      "S": 0.25,
-      "Sa": 0.25,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.44,
-      "Kp": 0.27,
-      "n": 2,
-      "dagen": 2,
-      "bronnen": 2,
-      "ankers": [
-        "opiumwet",
-        "parkrijklan",
-        "sluiting",
-        "overtreding"
-      ],
-      "bewijs": [
-        {
-          "bron": "zaanstad-hoorzittingen",
-          "datum": "2026-11-10T10:00:56.746Z",
-          "c": 0.91,
-          "plek": "kop",
-          "titel": "Last onder bestuursdwang sluiting bedrijfspand Rak 39 te Westzaan"
-        },
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-12-01T23:00:00.000Z",
-          "c": 0.87,
-          "plek": "kop",
-          "titel": "14 miljoen pillen in Westzaanse loods: verhuurder vecht sluiting aan 📸 🎥"
-        }
-      ]
-    },
-    {
       "key": "a:3a12629beb",
       "soort": "agenda",
       "kop": "Kerstbuffet United We Shine",
-      "S": 0.25,
-      "Sa": 0.25,
+      "S": 0.24,
+      "Sa": 0.24,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.02,
@@ -1314,27 +1348,6 @@
         "reinier",
         "demeijer",
         "studio"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:9809f19eff",
-      "soort": "agenda",
-      "kop": "Zaanlinq Kerstbijeenkomst",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "zanlinq",
-        "kerstbijenkomst",
-        "italians",
-        "gregory"
       ],
       "bewijs": []
     }
@@ -4011,6 +4024,14 @@
       }
     },
     "2026-12-07": {
+      "a:e694b9a1f5": {
+        "kop": "Sluiting woning i.v.m. overtreding Opiumwet Parkrijklaan 101 te Assendelft",
+        "S": 0.49,
+        "route": "aanhoudend",
+        "K": 0.78,
+        "n": 3,
+        "bronnen": 2
+      },
       "a:053eab63f6": {
         "kop": "Regioraad",
         "S": 0.41,
@@ -4035,13 +4056,13 @@
         "n": 1,
         "bronnen": 1
       },
-      "a:e694b9a1f5": {
-        "kop": "Sluiting woning i.v.m. overtreding Opiumwet Parkrijklaan 101 te Assendelft",
-        "S": 0.26,
+      "a:07b798f88b": {
+        "kop": "Omgevingsvergunning bouwen van een moskee locatie Paardebloemweg 21 te Zaandam",
+        "S": 0.3,
         "route": "aanhoudend",
-        "K": 0.44,
-        "n": 2,
-        "bronnen": 2
+        "K": 0.58,
+        "n": 1,
+        "bronnen": 1
       },
       "a:3a12629beb": {
         "kop": "Kerstbuffet United We Shine",
@@ -4197,14 +4218,6 @@
       },
       "a:013c8c7800": {
         "kop": "Winter bij de Poelboerderij",
-        "S": 0.07,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:3773e103de": {
-        "kop": "Rondleiding over het Hembrugterrein",
         "S": 0.07,
         "route": "aanhoudend",
         "K": 0,
