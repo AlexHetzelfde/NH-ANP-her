@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-07T14:45:32.606Z",
+  "gegenereerdOp": "2026-12-07T15:00:53.980Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -492,7 +492,7 @@
       "ai": false,
       "controle": "geen-ai",
       "eerstGezienOp": "2026-12-07T12:30:41.273Z",
-      "gecontroleerdOp": "2026-12-07T12:30:41.273Z",
+      "gecontroleerdOp": "2026-12-07T15:00:53.980Z",
       "bronTitel": "Stroomstoring in Zaandam",
       "bronLengte": 312,
       "huishoudens": 25,
@@ -593,8 +593,8 @@
       "url": "https://www.deorkaan.nl/cor-hottentot-ducktopia-dreigt-te-stoppen-we-worden-met-een-kluitje-in-het-riet-gestuurd/",
       "kop": "Cor Hottentot (Ducktopia) dreigt te stoppen: ‘We worden met een kluitje in het riet gestuurd’",
       "tekst": null,
-      "rubriek": "ALG",
-      "tagBron": "geen",
+      "rubriek": "GEM",
+      "tagBron": "ai",
       "herkomst": "signaal",
       "prio": 3,
       "tijd": "2026-12-06T23:00:00.000Z",
@@ -604,9 +604,9 @@
       "bronId": "DeOrkaan",
       "bronNaam": "De Orkaan",
       "ai": false,
-      "controle": "ai-fout",
+      "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-07T14:30:40.828Z",
-      "gecontroleerdOp": "2026-12-07T14:30:40.828Z",
+      "gecontroleerdOp": "2026-12-07T15:00:53.980Z",
       "bronTitel": "Cor Hottentot (Ducktopia) dreigt te stoppen: ‘We worden met een kluitje in het riet gestuurd’",
       "bronLengte": 2789,
       "checklist": {
@@ -614,16 +614,17 @@
         "evacuatieOfNlAlert": false,
         "gewondenOfDoden": false,
         "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": true,
+        "besluitMetGrootGevolg": false,
         "tijdkritisch": false,
         "betrokkenen": null,
         "geldbedragEuro": null,
         "banen": null,
         "inRegio": true
       },
-      "checklistBron": "patroon",
+      "checklistBron": "ai",
       "alleenAgenda": true,
-      "tagVersie": 2
+      "tagVersie": 2,
+      "analyse": true
     },
     {
       "id": "55dd63bb72-v1",
@@ -1238,7 +1239,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-06T16:30:35.998Z",
-      "gecontroleerdOp": "2026-12-07T12:30:41.273Z",
+      "gecontroleerdOp": "2026-12-07T15:00:53.980Z",
       "bronTitel": "Nachtelijke inbraak bij CIGO in Assendelft",
       "bronLengte": 1232,
       "checklist": {
