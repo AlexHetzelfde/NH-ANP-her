@@ -1,21 +1,79 @@
 {
-  "gegenereerdOp": "2026-12-07T00:15:35.024Z",
+  "gegenereerdOp": "2026-12-07T00:30:36.343Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 1035,
-    "verhalen": 807,
+    "stukken": 1036,
+    "verhalen": 808,
     "metMeerStukken": 111,
     "bijgesneden": 0,
     "teGroot": 0,
-    "aiGevraagd": 0,
-    "aiBanden": 0,
-    "metRoute": 0,
+    "aiGevraagd": 1,
+    "aiBanden": 1,
+    "metRoute": 1,
     "nieuwRood": 0,
     "zonderDoel": 0,
     "routeRood": 3
   },
   "verhalen": [
+    {
+      "id": "b:https://zaanstad.nieuws.nl/agenda/kerstconcert-harmonie-nuevo-op-vrijdag-18-december-in-koog",
+      "kop": "Kerstconcert Harmonie Nuevo op vrijdag 18 december in Koog",
+      "meting": {
+        "stukken": 3,
+        "media": 1,
+        "mediaStukken": 1,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 3,
+        "eerste": "2026-11-22T11:18:00.000Z",
+        "laatste": "2026-12-06T23:54:00.000Z"
+      },
+      "routes": [
+        {
+          "route": "vervolg",
+          "reden": "Vervolg: verhaal van 15 dagen met stukken op 3 dagen en een nieuw stuk",
+          "doel": null
+        }
+      ],
+      "leden": [
+        {
+          "k": "b:https://zaanstad.nieuws.nl/agenda/kerstconcert-harmonie-nuevo-op-vrijdag-18-december-in-koog",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-22T11:18:00.000Z",
+          "type": null,
+          "titel": "Kerstconcert Harmonie Nuevo op vrijdag 18 december in Koog"
+        },
+        {
+          "k": "a:46fc613378",
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-11-29T21:30:43.091Z",
+          "type": null,
+          "titel": "Kerstconcert in de Kogerkerk"
+        },
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/oostzaan-2026-12-04-98f34b",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-12-04T08:32:00.000Z",
+          "type": null,
+          "titel": "Stroomstoring in Oostzaan"
+        },
+        {
+          "k": "a:340ca139cc",
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-05T17:30:39.710Z",
+          "type": null,
+          "titel": "Wintermarkt Kogerkerk"
+        },
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/oostzaan-2026-12-07-baedb5",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-12-06T23:54:00.000Z",
+          "type": "incident",
+          "titel": "Stroomstoring in Oostzaan"
+        }
+      ]
+    },
     {
       "id": "n:https://www.deorkaan.nl/fietstunnel-skoon-bijna-open-verlengde-stellingweg-weekend-dicht/",
       "kop": "Fietstunnel Skoon bijna open, Verlengde Stellingweg weekend dicht",
@@ -1367,37 +1425,6 @@
           "datum": "2026-11-26T08:39:00.000Z",
           "type": null,
           "titel": "Edith en Roy uit Westzaan schrijven boek over hun plotseling overlede…"
-        }
-      ]
-    },
-    {
-      "id": "b:https://www.rodi.nl/zaanstad/nieuws/513485/aantal-ongelukken-neemt-toe-in-zaanstad-provincialeweg-drie-jaar-op-rij-plek-van-ongevallen-met-slachtoffers",
-      "kop": "Aantal ongelukken neemt toe in Zaanstad: Provincialeweg drie jaar op rij plek van ongevallen met slachtoffers",
-      "meting": {
-        "stukken": 2,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 1,
-        "eerste": "2026-11-24T14:09:00.000Z",
-        "laatste": "2026-11-24T14:30:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/513485/aantal-ongelukken-neemt-toe-in-zaanstad-provincialeweg-drie-jaar-op-rij-plek-van-ongevallen-met-slachtoffers",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-11-24T14:09:00.000Z",
-          "type": null,
-          "titel": "Aantal ongelukken neemt toe in Zaanstad: Provincialeweg drie jaar op…"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/vorig-jaar-in-zaanstad-64-meer-ongelukken-dan-in-2024",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-24T14:30:00.000Z",
-          "type": null,
-          "titel": "Vorig jaar in Zaanstad 64 meer ongelukken dan in 2024"
         }
       ]
     }
