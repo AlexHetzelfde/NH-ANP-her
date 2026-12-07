@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-07T09:15:29.413Z",
+  "gegenereerdOp": "2026-12-07T09:30:44.639Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -433,6 +433,106 @@
   ],
   "berichten": [
     {
+      "id": "bba18c423d-v1",
+      "groepId": "bba18c423d",
+      "versie": 1,
+      "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/De_weelde_van_Welgelegen_nieuw_boek_Paviljoen_Welgelegen",
+      "kop": "Nieuw boek verschijnt over geschiedenis van Paviljoen Welgelegen in Haarlem",
+      "tekst": null,
+      "rubriek": "CUL",
+      "tagBron": "ai",
+      "herkomst": "officieel",
+      "prio": 4,
+      "tijd": "2026-12-07T10:17:41.000Z",
+      "heeftTijd": true,
+      "woorden": 308,
+      "afgekapt": false,
+      "bronId": "nh-actueel",
+      "bronNaam": "Provincie Noord-Holland — Actueel",
+      "ai": true,
+      "controle": "cijfers-ok",
+      "eerstGezienOp": "2026-12-07T09:30:44.639Z",
+      "gecontroleerdOp": "2026-12-07T09:30:44.639Z",
+      "bronTitel": "De weelde van Welgelegen; nieuw boek Paviljoen Welgelegen",
+      "bronLengte": 2005,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": false
+      },
+      "checklistBron": "ai",
+      "persType": {
+        "soort": "overig"
+      }
+    },
+    {
+      "id": "8709817d90-v1",
+      "groepId": "8709817d90",
+      "versie": 1,
+      "url": "https://www.stroomstoringkaart.nl/storing/2026/volendam-2026-12-07-8c908e",
+      "kop": "Stroomstoring in Volendam",
+      "tekst": null,
+      "rubriek": "112",
+      "tagBron": "bron",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-07T09:31:04.722Z",
+      "heeftTijd": true,
+      "woorden": 16,
+      "afgekapt": false,
+      "bronId": "stroomstoringkaart",
+      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
+      "ai": false,
+      "controle": "geen-ai",
+      "eerstGezienOp": "2026-12-07T09:30:44.639Z",
+      "gecontroleerdOp": "2026-12-07T09:30:44.639Z",
+      "bronTitel": "Stroomstoring in Volendam",
+      "bronLengte": 130,
+      "huishoudens": 50,
+      "ernst": {
+        "huishoudens": 50,
+        "piek": 200,
+        "percentage": 25
+      }
+    },
+    {
+      "id": "fbce8a2c44-v1",
+      "groepId": "fbce8a2c44",
+      "versie": 1,
+      "url": "https://www.stroomstoringkaart.nl/storing/2026/koog-aan-de-zaan-2026-12-07-9f920f",
+      "kop": "Stroomstoring in Koog aan de Zaan",
+      "tekst": null,
+      "rubriek": "112",
+      "tagBron": "bron",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-07T08:13:00.000Z",
+      "heeftTijd": true,
+      "woorden": 50,
+      "afgekapt": false,
+      "bronId": "stroomstoringkaart",
+      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
+      "ai": false,
+      "controle": "geen-ai",
+      "eerstGezienOp": "2026-12-07T09:30:44.639Z",
+      "gecontroleerdOp": "2026-12-07T09:30:44.639Z",
+      "bronTitel": "Stroomstoring in Koog aan de Zaan",
+      "bronLengte": 345,
+      "huishoudens": 100,
+      "ernst": {
+        "huishoudens": 100,
+        "piek": 200,
+        "percentage": 50
+      }
+    },
+    {
       "id": "4e35ff5d06-v1",
       "groepId": "4e35ff5d06",
       "versie": 1,
@@ -460,37 +560,6 @@
         "huishoudens": 50,
         "piek": 200,
         "percentage": 25
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "6814016ede-v1",
-      "groepId": "6814016ede",
-      "versie": 1,
-      "url": "https://www.stroomstoringkaart.nl/storing/2026/volendam-2026-12-07-b0cd6f",
-      "kop": "Stroomstoring in Volendam",
-      "tekst": null,
-      "rubriek": "112",
-      "tagBron": "bron",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-12-07T07:38:00.000Z",
-      "heeftTijd": true,
-      "woorden": 48,
-      "afgekapt": false,
-      "bronId": "stroomstoringkaart",
-      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
-      "ai": false,
-      "controle": "geen-ai",
-      "eerstGezienOp": "2026-12-07T08:00:52.173Z",
-      "gecontroleerdOp": "2026-12-07T08:00:52.173Z",
-      "bronTitel": "Stroomstoring in Volendam",
-      "bronLengte": 358,
-      "huishoudens": 100,
-      "ernst": {
-        "huishoudens": 100,
-        "piek": 200,
-        "percentage": 50
       },
       "tagVersie": 2
     },
@@ -524,6 +593,140 @@
         "percentage": 13
       },
       "tagVersie": 2
+    },
+    {
+      "id": "4e79377f7a-v1",
+      "groepId": "4e79377f7a",
+      "versie": 1,
+      "url": "https://odnzkg.nl/nieuws/van-rioolslib-naar-stadionwarmte-achter-de-vergunning-van-een-duurzame-innovatie/",
+      "kop": "Omgevingsdienst verleent vergunning voor duurzame slibdrooginstallatie van HVC in Alkmaar",
+      "tekst": null,
+      "rubriek": "PRV",
+      "tagBron": "ai",
+      "herkomst": "officieel",
+      "prio": 3,
+      "tijd": "2026-12-07T07:20:02.000Z",
+      "heeftTijd": true,
+      "woorden": 780,
+      "afgekapt": false,
+      "bronId": "omgevingsdienstnoordzeekanaal",
+      "bronNaam": "Omgevingsdienst Noordzeekanaalgebied",
+      "ai": true,
+      "controle": "cijfers-ok",
+      "eerstGezienOp": "2026-12-07T09:30:44.639Z",
+      "gecontroleerdOp": "2026-12-07T09:30:44.639Z",
+      "bronTitel": "Van rioolslib naar stadionwarmte: achter de vergunning van een duurzame innovatie",
+      "bronLengte": 5556,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": false
+      },
+      "checklistBron": "ai",
+      "persType": {
+        "soort": "uitkomst",
+        "zin": "Voor deze installatie was een vergunning nodig van de Omgevingsdienst Noordzeekanaalgebied."
+      }
+    },
+    {
+      "id": "28f1672699-v1",
+      "groepId": "28f1672699",
+      "versie": 1,
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-567194.html",
+      "kop": "Omgevingsdienst ontvangt melding voor toepassen grond en baggerspecie bij Tulpstraat Wormerveer",
+      "tekst": null,
+      "rubriek": "GEM",
+      "tagBron": "ai",
+      "herkomst": "officieel",
+      "prio": 4,
+      "tijd": "2026-12-06T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 62,
+      "afgekapt": false,
+      "bronId": "bekendmakingen",
+      "bronNaam": "Officiële bekendmakingen — Zaanstad",
+      "ai": true,
+      "controle": "cijfers-ok",
+      "eerstGezienOp": "2026-12-07T09:30:44.639Z",
+      "gecontroleerdOp": "2026-12-07T09:30:44.639Z",
+      "bronTitel": "Melding toepassen grond en baggerspecie - Nabij Tulpstraat 21 Wormerveer , 18 meter richting zuidoosten",
+      "bronLengte": 470,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "persType": {
+        "soort": "overig"
+      }
+    },
+    {
+      "id": "268dbef542-v1",
+      "groepId": "268dbef542",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/polak-wil-burgemeester-oostzaan-blijven/",
+      "kop": "Polak wil burgemeester Oostzaan blijven 🎧",
+      "tekst": null,
+      "rubriek": "GEM",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-06T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 276,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-12-07T09:30:44.639Z",
+      "gecontroleerdOp": "2026-12-07T09:30:44.639Z",
+      "bronTitel": "Polak wil burgemeester Oostzaan blijven 🎧",
+      "bronLengte": 1781,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": true,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true,
+      "agendapunten": [
+        {
+          "titel": "De raad beslist formeel over de voordracht voor herbenoeming burgemeester",
+          "dag": "2026-12-10",
+          "start": null,
+          "eind": null,
+          "plaats": null,
+          "zekerheid": "afgeleid"
+        }
+      ],
+      "agendapuntenBron": "ai",
+      "agendaIds": [
+        "197be4d60f"
+      ]
     },
     {
       "id": "de3c17c834-v1",
@@ -635,7 +838,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-07T07:30:39.929Z",
-      "gecontroleerdOp": "2026-12-07T07:30:39.929Z",
+      "gecontroleerdOp": "2026-12-07T09:30:44.639Z",
       "bronTitel": "30 maanden cel voor seksueel misbruik tiener in Krommenie",
       "bronLengte": 3337,
       "checklist": {
@@ -795,7 +998,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-06T13:30:37.992Z",
-      "gecontroleerdOp": "2026-12-07T07:30:39.929Z",
+      "gecontroleerdOp": "2026-12-07T09:30:44.639Z",
       "bronTitel": "Kerst klinkt goed in Krommenie 📹",
       "bronLengte": 429,
       "checklist": {
@@ -835,7 +1038,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-06T13:00:53.443Z",
-      "gecontroleerdOp": "2026-12-07T07:30:39.929Z",
+      "gecontroleerdOp": "2026-12-07T09:30:44.639Z",
       "bronTitel": "Handhaving bij Camperplaats Wormerveer, maar waar moeten bewoners heen?",
       "bronLengte": 5996,
       "checklist": {
@@ -915,7 +1118,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-06T11:00:44.341Z",
-      "gecontroleerdOp": "2026-12-07T07:30:39.929Z",
+      "gecontroleerdOp": "2026-12-07T09:30:44.639Z",
       "bronTitel": "Fototijdreis: Tolstoistraat Zaandam",
       "bronLengte": 3699,
       "checklist": {
@@ -3327,7 +3530,7 @@
       ],
       "agendapuntenBron": "ai",
       "agendaIds": [
-        "6007af6bce"
+        "f54c5d6ca5"
       ],
       "tagVersie": 2
     },
@@ -11592,7 +11795,7 @@
       "analyse": true,
       "alleenAgenda": true,
       "agendaIds": [
-        "3a934eb6e8"
+        "ae4e72f89a"
       ],
       "tagVersie": 2
     },
