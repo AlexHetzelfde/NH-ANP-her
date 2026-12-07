@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-07T10:15:26.953Z",
+  "gegenereerdOp": "2026-12-07T10:30:39.623Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -433,6 +433,43 @@
   ],
   "berichten": [
     {
+      "id": "67e1064d57-v1",
+      "groepId": "67e1064d57",
+      "versie": 1,
+      "url": "https://www.stroomstoringkaart.nl/storing/2026/landsmeer-2026-12-07-1f37ad",
+      "kop": "Stroomstoring in Landsmeer",
+      "tekst": null,
+      "rubriek": "112",
+      "tagBron": "bron",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-07T10:30:43.837Z",
+      "heeftTijd": true,
+      "woorden": 16,
+      "afgekapt": false,
+      "bronId": "stroomstoringkaart",
+      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
+      "ai": false,
+      "controle": "geen-ai",
+      "eerstGezienOp": "2026-12-07T10:30:39.623Z",
+      "gecontroleerdOp": "2026-12-07T10:30:39.623Z",
+      "bronTitel": "Stroomstoring in Landsmeer",
+      "bronLengte": 132,
+      "huishoudens": 300,
+      "ernst": {
+        "huishoudens": 300,
+        "piek": 300,
+        "percentage": 100
+      },
+      "rood": {
+        "sinds": "2026-12-07T10:30:39.623Z",
+        "score": 1,
+        "route": "stroom-ernst",
+        "reden": "Stroomstoring in Zaanstreek-Waterland: 300 huishoudens, de grootste storing tot nu toe",
+        "label": "stroomstoring"
+      }
+    },
+    {
       "id": "bba18c423d-v1",
       "groepId": "bba18c423d",
       "versie": 1,
@@ -474,37 +511,6 @@
       "tagVersie": 2
     },
     {
-      "id": "8709817d90-v1",
-      "groepId": "8709817d90",
-      "versie": 1,
-      "url": "https://www.stroomstoringkaart.nl/storing/2026/volendam-2026-12-07-8c908e",
-      "kop": "Stroomstoring in Volendam",
-      "tekst": null,
-      "rubriek": "112",
-      "tagBron": "bron",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-12-07T09:31:04.722Z",
-      "heeftTijd": true,
-      "woorden": 16,
-      "afgekapt": false,
-      "bronId": "stroomstoringkaart",
-      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
-      "ai": false,
-      "controle": "geen-ai",
-      "eerstGezienOp": "2026-12-07T09:30:44.639Z",
-      "gecontroleerdOp": "2026-12-07T09:30:44.639Z",
-      "bronTitel": "Stroomstoring in Volendam",
-      "bronLengte": 130,
-      "huishoudens": 50,
-      "ernst": {
-        "huishoudens": 50,
-        "piek": 200,
-        "percentage": 25
-      },
-      "tagVersie": 2
-    },
-    {
       "id": "fbce8a2c44-v1",
       "groepId": "fbce8a2c44",
       "versie": 1,
@@ -530,8 +536,8 @@
       "huishoudens": 100,
       "ernst": {
         "huishoudens": 100,
-        "piek": 200,
-        "percentage": 50
+        "piek": 300,
+        "percentage": 33
       },
       "tagVersie": 2
     },
@@ -561,8 +567,8 @@
       "huishoudens": 50,
       "ernst": {
         "huishoudens": 50,
-        "piek": 200,
-        "percentage": 25
+        "piek": 300,
+        "percentage": 17
       },
       "tagVersie": 2
     },
@@ -586,14 +592,14 @@
       "ai": false,
       "controle": "geen-ai",
       "eerstGezienOp": "2026-12-07T08:00:52.173Z",
-      "gecontroleerdOp": "2026-12-07T08:00:52.173Z",
+      "gecontroleerdOp": "2026-12-07T10:30:39.623Z",
       "bronTitel": "Stroomstoring in Westbeemster",
       "bronLengte": 340,
       "huishoudens": 25,
       "ernst": {
         "huishoudens": 25,
-        "piek": 200,
-        "percentage": 13
+        "piek": 300,
+        "percentage": 8
       },
       "tagVersie": 2
     },
@@ -1015,7 +1021,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-06T16:30:35.998Z",
-      "gecontroleerdOp": "2026-12-07T08:00:52.173Z",
+      "gecontroleerdOp": "2026-12-07T10:30:39.623Z",
       "bronTitel": "Nachtelijke inbraak bij CIGO in Assendelft",
       "bronLengte": 1232,
       "checklist": {
@@ -1135,7 +1141,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-06T11:30:42.419Z",
-      "gecontroleerdOp": "2026-12-07T08:00:52.173Z",
+      "gecontroleerdOp": "2026-12-07T10:30:39.623Z",
       "bronTitel": "Zaanse Olifantenpaadjes XXXII: de Weer, Zaandam",
       "bronLengte": 1423,
       "checklist": {

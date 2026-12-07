@@ -1,16 +1,16 @@
 {
-  "gegenereerdOp": "2026-12-07T10:15:26.953Z",
+  "gegenereerdOp": "2026-12-07T10:30:39.623Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 1057,
+    "stukken": 1058,
     "verhalen": 820,
     "metMeerStukken": 114,
     "bijgesneden": 0,
     "teGroot": 0,
     "aiGevraagd": 0,
     "aiBanden": 0,
-    "metRoute": 3,
+    "metRoute": 4,
     "nieuwRood": 0,
     "zonderDoel": 0,
     "routeRood": 3
@@ -194,6 +194,50 @@
           "datum": "2026-12-06T23:54:00.000Z",
           "type": null,
           "titel": "Stroomstoring in Oostzaan"
+        }
+      ]
+    },
+    {
+      "id": "n:https://www.stroomstoringkaart.nl/storing/2026/landsmeer-2026-11-24-0a723a",
+      "kop": "Stroomstoring in Landsmeer",
+      "meting": {
+        "stukken": 3,
+        "media": 1,
+        "mediaStukken": 1,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 3,
+        "eerste": "2026-11-24T11:00:55.107Z",
+        "laatste": "2026-12-07T10:30:43.837Z"
+      },
+      "routes": [
+        {
+          "route": "vervolg",
+          "reden": "Vervolg: verhaal van 13 dagen met stukken op 3 dagen en een nieuw stuk",
+          "doel": null
+        }
+      ],
+      "leden": [
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/landsmeer-2026-11-24-0a723a",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-11-24T11:00:55.107Z",
+          "type": null,
+          "titel": "Stroomstoring in Landsmeer"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/identiteit-en-voorzieningen-centraal-in-verder-overleg-oostzaan-purmerend/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-25T23:00:00.000Z",
+          "type": null,
+          "titel": "Identiteit en voorzieningen centraal in verder overleg Oostzaan – Pur…"
+        },
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/landsmeer-2026-12-07-1f37ad",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-12-07T10:30:43.837Z",
+          "type": "incident",
+          "titel": "Stroomstoring in Landsmeer"
         }
       ]
     },
@@ -1434,37 +1478,6 @@
           "datum": "2026-11-19T15:00:00.000Z",
           "type": null,
           "titel": "Samenwerking om voorlezen verder te verspreiden"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.deorkaan.nl/technische-storing-107-onterechte-busbrugboetes/",
-      "kop": "Technische storing: 107 onterechte busbrugboetes",
-      "meting": {
-        "stukken": 2,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 2,
-        "eerste": "2026-11-23T23:00:00.000Z",
-        "laatste": "2026-11-24T15:26:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/technische-storing-107-onterechte-busbrugboetes/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-23T23:00:00.000Z",
-          "type": null,
-          "titel": "Technische storing: 107 onterechte busbrugboetes"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/513551/storing-zorgt-voor-107-onterechte-boetes-van-139-euro-op-busbrug-de-binding-in-zaanstad",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-11-24T15:26:00.000Z",
-          "type": null,
-          "titel": "Storing zorgt voor 107 onterechte boetes van 139 euro op busbrug De B…"
         }
       ]
     }
