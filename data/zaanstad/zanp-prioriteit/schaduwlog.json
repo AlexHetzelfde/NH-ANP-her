@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-07T22:00:47.164Z",
+  "gegenereerdOp": "2026-12-07T22:15:27.733Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -17,10 +17,10 @@
       "uitgesteld": 0
     },
     "bewijsNieuw": 0,
-    "vergeten": 0,
+    "vergeten": 1,
     "tekstenOpgeruimd": 0,
     "tekstDekkingPct": 100,
-    "stukken": 981,
+    "stukken": 980,
     "bewijsStukken": 180,
     "kandidaten": 143,
     "metAnker": 142,
@@ -38,9 +38,9 @@
     },
     "rood": 6,
     "verhalen": {
-      "stukken": 1074,
-      "verhalen": 825,
-      "metMeerStukken": 118,
+      "stukken": 1073,
+      "verhalen": 827,
+      "metMeerStukken": 120,
       "bijgesneden": 0,
       "teGroot": 0,
       "aiGevraagd": 0,
@@ -99,23 +99,31 @@
       "key": "a:053eab63f6",
       "soort": "agenda",
       "kop": "Regioraad",
-      "S": 0.38,
-      "Sa": 0.38,
+      "S": 0.44,
+      "Sa": 0.44,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.44,
       "Kp": 0.19,
-      "n": 8,
+      "n": 9,
       "dagen": 8,
       "bronnen": 3,
       "ankers": [
-        "regiorad"
+        "regiorad",
+        "inhoud"
       ],
       "bewijs": [
         {
+          "bron": "zaanstad-kalender",
+          "datum": "2026-12-01T13:27:31.030Z",
+          "c": 0.74,
+          "plek": "intro",
+          "titel": "Reces: Kerstreces tot en met 3 januari 2027"
+        },
+        {
           "bron": "vervoerregio-overzichten",
           "datum": "2026-11-08T23:00:00.000Z",
-          "c": 0.7,
+          "c": 0.69,
           "plek": "intro",
           "titel": "Flexibiliteit in begrotingsuitwerking voor OV en deelmobiliteit"
         },
@@ -139,13 +147,6 @@
           "c": 0.64,
           "plek": "intro",
           "titel": "Aanvullende vragen nieuwe ov-abonnementenstructuur"
-        },
-        {
-          "bron": "vervoerregio-overzichten",
-          "datum": "2026-11-29T23:00:00.000Z",
-          "c": 0.63,
-          "plek": "intro",
-          "titel": "Vervoerplan 2027 Amstelland-Meerlanden (voortgang uitbreiding bushalte Ouderkerk-West)"
         }
       ]
     },
@@ -4098,10 +4099,10 @@
       },
       "a:053eab63f6": {
         "kop": "Regioraad",
-        "S": 0.41,
+        "S": 0.44,
         "route": "aanhoudend",
-        "K": 0.47,
-        "n": 8,
+        "K": 0.44,
+        "n": 9,
         "bronnen": 3
       },
       "a:f22da64e99": {
