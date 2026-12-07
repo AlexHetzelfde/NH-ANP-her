@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-07T09:45:27.640Z",
+  "gegenereerdOp": "2026-12-07T10:00:49.024Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -638,6 +638,56 @@
         "zin": "Voor deze installatie was een vergunning nodig van de Omgevingsdienst Noordzeekanaalgebied."
       },
       "tagVersie": 2
+    },
+    {
+      "id": "86c62cf579-v1",
+      "groepId": "86c62cf579",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/sport-heerlijk-avondje-kvz-groen-geel-en-furore/",
+      "kop": "Sport: Heerlijk avondje KVZ, Groen Geel en Furore",
+      "tekst": null,
+      "rubriek": "SPO",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-06T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 680,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-12-07T10:00:49.024Z",
+      "gecontroleerdOp": "2026-12-07T10:00:49.024Z",
+      "bronTitel": "Sport: Heerlijk avondje KVZ, Groen Geel en Furore",
+      "bronLengte": 4124,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true,
+      "agendapunten": [
+        {
+          "titel": "Weerbaarheidscursus in tien lessen bij Judo Dojo Nishi",
+          "dag": "2027-01-09",
+          "start": null,
+          "eind": null,
+          "plaats": "Noorderven in Zaandam",
+          "zekerheid": "afgeleid"
+        }
+      ],
+      "agendapuntenBron": "ai"
     },
     {
       "id": "28f1672699-v1",
