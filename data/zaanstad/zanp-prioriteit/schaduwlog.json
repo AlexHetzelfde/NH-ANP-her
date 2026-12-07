@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-07T21:45:29.154Z",
+  "gegenereerdOp": "2026-12-07T22:00:47.164Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -22,8 +22,8 @@
     "tekstDekkingPct": 100,
     "stukken": 981,
     "bewijsStukken": 180,
-    "kandidaten": 144,
-    "metAnker": 143,
+    "kandidaten": 143,
+    "metAnker": 142,
     "zonderAnker": 1,
     "afgelast": 0,
     "dubbel": 0,
@@ -276,58 +276,11 @@
       ]
     },
     {
-      "key": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-12-07-083f26",
-      "soort": "nieuws",
-      "kop": "Stroomstoring in Zaandam",
-      "S": 0.32,
-      "Sa": 0.32,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.85,
-      "Kp": 0.71,
-      "n": 4,
-      "dagen": 4,
-      "bronnen": 1,
-      "ankers": [
-        "poelenburg"
-      ],
-      "bewijs": [
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-11-24T23:00:00.000Z",
-          "c": 0.75,
-          "plek": "intro",
-          "titel": "Help! Juf Rubia is haar ‘benen’ kwijt: brommer gestolen in Westerkoog"
-        },
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-11-17T23:00:00.000Z",
-          "c": 0.74,
-          "plek": "intro",
-          "titel": "Vanaf 13 december rijden sommige Zaanse bussen anders"
-        },
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-12-02T23:00:00.000Z",
-          "c": 0.72,
-          "plek": "intro",
-          "titel": "Pact: bijna helft controles Interventieteam gericht op glazenwassers"
-        },
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-11-18T23:00:00.000Z",
-          "c": 0.25,
-          "plek": "tekst",
-          "titel": "Streep door GTA VI en weer de pleintjes op: “Wij zetten de eerste stap”⚽️🎙"
-        }
-      ]
-    },
-    {
       "key": "a:07b798f88b",
       "soort": "agenda",
       "kop": "Omgevingsvergunning bouwen van een moskee locatie Paardebloemweg 21 te Zaandam",
-      "S": 0.29,
-      "Sa": 0.29,
+      "S": 0.28,
+      "Sa": 0.28,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.57,
@@ -1436,6 +1389,29 @@
         "thuisbatterij",
         "energiecontract",
         "betalbarheid"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "a:a25fd07028",
+      "soort": "agenda",
+      "kop": "De Fabriek: Whispers in May",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "whisper",
+        "fabriek",
+        "qihuo",
+        "chines",
+        "gerlinda",
+        "heyweg"
       ],
       "bewijs": []
     }
