@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-07T16:15:34.001Z",
+  "gegenereerdOp": "2026-12-07T16:30:41.337Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -554,6 +554,45 @@
         "zin": "Voor deze installatie was een vergunning nodig van de Omgevingsdienst Noordzeekanaalgebied."
       },
       "tagVersie": 2
+    },
+    {
+      "id": "c9afe1b99a-v1",
+      "groepId": "c9afe1b99a",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/ap-zaanse-bijstandsschandpaal-in-strijd-met-privacywet/",
+      "kop": "AP: Zaanse bijstandsschandpaal in strijd met privacywet",
+      "tekst": null,
+      "rubriek": "GEM",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-06T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 848,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-12-07T16:30:41.337Z",
+      "gecontroleerdOp": "2026-12-07T16:30:41.337Z",
+      "bronTitel": "AP: Zaanse bijstandsschandpaal in strijd met privacywet",
+      "bronLengte": 5473,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": 24,
+        "geldbedragEuro": 190000,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true
     },
     {
       "id": "0223f57536-v1",
