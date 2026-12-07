@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-07T16:00:51.979Z",
+  "gegenereerdOp": "2026-12-07T16:15:34.001Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -14516,51 +14516,6 @@
       "checklistBron": "ai",
       "analyse": true,
       "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "17fb5aa9f9-v1",
-      "groepId": "17fb5aa9f9",
-      "versie": 1,
-      "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/5a8422ec-6dec-4b3a-9e42-72664554b74b",
-      "kop": "Schriftelijke vragen: Artikel 51-vragen POV inzake Opname Jagersveld in de Gemeenschappelijke Regeling (GR) Twiske-Waterland (TW-WL)",
-      "tekst": null,
-      "rubriek": "GEM",
-      "tagBron": "bron",
-      "herkomst": "officieel",
-      "prio": 3,
-      "tijd": "2026-11-23T16:00:54.475Z",
-      "heeftTijd": true,
-      "woorden": 320,
-      "afgekapt": false,
-      "bronId": "zaanstad-schriftelijke-vragen",
-      "bronNaam": "Gemeente Zaanstad: schriftelijke vragen (iBabs)",
-      "ai": false,
-      "controle": "ai-fout",
-      "eerstGezienOp": "2026-11-23T16:00:51.998Z",
-      "gecontroleerdOp": "2026-11-23T16:00:51.998Z",
-      "bronTitel": "Schriftelijke vragen: Artikel 51-vragen POV inzake Opname Jagersveld in de Gemeenschappelijke Regeling (GR) Twiske-Waterland (TW-WL)",
-      "bronLengte": 2063,
-      "vraag": {
-        "status": "gesteld",
-        "nummer": "1040",
-        "onderwerp": "Artikel 51-vragen POV inzake Opname Jagersveld in de Gemeenschappelijke Regeling (GR) Twiske-Waterland (TW-WL)",
-        "datumVraag": "2026-11-23",
-        "datumAntwoord": null,
-        "verwachteAfdoening": null,
-        "raadsleden": [
-          "Barends, Menno",
-          "Velden, Perry van der"
-        ],
-        "steunfractieleden": [],
-        "partijen": [
-          "POV",
-          "PVV"
-        ],
-        "portefeuillehouders": [
-          "'t Veer, van J."
-        ]
-      },
       "tagVersie": 2
     }
   ]
