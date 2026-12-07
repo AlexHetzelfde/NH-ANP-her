@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-07T14:00:49.809Z",
+  "gegenereerdOp": "2026-12-07T14:15:32.524Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -739,7 +739,8 @@
       "agendaIds": [
         "ab6291533b",
         "e82459ac81"
-      ]
+      ],
+      "tagVersie": 2
     },
     {
       "id": "cb1d6f7db2-v1",
@@ -14644,46 +14645,6 @@
           "'t Veer, van J."
         ]
       },
-      "tagVersie": 2
-    },
-    {
-      "id": "994a69cffe-v2",
-      "groepId": "994a69cffe",
-      "versie": 2,
-      "url": "https://www.deorkaan.nl/drie-oostzaanse-wethouders-bij-radio-9/",
-      "kop": "Drie Oostzaanse wethouders bij Radio 9 📻",
-      "tekst": null,
-      "rubriek": "GEM",
-      "tagBron": "ai",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-23T14:00:56.794Z",
-      "heeftTijd": true,
-      "woorden": 113,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "analyse-ok",
-      "eerstGezienOp": "2026-11-23T14:00:56.794Z",
-      "gecontroleerdOp": "2026-11-24T08:00:45.814Z",
-      "bronTitel": "Drie Oostzaanse wethouders bij Radio 9 📻",
-      "bronLengte": 757,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "ai",
-      "analyse": true,
-      "alleenAgenda": true,
       "tagVersie": 2
     }
   ]
