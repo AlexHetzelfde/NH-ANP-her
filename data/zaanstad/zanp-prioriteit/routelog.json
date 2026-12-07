@@ -1,16 +1,16 @@
 {
-  "gegenereerdOp": "2026-12-07T11:45:29.179Z",
+  "gegenereerdOp": "2026-12-07T12:00:49.305Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 1061,
+    "stukken": 1063,
     "verhalen": 821,
-    "metMeerStukken": 115,
+    "metMeerStukken": 116,
     "bijgesneden": 0,
     "teGroot": 0,
-    "aiGevraagd": 0,
+    "aiGevraagd": 1,
     "aiBanden": 0,
-    "metRoute": 5,
+    "metRoute": 6,
     "nieuwRood": 0,
     "zonderDoel": 0,
     "routeRood": 3
@@ -233,6 +233,50 @@
       ]
     },
     {
+      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/2e99a57e-2808-4c25-9ea8-6baf3549a5f1",
+      "kop": "Motie verworpen: Focus op Fluxus bij bezuinigingen Kunst en Cultuur",
+      "meting": {
+        "stukken": 3,
+        "media": 1,
+        "mediaStukken": 1,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 3,
+        "eerste": "2026-11-10T23:08:49.684Z",
+        "laatste": "2026-12-07T11:50:00.000Z"
+      },
+      "routes": [
+        {
+          "route": "vervolg",
+          "reden": "Vervolg: verhaal van 27 dagen met stukken op 3 dagen en een nieuw stuk",
+          "doel": null
+        }
+      ],
+      "leden": [
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/2e99a57e-2808-4c25-9ea8-6baf3549a5f1",
+          "bron": "zaanstad-moties",
+          "datum": "2026-11-10T23:08:49.684Z",
+          "type": null,
+          "titel": "Motie verworpen: Focus op Fluxus bij bezuinigingen Kunst en Cultuur"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/34d3d30e-7411-4b88-891c-71b8d5415863",
+          "bron": "zaanstad-moties",
+          "datum": "2026-11-12T10:53:01.098Z",
+          "type": null,
+          "titel": "Motie verworpen: Focus op Fluxus bij bezuinigingen Kunst en Cultuur"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/fluxus-verandert-in-2027-in-cultuurbedrijf-zaanstad",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-07T11:50:00.000Z",
+          "type": null,
+          "titel": "FluXus verandert in 2027 in Cultuurbedrijf Zaanstad"
+        }
+      ]
+    },
+    {
       "id": "b:https://zaanstad.nieuws.nl/agenda/kerstconcert-harmonie-nuevo-op-vrijdag-18-december-in-koog",
       "kop": "Kerstconcert Harmonie Nuevo op vrijdag 18 december in Koog",
       "meting": {
@@ -329,7 +373,7 @@
           "k": "n:https://www.stroomstoringkaart.nl/storing/2026/landsmeer-2026-12-07-1f37ad",
           "bron": "stroomstoringkaart",
           "datum": "2026-12-07T10:30:43.837Z",
-          "type": "incident",
+          "type": null,
           "titel": "Stroomstoring in Landsmeer"
         }
       ]
@@ -1460,37 +1504,6 @@
           "datum": "2026-11-17T13:30:00.000Z",
           "type": null,
           "titel": "Politiewaarschuwing voor hondenbrokjes in Saendelft zorgt voor ongeru…"
-        }
-      ]
-    },
-    {
-      "id": "b:https://www.rodi.nl/zaanstad/nieuws/513084/counter-schenkt-vijftig-prentenboeken-aan-zaanse-gezinnen-voor-meer-leesplezier",
-      "kop": "Counter schenkt vijftig prentenboeken aan Zaanse gezinnen voor meer leesplezier",
-      "meting": {
-        "stukken": 2,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 1,
-        "eerste": "2026-11-19T11:51:00.000Z",
-        "laatste": "2026-11-19T15:00:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/513084/counter-schenkt-vijftig-prentenboeken-aan-zaanse-gezinnen-voor-meer-leesplezier",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-11-19T11:51:00.000Z",
-          "type": null,
-          "titel": "Counter schenkt vijftig prentenboeken aan Zaanse gezinnen voor meer l…"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/samenwerking-om-voorlezen-verder-te-verspreiden",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-19T15:00:00.000Z",
-          "type": null,
-          "titel": "Samenwerking om voorlezen verder te verspreiden"
         }
       ]
     }
