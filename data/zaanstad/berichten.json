@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-07T19:00:52.692Z",
+  "gegenereerdOp": "2026-12-07T19:33:53.827Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -433,6 +433,36 @@
   ],
   "berichten": [
     {
+      "id": "ea180fdc58-v1",
+      "groepId": "ea180fdc58",
+      "versie": 1,
+      "url": "https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-12-07-083f26",
+      "kop": "Stroomstoring in Zaandam",
+      "tekst": null,
+      "rubriek": "112",
+      "tagBron": "bron",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-07T18:58:00.000Z",
+      "heeftTijd": true,
+      "woorden": 44,
+      "afgekapt": false,
+      "bronId": "stroomstoringkaart",
+      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
+      "ai": false,
+      "controle": "geen-ai",
+      "eerstGezienOp": "2026-12-07T19:33:53.827Z",
+      "gecontroleerdOp": "2026-12-07T19:33:53.827Z",
+      "bronTitel": "Stroomstoring in Zaandam",
+      "bronLengte": 312,
+      "huishoudens": 25,
+      "ernst": {
+        "huishoudens": 25,
+        "piek": 300,
+        "percentage": 8
+      }
+    },
+    {
       "id": "5b09a10546-v2",
       "groepId": "5b09a10546",
       "versie": 2,
@@ -615,7 +645,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-07T14:30:40.828Z",
-      "gecontroleerdOp": "2026-12-07T17:30:47.782Z",
+      "gecontroleerdOp": "2026-12-07T19:33:53.827Z",
       "bronTitel": "Cor Hottentot (Ducktopia) dreigt te stoppen: ‘We worden met een kluitje in het riet gestuurd’",
       "bronLengte": 2789,
       "checklist": {
@@ -718,7 +748,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-07T13:00:59.449Z",
-      "gecontroleerdOp": "2026-12-07T17:30:47.782Z",
+      "gecontroleerdOp": "2026-12-07T19:33:53.827Z",
       "bronTitel": "Fietspad langs Verlengde Stellingweg weer open",
       "bronLengte": 1033,
       "checklist": {
@@ -798,7 +828,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-07T11:00:51.638Z",
-      "gecontroleerdOp": "2026-12-07T17:30:47.782Z",
+      "gecontroleerdOp": "2026-12-07T19:33:53.827Z",
       "bronTitel": "Opening Oostzijde bij Peperstraat weekje uitgesteld",
       "bronLengte": 673,
       "checklist": {
@@ -852,7 +882,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-07T11:00:51.638Z",
-      "gecontroleerdOp": "2026-12-07T17:30:47.782Z",
+      "gecontroleerdOp": "2026-12-07T19:33:53.827Z",
       "bronTitel": "Wethouder Saskia Groenewoud (D66) stapt per direct op",
       "bronLengte": 2147,
       "checklist": {
@@ -1038,7 +1068,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-07T08:30:40.912Z",
-      "gecontroleerdOp": "2026-12-07T17:30:47.782Z",
+      "gecontroleerdOp": "2026-12-07T19:33:53.827Z",
       "bronTitel": "Zaans voor ’t hekje: Ayasofia-moskee & woningsluiting Parkrijklaan",
       "bronLengte": 4703,
       "checklist": {
@@ -1208,7 +1238,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-07T06:30:39.391Z",
-      "gecontroleerdOp": "2026-12-07T17:30:47.782Z",
+      "gecontroleerdOp": "2026-12-07T19:33:53.827Z",
       "bronTitel": "ADE dreunt na: Sona verkocht meer kaarten dan mocht",
       "bronLengte": 4062,
       "checklist": {
