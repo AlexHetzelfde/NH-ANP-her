@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-07T13:15:27.878Z",
+  "gegenereerdOp": "2026-12-07T13:30:41.178Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -22,8 +22,8 @@
     "tekstDekkingPct": 100,
     "stukken": 976,
     "bewijsStukken": 177,
-    "kandidaten": 148,
-    "metAnker": 147,
+    "kandidaten": 147,
+    "metAnker": 146,
     "zonderAnker": 1,
     "afgelast": 0,
     "dubbel": 0,
@@ -61,7 +61,7 @@
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.77,
-      "Kp": 0.49,
+      "Kp": 0.48,
       "n": 3,
       "dagen": 3,
       "bronnen": 2,
@@ -216,14 +216,14 @@
       "key": "a:f22da64e99",
       "soort": "agenda",
       "kop": "Zaanse Big Band aan de haven",
-      "S": 0.37,
-      "Sa": 0.37,
+      "S": 0.33,
+      "Sa": 0.33,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
       "Kp": 0,
       "n": 6,
-      "dagen": 2,
+      "dagen": 1,
       "bronnen": 1,
       "ankers": [
         "haven",
@@ -382,14 +382,14 @@
       "key": "a:4b8c6e37fd",
       "soort": "agenda",
       "kop": "SINT in WORMER",
-      "S": 0.27,
-      "Sa": 0.27,
+      "S": 0.24,
+      "Sa": 0.24,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.23,
       "Kp": 0.23,
       "n": 2,
-      "dagen": 2,
+      "dagen": 1,
       "bronnen": 2,
       "ankers": [
         "sinterklastijd",
@@ -540,6 +540,49 @@
       ]
     },
     {
+      "key": "a:a79a7b7685",
+      "soort": "agenda",
+      "kop": "Boekpresentatie Bert Koene",
+      "S": 0.23,
+      "Sa": 0.23,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0,
+      "Kp": 0,
+      "n": 3,
+      "dagen": 2,
+      "bronnen": 1,
+      "ankers": [
+        "koene",
+        "boekpresentati",
+        "assendelfts",
+        "radhuis"
+      ],
+      "bewijs": [
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-07T09:30:44.639Z",
+          "c": 0.36,
+          "plek": "tekst",
+          "titel": "KidsJam in de Groote Weiver"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-06T13:30:37.992Z",
+          "c": 0.35,
+          "plek": "tekst",
+          "titel": "Kerst-Inn Westzaan: voorstelling Pietje op de Verweg Berg"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-07T09:30:44.639Z",
+          "c": 0.28,
+          "plek": "tekst",
+          "titel": "Kerst op de heemtuin"
+        }
+      ]
+    },
+    {
       "key": "a:eeaef27659",
       "soort": "agenda",
       "kop": "Muzikaal afscheid van Joshua Prins",
@@ -655,49 +698,6 @@
           "c": 0.78,
           "plek": "intro",
           "titel": "Amsterdam op stap"
-        }
-      ]
-    },
-    {
-      "key": "a:a79a7b7685",
-      "soort": "agenda",
-      "kop": "Boekpresentatie Bert Koene",
-      "S": 0.19,
-      "Sa": 0.19,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0,
-      "Kp": 0,
-      "n": 3,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "koene",
-        "boekpresentati",
-        "assendelfts",
-        "radhuis"
-      ],
-      "bewijs": [
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-07T09:30:44.639Z",
-          "c": 0.36,
-          "plek": "tekst",
-          "titel": "KidsJam in de Groote Weiver"
-        },
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-06T13:30:37.992Z",
-          "c": 0.35,
-          "plek": "tekst",
-          "titel": "Kerst-Inn Westzaan: voorstelling Pietje op de Verweg Berg"
-        },
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-07T09:30:44.639Z",
-          "c": 0.28,
-          "plek": "tekst",
-          "titel": "Kerst op de heemtuin"
         }
       ]
     },
@@ -4200,6 +4200,14 @@
         "n": 2,
         "bronnen": 2
       },
+      "a:a79a7b7685": {
+        "kop": "Boekpresentatie Bert Koene",
+        "S": 0.23,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 3,
+        "bronnen": 1
+      },
       "a:eeaef27659": {
         "kop": "Muzikaal afscheid van Joshua Prins",
         "S": 0.22,
@@ -4238,14 +4246,6 @@
         "route": "aanhoudend",
         "K": 0,
         "n": 2,
-        "bronnen": 1
-      },
-      "a:a79a7b7685": {
-        "kop": "Boekpresentatie Bert Koene",
-        "S": 0.19,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 3,
         "bronnen": 1
       },
       "a:337e50fe32": {
