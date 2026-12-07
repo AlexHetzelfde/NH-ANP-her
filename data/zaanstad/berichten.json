@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-07T13:45:28.067Z",
+  "gegenereerdOp": "2026-12-07T14:00:49.809Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -483,7 +483,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-07T12:00:49.305Z",
-      "gecontroleerdOp": "2026-12-07T12:00:49.305Z",
+      "gecontroleerdOp": "2026-12-07T14:00:49.809Z",
       "bronTitel": "Kerst klinkt goed in Krommenie 📹",
       "bronLengte": 613,
       "checklist": {
@@ -554,7 +554,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2026-12-07T09:30:44.639Z",
-      "gecontroleerdOp": "2026-12-07T12:00:49.305Z",
+      "gecontroleerdOp": "2026-12-07T14:00:49.809Z",
       "bronTitel": "De weelde van Welgelegen; nieuw boek Paviljoen Welgelegen",
       "bronLengte": 2005,
       "checklist": {
@@ -595,7 +595,7 @@
       "ai": false,
       "controle": "geen-ai",
       "eerstGezienOp": "2026-12-07T09:30:44.639Z",
-      "gecontroleerdOp": "2026-12-07T12:00:49.305Z",
+      "gecontroleerdOp": "2026-12-07T14:00:49.809Z",
       "bronTitel": "Stroomstoring in Koog aan de Zaan",
       "bronLengte": 345,
       "huishoudens": 200,
@@ -680,6 +680,68 @@
       "tagVersie": 2
     },
     {
+      "id": "55dd63bb72-v1",
+      "groepId": "55dd63bb72",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/veerdijk-44-144-woningen-114-vragen-en-jaar-vertraging/",
+      "kop": "Veerdijk 44: 144 woningen, 114 vragen en jaar vertraging",
+      "tekst": null,
+      "rubriek": "WON",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-06T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 767,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-12-07T14:00:49.809Z",
+      "gecontroleerdOp": "2026-12-07T14:00:49.809Z",
+      "bronTitel": "Veerdijk 44: 144 woningen, 114 vragen en jaar vertraging",
+      "bronLengte": 4873,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": true,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true,
+      "agendapunten": [
+        {
+          "titel": "Politieke voorronde over bouwplan Veerdijk 44",
+          "dag": "2026-12-08",
+          "start": null,
+          "eind": null,
+          "plaats": null,
+          "zekerheid": "afgeleid"
+        },
+        {
+          "titel": "Besluit gemeenteraad over bouwplan Veerdijk 44",
+          "dag": "2026-12-15",
+          "start": null,
+          "eind": null,
+          "plaats": null,
+          "zekerheid": "afgeleid"
+        }
+      ],
+      "agendapuntenBron": "ai",
+      "agendaIds": [
+        "ab6291533b",
+        "e82459ac81"
+      ]
+    },
+    {
       "id": "cb1d6f7db2-v1",
       "groepId": "cb1d6f7db2",
       "versie": 1,
@@ -739,7 +801,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-07T12:00:49.305Z",
-      "gecontroleerdOp": "2026-12-07T12:00:49.305Z",
+      "gecontroleerdOp": "2026-12-07T14:00:49.809Z",
       "bronTitel": "De Orkaan in 2 minuten: 7 december 🎧",
       "bronLengte": 354,
       "checklist": {
@@ -873,7 +935,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-07T10:00:49.024Z",
-      "gecontroleerdOp": "2026-12-07T12:00:49.305Z",
+      "gecontroleerdOp": "2026-12-07T14:00:49.809Z",
       "bronTitel": "Sport: Heerlijk avondje KVZ, Groen Geel en Furore",
       "bronLengte": 4124,
       "checklist": {
@@ -965,7 +1027,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-07T09:30:44.639Z",
-      "gecontroleerdOp": "2026-12-07T12:00:49.305Z",
+      "gecontroleerdOp": "2026-12-07T14:00:49.809Z",
       "bronTitel": "Polak wil burgemeester Oostzaan blijven 🎧",
       "bronLengte": 1781,
       "checklist": {
@@ -1109,7 +1171,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-07T07:30:39.929Z",
-      "gecontroleerdOp": "2026-12-07T12:00:49.305Z",
+      "gecontroleerdOp": "2026-12-07T14:00:49.809Z",
       "bronTitel": "30 maanden cel voor seksueel misbruik tiener in Krommenie",
       "bronLengte": 3337,
       "checklist": {
