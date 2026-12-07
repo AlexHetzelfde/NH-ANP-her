@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-07T12:15:33.535Z",
+  "gegenereerdOp": "2026-12-07T12:30:41.273Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -473,6 +473,36 @@
       "tagVersie": 2
     },
     {
+      "id": "3bf2c876b8-v1",
+      "groepId": "3bf2c876b8",
+      "versie": 1,
+      "url": "https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-12-07-d52942",
+      "kop": "Stroomstoring in Zaandam",
+      "tekst": null,
+      "rubriek": "112",
+      "tagBron": "bron",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-07T11:54:00.000Z",
+      "heeftTijd": true,
+      "woorden": 44,
+      "afgekapt": false,
+      "bronId": "stroomstoringkaart",
+      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
+      "ai": false,
+      "controle": "geen-ai",
+      "eerstGezienOp": "2026-12-07T12:30:41.273Z",
+      "gecontroleerdOp": "2026-12-07T12:30:41.273Z",
+      "bronTitel": "Stroomstoring in Zaandam",
+      "bronLengte": 312,
+      "huishoudens": 25,
+      "ernst": {
+        "huishoudens": 25,
+        "piek": 300,
+        "percentage": 8
+      }
+    },
+    {
       "id": "bba18c423d-v1",
       "groepId": "bba18c423d",
       "versie": 1,
@@ -595,7 +625,7 @@
       "ai": false,
       "controle": "geen-ai",
       "eerstGezienOp": "2026-12-07T08:00:52.173Z",
-      "gecontroleerdOp": "2026-12-07T10:30:39.623Z",
+      "gecontroleerdOp": "2026-12-07T12:30:41.273Z",
       "bronTitel": "Stroomstoring in Westbeemster",
       "bronLengte": 340,
       "huishoudens": 25,
@@ -1158,7 +1188,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-06T16:30:35.998Z",
-      "gecontroleerdOp": "2026-12-07T10:30:39.623Z",
+      "gecontroleerdOp": "2026-12-07T12:30:41.273Z",
       "bronTitel": "Nachtelijke inbraak bij CIGO in Assendelft",
       "bronLengte": 1232,
       "checklist": {
