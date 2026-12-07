@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-07T01:15:28.342Z",
+  "gegenereerdOp": "2026-12-07T01:30:38.024Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -433,44 +433,6 @@
   ],
   "berichten": [
     {
-      "id": "cefae8f275-v1",
-      "groepId": "cefae8f275",
-      "versie": 1,
-      "url": "https://www.stroomstoringkaart.nl/storing/2026/oostzaan-2026-12-07-baedb5",
-      "kop": "Stroomstoring in Oostzaan",
-      "tekst": null,
-      "rubriek": "112",
-      "tagBron": "bron",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-12-06T23:54:00.000Z",
-      "heeftTijd": true,
-      "woorden": 51,
-      "afgekapt": false,
-      "bronId": "stroomstoringkaart",
-      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
-      "ai": false,
-      "controle": "geen-ai",
-      "eerstGezienOp": "2026-12-07T00:30:36.343Z",
-      "gecontroleerdOp": "2026-12-07T00:30:36.343Z",
-      "bronTitel": "Stroomstoring in Oostzaan",
-      "bronLengte": 369,
-      "huishoudens": 200,
-      "ernst": {
-        "huishoudens": 200,
-        "piek": 200,
-        "percentage": 100
-      },
-      "tagVersie": 2,
-      "rood": {
-        "sinds": "2026-12-07T00:30:36.343Z",
-        "score": 1,
-        "route": "stroom-ernst",
-        "reden": "Stroomstoring in Zaanstreek-Waterland: 200 huishoudens, 100% van de grootste storing (200)",
-        "label": "stroomstoring"
-      }
-    },
-    {
       "id": "ebfb0add7b-v1",
       "groepId": "ebfb0add7b",
       "versie": 1,
@@ -493,13 +455,20 @@
       "gecontroleerdOp": "2026-12-07T00:30:36.343Z",
       "bronTitel": "Stroomstoring in Zaandam",
       "bronLengte": 344,
-      "huishoudens": 100,
+      "huishoudens": 200,
       "ernst": {
-        "huishoudens": 100,
+        "huishoudens": 200,
         "piek": 200,
-        "percentage": 50
+        "percentage": 100
       },
-      "tagVersie": 2
+      "tagVersie": 2,
+      "rood": {
+        "sinds": "2026-12-06T22:00:51.162Z",
+        "score": 1,
+        "route": "stroom-ernst",
+        "reden": "Stroomstoring in Zaanstreek-Waterland: 200 huishoudens, 100% van de grootste storing (200)",
+        "label": "stroomstoring"
+      }
     },
     {
       "id": "c3b0c7f282-v2",
