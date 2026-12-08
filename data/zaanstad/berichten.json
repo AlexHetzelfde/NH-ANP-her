@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-08T07:15:26.480Z",
+  "gegenereerdOp": "2026-12-08T07:30:39.216Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -432,6 +432,89 @@
     }
   ],
   "berichten": [
+    {
+      "id": "a0db029db8-v1",
+      "groepId": "a0db029db8",
+      "versie": 1,
+      "url": "https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-12-08-40d6eb",
+      "kop": "Stroomstoring in Zaandam",
+      "tekst": null,
+      "rubriek": "112",
+      "tagBron": "bron",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-08T07:12:00.000Z",
+      "heeftTijd": true,
+      "woorden": 44,
+      "afgekapt": false,
+      "bronId": "stroomstoringkaart",
+      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
+      "ai": false,
+      "controle": "geen-ai",
+      "eerstGezienOp": "2026-12-08T07:30:39.216Z",
+      "gecontroleerdOp": "2026-12-08T07:30:39.216Z",
+      "bronTitel": "Stroomstoring in Zaandam",
+      "bronLengte": 312,
+      "huishoudens": 25,
+      "ernst": {
+        "huishoudens": 25,
+        "piek": 300,
+        "percentage": 8
+      }
+    },
+    {
+      "id": "d3a5a89803-v1",
+      "groepId": "d3a5a89803",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/professionals-zaandam-oost-vrezen-verlies-van-opgebouwd-werk-na-vertrek-pact-directeuren/",
+      "kop": "Professionals Zaandam-Oost vrezen verlies van opgebouwd werk na vertrek Pact-directeuren",
+      "tekst": null,
+      "rubriek": "GEM",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-07T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 817,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-12-08T07:30:39.216Z",
+      "gecontroleerdOp": "2026-12-08T07:30:39.216Z",
+      "bronTitel": "Professionals Zaandam-Oost vrezen verlies van opgebouwd werk na vertrek Pact-directeuren",
+      "bronLengte": 5643,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true,
+      "agendapunten": [
+        {
+          "titel": "Vragen over vertrek directeuren Pact Zaandam-Oost in Zaanstad Beraad",
+          "dag": "2026-12-10",
+          "start": null,
+          "eind": null,
+          "plaats": null,
+          "zekerheid": "afgeleid"
+        }
+      ],
+      "agendapuntenBron": "ai",
+      "agendaIds": [
+        "3c38a54c1f"
+      ]
+    },
     {
       "id": "ad7746c129-v1",
       "groepId": "ad7746c129",
@@ -886,7 +969,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-07T20:00:46.232Z",
-      "gecontroleerdOp": "2026-12-08T05:00:47.856Z",
+      "gecontroleerdOp": "2026-12-08T07:30:39.216Z",
       "bronTitel": "Kerst 2026: de Stadhuisplein boom",
       "bronLengte": 606,
       "checklist": {
@@ -966,7 +1049,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-07T14:30:40.828Z",
-      "gecontroleerdOp": "2026-12-08T05:00:47.856Z",
+      "gecontroleerdOp": "2026-12-08T07:30:39.216Z",
       "bronTitel": "Cor Hottentot (Ducktopia) dreigt te stoppen: ‘We worden met een kluitje in het riet gestuurd’",
       "bronLengte": 2789,
       "checklist": {
@@ -1069,7 +1152,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-07T13:00:59.449Z",
-      "gecontroleerdOp": "2026-12-08T05:00:47.856Z",
+      "gecontroleerdOp": "2026-12-08T07:30:39.216Z",
       "bronTitel": "Fietspad langs Verlengde Stellingweg weer open",
       "bronLengte": 1033,
       "checklist": {
@@ -1149,7 +1232,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-07T11:00:51.638Z",
-      "gecontroleerdOp": "2026-12-08T05:00:47.856Z",
+      "gecontroleerdOp": "2026-12-08T07:30:39.216Z",
       "bronTitel": "Opening Oostzijde bij Peperstraat weekje uitgesteld",
       "bronLengte": 673,
       "checklist": {
@@ -1203,7 +1286,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-07T11:00:51.638Z",
-      "gecontroleerdOp": "2026-12-08T05:00:47.856Z",
+      "gecontroleerdOp": "2026-12-08T07:30:39.216Z",
       "bronTitel": "Wethouder Saskia Groenewoud (D66) stapt per direct op",
       "bronLengte": 2147,
       "checklist": {
