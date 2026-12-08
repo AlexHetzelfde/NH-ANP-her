@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-08T07:45:32.153Z",
+  "gegenereerdOp": "2026-12-08T08:00:50.314Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -433,6 +433,66 @@
   ],
   "berichten": [
     {
+      "id": "837a91183f-v1",
+      "groepId": "837a91183f",
+      "versie": 1,
+      "url": "https://www.stroomstoringkaart.nl/storing/2026/beets-2026-12-08-a42bdf",
+      "kop": "Stroomstoring in Beets",
+      "tekst": null,
+      "rubriek": "112",
+      "tagBron": "bron",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-08T07:38:00.000Z",
+      "heeftTijd": true,
+      "woorden": 49,
+      "afgekapt": false,
+      "bronId": "stroomstoringkaart",
+      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
+      "ai": false,
+      "controle": "geen-ai",
+      "eerstGezienOp": "2026-12-08T08:00:50.314Z",
+      "gecontroleerdOp": "2026-12-08T08:00:50.314Z",
+      "bronTitel": "Stroomstoring in Beets",
+      "bronLengte": 357,
+      "huishoudens": 100,
+      "ernst": {
+        "huishoudens": 100,
+        "piek": 300,
+        "percentage": 33
+      }
+    },
+    {
+      "id": "1bc574b6f8-v1",
+      "groepId": "1bc574b6f8",
+      "versie": 1,
+      "url": "https://www.stroomstoringkaart.nl/storing/2026/zuidoostbeemster-2026-12-08-c0ec33",
+      "kop": "Stroomstoring in Zuidoostbeemster",
+      "tekst": null,
+      "rubriek": "112",
+      "tagBron": "bron",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-08T07:17:00.000Z",
+      "heeftTijd": true,
+      "woorden": 44,
+      "afgekapt": false,
+      "bronId": "stroomstoringkaart",
+      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
+      "ai": false,
+      "controle": "geen-ai",
+      "eerstGezienOp": "2026-12-08T08:00:50.314Z",
+      "gecontroleerdOp": "2026-12-08T08:00:50.314Z",
+      "bronTitel": "Stroomstoring in Zuidoostbeemster",
+      "bronLengte": 349,
+      "huishoudens": 25,
+      "ernst": {
+        "huishoudens": 25,
+        "piek": 300,
+        "percentage": 8
+      }
+    },
+    {
       "id": "a0db029db8-v1",
       "groepId": "a0db029db8",
       "versie": 1,
@@ -625,7 +685,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2026-12-07T09:30:44.639Z",
-      "gecontroleerdOp": "2026-12-08T05:30:40.346Z",
+      "gecontroleerdOp": "2026-12-08T08:00:50.314Z",
       "bronTitel": "De weelde van Welgelegen; nieuw boek Paviljoen Welgelegen",
       "bronLengte": 2005,
       "checklist": {
@@ -1011,7 +1071,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-07T16:30:41.337Z",
-      "gecontroleerdOp": "2026-12-08T05:30:40.346Z",
+      "gecontroleerdOp": "2026-12-08T08:00:50.314Z",
       "bronTitel": "AP: Zaanse bijstandsschandpaal in strijd met privacywet",
       "bronLengte": 5473,
       "checklist": {
@@ -1091,7 +1151,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-07T14:00:49.809Z",
-      "gecontroleerdOp": "2026-12-08T05:30:40.346Z",
+      "gecontroleerdOp": "2026-12-08T08:00:50.314Z",
       "bronTitel": "Veerdijk 44: 144 woningen, 114 vragen en jaar vertraging",
       "bronLengte": 4873,
       "checklist": {
@@ -1194,7 +1254,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-07T12:00:49.305Z",
-      "gecontroleerdOp": "2026-12-08T05:30:40.346Z",
+      "gecontroleerdOp": "2026-12-08T08:00:50.314Z",
       "bronTitel": "De Orkaan in 2 minuten: 7 december 🎧",
       "bronLengte": 354,
       "checklist": {
@@ -1328,7 +1388,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-07T10:00:49.024Z",
-      "gecontroleerdOp": "2026-12-08T05:30:40.346Z",
+      "gecontroleerdOp": "2026-12-08T08:00:50.314Z",
       "bronTitel": "Sport: Heerlijk avondje KVZ, Groen Geel en Furore",
       "bronLengte": 4124,
       "checklist": {
@@ -1420,7 +1480,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-07T09:30:44.639Z",
-      "gecontroleerdOp": "2026-12-08T05:30:40.346Z",
+      "gecontroleerdOp": "2026-12-08T08:00:50.314Z",
       "bronTitel": "Polak wil burgemeester Oostzaan blijven 🎧",
       "bronLengte": 1781,
       "checklist": {
