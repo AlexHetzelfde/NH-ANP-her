@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-08T05:30:40.346Z",
+  "gegenereerdOp": "2026-12-08T05:45:38.088Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -594,7 +594,8 @@
       "persType": {
         "soort": "uitkomst",
         "zin": "Naar aanleiding hiervan heeft de AP een berisping opgelegd."
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "37d8044d16-v1",
@@ -636,6 +637,7 @@
         "soort": "uitkomst",
         "zin": "1. Akkoord te gaan met het herbestemmen van € 2,5 mln. binnen het Uitvoeringsplan VHF1 door de middelen voor het inpandig voorbereiden van 500 woningen op aansluiting op een warmtenet in te zetten voor de verduurzaming van circa 300 extra w"
       },
+      "tagVersie": 2,
       "alertKandidaat": {
         "niveau": "oranje",
         "categorie": "bestuur",
@@ -684,6 +686,7 @@
         "soort": "uitkomst",
         "zin": "Op 7 december 2026 heeft wethouder Saskia Groenewoud via de raadsvoorzitter de gemeenteraad van Zaanstad gemeld dat zij met onmiddellijke ingang ontslag neemt als wethouder van Zaanstad."
       },
+      "tagVersie": 2,
       "alertKandidaat": {
         "niveau": "rood",
         "categorie": "bestuur",
@@ -731,7 +734,8 @@
       "persType": {
         "soort": "gepland",
         "zin": "Aanmelding voor dé Zaanse Nieuwjaarsbijeenkomst geopend!"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "7e1709405e-v1",
@@ -771,7 +775,8 @@
       "checklistBron": "ai",
       "persType": {
         "soort": "overig"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "951753619e-v1",
