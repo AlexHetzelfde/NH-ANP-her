@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-08T07:30:39.216Z",
+  "gegenereerdOp": "2026-12-08T07:45:32.153Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -460,7 +460,8 @@
         "huishoudens": 25,
         "piek": 300,
         "percentage": 8
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "d3a5a89803-v1",
@@ -513,7 +514,8 @@
       "agendapuntenBron": "ai",
       "agendaIds": [
         "3c38a54c1f"
-      ]
+      ],
+      "tagVersie": 2
     },
     {
       "id": "ad7746c129-v1",
