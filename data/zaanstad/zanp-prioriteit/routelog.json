@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-07T23:45:26.124Z",
+  "gegenereerdOp": "2026-12-08T00:00:50.558Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
@@ -10,7 +10,7 @@
     "teGroot": 0,
     "aiGevraagd": 0,
     "aiBanden": 0,
-    "metRoute": 6,
+    "metRoute": 5,
     "nieuwRood": 0,
     "zonderDoel": 0,
     "routeRood": 3
@@ -324,64 +324,6 @@
           "datum": "2026-12-07T11:50:00.000Z",
           "type": null,
           "titel": "FluXus verandert in 2027 in Cultuurbedrijf Zaanstad"
-        }
-      ]
-    },
-    {
-      "id": "b:https://zaanstad.nieuws.nl/agenda/kerstconcert-harmonie-nuevo-op-vrijdag-18-december-in-koog",
-      "kop": "Kerstconcert Harmonie Nuevo op vrijdag 18 december in Koog",
-      "meting": {
-        "stukken": 3,
-        "media": 1,
-        "mediaStukken": 1,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 3,
-        "eerste": "2026-11-22T11:18:00.000Z",
-        "laatste": "2026-12-06T23:54:00.000Z"
-      },
-      "routes": [
-        {
-          "route": "vervolg",
-          "reden": "Vervolg: verhaal van 15 dagen met stukken op 3 dagen en een nieuw stuk",
-          "doel": null
-        }
-      ],
-      "leden": [
-        {
-          "k": "b:https://zaanstad.nieuws.nl/agenda/kerstconcert-harmonie-nuevo-op-vrijdag-18-december-in-koog",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-22T11:18:00.000Z",
-          "type": null,
-          "titel": "Kerstconcert Harmonie Nuevo op vrijdag 18 december in Koog"
-        },
-        {
-          "k": "a:46fc613378",
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-11-29T21:30:43.091Z",
-          "type": null,
-          "titel": "Kerstconcert in de Kogerkerk"
-        },
-        {
-          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/oostzaan-2026-12-04-98f34b",
-          "bron": "stroomstoringkaart",
-          "datum": "2026-12-04T08:32:00.000Z",
-          "type": null,
-          "titel": "Stroomstoring in Oostzaan"
-        },
-        {
-          "k": "a:340ca139cc",
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-05T17:30:39.710Z",
-          "type": null,
-          "titel": "Wintermarkt Kogerkerk"
-        },
-        {
-          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/oostzaan-2026-12-07-baedb5",
-          "bron": "stroomstoringkaart",
-          "datum": "2026-12-06T23:54:00.000Z",
-          "type": null,
-          "titel": "Stroomstoring in Oostzaan"
         }
       ]
     },
@@ -1525,6 +1467,37 @@
           "datum": "2026-11-19T15:00:00.000Z",
           "type": null,
           "titel": "Samenwerking om voorlezen verder te verspreiden"
+        }
+      ]
+    },
+    {
+      "id": "n:https://www.deorkaan.nl/technische-storing-107-onterechte-busbrugboetes/",
+      "kop": "Technische storing: 107 onterechte busbrugboetes",
+      "meting": {
+        "stukken": 2,
+        "media": 2,
+        "mediaStukken": 2,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 2,
+        "eerste": "2026-11-23T23:00:00.000Z",
+        "laatste": "2026-11-24T15:26:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/technische-storing-107-onterechte-busbrugboetes/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-23T23:00:00.000Z",
+          "type": null,
+          "titel": "Technische storing: 107 onterechte busbrugboetes"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/513551/storing-zorgt-voor-107-onterechte-boetes-van-139-euro-op-busbrug-de-binding-in-zaanstad",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-11-24T15:26:00.000Z",
+          "type": null,
+          "titel": "Storing zorgt voor 107 onterechte boetes van 139 euro op busbrug De B…"
         }
       ]
     }
