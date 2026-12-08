@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-08T06:15:38.528Z",
+  "gegenereerdOp": "2026-12-08T06:30:45.819Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -432,6 +432,53 @@
     }
   ],
   "berichten": [
+    {
+      "id": "ad7746c129-v1",
+      "groepId": "ad7746c129",
+      "versie": 1,
+      "url": "https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/8fb05dba-ff5c-4be9-aa89-bdcfd9f12bb4",
+      "kop": "Vragen over 2e bestuursrapportage 2026 van Vervoerregio Amsterdam beantwoord",
+      "tekst": null,
+      "rubriek": "PRV",
+      "tagBron": "ai",
+      "herkomst": "officieel",
+      "prio": 4,
+      "tijd": "2026-12-07T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 342,
+      "afgekapt": false,
+      "bronId": "vervoerregio-overzichten",
+      "bronNaam": "Vervoerregio: Overzichten (iBabs)",
+      "ai": true,
+      "controle": "cijfers-ok",
+      "eerstGezienOp": "2026-12-08T06:30:45.819Z",
+      "gecontroleerdOp": "2026-12-08T06:30:45.819Z",
+      "bronTitel": "Technische vragen 2e bestuursrapportage 2026",
+      "bronLengte": 2460,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": 29200000,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "persType": {
+        "soort": "overig"
+      },
+      "alertKandidaat": {
+        "niveau": "oranje",
+        "categorie": "economie",
+        "reden": "bedrag van 29.2 miljoen euro (officiële bron)",
+        "aangemaaktOp": "2026-12-08T06:30:45.819Z",
+        "tot": "2026-12-09T06:30:45.819Z"
+      }
+    },
     {
       "id": "5b09a10546-v2",
       "groepId": "5b09a10546",
