@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-09T00:40:19.102Z",
+  "gegenereerdOp": "2026-12-09T12:40:54.411Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -10,58 +10,113 @@
     "formule": "v4-22806000",
     "routes": "r1-d3346bca",
     "tekst": {
-      "werklijst": 5,
-      "lokaal": 4,
-      "opgehaald": 1,
+      "werklijst": 34,
+      "lokaal": 27,
+      "opgehaald": 7,
       "mislukt": 0,
       "uitgesteld": 0
     },
-    "bewijsNieuw": 4,
-    "vergeten": 29,
-    "tekstenOpgeruimd": 1,
+    "bewijsNieuw": 7,
+    "vergeten": 2,
+    "tekstenOpgeruimd": 0,
     "tekstDekkingPct": 100,
-    "stukken": 972,
-    "bewijsStukken": 190,
-    "kandidaten": 144,
-    "metAnker": 143,
+    "stukken": 1004,
+    "bewijsStukken": 197,
+    "kandidaten": 166,
+    "metAnker": 165,
     "zonderAnker": 1,
     "afgelast": 0,
     "dubbel": 0,
     "tau": 0.5,
     "besluit": {
-      "boven": 1,
+      "boven": 2,
       "wacht": 1,
       "onderdrukt": 0,
-      "veto": 0,
+      "veto": 1,
       "nieuwRood": 0,
       "noodrem": false
     },
     "rood": 6,
     "verhalen": {
-      "stukken": 1070,
-      "verhalen": 823,
-      "metMeerStukken": 113,
+      "stukken": 1109,
+      "verhalen": 854,
+      "metMeerStukken": 115,
       "bijgesneden": 0,
       "teGroot": 0,
-      "aiGevraagd": 5,
-      "aiBanden": 0,
-      "metRoute": 3,
-      "nieuwRood": 0,
+      "aiGevraagd": 24,
+      "aiBanden": 2,
+      "metRoute": 7,
+      "nieuwRood": 2,
       "zonderDoel": 0,
-      "routeRood": 4
+      "routeRood": 6
     }
   },
   "top": [
     {
+      "key": "a:e6273eef19",
+      "soort": "agenda",
+      "kop": "Sluiting van een woning aan de Parkrijklaan 101 in Assendelft voor de duur van zes maanden.",
+      "S": 0.58,
+      "Sa": 0.58,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.8,
+      "Kp": 0.52,
+      "n": 5,
+      "dagen": 5,
+      "bronnen": 3,
+      "ankers": [
+        "parkrijklan",
+        "sluiting"
+      ],
+      "bewijs": [
+        {
+          "bron": "zaanstad-hoorzittingen",
+          "datum": "2026-11-10T10:00:56.746Z",
+          "c": 1,
+          "plek": "kop",
+          "titel": "Last onder bestuursdwang sluiting bedrijfspand Rak 39 te Westzaan"
+        },
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-12-06T23:00:00.000Z",
+          "c": 0.9,
+          "plek": "kop",
+          "titel": "Zaans voor ’t hekje: Ayasofia-moskee & woningsluiting Parkrijklaan"
+        },
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-12-01T23:00:00.000Z",
+          "c": 0.87,
+          "plek": "kop",
+          "titel": "14 miljoen pillen in Westzaanse loods: verhuurder vecht sluiting aan 📸 🎥"
+        },
+        {
+          "bron": "ibabs-collegeberichten",
+          "datum": "2026-12-02T23:00:00.000Z",
+          "c": 0.85,
+          "plek": "kop",
+          "titel": "Kennisgeving van Burgemeester Hamming: Verlenging sluiting woning Zuiddijk 172 en cameratoezicht"
+        },
+        {
+          "bron": "ibabs-collegeberichten",
+          "datum": "2026-11-30T23:00:00.000Z",
+          "c": 0.63,
+          "plek": "intro",
+          "titel": "Kennisgeving burgemeester Hamming: Raad en bewonersbrief verlenging maatregelen Elzenstraat"
+        }
+      ]
+    },
+    {
       "key": "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/8fb05dba-ff5c-4be9-aa89-bdcfd9f12bb4",
       "soort": "nieuws",
       "kop": "Technische vragen 2e bestuursrapportage 2026",
-      "S": 0.55,
-      "Sa": 0.55,
+      "S": 0.53,
+      "Sa": 0.53,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.89,
-      "Kp": 0.52,
+      "K": 0.88,
+      "Kp": 0.51,
       "n": 6,
       "dagen": 5,
       "bronnen": 1,
@@ -114,12 +169,12 @@
       "key": "a:053eab63f6",
       "soort": "agenda",
       "kop": "Regioraad",
-      "S": 0.53,
-      "Sa": 0.53,
+      "S": 0.51,
+      "Sa": 0.51,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.46,
-      "Kp": 0.17,
+      "K": 0.45,
+      "Kp": 0.16,
       "n": 9,
       "dagen": 8,
       "bronnen": 3,
@@ -166,15 +221,105 @@
       ]
     },
     {
+      "key": "a:07b798f88b",
+      "soort": "agenda",
+      "kop": "Omgevingsvergunning bouwen van een moskee locatie Paardebloemweg 21 te Zaandam",
+      "S": 0.49,
+      "Sa": 0.49,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.94,
+      "Kp": 0.58,
+      "n": 2,
+      "dagen": 2,
+      "bronnen": 1,
+      "ankers": [
+        "pardebloemweg",
+        "moske"
+      ],
+      "bewijs": [
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-12-06T23:00:00.000Z",
+          "c": 0.89,
+          "plek": "kop",
+          "titel": "Zaans voor ’t hekje: Ayasofia-moskee & woningsluiting Parkrijklaan"
+        },
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-12-08T23:00:00.000Z",
+          "c": 0.86,
+          "plek": "kop",
+          "titel": "Buurt klaagt over parkeeroverlast, moskee Kogerveld denkt mee"
+        }
+      ]
+    },
+    {
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/a3ef0f50-0857-43db-ac35-5454720f4526",
+      "soort": "nieuws",
+      "kop": "Ontslag Saskia Groenewoud",
+      "S": 0.47,
+      "Sa": 0.47,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.47,
+      "Kp": 0.3,
+      "n": 5,
+      "dagen": 5,
+      "bronnen": 2,
+      "ankers": [
+        "saskia",
+        "ontslag",
+        "groenewoud"
+      ],
+      "bewijs": [
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-12-06T23:00:00.000Z",
+          "c": 0.92,
+          "plek": "kop",
+          "titel": "Wethouder Saskia Groenewoud (D66) stapt per direct op"
+        },
+        {
+          "bron": "ibabs-collegeberichten",
+          "datum": "2026-12-08T23:00:00.000Z",
+          "c": 0.86,
+          "plek": "kop",
+          "titel": "Kennisgeving Vertrek wethouder Saskia Groenewoud"
+        },
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-11-27T23:00:00.000Z",
+          "c": 0.68,
+          "plek": "intro",
+          "titel": "Schiphol, poller en Zaanse Schans in de Week van De Orkaan 🎧"
+        },
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-11-26T23:00:00.000Z",
+          "c": 0.63,
+          "plek": "intro",
+          "titel": "Zaanstad tegen Schiphol-plannen: stop nachtvluchten"
+        },
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-11-16T23:00:00.000Z",
+          "c": 0.3,
+          "plek": "tekst",
+          "titel": "Info-avond FvD ‘Krommenie Aardgasvrij’, UPDATE: pilot afgeschoten"
+        }
+      ]
+    },
+    {
       "key": "a:e694b9a1f5",
       "soort": "agenda",
       "kop": "Sluiting woning i.v.m. overtreding Opiumwet Parkrijklaan 101 te Assendelft",
-      "S": 0.44,
-      "Sa": 0.44,
+      "S": 0.43,
+      "Sa": 0.43,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.74,
-      "Kp": 0.46,
+      "K": 0.73,
+      "Kp": 0.45,
       "n": 3,
       "dagen": 3,
       "bronnen": 2,
@@ -209,65 +354,153 @@
       ]
     },
     {
-      "key": "a:c59a2e183c",
-      "soort": "agenda",
-      "kop": "Mengelmoes",
-      "S": 0.33,
-      "Sa": 0.33,
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/d2beef85-4712-496f-ad17-b70885a4c4e4",
+      "soort": "nieuws",
+      "kop": "Bekijk onze nieuwsbrief Jeugd 12-18",
+      "S": 0.42,
+      "Sa": 0.42,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.08,
-      "Kp": 0.08,
-      "n": 5,
-      "dagen": 1,
+      "K": 0.7,
+      "Kp": 0.41,
+      "n": 4,
+      "dagen": 3,
       "bronnen": 1,
       "ankers": [
-        "mengelmoe",
-        "joshua",
-        "industrieweg",
-        "matthij",
-        "weiver",
-        "zanweg",
-        "grovy",
-        "genre",
-        "gestemd",
-        "connect"
+        "bekijk",
+        "jeugd",
+        "categorie",
+        "subject"
       ],
       "bewijs": [
         {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-07T09:30:44.639Z",
-          "c": 0.94,
-          "plek": "kop",
-          "titel": "KidsJam in de Groote Weiver"
-        },
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-07T09:30:44.639Z",
-          "c": 0.75,
-          "plek": "intro",
-          "titel": "Gat door de Dijk"
-        },
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-07T09:30:44.639Z",
-          "c": 0.75,
-          "plek": "intro",
-          "titel": "Tomahawk Classic Rock & Alone Together"
-        },
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-07T09:30:44.639Z",
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-12-02T23:00:00.000Z",
           "c": 0.68,
           "plek": "intro",
-          "titel": "Kerst met Xcusa in Tapperij De Verwachting"
+          "titel": "Aanbieding Werkprogramma 2027-2030 Inspectie Overheidsinformatie en Erfgoed"
         },
         {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-07T09:30:44.639Z",
-          "c": 0.41,
-          "plek": "tekst",
-          "titel": "Black Barn in Cafe de Melterij"
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-11-25T23:00:00.000Z",
+          "c": 0.65,
+          "plek": "intro",
+          "titel": "Het laatste nieuws uit Zaanstad"
+        },
+        {
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-12-08T23:00:00.000Z",
+          "c": 0.65,
+          "plek": "intro",
+          "titel": "Publicatie Als je het ons vraagt 2026"
+        },
+        {
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-12-08T23:00:00.000Z",
+          "c": 0.64,
+          "plek": "intro",
+          "titel": "Wil je weten wat er te doen is in jouw buurt?"
+        }
+      ]
+    },
+    {
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/abaa410b-aff9-4416-99d5-4f24c3ab5055",
+      "soort": "nieuws",
+      "kop": "Bekijk onze nieuwsbrief Jeugd 0-4",
+      "S": 0.42,
+      "Sa": 0.42,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.66,
+      "Kp": 0.38,
+      "n": 4,
+      "dagen": 3,
+      "bronnen": 1,
+      "ankers": [
+        "jeugd",
+        "bekijk",
+        "categorie",
+        "subject"
+      ],
+      "bewijs": [
+        {
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-12-02T23:00:00.000Z",
+          "c": 0.69,
+          "plek": "intro",
+          "titel": "Aanbieding Werkprogramma 2027-2030 Inspectie Overheidsinformatie en Erfgoed"
+        },
+        {
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-12-08T23:00:00.000Z",
+          "c": 0.66,
+          "plek": "intro",
+          "titel": "Publicatie Als je het ons vraagt 2026"
+        },
+        {
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-11-25T23:00:00.000Z",
+          "c": 0.64,
+          "plek": "intro",
+          "titel": "Het laatste nieuws uit Zaanstad"
+        },
+        {
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-12-08T23:00:00.000Z",
+          "c": 0.61,
+          "plek": "intro",
+          "titel": "Wil je weten wat er te doen is in jouw buurt?"
+        }
+      ]
+    },
+    {
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/29450189-5c3c-40ff-890c-4fc349c0fd04",
+      "soort": "nieuws",
+      "kop": "Wil je weten wat er te doen is in jouw buurt?",
+      "S": 0.37,
+      "Sa": 0.37,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.67,
+      "Kp": 0.35,
+      "n": 3,
+      "dagen": 2,
+      "bronnen": 1,
+      "ankers": [
+        "subject",
+        "dorstur",
+        "radsgriffi",
+        "weten",
+        "spansgro",
+        "jouw",
+        "categorie",
+        "ingekom",
+        "digital",
+        "ander",
+        "mariek",
+        "mailbox"
+      ],
+      "bewijs": [
+        {
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-12-08T23:00:00.000Z",
+          "c": 0.73,
+          "plek": "intro",
+          "titel": "Publicatie Als je het ons vraagt 2026"
+        },
+        {
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-11-26T23:00:00.000Z",
+          "c": 0.69,
+          "plek": "intro",
+          "titel": "Het laatste nieuws uit Zaanstad / 27 november 2026"
+        },
+        {
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-12-08T23:00:00.000Z",
+          "c": 0.68,
+          "plek": "intro",
+          "titel": "Bekijk onze nieuwsbrief Jeugd 12-18"
         }
       ]
     },
@@ -275,8 +508,8 @@
       "key": "a:f22da64e99",
       "soort": "agenda",
       "kop": "Zaanse Big Band aan de haven",
-      "S": 0.33,
-      "Sa": 0.33,
+      "S": 0.32,
+      "Sa": 0.32,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
@@ -335,51 +568,151 @@
       ]
     },
     {
-      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/a3ef0f50-0857-43db-ac35-5454720f4526",
-      "soort": "nieuws",
-      "kop": "Ontslag Saskia Groenewoud",
-      "S": 0.33,
-      "Sa": 0.33,
+      "key": "a:c59a2e183c",
+      "soort": "agenda",
+      "kop": "Mengelmoes",
+      "S": 0.32,
+      "Sa": 0.32,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.46,
-      "Kp": 0.31,
-      "n": 4,
-      "dagen": 4,
+      "K": 0.07,
+      "Kp": 0.07,
+      "n": 5,
+      "dagen": 1,
       "bronnen": 1,
       "ankers": [
+        "mengelmoe",
+        "joshua",
+        "industrieweg",
+        "matthij",
+        "weiver",
+        "zanweg",
+        "grovy",
+        "genre",
+        "gestemd",
+        "connect"
+      ],
+      "bewijs": [
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-07T09:30:44.639Z",
+          "c": 0.94,
+          "plek": "kop",
+          "titel": "KidsJam in de Groote Weiver"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-07T09:30:44.639Z",
+          "c": 0.75,
+          "plek": "intro",
+          "titel": "Gat door de Dijk"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-07T09:30:44.639Z",
+          "c": 0.75,
+          "plek": "intro",
+          "titel": "Tomahawk Classic Rock & Alone Together"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-07T09:30:44.639Z",
+          "c": 0.68,
+          "plek": "intro",
+          "titel": "Kerst met Xcusa in Tapperij De Verwachting"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-07T09:30:44.639Z",
+          "c": 0.41,
+          "plek": "tekst",
+          "titel": "Black Barn in Cafe de Melterij"
+        }
+      ]
+    },
+    {
+      "key": "a:eeaef27659",
+      "soort": "agenda",
+      "kop": "Muzikaal afscheid van Joshua Prins",
+      "S": 0.29,
+      "Sa": 0.29,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.23,
+      "Kp": 0.23,
+      "n": 3,
+      "dagen": 2,
+      "bronnen": 1,
+      "ankers": [
+        "joshua",
+        "afscheid",
+        "andre",
+        "handel"
+      ],
+      "bewijs": [
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-07T09:30:44.639Z",
+          "c": 0.71,
+          "plek": "intro",
+          "titel": "Mengelmoes"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-07T09:30:44.639Z",
+          "c": 0.71,
+          "plek": "intro",
+          "titel": "Kerst met Xcusa in Tapperij De Verwachting"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-09T12:40:54.411Z",
+          "c": 0.71,
+          "plek": "intro",
+          "titel": "Kerstconcert Muziekvereniging Harmoniecorps Tuindorp"
+        }
+      ]
+    },
+    {
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/258c8afa-6fda-4a87-b95d-ebd17214e830",
+      "soort": "nieuws",
+      "kop": "Kennisgeving Vertrek wethouder Saskia Groenewoud",
+      "S": 0.27,
+      "Sa": 0.27,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.28,
+      "Kp": 0.12,
+      "n": 3,
+      "dagen": 3,
+      "bronnen": 2,
+      "ankers": [
         "saskia",
-        "ontslag",
-        "groenewoud"
+        "vertrek",
+        "groenewoud",
+        "julie"
       ],
       "bewijs": [
         {
           "bron": "DeOrkaan",
           "datum": "2026-12-06T23:00:00.000Z",
-          "c": 0.93,
+          "c": 0.88,
           "plek": "kop",
           "titel": "Wethouder Saskia Groenewoud (D66) stapt per direct op"
         },
         {
-          "bron": "DeOrkaan",
-          "datum": "2026-11-27T23:00:00.000Z",
-          "c": 0.68,
-          "plek": "intro",
-          "titel": "Schiphol, poller en Zaanse Schans in de Week van De Orkaan 🎧"
+          "bron": "ibabs-collegeberichten",
+          "datum": "2026-11-23T23:00:00.000Z",
+          "c": 0.86,
+          "plek": "kop",
+          "titel": "Kennisgeving wethouder Sahin: Vertrek programmadirecteuren Pact Zaandam Oost"
         },
         {
-          "bron": "DeOrkaan",
-          "datum": "2026-11-26T23:00:00.000Z",
-          "c": 0.63,
-          "plek": "intro",
-          "titel": "Zaanstad tegen Schiphol-plannen: stop nachtvluchten"
-        },
-        {
-          "bron": "DeOrkaan",
+          "bron": "ibabs-collegeberichten",
           "datum": "2026-11-16T23:00:00.000Z",
-          "c": 0.3,
-          "plek": "tekst",
-          "titel": "Info-avond FvD ‘Krommenie Aardgasvrij’, UPDATE: pilot afgeschoten"
+          "c": 0.86,
+          "plek": "kop",
+          "titel": "Kennisgeving wethouder Groenewoud: persbericht warmtenet Krommenie"
         }
       ]
     },
@@ -387,20 +720,20 @@
       "key": "a:3fe418a988",
       "soort": "agenda",
       "kop": "Winter-Lichtjes-Wandeling",
-      "S": 0.26,
-      "Sa": 0.26,
+      "S": 0.25,
+      "Sa": 0.25,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.45,
-      "Kp": 0.45,
+      "K": 0.44,
+      "Kp": 0.44,
       "n": 1,
       "dagen": 1,
       "bronnen": 1,
       "ankers": [
         "lichtje",
         "wandeling",
-        "winter",
-        "dorpshuis"
+        "dorpshuis",
+        "winter"
       ],
       "bewijs": [
         {
@@ -413,29 +746,39 @@
       ]
     },
     {
-      "key": "a:07b798f88b",
-      "soort": "agenda",
-      "kop": "Omgevingsvergunning bouwen van een moskee locatie Paardebloemweg 21 te Zaandam",
-      "S": 0.26,
-      "Sa": 0.26,
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/1e29b364-202b-4f16-b69a-82ad6ca1168c",
+      "soort": "nieuws",
+      "kop": "Publicatie Als je het ons vraagt 2026",
+      "S": 0.23,
+      "Sa": 0.23,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.57,
-      "Kp": 0.24,
+      "K": 0.51,
+      "Kp": 0.28,
       "n": 1,
       "dagen": 1,
       "bronnen": 1,
       "ankers": [
-        "pardebloemweg",
-        "moske"
+        "ombudsman",
+        "publicati",
+        "categorie",
+        "subject",
+        "rapport",
+        "vragt",
+        "hierbij",
+        "publicatie",
+        "radsgriffi",
+        "welzijn",
+        "kinderombudsman",
+        "bezuidenhoutseweg"
       ],
       "bewijs": [
         {
-          "bron": "DeOrkaan",
-          "datum": "2026-12-06T23:00:00.000Z",
-          "c": 0.89,
-          "plek": "kop",
-          "titel": "Zaans voor ’t hekje: Ayasofia-moskee & woningsluiting Parkrijklaan"
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-12-08T23:00:00.000Z",
+          "c": 0.63,
+          "plek": "intro",
+          "titel": "Wil je weten wat er te doen is in jouw buurt?"
         }
       ]
     },
@@ -443,12 +786,12 @@
       "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/292bfa3c-7546-491e-9837-87cbaf3ca6ef",
       "soort": "nieuws",
       "kop": "Uitkomst onderzoek Autoriteit Persoonsgegevens",
-      "S": 0.24,
-      "Sa": 0.24,
+      "S": 0.23,
+      "Sa": 0.23,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.81,
-      "Kp": 0.65,
+      "Kp": 0.64,
       "n": 1,
       "dagen": 1,
       "bronnen": 1,
@@ -465,6 +808,80 @@
           "c": 0.63,
           "plek": "intro",
           "titel": "AP: Zaanse bijstandsschandpaal in strijd met privacywet"
+        }
+      ]
+    },
+    {
+      "key": "a:2fb42b3db7",
+      "soort": "agenda",
+      "kop": "Levende Advent in Zaandam",
+      "S": 0.22,
+      "Sa": 0.22,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.14,
+      "Kp": 0,
+      "n": 2,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "levend",
+        "advent",
+        "sanne",
+        "assouw",
+        "voice"
+      ],
+      "bewijs": [
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-09T12:40:54.411Z",
+          "c": 0.69,
+          "plek": "intro",
+          "titel": "Kerststukjes maken bij De Bovenkruier"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-09T12:40:54.411Z",
+          "c": 0.69,
+          "plek": "intro",
+          "titel": "Kerstdiner in De Bovenkruier"
+        }
+      ]
+    },
+    {
+      "key": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-571428.html",
+      "soort": "nieuws",
+      "kop": "Besluit aanwijzing toezichthouders afdeling Bouw R.O. gemeente Zaanstad 2026",
+      "S": 0.21,
+      "Sa": 0.21,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.46,
+      "Kp": 0.23,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "anwijzing",
+        "toezichthouder",
+        "afdeling",
+        "overwegend",
+        "belast",
+        "bestursorgan",
+        "beschik",
+        "bevoegdhed",
+        "naleving",
+        "vorschrift",
+        "titel",
+        "algemen"
+      ],
+      "bewijs": [
+        {
+          "bron": "ibabs-collegeberichten",
+          "datum": "2026-12-08T23:00:00.000Z",
+          "c": 0.41,
+          "plek": "tekst",
+          "titel": "Besluitenlijst B&W Zaanstad 01-12-2026, 03-12-2026, 04-12-2026"
         }
       ]
     },
@@ -515,8 +932,8 @@
       "key": "a:2e1852ae05",
       "soort": "agenda",
       "kop": "Kerststallen tentoonstelling",
-      "S": 0.21,
-      "Sa": 0.21,
+      "S": 0.2,
+      "Sa": 0.2,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
@@ -528,7 +945,6 @@
         "kerststallenexpositi",
         "bonifatiuskerk",
         "ostzijd",
-        "centrum",
         "beluister",
         "ankleding"
       ],
@@ -553,8 +969,8 @@
       "key": "a:5fc1529ee0",
       "soort": "agenda",
       "kop": "Kerststallen tentoonstelling",
-      "S": 0.21,
-      "Sa": 0.21,
+      "S": 0.2,
+      "Sa": 0.2,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
@@ -566,7 +982,6 @@
         "kerststallenexpositi",
         "bonifatiuskerk",
         "ostzijd",
-        "centrum",
         "beluister",
         "ankleding"
       ],
@@ -588,120 +1003,61 @@
       ]
     },
     {
-      "key": "a:a79a7b7685",
+      "key": "a:2222866d7f",
       "soort": "agenda",
-      "kop": "Boekpresentatie Bert Koene",
-      "S": 0.2,
-      "Sa": 0.2,
+      "kop": "Kerststukjes maken bij De Bovenkruier",
+      "S": 0.18,
+      "Sa": 0.18,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0,
+      "K": 0.17,
       "Kp": 0,
-      "n": 3,
-      "dagen": 2,
+      "n": 1,
+      "dagen": 1,
       "bronnen": 1,
       "ankers": [
-        "koene",
-        "boekpresentati",
-        "assendelfts",
-        "radhuis"
+        "bovenkruier",
+        "kerststukje",
+        "driels",
+        "wetering"
       ],
       "bewijs": [
         {
           "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-07T09:30:44.639Z",
-          "c": 0.36,
-          "plek": "tekst",
-          "titel": "KidsJam in de Groote Weiver"
-        },
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-06T13:30:37.992Z",
-          "c": 0.35,
-          "plek": "tekst",
-          "titel": "Kerst-Inn Westzaan: voorstelling Pietje op de Verweg Berg"
-        },
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-07T09:30:44.639Z",
-          "c": 0.28,
-          "plek": "tekst",
-          "titel": "Kerst op de heemtuin"
+          "datum": "2026-12-09T12:40:54.411Z",
+          "c": 1,
+          "plek": "kop",
+          "titel": "Kerstdiner in De Bovenkruier"
         }
       ]
     },
     {
-      "key": "a:eeaef27659",
+      "key": "a:4adf5e18e3",
       "soort": "agenda",
-      "kop": "Muzikaal afscheid van Joshua Prins",
-      "S": 0.19,
-      "Sa": 0.19,
+      "kop": "Kerstdiner in De Bovenkruier",
+      "S": 0.18,
+      "Sa": 0.18,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.23,
-      "Kp": 0.23,
-      "n": 2,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "joshua",
-        "afscheid",
-        "andre",
-        "handel"
-      ],
-      "bewijs": [
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-07T09:30:44.639Z",
-          "c": 0.71,
-          "plek": "intro",
-          "titel": "Mengelmoes"
-        },
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-07T09:30:44.639Z",
-          "c": 0.71,
-          "plek": "intro",
-          "titel": "Kerst met Xcusa in Tapperij De Verwachting"
-        }
-      ]
-    },
-    {
-      "key": "a:443254ea9c",
-      "soort": "agenda",
-      "kop": "Gat door de Dijk",
-      "S": 0.19,
-      "Sa": 0.19,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0,
+      "K": 0.17,
       "Kp": 0,
-      "n": 2,
+      "n": 1,
       "dagen": 1,
       "bronnen": 1,
       "ankers": [
-        "paradiso",
-        "industrieweg",
-        "weiver",
-        "nordesluis",
-        "dijk",
-        "muziekliefhebber",
-        "bracht"
+        "bovenkruier",
+        "kerstdiner",
+        "driels",
+        "burthuis",
+        "wetering"
       ],
       "bewijs": [
         {
           "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-07T09:30:44.639Z",
-          "c": 0.68,
-          "plek": "intro",
-          "titel": "Mengelmoes"
-        },
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-07T09:30:44.639Z",
-          "c": 0.68,
-          "plek": "intro",
-          "titel": "Tomahawk Classic Rock & Alone Together"
+          "datum": "2026-12-09T12:40:54.411Z",
+          "c": 1,
+          "plek": "kop",
+          "titel": "Kerststukjes maken bij De Bovenkruier"
         }
       ]
     },
@@ -709,8 +1065,8 @@
       "key": "a:191700252a",
       "soort": "agenda",
       "kop": "Hollands Kerstfeest aan de haven",
-      "S": 0.17,
-      "Sa": 0.17,
+      "S": 0.16,
+      "Sa": 0.16,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
@@ -750,11 +1106,54 @@
       ]
     },
     {
+      "key": "a:a79a7b7685",
+      "soort": "agenda",
+      "kop": "Boekpresentatie Bert Koene",
+      "S": 0.16,
+      "Sa": 0.16,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0,
+      "Kp": 0,
+      "n": 3,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "koene",
+        "boekpresentati",
+        "assendelfts",
+        "radhuis"
+      ],
+      "bewijs": [
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-07T09:30:44.639Z",
+          "c": 0.36,
+          "plek": "tekst",
+          "titel": "KidsJam in de Groote Weiver"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-06T13:30:37.992Z",
+          "c": 0.35,
+          "plek": "tekst",
+          "titel": "Kerst-Inn Westzaan: voorstelling Pietje op de Verweg Berg"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-07T09:30:44.639Z",
+          "c": 0.28,
+          "plek": "tekst",
+          "titel": "Kerst op de heemtuin"
+        }
+      ]
+    },
+    {
       "key": "a:1b59958d5a",
       "soort": "agenda",
       "kop": "Amsterdam op stap",
-      "S": 0.16,
-      "Sa": 0.16,
+      "S": 0.15,
+      "Sa": 0.15,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
@@ -801,7 +1200,7 @@
       "Sa": 0.11,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.65,
+      "K": 0.64,
       "Kp": 0.49,
       "n": 1,
       "dagen": 1,
@@ -907,8 +1306,8 @@
       "Sa": 0.08,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.07,
-      "Kp": 0.07,
+      "K": 0.06,
+      "Kp": 0.06,
       "n": 2,
       "dagen": 1,
       "bronnen": 1,
@@ -967,6 +1366,33 @@
       ]
     },
     {
+      "key": "n:https://www.stroomstoringkaart.nl/storing/2026/landsmeer-2026-12-09-4ab231",
+      "soort": "nieuws",
+      "kop": "Stroomstoring in Landsmeer",
+      "S": 0.08,
+      "Sa": 0.08,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.59,
+      "Kp": 0.44,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "landsmer",
+        "bekstrat"
+      ],
+      "bewijs": [
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-11-25T23:00:00.000Z",
+          "c": 0.68,
+          "plek": "intro",
+          "titel": "Identiteit en voorzieningen centraal in verder overleg Oostzaan – Purmerend"
+        }
+      ]
+    },
+    {
       "key": "a:04822ca725",
       "soort": "agenda",
       "kop": "Jaap Schipperlezing | De winnaars van de Jonge Maaskantprijs 2026!",
@@ -974,16 +1400,16 @@
       "Sa": 0.07,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.12,
-      "Kp": 0.12,
+      "K": 0.11,
+      "Kp": 0.11,
       "n": 1,
       "dagen": 1,
       "bronnen": 1,
       "ankers": [
         "maskantprij",
         "schipperlezing",
-        "jonge",
-        "winnar"
+        "winnar",
+        "jonge"
       ],
       "bewijs": [
         {
@@ -992,6 +1418,33 @@
           "c": 0.87,
           "plek": "kop",
           "titel": "Jaap Schipperlezing in de Bullekerk"
+        }
+      ]
+    },
+    {
+      "key": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-572562.html",
+      "soort": "nieuws",
+      "kop": "Aanwijsbesluit bij Parkeerverordening Zaanstad",
+      "S": 0.06,
+      "Sa": 0.06,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.43,
+      "Kp": 0.22,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "anwijsbesluit",
+        "parkerverordening"
+      ],
+      "bewijs": [
+        {
+          "bron": "bekendmakingen",
+          "datum": "2026-11-24T23:00:00.000Z",
+          "c": 0.59,
+          "plek": "intro",
+          "titel": "Verordening parkeerbelastingen Zaanstad 2026"
         }
       ]
     },
@@ -1071,7 +1524,7 @@
         {
           "bron": "waarheen-deorkaan-agenda",
           "datum": "2026-11-29T21:30:43.091Z",
-          "c": 0.9,
+          "c": 0.93,
           "plek": "kop",
           "titel": "Adventivent 2026"
         }
@@ -1112,8 +1565,8 @@
       "key": "a:013c8c7800",
       "soort": "agenda",
       "kop": "Winter bij de Poelboerderij",
-      "S": 0.06,
-      "Sa": 0.06,
+      "S": 0.05,
+      "Sa": 0.05,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
@@ -1139,8 +1592,8 @@
       "key": "a:5b112cb824",
       "soort": "agenda",
       "kop": "Adventivent 2026",
-      "S": 0.06,
-      "Sa": 0.06,
+      "S": 0.05,
+      "Sa": 0.05,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
@@ -1161,287 +1614,6 @@
           "titel": "Hembrug bij Nacht"
         }
       ]
-    },
-    {
-      "key": "a:3773e103de",
-      "soort": "agenda",
-      "kop": "Rondleiding over het Hembrugterrein",
-      "S": 0.06,
-      "Sa": 0.06,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0,
-      "Kp": 0,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "hembrugterrein",
-        "rondleiding",
-        "koude",
-        "orlog",
-        "munitiefabriek"
-      ],
-      "bewijs": [
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-11-29T21:30:43.091Z",
-          "c": 0.71,
-          "plek": "intro",
-          "titel": "Hembrug bij Nacht"
-        }
-      ]
-    },
-    {
-      "key": "a:13de5744fa",
-      "soort": "agenda",
-      "kop": "Afwijzing verzoek tot handhaving verwijderen laadpaal Leverkruidweg t.h.v. Fluitekruidweg 1.",
-      "S": 0.05,
-      "Sa": 0.05,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.19,
-      "Kp": 0.03,
-      "n": 2,
-      "dagen": 2,
-      "bronnen": 1,
-      "ankers": [
-        "afwijzing",
-        "leverkruidweg",
-        "ladpal",
-        "fluitekruidweg",
-        "verwijder"
-      ],
-      "bewijs": [
-        {
-          "bron": "zaanstad-hoorzittingen",
-          "datum": "2026-11-19T15:00:55.523Z",
-          "c": 0.85,
-          "plek": "kop",
-          "titel": "Tegen verkeersbesluit 10407261 plaatsen laadpaal locatie Saendelverlaan Assendelft"
-        },
-        {
-          "bron": "zaanstad-hoorzittingen",
-          "datum": "2026-11-17T03:00:56.935Z",
-          "c": 0.85,
-          "plek": "kop",
-          "titel": "Last onder dwangsom m.b.t. schuttingen locatie Fluitekruidweg 1 Zaandam"
-        }
-      ]
-    },
-    {
-      "key": "a:860bf35798",
-      "soort": "agenda",
-      "kop": "Tegen verkeersbesluit 10407261 plaatsen laadpaal locatie Saendelverlaan Assendelft",
-      "S": 0.03,
-      "Sa": 0.03,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.3,
-      "Kp": 0.15,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "saendelverlan",
-        "ladpal"
-      ],
-      "bewijs": [
-        {
-          "bron": "zaanstad-hoorzittingen",
-          "datum": "2026-11-17T23:00:51.705Z",
-          "c": 1,
-          "plek": "kop",
-          "titel": "Afwijzing verzoek tot handhaving verwijderen laadpaal Leverkruidweg t.h.v. Fluitekruidweg 1."
-        }
-      ]
-    },
-    {
-      "key": "a:e38b5e1899",
-      "soort": "agenda",
-      "kop": "Last onder dwangsom m.b.t. schuttingen locatie Fluitekruidweg 1 Zaandam",
-      "S": 0.03,
-      "Sa": 0.03,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.15,
-      "Kp": 0,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "fluitekruidweg",
-        "schutting"
-      ],
-      "bewijs": [
-        {
-          "bron": "zaanstad-hoorzittingen",
-          "datum": "2026-11-17T23:00:51.705Z",
-          "c": 1,
-          "plek": "kop",
-          "titel": "Afwijzing verzoek tot handhaving verwijderen laadpaal Leverkruidweg t.h.v. Fluitekruidweg 1."
-        }
-      ]
-    },
-    {
-      "key": "a:a25fd07028",
-      "soort": "agenda",
-      "kop": "De Fabriek: Whispers in May",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "whisper",
-        "fabriek",
-        "qihuo",
-        "chines",
-        "gerlinda",
-        "heyweg"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:f9bd729761",
-      "soort": "agenda",
-      "kop": "Jaap Schipperlezing in de Bullekerk",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0.23,
-      "Kp": 0.23,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "schipperlezing",
-        "bullekerk",
-        "inscap",
-        "stornebrink",
-        "willi",
-        "leontin",
-        "reinier",
-        "demeijer"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:337e50fe32",
-      "soort": "agenda",
-      "kop": "The Best of Sven en Matthijs",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "matthij",
-        "nieuwkerk",
-        "felin",
-        "alright",
-        "sven"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:9809f19eff",
-      "soort": "agenda",
-      "kop": "Zaanlinq Kerstbijeenkomst",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "zanlinq",
-        "kerstbijenkomst",
-        "italians",
-        "gregory"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:d168d461ce",
-      "soort": "agenda",
-      "kop": "Maling Academie Najaar 2026 - Schrijf u in!!",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "academi",
-        "schrijf",
-        "najar",
-        "maling"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:6b86710280",
-      "soort": "agenda",
-      "kop": "KunstFilmFabriek: Kusama in Holland",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "kusama",
-        "kunstfilmfabriek",
-        "yayoi",
-        "artzanstad",
-        "mattij",
-        "wolthaus"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:8761cd25b1",
-      "soort": "agenda",
-      "kop": "Le Caravanserail (FOM)",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "caravanserail",
-        "lecon",
-        "couperin",
-        "francois",
-        "rachel",
-        "redmond",
-        "maily",
-        "villoutrey"
-      ],
-      "bewijs": []
     }
   ],
   "formule": {
@@ -4116,6 +4288,14 @@
       }
     },
     "2026-12-09": {
+      "a:e6273eef19": {
+        "kop": "Sluiting van een woning aan de Parkrijklaan 101 in Assendelft voor de duur van zes maanden.",
+        "S": 0.58,
+        "route": "aanhoudend",
+        "K": 0.8,
+        "n": 5,
+        "bronnen": 3
+      },
       "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/8fb05dba-ff5c-4be9-aa89-bdcfd9f12bb4": {
         "kop": "Technische vragen 2e bestuursrapportage 2026",
         "S": 0.55,
@@ -4132,6 +4312,22 @@
         "n": 9,
         "bronnen": 3
       },
+      "a:07b798f88b": {
+        "kop": "Omgevingsvergunning bouwen van een moskee locatie Paardebloemweg 21 te Zaandam",
+        "S": 0.49,
+        "route": "aanhoudend",
+        "K": 0.94,
+        "n": 2,
+        "bronnen": 1
+      },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/a3ef0f50-0857-43db-ac35-5454720f4526": {
+        "kop": "Ontslag Saskia Groenewoud",
+        "S": 0.47,
+        "route": "aanhoudend",
+        "K": 0.47,
+        "n": 5,
+        "bronnen": 2
+      },
       "a:e694b9a1f5": {
         "kop": "Sluiting woning i.v.m. overtreding Opiumwet Parkrijklaan 101 te Assendelft",
         "S": 0.44,
@@ -4139,6 +4335,30 @@
         "K": 0.74,
         "n": 3,
         "bronnen": 2
+      },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/d2beef85-4712-496f-ad17-b70885a4c4e4": {
+        "kop": "Bekijk onze nieuwsbrief Jeugd 12-18",
+        "S": 0.42,
+        "route": "aanhoudend",
+        "K": 0.7,
+        "n": 4,
+        "bronnen": 1
+      },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/abaa410b-aff9-4416-99d5-4f24c3ab5055": {
+        "kop": "Bekijk onze nieuwsbrief Jeugd 0-4",
+        "S": 0.42,
+        "route": "aanhoudend",
+        "K": 0.66,
+        "n": 4,
+        "bronnen": 1
+      },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/29450189-5c3c-40ff-890c-4fc349c0fd04": {
+        "kop": "Wil je weten wat er te doen is in jouw buurt?",
+        "S": 0.37,
+        "route": "aanhoudend",
+        "K": 0.67,
+        "n": 3,
+        "bronnen": 1
       },
       "a:c59a2e183c": {
         "kop": "Mengelmoes",
@@ -4156,13 +4376,21 @@
         "n": 6,
         "bronnen": 1
       },
-      "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/a3ef0f50-0857-43db-ac35-5454720f4526": {
-        "kop": "Ontslag Saskia Groenewoud",
-        "S": 0.33,
+      "a:eeaef27659": {
+        "kop": "Muzikaal afscheid van Joshua Prins",
+        "S": 0.29,
         "route": "aanhoudend",
-        "K": 0.46,
-        "n": 4,
+        "K": 0.23,
+        "n": 3,
         "bronnen": 1
+      },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/258c8afa-6fda-4a87-b95d-ebd17214e830": {
+        "kop": "Kennisgeving Vertrek wethouder Saskia Groenewoud",
+        "S": 0.27,
+        "route": "aanhoudend",
+        "K": 0.28,
+        "n": 3,
+        "bronnen": 2
       },
       "a:3fe418a988": {
         "kop": "Winter-Lichtjes-Wandeling",
@@ -4172,20 +4400,28 @@
         "n": 1,
         "bronnen": 1
       },
-      "a:07b798f88b": {
-        "kop": "Omgevingsvergunning bouwen van een moskee locatie Paardebloemweg 21 te Zaandam",
-        "S": 0.26,
-        "route": "aanhoudend",
-        "K": 0.57,
-        "n": 1,
-        "bronnen": 1
-      },
       "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/292bfa3c-7546-491e-9837-87cbaf3ca6ef": {
         "kop": "Uitkomst onderzoek Autoriteit Persoonsgegevens",
         "S": 0.24,
         "route": "aanhoudend",
         "K": 0.81,
         "n": 1,
+        "bronnen": 1
+      },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/1e29b364-202b-4f16-b69a-82ad6ca1168c": {
+        "kop": "Publicatie Als je het ons vraagt 2026",
+        "S": 0.23,
+        "route": "aanhoudend",
+        "K": 0.51,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:2fb42b3db7": {
+        "kop": "Levende Advent in Zaandam",
+        "S": 0.22,
+        "route": "aanhoudend",
+        "K": 0.14,
+        "n": 2,
         "bronnen": 1
       },
       "a:3a12629beb": {
@@ -4212,20 +4448,20 @@
         "n": 2,
         "bronnen": 2
       },
+      "n:https://zoek.officielebekendmakingen.nl/gmb-2026-571428.html": {
+        "kop": "Besluit aanwijzing toezichthouders afdeling Bouw R.O. gemeente Zaanstad 2026",
+        "S": 0.21,
+        "route": "aanhoudend",
+        "K": 0.46,
+        "n": 1,
+        "bronnen": 1
+      },
       "a:a79a7b7685": {
         "kop": "Boekpresentatie Bert Koene",
         "S": 0.2,
         "route": "aanhoudend",
         "K": 0,
         "n": 3,
-        "bronnen": 1
-      },
-      "a:eeaef27659": {
-        "kop": "Muzikaal afscheid van Joshua Prins",
-        "S": 0.19,
-        "route": "aanhoudend",
-        "K": 0.23,
-        "n": 2,
         "bronnen": 1
       },
       "a:443254ea9c": {
@@ -4236,83 +4472,19 @@
         "n": 2,
         "bronnen": 1
       },
-      "a:191700252a": {
-        "kop": "Hollands Kerstfeest aan de haven",
-        "S": 0.17,
+      "a:2222866d7f": {
+        "kop": "Kerststukjes maken bij De Bovenkruier",
+        "S": 0.18,
         "route": "aanhoudend",
-        "K": 0,
-        "n": 2,
-        "bronnen": 1
-      },
-      "a:1b59958d5a": {
-        "kop": "Amsterdam op stap",
-        "S": 0.16,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 2,
-        "bronnen": 1
-      },
-      "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/d1244731-1fec-4c77-9f02-594fac9856e0": {
-        "kop": "Besluitenlijst B&W 24-11-2026",
-        "S": 0.11,
-        "route": "aanhoudend",
-        "K": 0.65,
+        "K": 0.17,
         "n": 1,
         "bronnen": 1
       },
-      "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/8de9e98a-11e5-41c6-abbb-fa98b8dd03f8": {
-        "kop": "Status initiatiefvoorstel Gastvrije stations en haltes",
-        "S": 0.11,
+      "a:4adf5e18e3": {
+        "kop": "Kerstdiner in De Bovenkruier",
+        "S": 0.18,
         "route": "aanhoudend",
-        "K": 0.2,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:3975eaf271": {
-        "kop": "Bel Canto",
-        "S": 0.09,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 3,
-        "bronnen": 1
-      },
-      "a:875c359ece": {
-        "kop": "Zaans Interkerkelijk Mannenkoor Kerstconcert",
-        "S": 0.08,
-        "route": "aanhoudend",
-        "K": 0.07,
-        "n": 2,
-        "bronnen": 1
-      },
-      "a:0ef10919a1": {
-        "kop": "Kerstmarkt Torenerf",
-        "S": 0.08,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:04822ca725": {
-        "kop": "Jaap Schipperlezing | De winnaars van de Jonge Maaskantprijs 2026!",
-        "S": 0.07,
-        "route": "aanhoudend",
-        "K": 0.12,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:bd1dee4d0f": {
-        "kop": "Jaap Boots – Montagnes-sur-Mer",
-        "S": 0.06,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:567263ea05": {
-        "kop": "Winterse vaartocht door het Wormer- en Jisperveld",
-        "S": 0.06,
-        "route": "aanhoudend",
-        "K": 0,
+        "K": 0.17,
         "n": 1,
         "bronnen": 1
       }
