@@ -1,17 +1,17 @@
 {
-  "gegenereerdOp": "2026-12-09T12:40:54.411Z",
+  "gegenereerdOp": "2026-12-10T04:04:47.018Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 1109,
-    "verhalen": 854,
-    "metMeerStukken": 115,
+    "stukken": 1085,
+    "verhalen": 832,
+    "metMeerStukken": 113,
     "bijgesneden": 0,
     "teGroot": 0,
-    "aiGevraagd": 24,
-    "aiBanden": 2,
-    "metRoute": 7,
-    "nieuwRood": 2,
+    "aiGevraagd": 12,
+    "aiBanden": 0,
+    "metRoute": 5,
+    "nieuwRood": 0,
     "zonderDoel": 0,
     "routeRood": 6
   },
@@ -20,24 +20,24 @@
       "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/f3618e7b-a471-457c-bf28-97e387fb3800",
       "kop": "Kennisgeving wethouder Sahin: Vertrek programmadirecteuren Pact Zaandam Oost",
       "meting": {
-        "stukken": 8,
+        "stukken": 9,
         "media": 2,
         "mediaStukken": 4,
         "echo": 0,
         "onafhankelijk": 5,
-        "dagen": 6,
+        "dagen": 7,
         "eerste": "2026-11-23T23:00:00.000Z",
-        "laatste": "2026-12-08T23:00:00.000Z"
+        "laatste": "2026-12-10T04:04:49.129Z"
       },
       "routes": [
         {
           "route": "uitkomst",
-          "reden": "Uitkomst: Wil je weten wat er te doen is in jouw buurt?; eerder 4 stukken in 2 media (De Orkaan, Zaanstad.nieuws.nl)",
-          "doel": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/29450189-5c3c-40ff-890c-4fc349c0fd04"
+          "reden": "Uitkomst: Antwoord op schriftelijke vragen: Artikel 51 vragen DZ Vertrek programmadirecteuren Pact…; eerder 3 stukken in 2 media (Zaanstad.nieuws.nl, De Orkaan)",
+          "doel": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/3299fe70-9de1-4860-a90d-b486b711d51b"
         },
         {
           "route": "vervolg",
-          "reden": "Vervolg: verhaal van 15 dagen met stukken op 6 dagen en een nieuw stuk",
+          "reden": "Vervolg: verhaal van 16 dagen met stukken op 7 dagen en een nieuw stuk",
           "doel": null
         }
       ],
@@ -97,6 +97,13 @@
           "datum": "2026-12-08T23:00:00.000Z",
           "type": "uitkomst",
           "titel": "Wil je weten wat er te doen is in jouw buurt?"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/3299fe70-9de1-4860-a90d-b486b711d51b",
+          "bron": "zaanstad-schriftelijke-vragen",
+          "datum": "2026-12-10T04:04:49.129Z",
+          "type": "uitkomst",
+          "titel": "Antwoord op schriftelijke vragen: Artikel 51 vragen DZ Vertrek progra…"
         }
       ]
     },
@@ -259,64 +266,6 @@
       ]
     },
     {
-      "id": "n:https://www.deorkaan.nl/megabatterij-in-wijdewormer-provincie-wil-afzien-van-landschapscompensatie/",
-      "kop": "Megabatterij in Wijdewormer: provincie wil afzien van landschapscompensatie",
-      "meting": {
-        "stukken": 5,
-        "media": 2,
-        "mediaStukken": 4,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 4,
-        "eerste": "2026-12-01T23:00:00.000Z",
-        "laatste": "2026-12-08T23:00:00.000Z"
-      },
-      "routes": [
-        {
-          "route": "vervolg",
-          "reden": "Vervolg: verhaal van 7 dagen met stukken op 4 dagen en een nieuw stuk",
-          "doel": null
-        }
-      ],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/megabatterij-in-wijdewormer-provincie-wil-afzien-van-landschapscompensatie/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-01T23:00:00.000Z",
-          "type": null,
-          "titel": "Megabatterij in Wijdewormer: provincie wil afzien van landschapscompe…"
-        },
-        {
-          "k": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Gedeputeerde_Staten_willen_ontheffing_verlenen_voor_batterijopslag_in_Wijdewormer",
-          "bron": "nh-actueel",
-          "datum": "2026-12-02T09:53:18.000Z",
-          "type": "gepland",
-          "titel": "Gedeputeerde Staten willen ontheffing verlenen voor batterijopslag in…"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/enorme-batterijopslag-in-beschermd-landschap-wijdewormer",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-02T11:00:00.000Z",
-          "type": null,
-          "titel": "Enorme batterijopslag in Beschermd Landschap Wijdewormer"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/megabatterij-wijdewormer-miljoen-euro-voor-neck-tijdsdruk-bij-landschapscompensatie/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-07T23:00:00.000Z",
-          "type": null,
-          "titel": "Megabatterij Wijdewormer: miljoen euro voor Neck, tijdsdruk bij lands…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/megabatterij-bij-neck-waarom-eigenlijk-in-wormerland/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-08T23:00:00.000Z",
-          "type": null,
-          "titel": "Megabatterij bij Neck: waarom eigenlijk in Wormerland?"
-        }
-      ]
-    },
-    {
       "id": "n:https://www.deorkaan.nl/wethouder-saskia-groenewoud-d66-stapt-per-direct-op/",
       "kop": "Wethouder Saskia Groenewoud (D66) stapt per direct op",
       "meting": {
@@ -427,73 +376,8 @@
           "k": "n:https://www.stroomstoringkaart.nl/storing/2026/landsmeer-2026-12-09-4ab231",
           "bron": "stroomstoringkaart",
           "datum": "2026-12-09T10:06:00.000Z",
-          "type": "incident",
+          "type": null,
           "titel": "Stroomstoring in Landsmeer"
-        }
-      ]
-    },
-    {
-      "id": "a:07b798f88b",
-      "kop": "14 miljoen pillen in Westzaanse loods: verhuurder vecht sluiting aan 📸 🎥",
-      "meting": {
-        "stukken": 3,
-        "media": 1,
-        "mediaStukken": 3,
-        "echo": 0,
-        "onafhankelijk": 1,
-        "dagen": 3,
-        "eerste": "2026-12-01T23:00:00.000Z",
-        "laatste": "2026-12-08T23:00:00.000Z"
-      },
-      "routes": [
-        {
-          "route": "vervolg",
-          "reden": "Vervolg: verhaal van 7 dagen met stukken op 3 dagen en een nieuw stuk",
-          "doel": null
-        }
-      ],
-      "leden": [
-        {
-          "k": "a:07b798f88b",
-          "bron": "zaanstad-hoorzittingen",
-          "datum": "2026-11-17T03:00:56.935Z",
-          "type": null,
-          "titel": "Omgevingsvergunning bouwen van een moskee locatie Paardebloemweg 21 t…"
-        },
-        {
-          "k": "a:e694b9a1f5",
-          "bron": "zaanstad-hoorzittingen",
-          "datum": "2026-11-23T23:00:45.239Z",
-          "type": null,
-          "titel": "Sluiting woning i.v.m. overtreding Opiumwet Parkrijklaan 101 te Assen…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/14-miljoen-pillen-in-westzaanse-loods-verhuurder-vecht-sluiting-aan-%f0%9f%93%b8-%f0%9f%8e%a5/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-01T23:00:00.000Z",
-          "type": null,
-          "titel": "14 miljoen pillen in Westzaanse loods: verhuurder vecht sluiting aan…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/zaans-voor-t-hekje-ayasofia-moskee-woningsluiting-parkrijklaan/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-06T23:00:00.000Z",
-          "type": null,
-          "titel": "Zaans voor ’t hekje: Ayasofia-moskee & woningsluiting Parkrijklaan"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/buurt-klaagt-over-parkeeroverlast-moskee-kogerveld-denkt-mee/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-08T23:00:00.000Z",
-          "type": null,
-          "titel": "Buurt klaagt over parkeeroverlast, moskee Kogerveld denkt mee"
-        },
-        {
-          "k": "a:e6273eef19",
-          "bron": "zaanstad-hoorzittingen",
-          "datum": "2026-12-09T12:40:54.411Z",
-          "type": null,
-          "titel": "Sluiting van een woning aan de Parkrijklaan 101 in Assendelft voor de…"
         }
       ]
     },
@@ -1251,6 +1135,58 @@
       ]
     },
     {
+      "id": "n:https://www.deorkaan.nl/megabatterij-in-wijdewormer-provincie-wil-afzien-van-landschapscompensatie/",
+      "kop": "Megabatterij in Wijdewormer: provincie wil afzien van landschapscompensatie",
+      "meting": {
+        "stukken": 5,
+        "media": 2,
+        "mediaStukken": 4,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 4,
+        "eerste": "2026-12-01T23:00:00.000Z",
+        "laatste": "2026-12-08T23:00:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/megabatterij-in-wijdewormer-provincie-wil-afzien-van-landschapscompensatie/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-01T23:00:00.000Z",
+          "type": null,
+          "titel": "Megabatterij in Wijdewormer: provincie wil afzien van landschapscompe…"
+        },
+        {
+          "k": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Gedeputeerde_Staten_willen_ontheffing_verlenen_voor_batterijopslag_in_Wijdewormer",
+          "bron": "nh-actueel",
+          "datum": "2026-12-02T09:53:18.000Z",
+          "type": "gepland",
+          "titel": "Gedeputeerde Staten willen ontheffing verlenen voor batterijopslag in…"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/enorme-batterijopslag-in-beschermd-landschap-wijdewormer",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-02T11:00:00.000Z",
+          "type": null,
+          "titel": "Enorme batterijopslag in Beschermd Landschap Wijdewormer"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/megabatterij-wijdewormer-miljoen-euro-voor-neck-tijdsdruk-bij-landschapscompensatie/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-07T23:00:00.000Z",
+          "type": null,
+          "titel": "Megabatterij Wijdewormer: miljoen euro voor Neck, tijdsdruk bij lands…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/megabatterij-bij-neck-waarom-eigenlijk-in-wormerland/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-08T23:00:00.000Z",
+          "type": null,
+          "titel": "Megabatterij bij Neck: waarom eigenlijk in Wormerland?"
+        }
+      ]
+    },
+    {
       "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/a639c4a4-62ad-4be1-b4de-b527055da407",
       "kop": "Verzoek om beroep in te stellen tegen het Luchthavenverkeerbesluit Schiphol (LVB)",
       "meting": {
@@ -1650,12 +1586,40 @@
           "titel": "Zaandamse zeiler (62) levenloos gevonden op Duits eiland"
         }
       ]
+    },
+    {
+      "id": "n:https://www.deorkaan.nl/dit-komt-aan-de-czarinastraat-voormalige-fondue-fondue-bouwmarathon/",
+      "kop": "Dit komt aan de Czarinastraat (voormalige Fondue & Fondue) #bouwmarathon",
+      "meting": {
+        "stukken": 2,
+        "media": 2,
+        "mediaStukken": 2,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 2,
+        "eerste": "2026-11-17T23:00:00.000Z",
+        "laatste": "2026-12-09T15:00:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/dit-komt-aan-de-czarinastraat-voormalige-fondue-fondue-bouwmarathon/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-17T23:00:00.000Z",
+          "type": null,
+          "titel": "Dit komt aan de Czarinastraat (voormalige Fondue & Fondue) #bouwmarat…"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/geen-vergunning-voor-verbouwing-al-gesloopte-voormalige-coffeeshop",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-09T15:00:00.000Z",
+          "type": null,
+          "titel": "Geen vergunning voor verbouwing al gesloopte voormalige coffeeshop"
+        }
+      ]
     }
   ],
-  "aiVeto": {
-    "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/29450189-5c3c-40ff-890c-4fc349c0fd04": true,
-    "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/258c8afa-6fda-4a87-b95d-ebd17214e830": true
-  },
+  "aiVeto": {},
   "routes": {
     "mediaBronnen": [
       "DeOrkaan",
@@ -1719,10 +1683,6 @@
     "logDagen": 14
   },
   "dagen": {
-    "2026-11-26": {
-      "nieuwRood": [],
-      "zonderDoel": []
-    },
     "2026-11-27": {
       "nieuwRood": [
         {
@@ -1844,6 +1804,10 @@
           "verhaal": "n:https://www.deorkaan.nl/wethouder-saskia-groenewoud-d66-stapt-per-direct-op/"
         }
       ],
+      "zonderDoel": []
+    },
+    "2026-12-10": {
+      "nieuwRood": [],
       "zonderDoel": []
     }
   }

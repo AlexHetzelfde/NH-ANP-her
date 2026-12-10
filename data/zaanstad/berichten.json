@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-09T12:40:54.411Z",
+  "gegenereerdOp": "2026-12-10T04:04:47.018Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -433,17 +433,61 @@
   ],
   "berichten": [
     {
-      "id": "c49c545fb8-v1",
-      "groepId": "c49c545fb8",
+      "id": "4b68e0a451-v1",
+      "groepId": "4b68e0a451",
       "versie": 1,
-      "url": "https://www.stroomstoringkaart.nl/storing/2026/krommenie-2026-12-09-4faa57",
-      "kop": "Stroomstoring in Krommenie",
+      "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/3299fe70-9de1-4860-a90d-b486b711d51b",
+      "kop": "College beantwoordt vragen over vertrek programmadirecteuren Pact Zaandam-Oost",
+      "tekst": null,
+      "rubriek": "GEM",
+      "tagBron": "bron",
+      "herkomst": "officieel",
+      "prio": 3,
+      "tijd": "2026-12-10T04:04:49.129Z",
+      "heeftTijd": true,
+      "woorden": 793,
+      "afgekapt": true,
+      "bronId": "zaanstad-schriftelijke-vragen",
+      "bronNaam": "Gemeente Zaanstad: schriftelijke vragen (iBabs)",
+      "ai": true,
+      "controle": "cijfers-ok",
+      "eerstGezienOp": "2026-12-10T04:04:47.018Z",
+      "gecontroleerdOp": "2026-12-10T04:04:47.018Z",
+      "bronTitel": "Antwoord op schriftelijke vragen: Artikel 51 vragen DZ Vertrek programmadirecteuren Pact Zaandam-Oost bestuurlijke verantwoordelijkheid en functioneren van de samenwerking",
+      "bronLengte": 5992,
+      "vraag": {
+        "status": "beantwoord",
+        "nummer": "1042",
+        "onderwerp": "Artikel 51 vragen DZ Vertrek programmadirecteuren Pact Zaandam-Oost bestuurlijke verantwoordelijkheid en functioneren van de samenwerking",
+        "datumVraag": "2026-12-03",
+        "datumAntwoord": "2026-12-09",
+        "verwachteAfdoening": null,
+        "raadsleden": [
+          "Rot, Juliette"
+        ],
+        "steunfractieleden": [],
+        "partijen": [
+          "DZ"
+        ],
+        "portefeuillehouders": []
+      },
+      "persType": {
+        "soort": "uitkomst",
+        "zin": "Het college heeft geantwoord op schriftelijke vragen van Rot, Juliette (DZ), antwoord van 09-12-2026."
+      }
+    },
+    {
+      "id": "84908dd0f4-v1",
+      "groepId": "84908dd0f4",
+      "versie": 1,
+      "url": "https://www.stroomstoringkaart.nl/storing/2026/oostzaan-2026-12-09-3d6640",
+      "kop": "Stroomstoring in Oostzaan",
       "tekst": null,
       "rubriek": "112",
       "tagBron": "bron",
       "herkomst": "signaal",
       "prio": 3,
-      "tijd": "2026-12-09T12:13:00.000Z",
+      "tijd": "2026-12-09T18:47:00.000Z",
       "heeftTijd": true,
       "woorden": 44,
       "afgekapt": false,
@@ -451,10 +495,10 @@
       "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
       "ai": false,
       "controle": "geen-ai",
-      "eerstGezienOp": "2026-12-09T12:40:54.411Z",
-      "gecontroleerdOp": "2026-12-09T12:40:54.411Z",
-      "bronTitel": "Stroomstoring in Krommenie",
-      "bronLengte": 341,
+      "eerstGezienOp": "2026-12-10T04:04:47.018Z",
+      "gecontroleerdOp": "2026-12-10T04:04:47.018Z",
+      "bronTitel": "Stroomstoring in Oostzaan",
+      "bronLengte": 312,
       "huishoudens": 25,
       "ernst": {
         "huishoudens": 25,
@@ -463,70 +507,43 @@
       }
     },
     {
-      "id": "7fcdb471e8-v1",
-      "groepId": "7fcdb471e8",
+      "id": "5bbb52b853-v1",
+      "groepId": "5bbb52b853",
       "versie": 1,
-      "url": "https://www.stroomstoringkaart.nl/storing/2026/monnickendam-2026-12-09-3417db",
-      "kop": "Stroomstoring in Monnickendam",
+      "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Provincie_reserveert_8_5_miljoen_voor_bereikbaarheid_van_woningbouw_in_Amsterdam_Zuidoost_en_Ouder_Amstel",
+      "kop": "Provincie reserveert 8,5 miljoen euro voor bereikbaarheid woningbouw Amsterdam Zuidoost en Ouder-Amstel",
       "tekst": null,
-      "rubriek": "112",
-      "tagBron": "bron",
-      "herkomst": "signaal",
+      "rubriek": "PRV",
+      "tagBron": "ai",
+      "herkomst": "officieel",
       "prio": 3,
-      "tijd": "2026-12-09T11:59:00.000Z",
+      "tijd": "2026-12-09T14:45:37.000Z",
       "heeftTijd": true,
-      "woorden": 51,
+      "woorden": 389,
       "afgekapt": false,
-      "bronId": "stroomstoringkaart",
-      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
-      "ai": false,
-      "controle": "geen-ai",
-      "eerstGezienOp": "2026-12-09T12:40:54.411Z",
-      "gecontroleerdOp": "2026-12-09T12:40:54.411Z",
-      "bronTitel": "Stroomstoring in Monnickendam",
-      "bronLengte": 352,
-      "huishoudens": 100,
-      "ernst": {
-        "huishoudens": 100,
-        "piek": 300,
-        "percentage": 33
-      }
-    },
-    {
-      "id": "d1043a6aa2-v1",
-      "groepId": "d1043a6aa2",
-      "versie": 1,
-      "url": "https://www.stroomstoringkaart.nl/storing/2026/zuidoostbeemster-2026-12-09-3465fd",
-      "kop": "Stroomstoring in Zuidoostbeemster",
-      "tekst": null,
-      "rubriek": "112",
-      "tagBron": "bron",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-12-09T11:46:00.000Z",
-      "heeftTijd": true,
-      "woorden": 60,
-      "afgekapt": false,
-      "bronId": "stroomstoringkaart",
-      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
-      "ai": false,
-      "controle": "geen-ai",
-      "eerstGezienOp": "2026-12-09T12:40:54.411Z",
-      "gecontroleerdOp": "2026-12-09T12:40:54.411Z",
-      "bronTitel": "Stroomstoring in Zuidoostbeemster",
-      "bronLengte": 450,
-      "huishoudens": 300,
-      "ernst": {
-        "huishoudens": 300,
-        "piek": 300,
-        "percentage": 100
+      "bronId": "nh-actueel",
+      "bronNaam": "Provincie Noord-Holland — Actueel",
+      "ai": true,
+      "controle": "cijfers-ok",
+      "eerstGezienOp": "2026-12-10T04:04:47.018Z",
+      "gecontroleerdOp": "2026-12-10T04:04:47.018Z",
+      "bronTitel": "Provincie reserveert € 8,5 miljoen voor bereikbaarheid van woningbouw in Amsterdam Zuidoost en Ouder-Amstel",
+      "bronLengte": 2600,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": 8500000,
+        "banen": null,
+        "inRegio": false
       },
-      "rood": {
-        "sinds": "2026-12-09T12:40:54.411Z",
-        "score": 1,
-        "route": "stroom-ernst",
-        "reden": "Stroomstoring in Zaanstreek-Waterland: 300 huishoudens, 100% van de grootste storing (300)",
-        "label": "stroomstoring"
+      "checklistBron": "ai",
+      "persType": {
+        "soort": "overig"
       }
     },
     {
@@ -549,7 +566,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2026-12-09T12:40:54.411Z",
-      "gecontroleerdOp": "2026-12-09T12:40:54.411Z",
+      "gecontroleerdOp": "2026-12-10T04:04:47.018Z",
       "bronTitel": "De Vier van Noord-Holland: tussen de profs door jagen jonge schaatsers hun droom na",
       "bronLengte": 5594,
       "checklist": {
@@ -582,7 +599,8 @@
       "agendapuntenBron": "ai",
       "agendaIds": [
         "f5e740acf7"
-      ]
+      ],
+      "tagVersie": 2
     },
     {
       "id": "17b1640500-v1",
@@ -604,7 +622,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2026-12-09T12:40:54.411Z",
-      "gecontroleerdOp": "2026-12-09T12:40:54.411Z",
+      "gecontroleerdOp": "2026-12-10T04:04:47.018Z",
       "bronTitel": "Provincie in gesprek met grondeigenaren over natuur in binnenduinrand",
       "bronLengte": 1802,
       "checklist": {
@@ -623,37 +641,178 @@
       "persType": {
         "soort": "gepland",
         "zin": "In januari start de provincie met de eerste gesprekken met de grondeigenaren in Zuid-Kennemerland en Weidse Polders."
-      }
+      },
+      "tagVersie": 2
     },
     {
-      "id": "1a0051579d-v1",
-      "groepId": "1a0051579d",
+      "id": "cf651d0e12-v1",
+      "groepId": "cf651d0e12",
       "versie": 1,
-      "url": "https://www.stroomstoringkaart.nl/storing/2026/landsmeer-2026-12-09-4ab231",
-      "kop": "Stroomstoring in Landsmeer",
+      "url": "https://www.deorkaan.nl/kerst-2026-rataplankerstmanpakken/",
+      "kop": "Kerst 2026: Rataplankerstmanpakken",
       "tekst": null,
-      "rubriek": "112",
-      "tagBron": "bron",
+      "rubriek": "CUL",
+      "tagBron": "ai",
       "herkomst": "signaal",
       "prio": 3,
-      "tijd": "2026-12-09T10:06:00.000Z",
-      "heeftTijd": true,
-      "woorden": 45,
+      "tijd": "2026-12-08T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 99,
       "afgekapt": false,
-      "bronId": "stroomstoringkaart",
-      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
       "ai": false,
-      "controle": "geen-ai",
-      "eerstGezienOp": "2026-12-09T12:40:54.411Z",
-      "gecontroleerdOp": "2026-12-09T12:40:54.411Z",
-      "bronTitel": "Stroomstoring in Landsmeer",
-      "bronLengte": 342,
-      "huishoudens": 50,
-      "ernst": {
-        "huishoudens": 50,
-        "piek": 300,
-        "percentage": 17
-      }
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-12-10T04:04:47.018Z",
+      "gecontroleerdOp": "2026-12-10T04:04:47.018Z",
+      "bronTitel": "Kerst 2026: Rataplankerstmanpakken",
+      "bronLengte": 660,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true
+    },
+    {
+      "id": "3bedd3f0b3-v1",
+      "groepId": "3bedd3f0b3",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/perceel-van-ruim-zes-hectare-te-koop-in-oostknollendam-wat-kan-je-ermee/",
+      "kop": "Perceel van ruim zes hectare te koop in Oostknollendam: wat kan je ermee?",
+      "tekst": null,
+      "rubriek": "WON",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-08T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 359,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-12-10T04:04:47.018Z",
+      "gecontroleerdOp": "2026-12-10T04:04:47.018Z",
+      "bronTitel": "Perceel van ruim zes hectare te koop in Oostknollendam: wat kan je ermee?",
+      "bronLengte": 2430,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": 80000,
+        "banen": null,
+        "inRegio": false
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true
+    },
+    {
+      "id": "ec2358b83b-v1",
+      "groepId": "ec2358b83b",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/zaanstad-weer-voor-de-rechter-over-vergunningen-glazenwassers/",
+      "kop": "Zaanstad weer voor de rechter over vergunningen glazenwassers",
+      "tekst": null,
+      "rubriek": "REC",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-08T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 819,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-12-10T04:04:47.018Z",
+      "gecontroleerdOp": "2026-12-10T04:04:47.018Z",
+      "bronTitel": "Zaanstad weer voor de rechter over vergunningen glazenwassers",
+      "bronLengte": 5757,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": 40000,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true,
+      "agendapunten": [
+        {
+          "titel": "Zitting over vergunningen glazenwassers bij de rechtbank",
+          "dag": "2026-12-10",
+          "start": null,
+          "eind": null,
+          "plaats": "Haarlem",
+          "zekerheid": "afgeleid"
+        }
+      ],
+      "agendapuntenBron": "ai",
+      "agendaIds": [
+        "7d784c957f"
+      ]
+    },
+    {
+      "id": "6364d397b9-v1",
+      "groepId": "6364d397b9",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/illegale-kamerverhuur-aan-weverstraat-eigenaar-verliest-hoger-beroep/",
+      "kop": "Illegale kamerverhuur aan Weverstraat: eigenaar verliest hoger beroep",
+      "tekst": null,
+      "rubriek": "REC",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-08T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 484,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-12-10T04:04:47.018Z",
+      "gecontroleerdOp": "2026-12-10T04:04:47.018Z",
+      "bronTitel": "Illegale kamerverhuur aan Weverstraat: eigenaar verliest hoger beroep",
+      "bronLengte": 2891,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": 26100,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true
     },
     {
       "id": "06d6c8f990-v1",
@@ -695,11 +854,11 @@
         "soort": "uitkomst",
         "zin": "Hierbij informeren wij u dat wethouder Saskia Groenewoud haar functie als wethouder heeft neergelegd."
       },
-      "clusterId": "cd730ef9d3",
+      "tagVersie": 2,
       "alertKandidaat": {
         "niveau": "rood",
         "categorie": "bestuur",
-        "reden": "bestuurlijke crisis (2 bronnen)",
+        "reden": "bestuurlijke crisis (officiële bron)",
         "aangemaaktOp": "2026-12-09T12:40:54.411Z",
         "tot": "2026-12-10T12:40:54.411Z"
       }
@@ -743,6 +902,7 @@
       "persType": {
         "soort": "overig"
       },
+      "tagVersie": 2,
       "alertKandidaat": {
         "niveau": "oranje",
         "categorie": "economie",
@@ -810,16 +970,17 @@
         }
       ],
       "agendapuntenBron": "ai",
+      "agendaIds": [
+        "4b3a395acf"
+      ],
+      "tagVersie": 2,
       "alertKandidaat": {
         "niveau": "oranje",
         "categorie": "bestuur",
         "reden": "besluit met groot gevolg (officiële bron)",
         "aangemaaktOp": "2026-12-09T12:40:54.411Z",
         "tot": "2026-12-10T12:40:54.411Z"
-      },
-      "agendaIds": [
-        "4b3a395acf"
-      ]
+      }
     },
     {
       "id": "62e5439ee3-v1",
@@ -859,7 +1020,8 @@
       "checklistBron": "ai",
       "persType": {
         "soort": "overig"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "6065c5fcd4-v1",
@@ -914,7 +1076,8 @@
       "agendapuntenBron": "ai",
       "agendaIds": [
         "faacd91bbc"
-      ]
+      ],
+      "tagVersie": 2
     },
     {
       "id": "588d46690b-v1",
@@ -954,7 +1117,8 @@
       "checklistBron": "ai",
       "persType": {
         "soort": "overig"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "f43fa6ddd0-v1",
@@ -995,7 +1159,8 @@
       "persType": {
         "soort": "uitkomst",
         "zin": "Hierbij brengen we jullie op de hoogte dat Remy Justus en Marieke Sloep, de programmadirecteuren van het Pact Zaandam-Oost, hebben besloten te stoppen."
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "472d74c456-v1",
@@ -1032,7 +1197,8 @@
         "banen": null,
         "inRegio": true
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "0f064e3731-v1",
@@ -1099,7 +1265,8 @@
           "zekerheid": "letterlijk"
         }
       ],
-      "agendapuntenBron": "ai"
+      "agendapuntenBron": "ai",
+      "tagVersie": 2
     },
     {
       "id": "1acc322800-v1",
@@ -1159,7 +1326,8 @@
           "zekerheid": "afgeleid"
         }
       ],
-      "agendapuntenBron": "ai"
+      "agendapuntenBron": "ai",
+      "tagVersie": 2
     },
     {
       "id": "daeb21c7b3-v1",
@@ -1199,7 +1367,8 @@
       "checklistBron": "ai",
       "persType": {
         "soort": "overig"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "cb2d6565bc-v1",
@@ -1239,7 +1408,8 @@
       "checklistBron": "ai",
       "persType": {
         "soort": "overig"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "2de71f6811-v1",
@@ -1280,7 +1450,8 @@
       "persType": {
         "soort": "uitkomst",
         "zin": "Besluiten vast te stellen: Besluit aanwijzing toezichthouders afdeling Bouw R.O. gemeente Zaanstad 2026"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "e053491701-v1",
@@ -1321,7 +1492,8 @@
       "persType": {
         "soort": "uitkomst",
         "zin": "Besluit: tot wijziging van het ‘Aanwijsbesluit bij Parkeerverordening Zaanstad 2017’"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "bc9a7ad007-v1",
@@ -1343,7 +1515,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-09T12:40:54.411Z",
-      "gecontroleerdOp": "2026-12-09T12:40:54.411Z",
+      "gecontroleerdOp": "2026-12-10T04:04:47.018Z",
       "bronTitel": "Politie zoekt getuigen na melding mogelijk vuurwapen Krommenie",
       "bronLengte": 1907,
       "checklist": {
@@ -1360,7 +1532,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "9c3a05e802-v1",
@@ -1382,7 +1555,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-09T12:40:54.411Z",
-      "gecontroleerdOp": "2026-12-09T12:40:54.411Z",
+      "gecontroleerdOp": "2026-12-10T04:04:47.018Z",
       "bronTitel": "Garage Paltrok al weken dicht, nu dus echt failliet",
       "bronLengte": 2906,
       "checklist": {
@@ -1399,7 +1572,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "1bed6a26f6-v1",
@@ -1421,7 +1595,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-09T12:40:54.411Z",
-      "gecontroleerdOp": "2026-12-09T12:40:54.411Z",
+      "gecontroleerdOp": "2026-12-10T04:04:47.018Z",
       "bronTitel": "De Orkaan in 2 minuten: 9 december 🎧",
       "bronLengte": 322,
       "checklist": {
@@ -1438,7 +1612,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "4a3a6979bb-v1",
@@ -1460,7 +1635,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-09T12:40:54.411Z",
-      "gecontroleerdOp": "2026-12-09T12:40:54.411Z",
+      "gecontroleerdOp": "2026-12-10T04:04:47.018Z",
       "bronTitel": "Jurist Hans Vis: een glazenwasser met een vergunning is niet per definitie betrouwbaar 🎙️",
       "bronLengte": 4553,
       "checklist": {
@@ -1477,7 +1652,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "0d5a1c1862-v1",
@@ -1499,7 +1675,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-09T12:40:54.411Z",
-      "gecontroleerdOp": "2026-12-09T12:40:54.411Z",
+      "gecontroleerdOp": "2026-12-10T04:04:47.018Z",
       "bronTitel": "Merel Kan: een orkest van dirigenten",
       "bronLengte": 1744,
       "checklist": {
@@ -1516,7 +1692,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "2198bc6bcc-v1",
@@ -1538,7 +1715,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-09T12:40:54.411Z",
-      "gecontroleerdOp": "2026-12-09T12:40:54.411Z",
+      "gecontroleerdOp": "2026-12-10T04:04:47.018Z",
       "bronTitel": "Megabatterij bij Neck: waarom eigenlijk in Wormerland?",
       "bronLengte": 5991,
       "checklist": {
@@ -1569,7 +1746,8 @@
       "agendapuntenBron": "ai",
       "agendaIds": [
         "630237b661"
-      ]
+      ],
+      "tagVersie": 2
     },
     {
       "id": "7c884ac9e0-v1",
@@ -1591,7 +1769,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-09T12:40:54.411Z",
-      "gecontroleerdOp": "2026-12-09T12:40:54.411Z",
+      "gecontroleerdOp": "2026-12-10T04:04:47.018Z",
       "bronTitel": "Zaanstad gaat buurthuissubsidies anders verdelen: wie krijgt wat?",
       "bronLengte": 6000,
       "checklist": {
@@ -1622,7 +1800,8 @@
       "agendapuntenBron": "ai",
       "agendaIds": [
         "ae4e72f89a"
-      ]
+      ],
+      "tagVersie": 2
     },
     {
       "id": "01d079836f-v1",
@@ -1644,7 +1823,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-09T12:40:54.411Z",
-      "gecontroleerdOp": "2026-12-09T12:40:54.411Z",
+      "gecontroleerdOp": "2026-12-10T04:04:47.018Z",
       "bronTitel": "Buurt klaagt over parkeeroverlast, moskee Kogerveld denkt mee",
       "bronLengte": 5998,
       "checklist": {
@@ -1661,7 +1840,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "06aa5a807e-v1",
@@ -1701,7 +1881,8 @@
       "checklistBron": "ai",
       "persType": {
         "soort": "overig"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "adcbd7340a-v1",
@@ -1740,7 +1921,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "4426a2605f-v1",
@@ -2682,8 +2864,7 @@
         "soort": "uitkomst",
         "zin": "Op 7 december 2026 heeft wethouder Saskia Groenewoud via de raadsvoorzitter de gemeenteraad van Zaanstad gemeld dat zij met onmiddellijke ingang ontslag neemt als wethouder van Zaanstad."
       },
-      "tagVersie": 2,
-      "clusterId": "cd730ef9d3"
+      "tagVersie": 2
     },
     {
       "id": "7762fb6007-v1",
@@ -9631,8 +9812,6 @@
       ],
       "agendapuntenBron": "ai",
       "agendaIds": [
-        "a19a8f8fbb",
-        "3798514861",
         "31fa0275ef",
         "4a181320c6",
         "aa186a8fdc"
@@ -10111,9 +10290,6 @@
         }
       ],
       "agendapuntenBron": "ai",
-      "agendaIds": [
-        "0e0e43d778"
-      ],
       "tagVersie": 2
     },
     {
@@ -13205,1418 +13381,6 @@
       "persType": {
         "soort": "gepland",
         "zin": "Op 25 november spraken ze in de Statenzaal in Haarlem met Statenleden over voorzieningen in kleine gemeenten, recreatie in de natuur en veiligheid op straat."
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "27fd457207-v1",
-      "groepId": "27fd457207",
-      "versie": 1,
-      "url": "https://zaanstad.bestuurlijkeinformatie.nl/Document/View/5857fce2-a78f-4232-addd-59124d3fe2c6",
-      "kop": "Bewoner Gouwpark pleit voor weren van niet-bewoners voor nieuwe parkeermetingen",
-      "tekst": null,
-      "rubriek": "WON",
-      "tagBron": "ai",
-      "herkomst": "officieel",
-      "prio": 3,
-      "tijd": "2026-11-25T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 239,
-      "afgekapt": false,
-      "bronId": "ibabs-ingekomen-stukken",
-      "bronNaam": "Zaanstad — Ingekomen stukken (iBabs)",
-      "ai": true,
-      "controle": "cijfers-ok",
-      "eerstGezienOp": "2026-11-27T14:30:39.594Z",
-      "gecontroleerdOp": "2026-11-27T14:30:39.594Z",
-      "bronTitel": "Bewonersreactie Gouwpark – eerst niet-bewoners weren en daarna meten",
-      "bronLengte": 1639,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": 180000,
-        "banen": null,
-        "inRegio": false
-      },
-      "checklistBron": "ai",
-      "persType": {
-        "soort": "overig"
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "7f59b53ea0-v1",
-      "groepId": "7f59b53ea0",
-      "versie": 1,
-      "url": "https://www.deorkaan.nl/lantaarnpalen-in-rooswijk-sneller-dan-het-licht-opgelost/",
-      "kop": "Lantaarnpalen in Rooswijk*: sneller dan het licht opgelost",
-      "tekst": null,
-      "rubriek": "GEM",
-      "tagBron": "ai",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-25T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 333,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "analyse-ok",
-      "eerstGezienOp": "2026-11-27T05:15:29.970Z",
-      "gecontroleerdOp": "2026-11-27T11:45:26.667Z",
-      "bronTitel": "Lantaarnpalen in Rooswijk*: sneller dan het licht opgelost",
-      "bronLengte": 1990,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "ai",
-      "analyse": true,
-      "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "4b6904b931-v1",
-      "groepId": "4b6904b931",
-      "versie": 1,
-      "url": "https://zaanstad.bestuurlijkeinformatie.nl/Document/View/7fc8ecb9-b9cb-4705-ac8a-b8b160fb878b",
-      "kop": "Aanwijzing van veiligheidsrisicogebied Zaandam-centrum vervalt per 5 september",
-      "tekst": null,
-      "rubriek": "112",
-      "tagBron": "ai",
-      "herkomst": "officieel",
-      "prio": 2,
-      "tijd": "2026-11-25T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 999,
-      "afgekapt": true,
-      "bronId": "ibabs-collegeberichten",
-      "bronNaam": "Zaanstad — Collegeberichten (iBabs)",
-      "ai": true,
-      "controle": "cijfers-ok",
-      "eerstGezienOp": "2026-11-26T18:23:04.904Z",
-      "gecontroleerdOp": "2026-11-26T18:23:04.904Z",
-      "bronTitel": "Evaluatie veiligheidsrisicogebied Zaanstad 2025-2026",
-      "bronLengte": 7300,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": true,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "ai",
-      "persType": {
-        "soort": "uitkomst",
-        "zin": "Per 5 september 2026 is de aanwijzing van dit veiligheidsrisicogebied komen te vervallen."
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "5729daca65-v1",
-      "groepId": "5729daca65",
-      "versie": 1,
-      "url": "https://zaanstad.bestuurlijkeinformatie.nl/Document/View/17d5f06f-9c75-4a42-b6a6-b39355bf797f",
-      "kop": "Gemeente Zaanstad stuurt erratum bij voorbereidingsbesluit Hembrugterrein",
-      "tekst": null,
-      "rubriek": "GEM",
-      "tagBron": "ai",
-      "herkomst": "officieel",
-      "prio": 4,
-      "tijd": "2026-11-25T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 256,
-      "afgekapt": false,
-      "bronId": "ibabs-collegeberichten",
-      "bronNaam": "Zaanstad — Collegeberichten (iBabs)",
-      "ai": true,
-      "controle": "cijfers-ok",
-      "eerstGezienOp": "2026-11-26T18:23:04.904Z",
-      "gecontroleerdOp": "2026-11-27T14:30:39.594Z",
-      "bronTitel": "Erratum bij voorbereidingsbesluit Hembrugterrein zuidelijk deel 2026 10699386",
-      "bronLengte": 1886,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "ai",
-      "persType": {
-        "soort": "overig"
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "ea123188a5-v1",
-      "groepId": "ea123188a5",
-      "versie": 1,
-      "url": "https://zaanstad.bestuurlijkeinformatie.nl/Document/View/d725469e-fc86-4dd6-ae8d-9b8b8efcce09",
-      "kop": "Zaanstad schuift 2,5 miljoen euro door van warmtenet naar verduurzaming woningen",
-      "tekst": null,
-      "rubriek": "WON",
-      "tagBron": "ai",
-      "herkomst": "officieel",
-      "prio": 3,
-      "tijd": "2026-11-25T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 939,
-      "afgekapt": true,
-      "bronId": "ibabs-collegeberichten",
-      "bronNaam": "Zaanstad — Collegeberichten (iBabs)",
-      "ai": true,
-      "controle": "cijfers-ok",
-      "eerstGezienOp": "2026-11-26T18:23:04.904Z",
-      "gecontroleerdOp": "2026-11-26T18:23:04.904Z",
-      "bronTitel": "Verschuiven van 2,5 miljoen uit VHF1-budget van warmtenet gereedmaken van woningen naar verduurzaming van extra woningen door labelverbetering",
-      "bronLengte": 6630,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": 2500000,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "ai",
-      "persType": {
-        "soort": "overig"
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "46690b7a07-v1",
-      "groepId": "46690b7a07",
-      "versie": 1,
-      "url": "https://zaanstad.bestuurlijkeinformatie.nl/Document/View/9e128782-6cab-40a8-8965-3f2a8690a49d",
-      "kop": "Kansspelautoriteit stelt vragen over georganiseerde bingo's in Zaanstad",
-      "tekst": null,
-      "rubriek": "GEM",
-      "tagBron": "bron",
-      "herkomst": "officieel",
-      "prio": 4,
-      "tijd": "2026-11-25T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 450,
-      "afgekapt": false,
-      "bronId": "ibabs-ingekomen-stukken",
-      "bronNaam": "Zaanstad — Ingekomen stukken (iBabs)",
-      "ai": true,
-      "controle": "cijfers-ok",
-      "eerstGezienOp": "2026-11-26T18:23:04.904Z",
-      "gecontroleerdOp": "2026-11-27T14:30:39.594Z",
-      "bronTitel": "Informatiebrief Bingo Nederland",
-      "bronLengte": 2933,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": 400,
-        "banen": null,
-        "inRegio": false
-      },
-      "checklistBron": "ai",
-      "persType": {
-        "soort": "overig"
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "7b0fa383be-v1",
-      "groepId": "7b0fa383be",
-      "versie": 1,
-      "url": "https://zaanstad.bestuurlijkeinformatie.nl/Document/View/627d15cc-3996-45f9-95cc-994704830c73",
-      "kop": "Algemeen besturen reageren op zienswijzen over fusie GGD en Veiligheidsregio",
-      "tekst": null,
-      "rubriek": "GEM",
-      "tagBron": "ai",
-      "herkomst": "officieel",
-      "prio": 3,
-      "tijd": "2026-11-25T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 1557,
-      "afgekapt": true,
-      "bronId": "ibabs-ingekomen-stukken",
-      "bronNaam": "Zaanstad — Ingekomen stukken (iBabs)",
-      "ai": true,
-      "controle": "cijfers-ok",
-      "eerstGezienOp": "2026-11-26T18:23:04.904Z",
-      "gecontroleerdOp": "2026-11-26T18:23:04.904Z",
-      "bronTitel": "Reactie op zienswijze fusie GGD-Z-W en VrZW",
-      "bronLengte": 11464,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "ai",
-      "persType": {
-        "soort": "overig"
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "7945bb367f-v1",
-      "groepId": "7945bb367f",
-      "versie": 1,
-      "url": "https://zaanstad.bestuurlijkeinformatie.nl/Document/View/c974653d-9e57-4492-ad48-1c960944e781",
-      "kop": "Adviescommissie Welstand en Monumenten Zaanstad publiceert jaarverslag over 2025",
-      "tekst": null,
-      "rubriek": "GEM",
-      "tagBron": "ai",
-      "herkomst": "officieel",
-      "prio": 4,
-      "tijd": "2026-11-25T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 1904,
-      "afgekapt": true,
-      "bronId": "ibabs-ingekomen-stukken",
-      "bronNaam": "Zaanstad — Ingekomen stukken (iBabs)",
-      "ai": true,
-      "controle": "cijfers-ok",
-      "eerstGezienOp": "2026-11-26T18:23:04.904Z",
-      "gecontroleerdOp": "2026-11-27T14:30:39.594Z",
-      "bronTitel": "jaarverslag 2025 van de Adviescommissie welstand en monumenten Zaanstad",
-      "bronLengte": 15038,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "ai",
-      "persType": {
-        "soort": "overig"
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "6fdb655d43-v1",
-      "groepId": "6fdb655d43",
-      "versie": 1,
-      "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/2f7102a7-c9aa-475b-8e25-8ee2359144b4",
-      "kop": "Platform31 deelt nieuwe nieuwsbrief met gemeenten",
-      "tekst": null,
-      "rubriek": "GEM",
-      "tagBron": "bron",
-      "herkomst": "officieel",
-      "prio": 4,
-      "tijd": "2026-11-25T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 22,
-      "afgekapt": false,
-      "bronId": "ibabs-ingekomen-stukken",
-      "bronNaam": "Zaanstad — Ingekomen stukken (iBabs)",
-      "ai": true,
-      "controle": "cijfers-ok",
-      "eerstGezienOp": "2026-11-26T18:23:04.904Z",
-      "gecontroleerdOp": "2026-11-27T14:30:39.594Z",
-      "bronTitel": "Platform31 Nieuwsbrief | 26 november 2026",
-      "bronLengte": 231,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": false
-      },
-      "checklistBron": "ai",
-      "persType": {
-        "soort": "overig"
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "21d98ca27c-v1",
-      "groepId": "21d98ca27c",
-      "versie": 1,
-      "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/6133ce2e-61ff-4099-8693-b60a53558edd",
-      "kop": "ORAM deelt nieuwsbrief over energietransitie en sluiting IJ-tunnel",
-      "tekst": null,
-      "rubriek": "BED",
-      "tagBron": "ai",
-      "herkomst": "officieel",
-      "prio": 4,
-      "tijd": "2026-11-25T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 25,
-      "afgekapt": false,
-      "bronId": "ibabs-ingekomen-stukken",
-      "bronNaam": "Zaanstad — Ingekomen stukken (iBabs)",
-      "ai": true,
-      "controle": "cijfers-ok",
-      "eerstGezienOp": "2026-11-26T18:23:04.904Z",
-      "gecontroleerdOp": "2026-11-27T14:30:39.594Z",
-      "bronTitel": "Nieuws: Energietransitie, sluiting IJ-tunnel, kerstconcert en ruimte voor werk",
-      "bronLengte": 363,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": false
-      },
-      "checklistBron": "ai",
-      "persType": {
-        "soort": "overig"
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "30b15a55f0-v1",
-      "groepId": "30b15a55f0",
-      "versie": 1,
-      "url": "https://zaanstad.bestuurlijkeinformatie.nl/Document/View/4f3f6ae3-1f17-4363-a4c8-8229e14e5d42",
-      "kop": "Slaapwetenschapper waarschuwt Zaanstad voor gevolgen nachtelijk vliegverkeer",
-      "tekst": null,
-      "rubriek": "GEM",
-      "tagBron": "ai",
-      "herkomst": "officieel",
-      "prio": 3,
-      "tijd": "2026-11-25T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 936,
-      "afgekapt": true,
-      "bronId": "ibabs-ingekomen-stukken",
-      "bronNaam": "Zaanstad — Ingekomen stukken (iBabs)",
-      "ai": true,
-      "controle": "cijfers-ok",
-      "eerstGezienOp": "2026-11-26T18:23:04.904Z",
-      "gecontroleerdOp": "2026-11-26T18:23:04.904Z",
-      "bronTitel": "Bescherming slaap inwoners gemeente Zaanstad",
-      "bronLengte": 6815,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": true,
-        "tijdkritisch": false,
-        "betrokkenen": 200000,
-        "geldbedragEuro": 2900000000,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "ai",
-      "persType": {
-        "soort": "overig"
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "4d3455e714-v1",
-      "groepId": "4d3455e714",
-      "versie": 1,
-      "url": "https://zaanstad.bestuurlijkeinformatie.nl/Document/View/8fb72996-aba9-4d11-a28f-7a816ada5a87",
-      "kop": "Energie Samen Noord-Holland pleit voor koeling in warmteprogramma",
-      "tekst": null,
-      "rubriek": "GEM",
-      "tagBron": "ai",
-      "herkomst": "officieel",
-      "prio": 3,
-      "tijd": "2026-11-25T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 1021,
-      "afgekapt": true,
-      "bronId": "ibabs-ingekomen-stukken",
-      "bronNaam": "Zaanstad — Ingekomen stukken (iBabs)",
-      "ai": true,
-      "controle": "cijfers-ok",
-      "eerstGezienOp": "2026-11-26T18:23:04.904Z",
-      "gecontroleerdOp": "2026-11-26T18:23:04.904Z",
-      "bronTitel": "Koeling als integraal onderdeel van het Warmteprogramma",
-      "bronLengte": 7265,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": false
-      },
-      "checklistBron": "ai",
-      "persType": {
-        "soort": "overig"
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "ae2b609ff4-v1",
-      "groepId": "ae2b609ff4",
-      "versie": 1,
-      "url": "https://zaanstad.bestuurlijkeinformatie.nl/Document/View/a849b42c-59db-443c-9bef-eb5a8ffc87fb",
-      "kop": "Gemeente Zaanstad deelt informatie over hondenborden, busvervoer en werkzaamheden",
-      "tekst": null,
-      "rubriek": "GEM",
-      "tagBron": "ai",
-      "herkomst": "officieel",
-      "prio": 4,
-      "tijd": "2026-11-25T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 603,
-      "afgekapt": false,
-      "bronId": "ibabs-ingekomen-stukken",
-      "bronNaam": "Zaanstad — Ingekomen stukken (iBabs)",
-      "ai": true,
-      "controle": "cijfers-ok",
-      "eerstGezienOp": "2026-11-26T18:23:04.904Z",
-      "gecontroleerdOp": "2026-11-27T14:30:39.594Z",
-      "bronTitel": "Het laatste nieuws uit Zaanstad",
-      "bronLengte": 4089,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "ai",
-      "agendapunten": [
-        {
-          "titel": "Vragenlijst taken boa's invullen",
-          "dag": "2026-12-01",
-          "start": null,
-          "eind": null,
-          "plaats": null,
-          "zekerheid": "letterlijk"
-        }
-      ],
-      "persType": {
-        "soort": "overig"
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "5fa3886316-v1",
-      "groepId": "5fa3886316",
-      "versie": 1,
-      "url": "https://zaanstad.bestuurlijkeinformatie.nl/Document/View/1fe97f25-192b-4c40-a232-a4084e5083e8",
-      "kop": "Inwoner stelt vragen over uitvoering motie rondweg Westerkoog",
-      "tekst": null,
-      "rubriek": "VER",
-      "tagBron": "ai",
-      "herkomst": "officieel",
-      "prio": 3,
-      "tijd": "2026-11-25T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 319,
-      "afgekapt": false,
-      "bronId": "ibabs-ingekomen-stukken",
-      "bronNaam": "Zaanstad — Ingekomen stukken (iBabs)",
-      "ai": true,
-      "controle": "cijfers-ok",
-      "eerstGezienOp": "2026-11-26T18:23:04.904Z",
-      "gecontroleerdOp": "2026-11-27T14:30:39.594Z",
-      "bronTitel": "Vragen over de uitvoering motie Parameters monitoring en handelingsperspectief Rondweg Westerkoog",
-      "bronLengte": 2252,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "ai",
-      "persType": {
-        "soort": "overig"
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "9ea14bb67c-v1",
-      "groepId": "9ea14bb67c",
-      "versie": 1,
-      "url": "https://zaanstad.bestuurlijkeinformatie.nl/Document/View/ed47cc80-0e3d-46e2-8294-640917cd39de",
-      "kop": "Bewonersgroep Oud-Zaandijk en Oud-Rooswijk tegen uitvoering Project Guisweg",
-      "tekst": null,
-      "rubriek": "VER",
-      "tagBron": "ai",
-      "herkomst": "officieel",
-      "prio": 3,
-      "tijd": "2026-11-25T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 1184,
-      "afgekapt": true,
-      "bronId": "ibabs-ingekomen-stukken",
-      "bronNaam": "Zaanstad — Ingekomen stukken (iBabs)",
-      "ai": true,
-      "controle": "cijfers-ok",
-      "eerstGezienOp": "2026-11-26T18:23:04.904Z",
-      "gecontroleerdOp": "2026-11-26T18:23:04.904Z",
-      "bronTitel": "Rreactie inzake projectbureau Guisweg mbt overweg",
-      "bronLengte": 7645,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": true,
-        "tijdkritisch": false,
-        "betrokkenen": 350,
-        "geldbedragEuro": 180000000,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "ai",
-      "persType": {
-        "soort": "overig"
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "0679e32335-v1",
-      "groepId": "0679e32335",
-      "versie": 1,
-      "url": "https://zaanstad.bestuurlijkeinformatie.nl/Document/View/6f56ec16-8e0a-48de-ae39-de33fcea64f5",
-      "kop": "Petitie gestart tegen komst padelbanen bij TV Westzaan",
-      "tekst": null,
-      "rubriek": "SPO",
-      "tagBron": "ai",
-      "herkomst": "officieel",
-      "prio": 3,
-      "tijd": "2026-11-25T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 47,
-      "afgekapt": false,
-      "bronId": "ibabs-ingekomen-stukken",
-      "bronNaam": "Zaanstad — Ingekomen stukken (iBabs)",
-      "ai": true,
-      "controle": "cijfers-ok",
-      "eerstGezienOp": "2026-11-26T18:23:04.904Z",
-      "gecontroleerdOp": "2026-11-27T14:30:39.594Z",
-      "bronTitel": "Petitie “Geen padelbanen in Westzaan”",
-      "bronLengte": 954,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "ai",
-      "persType": {
-        "soort": "overig"
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "84daffa2d6-v1",
-      "groepId": "84daffa2d6",
-      "versie": 1,
-      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-547830.html",
-      "kop": "Gemeente Zaanstad stelt parameters 2027 vast voor omzetting erfpacht",
-      "tekst": null,
-      "rubriek": "WON",
-      "tagBron": "ai",
-      "herkomst": "officieel",
-      "prio": 4,
-      "tijd": "2026-11-25T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 609,
-      "afgekapt": false,
-      "bronId": "bekendmakingen",
-      "bronNaam": "Officiële bekendmakingen — Zaanstad",
-      "ai": true,
-      "controle": "cijfers-ok",
-      "eerstGezienOp": "2026-11-26T18:23:04.904Z",
-      "gecontroleerdOp": "2026-11-27T14:30:39.594Z",
-      "bronTitel": "Parameters 2027 voor omzetting recht van erfpacht naar vol eigendom",
-      "bronLengte": 3825,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": 350,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "ai",
-      "persType": {
-        "soort": "uitkomst",
-        "zin": "Besluit vast te stellen : Parameters 2027 voor omzetting recht van erfpacht naar vol eigendom"
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "c070e8b1bf-v1",
-      "groepId": "c070e8b1bf",
-      "versie": 1,
-      "url": "https://www.deorkaan.nl/burgemeester-hamming-negeert-negatief-advies-over-dwangsom-glazenwasser/",
-      "kop": "Burgemeester Hamming negeert negatief advies over dwangsom glazenwasser",
-      "tekst": null,
-      "rubriek": "GEM",
-      "tagBron": "ai",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-25T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 897,
-      "afgekapt": true,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "analyse-ok",
-      "eerstGezienOp": "2026-11-26T18:23:04.904Z",
-      "gecontroleerdOp": "2026-11-27T10:45:27.651Z",
-      "bronTitel": "Burgemeester Hamming negeert negatief advies over dwangsom glazenwasser",
-      "bronLengte": 6000,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": 20000,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "ai",
-      "analyse": true,
-      "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "b0903e766f-v1",
-      "groepId": "b0903e766f",
-      "versie": 1,
-      "url": "https://www.deorkaan.nl/identiteit-en-voorzieningen-centraal-in-verder-overleg-oostzaan-purmerend/",
-      "kop": "Identiteit en voorzieningen centraal in verder overleg Oostzaan – Purmerend",
-      "tekst": null,
-      "rubriek": "GEM",
-      "tagBron": "ai",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-25T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 520,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "analyse-ok",
-      "eerstGezienOp": "2026-11-26T18:23:04.904Z",
-      "gecontroleerdOp": "2026-11-27T10:45:27.651Z",
-      "bronTitel": "Identiteit en voorzieningen centraal in verder overleg Oostzaan – Purmerend",
-      "bronLengte": 3179,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": true,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "ai",
-      "analyse": true,
-      "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "58474c1ce0-v1",
-      "groepId": "58474c1ce0",
-      "versie": 1,
-      "url": "https://www.deorkaan.nl/waarheen-paul-haenen-cadeautjesmarkt-probieren/",
-      "kop": "Waarheen: Paul Haenen, cadeautjesmarkt, probieren",
-      "tekst": null,
-      "rubriek": "CUL",
-      "tagBron": "ai",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-25T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 181,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "analyse-ok",
-      "eerstGezienOp": "2026-11-26T18:23:04.904Z",
-      "gecontroleerdOp": "2026-11-27T10:45:27.651Z",
-      "bronTitel": "Waarheen: Paul Haenen, cadeautjesmarkt, probieren",
-      "bronLengte": 1180,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "ai",
-      "analyse": true,
-      "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "429662ee60-v1",
-      "groepId": "429662ee60",
-      "versie": 1,
-      "url": "https://www.deorkaan.nl/crowdfunding-moet-roots-aan-de-zaan-redden/",
-      "kop": "Crowdfunding moet Roots aan de Zaan redden",
-      "tekst": null,
-      "rubriek": "CUL",
-      "tagBron": "ai",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-25T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 565,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "analyse-ok",
-      "eerstGezienOp": "2026-11-26T18:23:04.904Z",
-      "gecontroleerdOp": "2026-11-27T10:45:27.651Z",
-      "bronTitel": "Crowdfunding moet Roots aan de Zaan redden",
-      "bronLengte": 3448,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": 6000,
-        "banen": null,
-        "inRegio": false
-      },
-      "checklistBron": "ai",
-      "agendapunten": [
-        {
-          "titel": "Eric Devries & The Song & Dance Band",
-          "dag": "2026-12-12",
-          "start": null,
-          "eind": null,
-          "plaats": null,
-          "zekerheid": "afgeleid"
-        },
-        {
-          "titel": "AlascA",
-          "dag": "2027-01-23",
-          "start": null,
-          "eind": null,
-          "plaats": null,
-          "zekerheid": "afgeleid"
-        }
-      ],
-      "analyse": true,
-      "alleenAgenda": true,
-      "agendaIds": [
-        "d8412f61d6"
-      ],
-      "tagVersie": 2
-    },
-    {
-      "id": "286b0d51f6-v1",
-      "groepId": "286b0d51f6",
-      "versie": 1,
-      "url": "https://www.deorkaan.nl/de-orkaan-in-2-minuten-26-november-%f0%9f%8e%a7/",
-      "kop": "De Orkaan in 2 minuten: 26 november 🎧",
-      "tekst": null,
-      "rubriek": "ALG",
-      "tagBron": "geen",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-25T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 53,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "analyse-ok",
-      "eerstGezienOp": "2026-11-26T18:23:04.904Z",
-      "gecontroleerdOp": "2026-11-27T08:15:30.049Z",
-      "bronTitel": "De Orkaan in 2 minuten: 26 november 🎧",
-      "bronLengte": 309,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "ai",
-      "analyse": true,
-      "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "9f8202518f-v1",
-      "groepId": "9f8202518f",
-      "versie": 1,
-      "url": "https://www.deorkaan.nl/wie-wordt-de-oen-van-2026-doe-mee/",
-      "kop": "Wie wordt de OEN van 2026? Doe mee!",
-      "tekst": null,
-      "rubriek": "CUL",
-      "tagBron": "ai",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-25T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 170,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "analyse-ok",
-      "eerstGezienOp": "2026-11-26T18:23:04.904Z",
-      "gecontroleerdOp": "2026-11-27T08:15:30.049Z",
-      "bronTitel": "Wie wordt de OEN van 2026? Doe mee!",
-      "bronLengte": 1077,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "ai",
-      "agendapunten": [
-        {
-          "titel": "Orkaans Eindejaars Nieuwsquiz (OEN)",
-          "dag": "2026-12-15",
-          "start": null,
-          "eind": null,
-          "plaats": "Café de Fabriek in Zaandam",
-          "zekerheid": "afgeleid"
-        }
-      ],
-      "analyse": true,
-      "alleenAgenda": true,
-      "agendaIds": [
-        "a083f4538e"
-      ],
-      "tagVersie": 2
-    },
-    {
-      "id": "a8215685ad-v1",
-      "groepId": "a8215685ad",
-      "versie": 1,
-      "url": "https://www.deorkaan.nl/vertraging-voor-peperstraat-nog-geen-aannemer-voor-parkeergarage/",
-      "kop": "Vertraging voor Peperstraat: nog geen aannemer voor parkeergarage",
-      "tekst": null,
-      "rubriek": "WON",
-      "tagBron": "ai",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-25T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 245,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "analyse-ok",
-      "eerstGezienOp": "2026-11-26T18:23:04.904Z",
-      "gecontroleerdOp": "2026-11-27T08:15:30.049Z",
-      "bronTitel": "Vertraging voor Peperstraat: nog geen aannemer voor parkeergarage",
-      "bronLengte": 1474,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": false
-      },
-      "checklistBron": "ai",
-      "analyse": true,
-      "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "913e23cbb7-v1",
-      "groepId": "913e23cbb7",
-      "versie": 1,
-      "url": "https://www.deorkaan.nl/gelijkspel-az-19-bij-rangers-fc-in-youth-league-%f0%9f%8e%a7/",
-      "kop": "Gelijkspel AZ -19 bij Rangers FC in Youth League 🎧",
-      "tekst": null,
-      "rubriek": "SPO",
-      "tagBron": "ai",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-25T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 502,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "analyse-ok",
-      "eerstGezienOp": "2026-11-26T18:23:04.904Z",
-      "gecontroleerdOp": "2026-11-27T08:15:30.049Z",
-      "bronTitel": "Gelijkspel AZ -19 bij Rangers FC in Youth League 🎧",
-      "bronLengte": 2851,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": false
-      },
-      "checklistBron": "ai",
-      "agendapunten": [
-        {
-          "titel": "Return Youth League AZ -19 bij Rangers FC",
-          "dag": "2026-12-08",
-          "start": null,
-          "eind": null,
-          "plaats": "Wijdewormer",
-          "zekerheid": "afgeleid"
-        }
-      ],
-      "analyse": true,
-      "alleenAgenda": true,
-      "agendaIds": [
-        "bb6d61cb57"
-      ],
-      "tagVersie": 2
-    },
-    {
-      "id": "f19a8d6b28-v1",
-      "groepId": "f19a8d6b28",
-      "versie": 1,
-      "url": "https://www.deorkaan.nl/beide-directeuren-pact-zaandam-oost-stoppen-dz-stelt-35-raadsvragen/",
-      "kop": "Beide directeuren Pact Zaandam-Oost stoppen: DZ stelt 35 raadsvragen",
-      "tekst": null,
-      "rubriek": "GEM",
-      "tagBron": "ai",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-25T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 565,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "analyse-ok",
-      "eerstGezienOp": "2026-11-26T18:23:04.904Z",
-      "gecontroleerdOp": "2026-11-27T05:45:26.000Z",
-      "bronTitel": "Beide directeuren Pact Zaandam-Oost stoppen: DZ stelt 35 raadsvragen",
-      "bronLengte": 3998,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "ai",
-      "agendapunten": [
-        {
-          "titel": "Zaanstad Beraad",
-          "dag": "2026-12-10",
-          "start": null,
-          "eind": null,
-          "plaats": null,
-          "zekerheid": "afgeleid"
-        }
-      ],
-      "analyse": true,
-      "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "0a5c567ddc-v1",
-      "groepId": "0a5c567ddc",
-      "versie": 1,
-      "url": "https://www.deorkaan.nl/verlengde-stellingweg-komend-weekend-dicht/",
-      "kop": "Verlengde Stellingweg komend weekend dicht 🎥",
-      "tekst": null,
-      "rubriek": "VER",
-      "tagBron": "ai",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-25T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 199,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "analyse-ok",
-      "eerstGezienOp": "2026-11-26T18:23:04.904Z",
-      "gecontroleerdOp": "2026-11-27T05:45:26.000Z",
-      "bronTitel": "Verlengde Stellingweg komend weekend dicht 🎥",
-      "bronLengte": 1270,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "ai",
-      "analyse": true,
-      "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "84753d50b9-v1",
-      "groepId": "84753d50b9",
-      "versie": 1,
-      "url": "https://www.deorkaan.nl/groot-onderhoud-rooswijk-twintig-weken-vertraagd-pas-in-april-2028-klaar-%f0%9f%93%b8/",
-      "kop": "Groot onderhoud Rooswijk twintig weken vertraagd: pas in april 2028 klaar 📸",
-      "tekst": null,
-      "rubriek": "GEM",
-      "tagBron": "ai",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-25T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 644,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "analyse-ok",
-      "eerstGezienOp": "2026-11-26T18:23:04.904Z",
-      "gecontroleerdOp": "2026-11-27T05:45:26.000Z",
-      "bronTitel": "Groot onderhoud Rooswijk twintig weken vertraagd: pas in april 2028 klaar 📸",
-      "bronLengte": 4304,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": 8720000,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "ai",
-      "analyse": true,
-      "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "859f6d749f-v1",
-      "groepId": "859f6d749f",
-      "versie": 1,
-      "url": "https://www.deorkaan.nl/zie-de-maan/",
-      "kop": "Zie de maan…",
-      "tekst": null,
-      "rubriek": "CUL",
-      "tagBron": "ai",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-25T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 131,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "analyse-ok",
-      "eerstGezienOp": "2026-11-26T18:23:04.904Z",
-      "gecontroleerdOp": "2026-11-27T03:15:35.727Z",
-      "bronTitel": "Zie de maan…",
-      "bronLengte": 765,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "ai",
-      "analyse": true,
-      "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "424e244c7c-v1",
-      "groepId": "424e244c7c",
-      "versie": 1,
-      "url": "https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Schoorldammerbrug_bij_Warmenhuizen_meerdere_dagen_afgesloten_wegens_onderhoud",
-      "kop": "Schoorldammerbrug bij Warmenhuizen drie dagen dicht voor onderhoud",
-      "tekst": null,
-      "rubriek": "VER",
-      "tagBron": "ai",
-      "herkomst": "officieel",
-      "prio": 2,
-      "tijd": "2026-11-25T17:22:52.000Z",
-      "heeftTijd": true,
-      "woorden": 355,
-      "afgekapt": false,
-      "bronId": "nh-actueel",
-      "bronNaam": "Provincie Noord-Holland — Actueel",
-      "ai": true,
-      "controle": "cijfers-ok",
-      "eerstGezienOp": "2026-11-26T18:23:04.904Z",
-      "gecontroleerdOp": "2026-11-26T22:45:35.927Z",
-      "bronTitel": "Schoorldammerbrug bij Warmenhuizen meerdere dagen afgesloten wegens onderhoud",
-      "bronLengte": 2280,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": false
-      },
-      "checklistBron": "ai",
-      "persType": {
-        "soort": "gepland",
-        "zin": "De Schoorldammerbrug aan de Kanaalweg (N504) in Warmenhuizen is in december 3 dagen gesloten voor autoverkeer wegens onderhoud."
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "6971a72fc2-v2",
-      "groepId": "6971a72fc2",
-      "versie": 2,
-      "url": "https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/De_Sandvennen_versterkt_Heemskerk_tegen_wateroverlast",
-      "kop": "Nieuwe waterberging De Sandvennen in Heemskerk geopend tegen wateroverlast",
-      "tekst": null,
-      "rubriek": "PRV",
-      "tagBron": "ai",
-      "herkomst": "officieel",
-      "prio": 3,
-      "tijd": "2026-11-25T17:00:50.587Z",
-      "heeftTijd": true,
-      "woorden": 292,
-      "afgekapt": false,
-      "bronId": "nh-actueel",
-      "bronNaam": "Provincie Noord-Holland — Actueel",
-      "ai": true,
-      "controle": "cijfers-ok",
-      "eerstGezienOp": "2026-11-25T17:00:50.587Z",
-      "gecontroleerdOp": "2026-11-26T04:54:58.342Z",
-      "bronTitel": "De Sandvennen versterkt Heemskerk tegen wateroverlast",
-      "bronLengte": 2071,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": false
-      },
-      "checklistBron": "ai",
-      "tagVersie": 2,
-      "persType": {
-        "soort": "uitkomst",
-        "zin": "Tussen het Heemskerkse tuinbouwgebied en de duinen is waterberging De Sandvennen gerealiseerd."
-      }
-    },
-    {
-      "id": "6971a72fc2-v1",
-      "groepId": "6971a72fc2",
-      "versie": 1,
-      "url": "https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/De_Sandvennen_versterkt_Heemskerk_tegen_wateroverlast",
-      "kop": "Waterberging De Sandvennen in Heemskerk gerealiseerd tegen wateroverlast",
-      "tekst": null,
-      "rubriek": "PRV",
-      "tagBron": "ai",
-      "herkomst": "officieel",
-      "prio": 4,
-      "tijd": "2026-11-25T14:21:23.000Z",
-      "heeftTijd": true,
-      "woorden": 323,
-      "afgekapt": false,
-      "bronId": "nh-actueel",
-      "bronNaam": "Provincie Noord-Holland — Actueel",
-      "ai": true,
-      "controle": "cijfers-ok",
-      "eerstGezienOp": "2026-11-25T14:00:50.956Z",
-      "gecontroleerdOp": "2026-11-25T14:00:50.956Z",
-      "bronTitel": "De Sandvennen versterkt Heemskerk tegen wateroverlast",
-      "bronLengte": 2283,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": false
-      },
-      "checklistBron": "ai",
-      "persType": {
-        "soort": "overig"
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "07a0c14ff8-v1",
-      "groepId": "07a0c14ff8",
-      "versie": 1,
-      "url": "https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Busreizigers_in_NoordWest_Noord_Holland_reizen_vanaf_juli_2028_met_Arriva",
-      "kop": "Arriva wordt vanaf juli 2028 de nieuwe busvervoerder in NoordWest Noord-Holland",
-      "tekst": null,
-      "rubriek": "VER",
-      "tagBron": "ai",
-      "herkomst": "officieel",
-      "prio": 2,
-      "tijd": "2026-11-25T13:18:35.000Z",
-      "heeftTijd": true,
-      "woorden": 603,
-      "afgekapt": false,
-      "bronId": "nh-actueel",
-      "bronNaam": "Provincie Noord-Holland — Actueel",
-      "ai": true,
-      "controle": "cijfers-ok",
-      "eerstGezienOp": "2026-11-25T12:36:03.304Z",
-      "gecontroleerdOp": "2026-11-26T04:54:58.342Z",
-      "bronTitel": "Busreizigers in NoordWest Noord-Holland reizen vanaf juli 2028 met Arriva",
-      "bronLengte": 3885,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": true,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": false
-      },
-      "checklistBron": "ai",
-      "persType": {
-        "soort": "uitkomst",
-        "zin": "Dit is de uitkomst van de aanbesteding van het busvervoer in deze regio."
       },
       "tagVersie": 2
     }
