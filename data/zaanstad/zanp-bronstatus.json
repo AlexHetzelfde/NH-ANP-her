@@ -1,9 +1,9 @@
 {
-  "gegenereerdOp": "2026-12-10T19:35:00.724Z",
+  "gegenereerdOp": "2026-12-11T10:09:15.689Z",
   "samenvatting": {
     "totaal": 20,
-    "gezond": 19,
-    "letOp": 0,
+    "gezond": 17,
+    "letOp": 2,
     "stuk": 1,
     "onbekend": 0
   },
@@ -67,15 +67,15 @@
       "status": "gezond",
       "sinds": "2026-12-01T07:15:30.110Z",
       "reden": null,
-      "laatsteScrape": "2026-12-10T19:35:00.724Z",
-      "laatsteSucces": "2026-12-10T19:35:00.724Z",
+      "laatsteScrape": "2026-12-11T10:09:15.689Z",
+      "laatsteSucces": "2026-12-11T10:09:15.689Z",
       "gevonden": 15,
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
       "laatsteBericht": {
-        "kop": "N527 bij Crailo veiliger voor fietsers en voetgangers",
-        "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/N527_bij_Crailo_veiliger_voor_fietsers_en_voetgangers",
-        "tijd": "2026-12-10T14:46:57.000Z"
+        "kop": "N197 in Heemskerk op 17 december dicht voor herstel asfalt",
+        "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/N197_in_Heemskerk_op_17_december_dicht_voor_herstel_asfalt",
+        "tijd": "2026-12-10T15:59:13.000Z"
       },
       "kan": null
     },
@@ -88,15 +88,15 @@
       "status": "gezond",
       "sinds": "2026-12-08T08:30:40.254Z",
       "reden": null,
-      "laatsteScrape": "2026-12-10T19:35:00.724Z",
-      "laatsteSucces": "2026-12-10T19:35:00.724Z",
-      "gevonden": 15,
+      "laatsteScrape": "2026-12-11T10:09:15.689Z",
+      "laatsteSucces": "2026-12-11T10:09:15.689Z",
+      "gevonden": 3,
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
       "laatsteBericht": {
-        "kop": "N527 bij Crailo veiliger voor fietsers en voetgangers",
-        "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/N527_bij_Crailo_veiliger_voor_fietsers_en_voetgangers",
-        "tijd": "2026-12-10T14:46:57.000Z"
+        "kop": "Heel Noord-Holland gaat weer schaatsen",
+        "url": "https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Heel_Noord_Holland_gaat_weer_schaatsen",
+        "tijd": "2026-11-26T23:00:00.000Z"
       },
       "kan": null
     },
@@ -260,15 +260,15 @@
       "status": "gezond",
       "sinds": "2026-12-01T07:15:30.110Z",
       "reden": null,
-      "laatsteScrape": "2026-12-10T19:35:00.724Z",
-      "laatsteSucces": "2026-12-10T19:35:00.724Z",
+      "laatsteScrape": "2026-12-11T10:09:15.689Z",
+      "laatsteSucces": "2026-12-11T10:09:15.689Z",
       "gevonden": 12,
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
       "laatsteBericht": {
-        "kop": "Autobrand op A8, diesel over de vluchtstrook",
-        "url": "https://www.deorkaan.nl/autobrand-op-a8-diesel-over-de-vluchtstrook/",
-        "tijd": "2026-12-09T23:00:00.000Z"
+        "kop": "Oostzaanse raad wil verder met burgemeester Polak",
+        "url": "https://www.deorkaan.nl/oostzaanse-raad-wil-verder-met-burgemeester-polak/",
+        "tijd": "2026-12-10T23:00:00.000Z"
       },
       "kan": null
     },
@@ -278,20 +278,30 @@
       "type": "gemini-recept",
       "soort": "nieuws",
       "url": "https://www.veiligheidsregiozaanstreekwaterland.nl/nieuws",
-      "status": "gezond",
-      "sinds": "2026-12-01T07:15:30.110Z",
-      "reden": null,
-      "laatsteScrape": "2026-12-10T19:35:00.724Z",
+      "status": "letop",
+      "sinds": "2026-12-11T10:09:15.689Z",
+      "reden": {
+        "categorie": "verbinding",
+        "tekst": "Er kwam geen verbinding tot stand met de site.",
+        "tijdelijk": true,
+        "nu": "fetch failed — oorzaak: AggregateError [ETIMEDOUT]",
+        "aantal": 1
+      },
+      "laatsteScrape": "2026-12-11T10:09:15.689Z",
       "laatsteSucces": "2026-12-10T19:35:00.724Z",
-      "gevonden": 10,
-      "opeenvolgendLeeg": 0,
-      "opeenvolgendFout": 0,
+      "gevonden": 0,
+      "opeenvolgendLeeg": 1,
+      "opeenvolgendFout": 1,
       "laatsteBericht": {
         "kop": "Brand en stroomstoring in Volendam: samen zorgen voor de veiligheid van bewoners",
         "url": "https://www.veiligheidsregiozaanstreekwaterland.nl/nieuws/nieuwsbericht/artikel/brand-en-stroomstoring-in-volendam-samen-zorgen-voor-de-veiligheid-van-bewoners",
         "tijd": "2026-11-02T00:00:00.000Z"
       },
-      "kan": null
+      "kan": {
+        "herstellen": true,
+        "verwijderen": false,
+        "uitleg": "De code zelf gebruikt de bron \"veiligheidsregio-nieuws\" (kern/signalering/prioriteit/instellingen.js). Haal hem eerst uit de code, anders breekt er iets af."
+      }
     },
     "rekenkamer-amsterdam-zaanstad": {
       "id": "rekenkamer-amsterdam-zaanstad",
@@ -323,14 +333,14 @@
       "status": "gezond",
       "sinds": "2026-12-01T07:15:30.110Z",
       "reden": null,
-      "laatsteScrape": "2026-12-10T19:35:00.724Z",
+      "laatsteScrape": "2026-12-11T10:09:15.689Z",
       "laatsteSucces": "2026-12-09T12:40:54.411Z",
       "gevonden": 0,
-      "opeenvolgendLeeg": 2,
+      "opeenvolgendLeeg": 3,
       "opeenvolgendFout": 0,
       "meldtLijst": true,
       "gezien": 10,
-      "laatsteLijstGelezen": "2026-12-10T19:35:00.724Z",
+      "laatsteLijstGelezen": "2026-12-11T10:09:15.689Z",
       "opeenvolgendZonderLijst": 0,
       "laatsteBericht": {
         "kop": "Status initiatiefvoorstel Gastvrije stations en haltes",
@@ -348,14 +358,14 @@
       "status": "gezond",
       "sinds": "2026-12-08T03:00:50.529Z",
       "reden": null,
-      "laatsteScrape": "2026-12-10T19:35:00.724Z",
+      "laatsteScrape": "2026-12-11T10:09:15.689Z",
       "laatsteSucces": null,
       "gevonden": 0,
-      "opeenvolgendLeeg": 386,
+      "opeenvolgendLeeg": 387,
       "opeenvolgendFout": 0,
       "meldtLijst": true,
       "gezien": 500,
-      "laatsteLijstGelezen": "2026-12-10T19:35:00.724Z",
+      "laatsteLijstGelezen": "2026-12-11T10:09:15.689Z",
       "opeenvolgendZonderLijst": 0,
       "laatsteBericht": {
         "kop": "Gemeente Zaanstad neemt motie voor herziene Participatieverordening an",
@@ -373,14 +383,14 @@
       "status": "gezond",
       "sinds": "2026-12-07T17:00:51.848Z",
       "reden": null,
-      "laatsteScrape": "2026-12-10T19:35:00.724Z",
+      "laatsteScrape": "2026-12-11T10:09:15.689Z",
       "laatsteSucces": "2026-12-10T19:35:00.724Z",
-      "gevonden": 1,
-      "opeenvolgendLeeg": 0,
+      "gevonden": 0,
+      "opeenvolgendLeeg": 1,
       "opeenvolgendFout": 0,
       "meldtLijst": true,
       "gezien": 300,
-      "laatsteLijstGelezen": "2026-12-10T19:35:00.724Z",
+      "laatsteLijstGelezen": "2026-12-11T10:09:15.689Z",
       "opeenvolgendZonderLijst": 0,
       "laatsteBericht": {
         "kop": "Schriftelijke vragen: Artikel 51 vragen PVV Wel uitbreiden, geen extra parkeerplaatsen",
@@ -395,24 +405,34 @@
       "type": "camera",
       "soort": "nieuws",
       "url": "https://zoek.officielebekendmakingen.nl/rss?q=(c.product-area==%22officielepublicaties%22)and(((w.publicatienaam==%22Tractatenblad%22))or((w.publicatienaam==%22Staatsblad%22))or((w.publicatienaam==%22Staatscourant%22))or((w.publicatienaam==%22Gemeenteblad%22))or((w.publicatienaam==%22Provinciaal%20blad%22))or((w.publicatienaam==%22Waterschapsblad%22))or((w.publicatienaam==%22Blad%20gemeenschappelijke%20regeling%22)))and(cql.textAndIndexes=%22camera%22)%20AND%20dt.creator==%22Zaanstad%22",
-      "status": "gezond",
-      "sinds": "2026-12-08T08:30:40.254Z",
-      "reden": null,
-      "laatsteScrape": "2026-12-10T19:35:00.724Z",
+      "status": "letop",
+      "sinds": "2026-12-11T10:09:15.689Z",
+      "reden": {
+        "categorie": "geblokkeerd",
+        "tekst": "De site weigert ons (HTTP 401 of 403): we zijn waarschijnlijk geblokkeerd.",
+        "tijdelijk": false,
+        "nu": "RSS-feed ophalen mislukt: HTTP 403",
+        "aantal": 1
+      },
+      "laatsteScrape": "2026-12-11T10:09:15.689Z",
       "laatsteSucces": "2026-12-06T22:30:33.631Z",
       "gevonden": 0,
-      "opeenvolgendLeeg": 73,
-      "opeenvolgendFout": 0,
+      "opeenvolgendLeeg": 74,
+      "opeenvolgendFout": 1,
       "meldtLijst": true,
-      "gezien": 87,
+      "gezien": 0,
       "laatsteLijstGelezen": "2026-12-10T19:35:00.724Z",
-      "opeenvolgendZonderLijst": 0,
+      "opeenvolgendZonderLijst": 1,
       "laatsteBericht": {
         "kop": "Aanwijzingsbesluit verlenging tijdelijk cameratoezicht Zuiddijk te Zaandam",
         "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-569477.html",
         "tijd": "2026-12-03T23:00:00.000Z"
       },
-      "kan": null
+      "kan": {
+        "herstellen": false,
+        "verwijderen": false,
+        "uitleg": "De bron \"zaanstad-camera\" heeft een eigen scraper (type camera) en kan hier niet worden verwijderd."
+      }
     },
     "stroomstoringkaart": {
       "id": "stroomstoringkaart",
@@ -423,15 +443,15 @@
       "status": "gezond",
       "sinds": "2026-12-08T07:30:39.216Z",
       "reden": null,
-      "laatsteScrape": "2026-12-10T19:35:00.724Z",
-      "laatsteSucces": "2026-12-10T19:35:00.724Z",
-      "gevonden": 4,
+      "laatsteScrape": "2026-12-11T10:09:15.689Z",
+      "laatsteSucces": "2026-12-11T10:09:15.689Z",
+      "gevonden": 5,
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
       "laatsteBericht": {
-        "kop": "Stroomstoring in Oostzaan",
-        "url": "https://www.stroomstoringkaart.nl/storing/2026/oostzaan-2026-12-10-f589ad",
-        "tijd": "2026-12-10T19:14:00.000Z"
+        "kop": "Stroomstoring in Noordbeemster",
+        "url": "https://www.stroomstoringkaart.nl/storing/2026/noordbeemster-2026-12-11-1822f9",
+        "tijd": "2026-12-11T10:09:20.587Z"
       },
       "kan": null
     },
