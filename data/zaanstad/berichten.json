@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-12T04:08:07.762Z",
+  "gegenereerdOp": "2026-12-12T20:40:05.106Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -433,6 +433,490 @@
   ],
   "berichten": [
     {
+      "id": "9439a7962d-v1",
+      "groepId": "9439a7962d",
+      "versie": 1,
+      "url": "https://www.stroomstoringkaart.nl/storing/2026/oostzaan-2026-12-12-eb1a46",
+      "kop": "Stroomstoring in Oostzaan",
+      "tekst": null,
+      "rubriek": "112",
+      "tagBron": "bron",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-12T16:49:00.000Z",
+      "heeftTijd": true,
+      "woorden": 49,
+      "afgekapt": false,
+      "bronId": "stroomstoringkaart",
+      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
+      "ai": false,
+      "controle": "geen-ai",
+      "eerstGezienOp": "2026-12-12T20:40:05.106Z",
+      "gecontroleerdOp": "2026-12-12T20:40:05.106Z",
+      "bronTitel": "Stroomstoring in Oostzaan",
+      "bronLengte": 356,
+      "huishoudens": 100,
+      "ernst": {
+        "huishoudens": 100,
+        "piek": 300,
+        "percentage": 33
+      }
+    },
+    {
+      "id": "da2ca7ef3b-v1",
+      "groepId": "da2ca7ef3b",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/fusie-rechtszitting-en-garage-in-de-week-van-de-orkaan-%f0%9f%8e%99/",
+      "kop": "Fusie, rechtszitting en garage in De Week van De Orkaan 🎙",
+      "tekst": null,
+      "rubriek": "BED",
+      "tagBron": "trefwoord",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-11T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 125,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-12-12T20:40:05.106Z",
+      "gecontroleerdOp": "2026-12-12T20:40:05.106Z",
+      "bronTitel": "Fusie, rechtszitting en garage in De Week van De Orkaan 🎙",
+      "bronLengte": 746,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true
+    },
+    {
+      "id": "fac9e4daa0-v1",
+      "groepId": "fac9e4daa0",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/nieuwe-bushaltes-in-zaanstad-zaaneiland-krijgt-busverbinding/",
+      "kop": "Nieuwe bushaltes in Zaanstad: Zaaneiland krijgt busverbinding",
+      "tekst": null,
+      "rubriek": "VER",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-11T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 386,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-12-12T20:40:05.106Z",
+      "gecontroleerdOp": "2026-12-12T20:40:05.106Z",
+      "bronTitel": "Nieuwe bushaltes in Zaanstad: Zaaneiland krijgt busverbinding",
+      "bronLengte": 2414,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true,
+      "agendapunten": [
+        {
+          "titel": "Ingaan nieuwe EBS-dienstregeling",
+          "dag": "2026-12-13",
+          "start": null,
+          "eind": null,
+          "plaats": "Zaanstad",
+          "zekerheid": "afgeleid"
+        }
+      ],
+      "agendapuntenBron": "ai",
+      "agendaIds": [
+        "02864ce5e0"
+      ]
+    },
+    {
+      "id": "951d5e0eb6-v1",
+      "groepId": "951d5e0eb6",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/bulle-kerst/",
+      "kop": "KerstBull",
+      "tekst": null,
+      "rubriek": "CUL",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-11T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 81,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-12-12T20:40:05.106Z",
+      "gecontroleerdOp": "2026-12-12T20:40:05.106Z",
+      "bronTitel": "KerstBull",
+      "bronLengte": 511,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": false
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true,
+      "agendapunten": [
+        {
+          "titel": "Wintermarkt in Charles Dickens Stijl",
+          "dag": "2026-12-12",
+          "start": "2026-12-12T12:00:00.000Z",
+          "eind": "2026-12-12T19:00:00.000Z",
+          "plaats": "Bullekerk",
+          "zekerheid": "afgeleid"
+        }
+      ],
+      "agendapuntenBron": "ai"
+    },
+    {
+      "id": "3eea20bc6f-v1",
+      "groepId": "3eea20bc6f",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/repeteren-voor-carols-from-scratch-%f0%9f%8e%a5/",
+      "kop": "Repeteren voor Carols from Scratch 🎥",
+      "tekst": null,
+      "rubriek": "CUL",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-11T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 148,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-12-12T20:40:05.106Z",
+      "gecontroleerdOp": "2026-12-12T20:40:05.106Z",
+      "bronTitel": "Repeteren voor Carols from Scratch 🎥",
+      "bronLengte": 911,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true
+    },
+    {
+      "id": "a4b72e4ca4-v1",
+      "groepId": "a4b72e4ca4",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/zaanse-olifantenpaadjes-xxxiii-kerkstraat-wormerveer/",
+      "kop": "Zaanse Olifantenpaadjes XXXIII: Kerkstraat, Wormerveer",
+      "tekst": null,
+      "rubriek": "ALG",
+      "tagBron": "geen",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-11T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 265,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-12-12T20:40:05.106Z",
+      "gecontroleerdOp": "2026-12-12T20:40:05.106Z",
+      "bronTitel": "Zaanse Olifantenpaadjes XXXIII: Kerkstraat, Wormerveer",
+      "bronLengte": 1610,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true
+    },
+    {
+      "id": "31092b0dc6-v1",
+      "groepId": "31092b0dc6",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/dronevlucht-over-autoloze-thorbeckeweg-%f0%9f%8e%a5/",
+      "kop": "Dronevlucht over autoloze Thorbeckeweg 🎥",
+      "tekst": null,
+      "rubriek": "VER",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-11T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 402,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-12-12T20:40:05.106Z",
+      "gecontroleerdOp": "2026-12-12T20:40:05.106Z",
+      "bronTitel": "Dronevlucht over autoloze Thorbeckeweg 🎥",
+      "bronLengte": 2470,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true
+    },
+    {
+      "id": "d5c8d4654b-v1",
+      "groepId": "d5c8d4654b",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/50woordenfoto-4/",
+      "kop": "50woordenfoto: schapentochie",
+      "tekst": null,
+      "rubriek": "CUL",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-11T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 100,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-12-12T20:40:05.106Z",
+      "gecontroleerdOp": "2026-12-12T20:40:05.106Z",
+      "bronTitel": "50woordenfoto: schapentochie",
+      "bronLengte": 554,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": false
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true
+    },
+    {
+      "id": "cc109af4b2-v1",
+      "groepId": "cc109af4b2",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/zeysan-13-bekende-zaankanter-door-vlugge-vingers-%f0%9f%8e%99/",
+      "kop": "Zeysan (13) bekende Zaankanter door vlugge vingers 🎙",
+      "tekst": null,
+      "rubriek": "ALG",
+      "tagBron": "geen",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-11T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 162,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-12-12T20:40:05.106Z",
+      "gecontroleerdOp": "2026-12-12T20:40:05.106Z",
+      "bronTitel": "Zeysan (13) bekende Zaankanter door vlugge vingers 🎙",
+      "bronLengte": 926,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true
+    },
+    {
+      "id": "83131d61d3-v1",
+      "groepId": "83131d61d3",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/woning-parkrijklaan-assendelft-zes-maanden-dicht-na-drugsvondst/",
+      "kop": "Woning Parkrijklaan Assendelft zes maanden dicht na drugsvondst",
+      "tekst": null,
+      "rubriek": "REC",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-11T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 251,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-12-12T20:40:05.106Z",
+      "gecontroleerdOp": "2026-12-12T20:40:05.106Z",
+      "bronTitel": "Woning Parkrijklaan Assendelft zes maanden dicht na drugsvondst",
+      "bronLengte": 1583,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": true,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true
+    },
+    {
+      "id": "f5eecea650-v1",
+      "groepId": "f5eecea650",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/afsluiting-den-uylbrug-en-kruispunt-wibautstraat-%f0%9f%8e%a5-%f0%9f%93%b8/",
+      "kop": "Afsluiting Den Uylbrug en kruispunt Wibautstraat 🎥 / 📸",
+      "tekst": null,
+      "rubriek": "VER",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-11T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 114,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-12-12T20:40:05.106Z",
+      "gecontroleerdOp": "2026-12-12T20:40:05.106Z",
+      "bronTitel": "Afsluiting Den Uylbrug en kruispunt Wibautstraat 🎥 / 📸",
+      "bronLengte": 695,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": false
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true
+    },
+    {
+      "id": "6e73a79c17-v1",
+      "groepId": "6e73a79c17",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/waarheen-maartje-en-kine-nuron-mukumi-swapshare%f0%9f%8e%99/",
+      "kop": "Waarheen: Maartje en Kine, Nuron Mukumi, SwapShare🎙",
+      "tekst": null,
+      "rubriek": "CUL",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-11T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 196,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-12-12T20:40:05.106Z",
+      "gecontroleerdOp": "2026-12-12T20:40:05.106Z",
+      "bronTitel": "Waarheen: Maartje en Kine, Nuron Mukumi, SwapShare🎙",
+      "bronLengte": 1204,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true
+    },
+    {
       "id": "4fd8cd4526-v1",
       "groepId": "4fd8cd4526",
       "versie": 1,
@@ -452,7 +936,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2026-12-12T04:08:07.762Z",
-      "gecontroleerdOp": "2026-12-12T04:08:07.762Z",
+      "gecontroleerdOp": "2026-12-12T20:40:05.106Z",
       "bronTitel": "Commissaris van de Koning bezoekt Bloemendaal",
       "bronLengte": 3507,
       "checklist": {
@@ -470,7 +954,47 @@
       "checklistBron": "ai",
       "persType": {
         "soort": "overig"
-      }
+      },
+      "tagVersie": 2
+    },
+    {
+      "id": "b0a0ea0eb7-v1",
+      "groepId": "b0a0ea0eb7",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/afscheid-van-de-ddi-wachten-op-de-tunnel-%f0%9f%8e%a5/",
+      "kop": "Afscheid van de DDI, wachten op de tunnel… 🎥",
+      "tekst": null,
+      "rubriek": "VER",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-10T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 139,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-12-12T20:40:05.106Z",
+      "gecontroleerdOp": "2026-12-12T20:40:05.106Z",
+      "bronTitel": "Afscheid van de DDI, wachten op de tunnel… 🎥",
+      "bronLengte": 885,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": false
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true
     },
     {
       "id": "eb2962281d-v1",
@@ -512,6 +1036,7 @@
         "soort": "uitkomst",
         "zin": "Het college van B&W van Zaanstad heeft besloten het ontwerpend onderzoek naar het Prins Bernhardplein en omgeving te vervolgen."
       },
+      "tagVersie": 2,
       "alertKandidaat": {
         "niveau": "oranje",
         "categorie": "bestuur",
@@ -559,7 +1084,8 @@
       "persType": {
         "soort": "overig",
         "afgekeurd": "uitkomst"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "36cb827af9-v1",
@@ -599,7 +1125,8 @@
       "checklistBron": "ai",
       "persType": {
         "soort": "overig"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "f378bd613c-v1",
@@ -639,7 +1166,8 @@
       "checklistBron": "ai",
       "persType": {
         "soort": "overig"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "cb1ad670c6-v1",
@@ -679,7 +1207,8 @@
       "checklistBron": "ai",
       "persType": {
         "soort": "overig"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "2a9b307fee-v1",
@@ -718,7 +1247,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "0cad76c33b-v1",
@@ -757,7 +1287,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "0811cd0b2b-v1",
@@ -796,7 +1327,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "6116407148-v1",
@@ -849,7 +1381,8 @@
       "agendapuntenBron": "ai",
       "agendaIds": [
         "be41aa174b"
-      ]
+      ],
+      "tagVersie": 2
     },
     {
       "id": "c1853f2b38-v1",
@@ -888,7 +1421,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "05700c3632-v1",
@@ -927,7 +1461,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "b513fe0bab-v1",
@@ -966,7 +1501,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "6a84d4d8bd-v1",
@@ -1005,7 +1541,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "bc1f23ba8e-v1",
@@ -1044,7 +1581,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "17355e870e-v1",
@@ -1083,7 +1621,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "8c489265ae-v1",
@@ -1122,7 +1661,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "9d47f5ed0b-v1",
@@ -1161,7 +1701,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "0cd4aa2c4c-v1",
@@ -1725,9 +2266,6 @@
         }
       ],
       "agendapuntenBron": "ai",
-      "agendaIds": [
-        "5f94db8791"
-      ],
       "tagVersie": 2
     },
     {
@@ -13074,46 +13612,6 @@
       "gecontroleerdOp": "2026-11-30T05:15:25.401Z",
       "bronTitel": "Zie de maan… (in de Bomenbuurt natuurlijk)",
       "bronLengte": 835,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "ai",
-      "analyse": true,
-      "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "4aa95ba328-v3",
-      "groepId": "4aa95ba328",
-      "versie": 3,
-      "url": "https://www.deorkaan.nl/jong-az-top-oss-afgelast-vanwege-het-weer-%e2%9a%bd%ef%b8%8f/",
-      "kop": "Duels afgelast vanwege het weer ⚽️- UPDATE",
-      "tekst": null,
-      "rubriek": "SPO",
-      "tagBron": "ai",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-28T11:15:35.237Z",
-      "heeftTijd": true,
-      "woorden": 199,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "analyse-ok",
-      "eerstGezienOp": "2026-11-28T11:15:35.237Z",
-      "gecontroleerdOp": "2026-11-29T07:15:26.181Z",
-      "bronTitel": "Duels afgelast vanwege het weer ⚽️- UPDATE",
-      "bronLengte": 1158,
       "checklist": {
         "gevaar": false,
         "evacuatieOfNlAlert": false,
