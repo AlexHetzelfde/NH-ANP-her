@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-12T20:40:05.106Z",
+  "gegenereerdOp": "2026-12-13T09:04:32.213Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -10,40 +10,40 @@
     "formule": "v4-22806000",
     "routes": "r1-d3346bca",
     "tekst": {
-      "werklijst": 14,
-      "lokaal": 13,
-      "opgehaald": 0,
+      "werklijst": 32,
+      "lokaal": 5,
+      "opgehaald": 26,
       "mislukt": 1,
       "uitgesteld": 0
     },
-    "bewijsNieuw": 8,
-    "vergeten": 26,
-    "tekstenOpgeruimd": 0,
+    "bewijsNieuw": 2,
+    "vergeten": 20,
+    "tekstenOpgeruimd": 1,
     "tekstDekkingPct": 100,
-    "stukken": 996,
-    "bewijsStukken": 228,
-    "kandidaten": 147,
-    "metAnker": 146,
+    "stukken": 1007,
+    "bewijsStukken": 230,
+    "kandidaten": 154,
+    "metAnker": 153,
     "zonderAnker": 1,
     "afgelast": 0,
     "dubbel": 1,
     "tau": 0.5,
     "besluit": {
-      "boven": 1,
-      "wacht": 0,
+      "boven": 3,
+      "wacht": 2,
       "onderdrukt": 0,
       "veto": 0,
       "nieuwRood": 0,
       "noodrem": false
     },
-    "rood": 6,
+    "rood": 5,
     "verhalen": {
-      "stukken": 1104,
-      "verhalen": 861,
-      "metMeerStukken": 121,
-      "bijgesneden": 4,
+      "stukken": 1102,
+      "verhalen": 846,
+      "metMeerStukken": 119,
+      "bijgesneden": 3,
       "teGroot": 0,
-      "aiGevraagd": 10,
+      "aiGevraagd": 4,
       "aiBanden": 1,
       "metRoute": 1,
       "nieuwRood": 0,
@@ -53,15 +53,143 @@
   },
   "top": [
     {
-      "key": "a:e6273eef19",
+      "key": "a:6e9a9acb0d",
       "soort": "agenda",
-      "kop": "Sluiting van een woning aan de Parkrijklaan 101 in Assendelft voor de duur van zes maanden.",
+      "kop": "ZRC Pauwin Got Talent",
       "S": 0.58,
       "Sa": 0.58,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.79,
-      "Kp": 0.47,
+      "K": 0.27,
+      "Kp": 0.27,
+      "n": 19,
+      "dagen": 2,
+      "bronnen": 1,
+      "ankers": [
+        "pauwin",
+        "talent",
+        "wintershow",
+        "rolschats",
+        "rolschatser",
+        "kunstrolschats",
+        "showmoment",
+        "groepsoptreden",
+        "choreografie",
+        "kostum",
+        "struijck"
+      ],
+      "bewijs": [
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-12T04:08:07.762Z",
+          "c": 0.71,
+          "plek": "intro",
+          "titel": "Kerst op De Kip"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-12T04:08:07.762Z",
+          "c": 0.71,
+          "plek": "intro",
+          "titel": "Eindejaars Regenboog Rad van Fortuin"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-12T04:08:07.762Z",
+          "c": 0.71,
+          "plek": "intro",
+          "titel": "Kerstbingo"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-13T09:04:32.213Z",
+          "c": 0.71,
+          "plek": "intro",
+          "titel": "Kerstactie Stichting Mies: Diamond Painting"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-13T09:04:32.213Z",
+          "c": 0.71,
+          "plek": "intro",
+          "titel": "Samenwinteren bij De Vuister"
+        }
+      ]
+    },
+    {
+      "key": "a:984832118f",
+      "soort": "agenda",
+      "kop": "ZRC Pauwin Got Talent",
+      "S": 0.58,
+      "Sa": 0.58,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.27,
+      "Kp": 0.27,
+      "n": 19,
+      "dagen": 2,
+      "bronnen": 1,
+      "ankers": [
+        "pauwin",
+        "talent",
+        "wintershow",
+        "rolschats",
+        "rolschatser",
+        "kunstrolschats",
+        "showmoment",
+        "groepsoptreden",
+        "choreografie",
+        "kostum",
+        "struijck"
+      ],
+      "bewijs": [
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-12T04:08:07.762Z",
+          "c": 0.71,
+          "plek": "intro",
+          "titel": "Kerst op De Kip"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-12T04:08:07.762Z",
+          "c": 0.71,
+          "plek": "intro",
+          "titel": "Eindejaars Regenboog Rad van Fortuin"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-12T04:08:07.762Z",
+          "c": 0.71,
+          "plek": "intro",
+          "titel": "Kerstbingo"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-13T09:04:32.213Z",
+          "c": 0.71,
+          "plek": "intro",
+          "titel": "Kerstactie Stichting Mies: Diamond Painting"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-13T09:04:32.213Z",
+          "c": 0.71,
+          "plek": "intro",
+          "titel": "Samenwinteren bij De Vuister"
+        }
+      ]
+    },
+    {
+      "key": "a:e6273eef19",
+      "soort": "agenda",
+      "kop": "Sluiting van een woning aan de Parkrijklaan 101 in Assendelft voor de duur van zes maanden.",
+      "S": 0.56,
+      "Sa": 0.56,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.77,
+      "Kp": 0.46,
       "n": 5,
       "dagen": 5,
       "bronnen": 2,
@@ -111,12 +239,12 @@
       "key": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-578028.html",
       "soort": "nieuws",
       "kop": "Subsidieregeling Voor- en vroegschoolse voorzieningen en onderwijsachterstandenbeleid Zaanstad 2024",
-      "S": 0.49,
-      "Sa": 0.49,
+      "S": 0.47,
+      "Sa": 0.47,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.81,
-      "Kp": 0.46,
+      "K": 0.8,
+      "Kp": 0.45,
       "n": 2,
       "dagen": 2,
       "bronnen": 2,
@@ -154,8 +282,8 @@
       "key": "a:05da63ec1f",
       "soort": "agenda",
       "kop": "Subsidieregeling Voor- en vroegschoolse voorzieningen en onderwijsachterstandenbeleid Zaanstad 2024",
-      "S": 0.42,
-      "Sa": 0.42,
+      "S": 0.41,
+      "Sa": 0.41,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.85,
@@ -190,15 +318,51 @@
       ]
     },
     {
+      "key": "a:71d8e86df2",
+      "soort": "agenda",
+      "kop": "Queer Art Expositie Paradijsvogels",
+      "S": 0.34,
+      "Sa": 0.34,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.17,
+      "Kp": 0,
+      "n": 2,
+      "dagen": 2,
+      "bronnen": 2,
+      "ankers": [
+        "paradijsvogel",
+        "expositi",
+        "quer",
+        "gemenschap"
+      ],
+      "bewijs": [
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-12-12T23:00:00.000Z",
+          "c": 0.91,
+          "plek": "kop",
+          "titel": "Waarheen: Queer Art-expositie, Nathalia Milstein, Wereldlichtjesdag 🎙"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-10T19:35:00.724Z",
+          "c": 0.86,
+          "plek": "kop",
+          "titel": "Expositie Haagse School"
+        }
+      ]
+    },
+    {
       "key": "a:3a12629beb",
       "soort": "agenda",
       "kop": "Kerstbuffet United We Shine",
-      "S": 0.36,
-      "Sa": 0.36,
+      "S": 0.34,
+      "Sa": 0.34,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.12,
-      "Kp": 0.12,
+      "K": 0.11,
+      "Kp": 0.11,
       "n": 6,
       "dagen": 5,
       "bronnen": 2,
@@ -212,135 +376,37 @@
         {
           "bron": "waarheen-deorkaan-agenda",
           "datum": "2026-12-04T21:30:38.308Z",
-          "c": 0.7,
+          "c": 0.67,
           "plek": "intro",
           "titel": "Karaoke met de Zaanse Regenboog"
         },
         {
           "bron": "waarheen-deorkaan-agenda",
           "datum": "2026-12-06T13:30:37.992Z",
-          "c": 0.37,
+          "c": 0.36,
           "plek": "tekst",
           "titel": "Kerst-Inn Westzaan: voorstelling Pietje op de Verweg Berg"
         },
         {
           "bron": "waarheen-deorkaan-agenda",
           "datum": "2026-12-10T19:35:00.724Z",
-          "c": 0.36,
+          "c": 0.35,
           "plek": "tekst",
           "titel": "Hemlab: Kaars Licht Vuur! (7-14 jaar)"
         },
         {
           "bron": "waarheen-deorkaan-agenda",
           "datum": "2026-12-12T04:08:07.762Z",
-          "c": 0.36,
+          "c": 0.35,
           "plek": "tekst",
           "titel": "De Fabriek: Dikkie Dik krijgt bezoek (3+)"
         },
         {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-12T04:08:07.762Z",
-          "c": 0.27,
+          "bron": "DeOrkaan",
+          "datum": "2026-11-13T23:00:00.000Z",
+          "c": 0.26,
           "plek": "tekst",
-          "titel": "Grote Zaans Museum Knutselwedstrijd"
-        }
-      ]
-    },
-    {
-      "key": "a:6e9a9acb0d",
-      "soort": "agenda",
-      "kop": "ZRC Pauwin Got Talent",
-      "S": 0.29,
-      "Sa": 0.29,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0,
-      "Kp": 0,
-      "n": 4,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "pauwin",
-        "talent",
-        "struijck"
-      ],
-      "bewijs": [
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-12T04:08:07.762Z",
-          "c": 0.77,
-          "plek": "intro",
-          "titel": "Kerst op De Kip"
-        },
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-12T04:08:07.762Z",
-          "c": 0.77,
-          "plek": "intro",
-          "titel": "Eindejaars Regenboog Rad van Fortuin"
-        },
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-12T04:08:07.762Z",
-          "c": 0.77,
-          "plek": "intro",
-          "titel": "Kerstbingo"
-        },
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-12T04:08:07.762Z",
-          "c": 0.47,
-          "plek": "tekst",
-          "titel": "Roeien op de Zaan"
-        }
-      ]
-    },
-    {
-      "key": "a:984832118f",
-      "soort": "agenda",
-      "kop": "ZRC Pauwin Got Talent",
-      "S": 0.29,
-      "Sa": 0.29,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0,
-      "Kp": 0,
-      "n": 4,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "pauwin",
-        "talent",
-        "struijck"
-      ],
-      "bewijs": [
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-12T04:08:07.762Z",
-          "c": 0.77,
-          "plek": "intro",
-          "titel": "Kerst op De Kip"
-        },
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-12T04:08:07.762Z",
-          "c": 0.77,
-          "plek": "intro",
-          "titel": "Eindejaars Regenboog Rad van Fortuin"
-        },
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-12T04:08:07.762Z",
-          "c": 0.77,
-          "plek": "intro",
-          "titel": "Kerstbingo"
-        },
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-12T04:08:07.762Z",
-          "c": 0.47,
-          "plek": "tekst",
-          "titel": "Roeien op de Zaan"
+          "titel": "Waarheen: Intochten Sinterklaas, Ruben Hoeke, Noraly Beyer 🎙"
         }
       ]
     },
@@ -348,8 +414,8 @@
       "key": "a:f22da64e99",
       "soort": "agenda",
       "kop": "Zaanse Big Band aan de haven",
-      "S": 0.26,
-      "Sa": 0.26,
+      "S": 0.25,
+      "Sa": 0.25,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
@@ -364,10 +430,10 @@
         "kanaldijk",
         "melterij",
         "inverdan",
-        "bigbandmuziek",
-        "bigbandnummer",
         "sessi",
-        "wandelweg"
+        "wandelweg",
+        "bigbandmuziek",
+        "bigbandnummer"
       ],
       "bewijs": [
         {
@@ -411,11 +477,11 @@
       "key": "a:417db9763b",
       "soort": "agenda",
       "kop": "Carols from Scratch",
-      "S": 0.25,
-      "Sa": 0.25,
+      "S": 0.24,
+      "Sa": 0.24,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.12,
+      "K": 0.11,
       "Kp": 0,
       "n": 2,
       "dagen": 1,
@@ -445,8 +511,8 @@
       "key": "a:d8412f61d6",
       "soort": "agenda",
       "kop": "Roots aan de Zaan: Eric Devries & The Song & Dance Band",
-      "S": 0.25,
-      "Sa": 0.25,
+      "S": 0.24,
+      "Sa": 0.24,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
@@ -497,8 +563,8 @@
       "key": "a:c59a2e183c",
       "soort": "agenda",
       "kop": "Mengelmoes",
-      "S": 0.25,
-      "Sa": 0.25,
+      "S": 0.24,
+      "Sa": 0.24,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.05,
@@ -509,8 +575,8 @@
       "ankers": [
         "mengelmoe",
         "joshua",
-        "industrieweg",
         "matthij",
+        "industrieweg",
         "weiver",
         "grovy",
         "genre",
@@ -556,62 +622,14 @@
       ]
     },
     {
-      "key": "a:f447d6a195",
-      "soort": "agenda",
-      "kop": "Kerstbingo",
-      "S": 0.24,
-      "Sa": 0.24,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0,
-      "Kp": 0,
-      "n": 3,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "kerstbingo",
-        "schatkist",
-        "pauwin",
-        "struijck",
-        "westerwatering",
-        "talent",
-        "elsbroekplantso",
-        "kringlopwinkel",
-        "gezorgd"
-      ],
-      "bewijs": [
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-12T04:08:07.762Z",
-          "c": 0.72,
-          "plek": "intro",
-          "titel": "Kerst op De Kip"
-        },
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-12T04:08:07.762Z",
-          "c": 0.72,
-          "plek": "intro",
-          "titel": "Eindejaars Regenboog Rad van Fortuin"
-        },
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-12T04:08:07.762Z",
-          "c": 0.44,
-          "plek": "tekst",
-          "titel": "Roeien op de Zaan"
-        }
-      ]
-    },
-    {
       "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Commissaris_van_de_Koning_bezoekt_Bloemendaal",
       "soort": "nieuws",
       "kop": "Commissaris van de Koning bezoekt Bloemendaal",
-      "S": 0.24,
-      "Sa": 0.24,
+      "S": 0.23,
+      "Sa": 0.23,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.51,
+      "K": 0.5,
       "Kp": 0.21,
       "n": 3,
       "dagen": 3,
@@ -619,8 +637,8 @@
       "ankers": [
         "bloemendal",
         "commissaris",
-        "koning",
-        "bezoekt"
+        "bezoekt",
+        "koning"
       ],
       "bewijs": [
         {
@@ -647,11 +665,121 @@
       ]
     },
     {
+      "key": "a:bf156f4302",
+      "soort": "agenda",
+      "kop": "De Fabriek: Royal Opera House 26/27 De Notenkraker",
+      "S": 0.23,
+      "Sa": 0.23,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0,
+      "Kp": 0,
+      "n": 2,
+      "dagen": 2,
+      "bronnen": 2,
+      "ankers": [
+        "notenkraker",
+        "opera",
+        "house",
+        "royal",
+        "drosselmeyer",
+        "ballet",
+        "clara"
+      ],
+      "bewijs": [
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-12T04:08:07.762Z",
+          "c": 1,
+          "plek": "kop",
+          "titel": "De Fabriek: De Notenkraker"
+        },
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-12-02T23:00:00.000Z",
+          "c": 0.42,
+          "plek": "tekst",
+          "titel": "Waarheen: Sinterklaasmuseum, Tim Kroezen, kerstmarkt"
+        }
+      ]
+    },
+    {
+      "key": "a:9a50cb33f2",
+      "soort": "agenda",
+      "kop": "Kerstconcert met Dickenskoor",
+      "S": 0.22,
+      "Sa": 0.22,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.12,
+      "Kp": 0.12,
+      "n": 2,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "dickenskor",
+        "vocal"
+      ],
+      "bewijs": [
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-13T09:04:32.213Z",
+          "c": 0.69,
+          "plek": "intro",
+          "titel": "Festival of Lessons and Carols"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-13T09:04:32.213Z",
+          "c": 0.64,
+          "plek": "intro",
+          "titel": "Popup Choir Christmas Singalong 2026"
+        }
+      ]
+    },
+    {
+      "key": "a:c62cd1f867",
+      "soort": "agenda",
+      "kop": "Verhalenvertellers Marin & Marike",
+      "S": 0.21,
+      "Sa": 0.21,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0,
+      "Kp": 0,
+      "n": 2,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "marin",
+        "marik",
+        "verhalenverteller",
+        "millenar",
+        "verschor"
+      ],
+      "bewijs": [
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-13T09:04:32.213Z",
+          "c": 0.73,
+          "plek": "intro",
+          "titel": "Fred Delfgaauw"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-13T09:04:32.213Z",
+          "c": 0.34,
+          "plek": "tekst",
+          "titel": "De Wonderlijke Wereld in het Zaans Cultuurhuis"
+        }
+      ]
+    },
+    {
       "key": "a:6ad6eed2ae",
       "soort": "agenda",
       "kop": "Hemlab: Kaars Licht Vuur! (7-14 jaar)",
-      "S": 0.2,
-      "Sa": 0.2,
+      "S": 0.19,
+      "Sa": 0.19,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.14,
@@ -686,8 +814,8 @@
       "key": "a:d29eee7d18",
       "soort": "agenda",
       "kop": "Hemlab: Kaars Licht Vuur! (7-14 jaar)",
-      "S": 0.2,
-      "Sa": 0.2,
+      "S": 0.19,
+      "Sa": 0.19,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.14,
@@ -722,12 +850,12 @@
       "key": "a:3fe418a988",
       "soort": "agenda",
       "kop": "Winter-Lichtjes-Wandeling",
-      "S": 0.2,
-      "Sa": 0.2,
+      "S": 0.19,
+      "Sa": 0.19,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.38,
-      "Kp": 0.38,
+      "K": 0.37,
+      "Kp": 0.37,
       "n": 1,
       "dagen": 1,
       "bronnen": 1,
@@ -748,11 +876,74 @@
       ]
     },
     {
+      "key": "a:c5d9152f73",
+      "soort": "agenda",
+      "kop": "De Fabriek: De Notenkraker",
+      "S": 0.19,
+      "Sa": 0.19,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0,
+      "Kp": 0,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "notenkraker",
+        "drosselmeyer",
+        "clara"
+      ],
+      "bewijs": [
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-13T09:04:32.213Z",
+          "c": 0.99,
+          "plek": "kop",
+          "titel": "De Fabriek: Royal Opera House 26/27 De Notenkraker"
+        }
+      ]
+    },
+    {
+      "key": "a:45c1f24cab",
+      "soort": "agenda",
+      "kop": "MuziekHaven: Nathalia Milstein",
+      "S": 0.19,
+      "Sa": 0.19,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0,
+      "Kp": 0,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "muziekhav",
+        "milstein",
+        "nathalia",
+        "rachmaninov",
+        "sergei",
+        "musicaux",
+        "barcarol",
+        "prelude",
+        "etude",
+        "tableaux"
+      ],
+      "bewijs": [
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-12-12T23:00:00.000Z",
+          "c": 0.87,
+          "plek": "kop",
+          "titel": "Waarheen: Queer Art-expositie, Nathalia Milstein, Wereldlichtjesdag 🎙"
+        }
+      ]
+    },
+    {
       "key": "a:4697a1da38",
       "soort": "agenda",
       "kop": "Maartje & Kine",
-      "S": 0.19,
-      "Sa": 0.19,
+      "S": 0.18,
+      "Sa": 0.18,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.35,
@@ -775,6 +966,43 @@
       ]
     },
     {
+      "key": "a:500d170cae",
+      "soort": "agenda",
+      "kop": "A Good Ole Country Christmas",
+      "S": 0.18,
+      "Sa": 0.18,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0,
+      "Kp": 0,
+      "n": 2,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "country",
+        "christmas",
+        "gestdrift",
+        "witch",
+        "norderhofdstrat"
+      ],
+      "bewijs": [
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-13T09:04:32.213Z",
+          "c": 0.46,
+          "plek": "tekst",
+          "titel": "De Wonderlijke Wereld in het Zaans Cultuurhuis"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-13T09:04:32.213Z",
+          "c": 0.46,
+          "plek": "tekst",
+          "titel": "Fred Delfgaauw"
+        }
+      ]
+    },
+    {
       "key": "a:105856f4eb",
       "soort": "agenda",
       "kop": "Concerten bij Kaarslicht: Nuron Mukumi",
@@ -789,8 +1017,8 @@
       "bronnen": 1,
       "ankers": [
         "nuron",
-        "karslicht",
         "mukumi",
+        "karslicht",
         "concert"
       ],
       "bewijs": [
@@ -804,59 +1032,103 @@
       ]
     },
     {
-      "key": "a:71d8e86df2",
+      "key": "a:410e914bd6",
       "soort": "agenda",
-      "kop": "Queer Art Expositie Paradijsvogels",
-      "S": 0.17,
-      "Sa": 0.17,
+      "kop": "Popup Choir Christmas Singalong 2026",
+      "S": 0.16,
+      "Sa": 0.16,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.17,
-      "Kp": 0,
+      "K": 0.15,
+      "Kp": 0.15,
       "n": 1,
       "dagen": 1,
       "bronnen": 1,
       "ankers": [
-        "paradijsvogel",
-        "expositi",
-        "quer",
-        "gemenschap"
+        "popup",
+        "singalong",
+        "choir",
+        "christmas"
       ],
       "bewijs": [
         {
           "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-10T19:35:00.724Z",
-          "c": 0.9,
-          "plek": "kop",
-          "titel": "Expositie Haagse School"
+          "datum": "2026-12-13T09:04:32.213Z",
+          "c": 0.68,
+          "plek": "intro",
+          "titel": "Wouter Harbers & Vocaal Kwartet Casuquo"
         }
       ]
     },
     {
-      "key": "a:69d960c55d",
-      "soort": "agenda",
-      "kop": "Single Night in Wormerveer",
-      "S": 0.17,
-      "Sa": 0.17,
+      "key": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-577196.html",
+      "soort": "nieuws",
+      "kop": "Melding graven bodem - Nabij Vinkenstraat 1 Zaandam , 5 meter richting zuiden",
+      "S": 0.15,
+      "Sa": 0.15,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.13,
-      "Kp": 0,
+      "K": 0.15,
+      "Kp": 0.15,
       "n": 1,
       "dagen": 1,
       "bronnen": 1,
       "ankers": [
-        "singl",
-        "night",
-        "connecting"
+        "vinkenstrat",
+        "bodem"
       ],
       "bewijs": [
         {
-          "bron": "DeOrkaan",
-          "datum": "2026-12-10T23:00:00.000Z",
-          "c": 0.85,
-          "plek": "kop",
-          "titel": "Waarheen: Single Night, Jaap Boots, Boban Braspenning 🎙"
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-13T09:04:32.213Z",
+          "c": 0.63,
+          "plek": "intro",
+          "titel": "Festival of Lessons and Carols"
+        }
+      ]
+    },
+    {
+      "key": "a:f447d6a195",
+      "soort": "agenda",
+      "kop": "Kerstbingo",
+      "S": 0.14,
+      "Sa": 0.14,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0,
+      "Kp": 0,
+      "n": 3,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "kerstbingo",
+        "schatkist",
+        "westerwatering",
+        "elsbroekplantso",
+        "kringlopwinkel",
+        "gezorgd"
+      ],
+      "bewijs": [
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-12T04:08:07.762Z",
+          "c": 0.29,
+          "plek": "tekst",
+          "titel": "Kerst op De Kip"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-12T04:08:07.762Z",
+          "c": 0.28,
+          "plek": "tekst",
+          "titel": "Eindejaars Regenboog Rad van Fortuin"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-12T04:08:07.762Z",
+          "c": 0.25,
+          "plek": "tekst",
+          "titel": "Roeien op de Zaan"
         }
       ]
     },
@@ -864,8 +1136,8 @@
       "key": "a:4f5e71af8a",
       "soort": "agenda",
       "kop": "KidsJam in de Groote Weiver",
-      "S": 0.14,
-      "Sa": 0.14,
+      "S": 0.13,
+      "Sa": 0.13,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
@@ -891,11 +1163,115 @@
       ]
     },
     {
+      "key": "a:2e1852ae05",
+      "soort": "agenda",
+      "kop": "Kerststallen tentoonstelling",
+      "S": 0.13,
+      "Sa": 0.13,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0,
+      "Kp": 0,
+      "n": 2,
+      "dagen": 2,
+      "bronnen": 2,
+      "ankers": [
+        "kerststallenexpositi",
+        "bonifatiuskerk",
+        "centrum",
+        "beluister",
+        "ankleding"
+      ],
+      "bewijs": [
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-12-04T23:00:00.000Z",
+          "c": 0.9,
+          "plek": "kop",
+          "titel": "Sint nog in het land, kerststallen al uitgestald in Bonifatiuskerk"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-05T17:30:39.710Z",
+          "c": 0.26,
+          "plek": "tekst",
+          "titel": "Wintermarkt Kogerkerk"
+        }
+      ]
+    },
+    {
+      "key": "a:5fc1529ee0",
+      "soort": "agenda",
+      "kop": "Kerststallen tentoonstelling",
+      "S": 0.13,
+      "Sa": 0.13,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0,
+      "Kp": 0,
+      "n": 2,
+      "dagen": 2,
+      "bronnen": 2,
+      "ankers": [
+        "kerststallenexpositi",
+        "bonifatiuskerk",
+        "centrum",
+        "beluister",
+        "ankleding"
+      ],
+      "bewijs": [
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-12-04T23:00:00.000Z",
+          "c": 0.9,
+          "plek": "kop",
+          "titel": "Sint nog in het land, kerststallen al uitgestald in Bonifatiuskerk"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-05T17:30:39.710Z",
+          "c": 0.26,
+          "plek": "tekst",
+          "titel": "Wintermarkt Kogerkerk"
+        }
+      ]
+    },
+    {
+      "key": "a:5672755e11",
+      "soort": "agenda",
+      "kop": "Jazz met Willem Hellebrekers en Mike del Ferro",
+      "S": 0.13,
+      "Sa": 0.13,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0,
+      "Kp": 0,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "hellebreker",
+        "ferro",
+        "willem",
+        "mike",
+        "jasper"
+      ],
+      "bewijs": [
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-12-12T23:00:00.000Z",
+          "c": 0.48,
+          "plek": "tekst",
+          "titel": "Waarheen: Queer Art-expositie, Nathalia Milstein, Wereldlichtjesdag 🎙"
+        }
+      ]
+    },
+    {
       "key": "a:2222866d7f",
       "soort": "agenda",
       "kop": "Kerststukjes maken bij De Bovenkruier",
-      "S": 0.14,
-      "Sa": 0.14,
+      "S": 0.13,
+      "Sa": 0.13,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.16,
@@ -923,8 +1299,8 @@
       "key": "a:c7ec5c7f67",
       "soort": "agenda",
       "kop": "Kerstmarkt Westerwatering",
-      "S": 0.14,
-      "Sa": 0.14,
+      "S": 0.13,
+      "Sa": 0.13,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.23,
@@ -952,8 +1328,8 @@
       "key": "a:4adf5e18e3",
       "soort": "agenda",
       "kop": "Kerstdiner in De Bovenkruier",
-      "S": 0.14,
-      "Sa": 0.14,
+      "S": 0.13,
+      "Sa": 0.13,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.16,
@@ -979,87 +1355,11 @@
       ]
     },
     {
-      "key": "a:2e1852ae05",
-      "soort": "agenda",
-      "kop": "Kerststallen tentoonstelling",
-      "S": 0.13,
-      "Sa": 0.13,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0,
-      "Kp": 0,
-      "n": 2,
-      "dagen": 1,
-      "bronnen": 2,
-      "ankers": [
-        "kerststallenexpositi",
-        "bonifatiuskerk",
-        "centrum",
-        "ostzijd",
-        "beluister",
-        "ankleding"
-      ],
-      "bewijs": [
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-12-04T23:00:00.000Z",
-          "c": 0.9,
-          "plek": "kop",
-          "titel": "Sint nog in het land, kerststallen al uitgestald in Bonifatiuskerk"
-        },
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-05T17:30:39.710Z",
-          "c": 0.41,
-          "plek": "tekst",
-          "titel": "Wintermarkt Kogerkerk"
-        }
-      ]
-    },
-    {
-      "key": "a:5fc1529ee0",
-      "soort": "agenda",
-      "kop": "Kerststallen tentoonstelling",
-      "S": 0.13,
-      "Sa": 0.13,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0,
-      "Kp": 0,
-      "n": 2,
-      "dagen": 1,
-      "bronnen": 2,
-      "ankers": [
-        "kerststallenexpositi",
-        "bonifatiuskerk",
-        "centrum",
-        "ostzijd",
-        "beluister",
-        "ankleding"
-      ],
-      "bewijs": [
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-12-04T23:00:00.000Z",
-          "c": 0.9,
-          "plek": "kop",
-          "titel": "Sint nog in het land, kerststallen al uitgestald in Bonifatiuskerk"
-        },
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-05T17:30:39.710Z",
-          "c": 0.41,
-          "plek": "tekst",
-          "titel": "Wintermarkt Kogerkerk"
-        }
-      ]
-    },
-    {
       "key": "a:c151f2d554",
       "soort": "agenda",
       "kop": "Kerst met Xcusa in Tapperij De Verwachting",
-      "S": 0.13,
-      "Sa": 0.13,
+      "S": 0.12,
+      "Sa": 0.12,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
@@ -1079,6 +1379,36 @@
           "c": 0.72,
           "plek": "intro",
           "titel": "Kerstballen Muziekbingo"
+        }
+      ]
+    },
+    {
+      "key": "a:1293ff9b7a",
+      "soort": "agenda",
+      "kop": "LA Bluesband in Tapperij De Verwachting",
+      "S": 0.12,
+      "Sa": 0.12,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0,
+      "Kp": 0,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "bluesband",
+        "tapperij",
+        "verwachting",
+        "angela",
+        "darwin"
+      ],
+      "bewijs": [
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-12-12T23:00:00.000Z",
+          "c": 0.4,
+          "plek": "tekst",
+          "titel": "Waarheen: Queer Art-expositie, Nathalia Milstein, Wereldlichtjesdag 🎙"
         }
       ]
     },
@@ -1104,7 +1434,8 @@
         "haven",
         "nauerna",
         "kanaldijk",
-        "kerstavond"
+        "kerstavond",
+        "inverdan"
       ],
       "bewijs": [
         {
@@ -1127,8 +1458,8 @@
       "key": "a:99bf70a2ec",
       "soort": "agenda",
       "kop": "Winterbierfestival in Wormer",
-      "S": 0.12,
-      "Sa": 0.12,
+      "S": 0.11,
+      "Sa": 0.11,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.13,
@@ -1138,9 +1469,9 @@
       "bronnen": 1,
       "ankers": [
         "winterbierfestival",
+        "sporthal",
         "spatterstrat",
         "wormer",
-        "sporthal",
         "winterbier",
         "zeventi",
         "bierliefhebber",
@@ -1175,8 +1506,8 @@
         "andre",
         "nauerna",
         "kanaldijk",
-        "vrolijk",
         "barend",
+        "vrolijk",
         "inverdan",
         "decemberavond",
         "histori",
@@ -1202,11 +1533,40 @@
       ]
     },
     {
+      "key": "a:d33a52b0f7",
+      "soort": "agenda",
+      "kop": "Kerstfeest in de Jisper Kerk",
+      "S": 0.11,
+      "Sa": 0.11,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0,
+      "Kp": 0,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "jisper",
+        "ottoni",
+        "vriendschap",
+        "kerstfest"
+      ],
+      "bewijs": [
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-13T09:04:32.213Z",
+          "c": 0.37,
+          "plek": "tekst",
+          "titel": "De Zonnewende in het Koogerpark"
+        }
+      ]
+    },
+    {
       "key": "a:f40e793b8e",
       "soort": "agenda",
       "kop": "ANTS × HEMKADE",
-      "S": 0.11,
-      "Sa": 0.11,
+      "S": 0.1,
+      "Sa": 0.1,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
@@ -1229,312 +1589,6 @@
           "c": 0.4,
           "plek": "tekst",
           "titel": "Winterwarmte in Oud Koog"
-        }
-      ]
-    },
-    {
-      "key": "a:ac53d867bd",
-      "soort": "agenda",
-      "kop": "Maarten Heijmans & Xander Vrienten",
-      "S": 0.11,
-      "Sa": 0.11,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0,
-      "Kp": 0,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "heijman",
-        "xander",
-        "vrient",
-        "rozendal",
-        "nashvil",
-        "hadestown",
-        "orlean",
-        "boudewijn"
-      ],
-      "bewijs": [
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-12-10T23:00:00.000Z",
-          "c": 0.4,
-          "plek": "tekst",
-          "titel": "Waarheen: Single Night, Jaap Boots, Boban Braspenning 🎙"
-        }
-      ]
-    },
-    {
-      "key": "a:d9fc4b319b",
-      "soort": "agenda",
-      "kop": "Piggelmee en het tovervisje",
-      "S": 0.08,
-      "Sa": 0.08,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.19,
-      "Kp": 0.15,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "piggelme",
-        "tovervisj",
-        "dijck",
-        "turelur"
-      ],
-      "bewijs": [
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-11-29T23:00:00.000Z",
-          "c": 1,
-          "plek": "kop",
-          "titel": "In het land der blonde duinen… (Piggelmee in Krommenie)"
-        }
-      ]
-    },
-    {
-      "key": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-577034.html",
-      "soort": "nieuws",
-      "kop": "Melding toepassen grond en baggerspecie - Nabij Vaartdijk 10 Assendelft , 15 meter richting westen",
-      "S": 0.07,
-      "Sa": 0.07,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.18,
-      "Kp": 0.18,
-      "n": 2,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "vartdijk",
-        "toepas",
-        "baggerspeci",
-        "infra"
-      ],
-      "bewijs": [
-        {
-          "bron": "bekendmakingen",
-          "datum": "2026-11-30T23:00:00.000Z",
-          "c": 0.85,
-          "plek": "kop",
-          "titel": "Melding toepassen grond en baggerspecie - Nabij Bob Angelostraat 29 Zaandam , 19 meter richting noorden"
-        },
-        {
-          "bron": "bekendmakingen",
-          "datum": "2026-11-30T23:00:00.000Z",
-          "c": 0.85,
-          "plek": "kop",
-          "titel": "Melding toepassen grond en baggerspecie - Nabij Molenwerf 98 Koog aan de Zaan , 7 meter richting oosten"
-        }
-      ]
-    },
-    {
-      "key": "a:875c359ece",
-      "soort": "agenda",
-      "kop": "Zaans Interkerkelijk Mannenkoor Kerstconcert",
-      "S": 0.06,
-      "Sa": 0.06,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.05,
-      "Kp": 0.05,
-      "n": 2,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "interkerkelijk",
-        "mannenkor",
-        "kerstzang",
-        "waert",
-        "laurenc",
-        "fieren"
-      ],
-      "bewijs": [
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-11-29T21:30:43.091Z",
-          "c": 0.69,
-          "plek": "intro",
-          "titel": "Adventstijd in de Leliekerk"
-        },
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-11-29T21:30:43.091Z",
-          "c": 0.69,
-          "plek": "intro",
-          "titel": "Volkskerstzang"
-        }
-      ]
-    },
-    {
-      "key": "a:bd1dee4d0f",
-      "soort": "agenda",
-      "kop": "Jaap Boots – Montagnes-sur-Mer",
-      "S": 0.05,
-      "Sa": 0.05,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0,
-      "Kp": 0,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "montagne"
-      ],
-      "bewijs": [
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-05T17:30:39.710Z",
-          "c": 0.25,
-          "plek": "tekst",
-          "titel": "A Good Ole Country Christmas"
-        }
-      ]
-    },
-    {
-      "key": "a:567263ea05",
-      "soort": "agenda",
-      "kop": "Winterse vaartocht door het Wormer- en Jisperveld",
-      "S": 0.04,
-      "Sa": 0.04,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0,
-      "Kp": 0,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "jisperveld",
-        "vartocht",
-        "wormer"
-      ],
-      "bewijs": [
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-11-29T21:30:43.091Z",
-          "c": 0.91,
-          "plek": "kop",
-          "titel": "Excursie vaartocht ‘Trekvogels en Overwinteraars’"
-        }
-      ]
-    },
-    {
-      "key": "a:63e449f881",
-      "soort": "agenda",
-      "kop": "Hembrug bij Nacht",
-      "S": 0.04,
-      "Sa": 0.04,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0,
-      "Kp": 0,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "hembrug",
-        "nacht",
-        "adventivent"
-      ],
-      "bewijs": [
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-11-29T21:30:43.091Z",
-          "c": 0.9,
-          "plek": "kop",
-          "titel": "Adventivent 2026"
-        }
-      ]
-    },
-    {
-      "key": "a:836a51f23d",
-      "soort": "agenda",
-      "kop": "Hete Kerst in The Creative Factory",
-      "S": 0.04,
-      "Sa": 0.04,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.15,
-      "Kp": 0.15,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "creativ",
-        "factory",
-        "valkstrat",
-        "mieter",
-        "libidos",
-        "hete"
-      ],
-      "bewijs": [
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-11-29T21:30:43.091Z",
-          "c": 0.72,
-          "plek": "intro",
-          "titel": "Zaansessions bij Podium de Flux"
-        }
-      ]
-    },
-    {
-      "key": "a:3773e103de",
-      "soort": "agenda",
-      "kop": "Rondleiding over het Hembrugterrein",
-      "S": 0.04,
-      "Sa": 0.04,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0,
-      "Kp": 0,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "hembrugterrein",
-        "rondleiding",
-        "koude",
-        "orlog",
-        "munitiefabriek"
-      ],
-      "bewijs": [
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-11-29T21:30:43.091Z",
-          "c": 0.71,
-          "plek": "intro",
-          "titel": "Hembrug bij Nacht"
-        }
-      ]
-    },
-    {
-      "key": "a:5b112cb824",
-      "soort": "agenda",
-      "kop": "Adventivent 2026",
-      "S": 0.04,
-      "Sa": 0.04,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0,
-      "Kp": 0,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "adventivent",
-        "darzegger"
-      ],
-      "bewijs": [
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-11-29T21:30:43.091Z",
-          "c": 0.7,
-          "plek": "intro",
-          "titel": "Hembrug bij Nacht"
         }
       ]
     }
@@ -1584,208 +1638,6 @@
     "aiPerVerzoek": 6
   },
   "dagen": {
-    "2026-11-29": {
-      "a:8c44e84a45": {
-        "kop": "Santa aan de Zaan route",
-        "S": 0.48,
-        "route": "aanhoudend",
-        "K": 0.89,
-        "n": 9,
-        "bronnen": 3
-      },
-      "a:1d3ddb80b8": {
-        "kop": "Luchtige lezingen in De Vuister",
-        "S": 0.34,
-        "route": "aanhoudend",
-        "K": 0.08,
-        "n": 5,
-        "bronnen": 2
-      },
-      "a:636f396070": {
-        "kop": "Kerstmarkt Oostzaan",
-        "S": 0.27,
-        "route": "aanhoudend",
-        "K": 0.23,
-        "n": 3,
-        "bronnen": 1
-      },
-      "a:4ddf026de7": {
-        "kop": "Probieren Bierproefcafé",
-        "S": 0.26,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 2,
-        "bronnen": 2
-      },
-      "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/5857fce2-a78f-4232-addd-59124d3fe2c6": {
-        "kop": "Bewonersreactie Gouwpark – eerst niet-bewoners weren en daarna meten",
-        "S": 0.24,
-        "route": "aanhoudend",
-        "K": 0.74,
-        "n": 1,
-        "bronnen": 1
-      },
-      "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/98fa0674-7cb4-4b75-959b-08b5585e743b": {
-        "kop": "Kennisgeving wethouder De Boer: Maatregelen Coenbrug A8 Rijkswaterstaat",
-        "S": 0.18,
-        "route": "aanhoudend",
-        "K": 0.47,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:aea0d9f918": {
-        "kop": "Last onder bestuursdwang sluiting bedrijfspand Rak 39 te Westzaan",
-        "S": 0.18,
-        "route": "aanhoudend",
-        "K": 0.17,
-        "n": 4,
-        "bronnen": 1
-      },
-      "a:567263ea05": {
-        "kop": "Winterse vaartocht door het Wormer- en Jisperveld",
-        "S": 0.18,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 2,
-        "bronnen": 2
-      },
-      "a:0ab37c4d5c": {
-        "kop": "Boban Braspenning",
-        "S": 0.16,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:0918079e80": {
-        "kop": "Garage Uitverkoop",
-        "S": 0.16,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 2,
-        "bronnen": 2
-      },
-      "a:8816ac2d7f": {
-        "kop": "Indieplayground Zeevonk a/d Zaan",
-        "S": 0.14,
-        "route": "aanhoudend",
-        "K": 0.14,
-        "n": 1,
-        "bronnen": 1
-      },
-      "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/4b6ce4b9-f340-42c8-93c2-ac43599b2f3f": {
-        "kop": "Motie verworpen: Kies voor leefbaarheid en daarom tegen erfgoedstatus schootsvelden",
-        "S": 0.13,
-        "route": "aanhoudend",
-        "K": 0.39,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:522df7bca5": {
-        "kop": "Sinterklaas-Kerst Bingo",
-        "S": 0.13,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:013c8c7800": {
-        "kop": "Winter bij de Poelboerderij",
-        "S": 0.13,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:3773e103de": {
-        "kop": "Rondleiding over het Hembrugterrein",
-        "S": 0.12,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/573416a1-18c7-4f14-b178-98a9d74249a6": {
-        "kop": "Het laatste nieuws uit Zaanstad / 27 november 2026",
-        "S": 0.11,
-        "route": "aanhoudend",
-        "K": 0.66,
-        "n": 1,
-        "bronnen": 1
-      },
-      "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/627d15cc-3996-45f9-95cc-994704830c73": {
-        "kop": "Reactie op zienswijze fusie GGD-Z-W en VrZW",
-        "S": 0.11,
-        "route": "aanhoudend",
-        "K": 0.16,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:ed7f3b1262": {
-        "kop": "Sherlock Holmes",
-        "S": 0.1,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:860bf35798": {
-        "kop": "Tegen verkeersbesluit 10407261 plaatsen laadpaal locatie Saendelverlaan Assendelft",
-        "S": 0.07,
-        "route": "aanhoudend",
-        "K": 0.31,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:e38b5e1899": {
-        "kop": "Last onder dwangsom m.b.t. schuttingen locatie Fluitekruidweg 1 Zaandam",
-        "S": 0.07,
-        "route": "aanhoudend",
-        "K": 0.16,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:319416f7d2": {
-        "kop": "Sinterklaasmuseum Westzaan",
-        "S": 0.07,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:3616a13544": {
-        "kop": "Sinterklaasmuseum Westzaan",
-        "S": 0.07,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "n:https://zoek.officielebekendmakingen.nl/gmb-2026-553094.html": {
-        "kop": "Melding graven bodem - Nabij Zeemansstraat 79 Zaandam , 4 meter richting noordoosten",
-        "S": 0.06,
-        "route": "aanhoudend",
-        "K": 0.33,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:e694b9a1f5": {
-        "kop": "Sluiting woning i.v.m. overtreding Opiumwet Parkrijklaan 101 te Assendelft",
-        "S": 0.04,
-        "route": "aanhoudend",
-        "K": 0.16,
-        "n": 2,
-        "bronnen": 1
-      },
-      "a:4b9ea65ea4": {
-        "kop": "Maling Academie Najaar 2026 - Schrijf u in!!",
-        "S": 0.02,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      }
-    },
     "2026-11-30": {
       "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/be99a1b2-447b-460a-bf7f-3d32d7af8589": {
         "kop": "Motie verworpen: Volg de visie op participatie, ook voor de Zaanse Schans",
@@ -4409,6 +4261,208 @@
         "route": "aanhoudend",
         "K": 0.15,
         "n": 2,
+        "bronnen": 1
+      }
+    },
+    "2026-12-13": {
+      "a:6e9a9acb0d": {
+        "kop": "ZRC Pauwin Got Talent",
+        "S": 0.58,
+        "route": "aanhoudend",
+        "K": 0.27,
+        "n": 19,
+        "bronnen": 1
+      },
+      "a:984832118f": {
+        "kop": "ZRC Pauwin Got Talent",
+        "S": 0.58,
+        "route": "aanhoudend",
+        "K": 0.27,
+        "n": 19,
+        "bronnen": 1
+      },
+      "a:e6273eef19": {
+        "kop": "Sluiting van een woning aan de Parkrijklaan 101 in Assendelft voor de duur van zes maanden.",
+        "S": 0.56,
+        "route": "aanhoudend",
+        "K": 0.77,
+        "n": 5,
+        "bronnen": 2
+      },
+      "n:https://zoek.officielebekendmakingen.nl/gmb-2026-578028.html": {
+        "kop": "Subsidieregeling Voor- en vroegschoolse voorzieningen en onderwijsachterstandenbeleid Zaanstad 2024",
+        "S": 0.47,
+        "route": "aanhoudend",
+        "K": 0.8,
+        "n": 2,
+        "bronnen": 2
+      },
+      "a:05da63ec1f": {
+        "kop": "Subsidieregeling Voor- en vroegschoolse voorzieningen en onderwijsachterstandenbeleid Zaanstad 2024",
+        "S": 0.41,
+        "route": "aanhoudend",
+        "K": 0.85,
+        "n": 2,
+        "bronnen": 2
+      },
+      "a:71d8e86df2": {
+        "kop": "Queer Art Expositie Paradijsvogels",
+        "S": 0.34,
+        "route": "aanhoudend",
+        "K": 0.17,
+        "n": 2,
+        "bronnen": 2
+      },
+      "a:3a12629beb": {
+        "kop": "Kerstbuffet United We Shine",
+        "S": 0.34,
+        "route": "aanhoudend",
+        "K": 0.11,
+        "n": 6,
+        "bronnen": 2
+      },
+      "a:f22da64e99": {
+        "kop": "Zaanse Big Band aan de haven",
+        "S": 0.25,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 6,
+        "bronnen": 1
+      },
+      "a:417db9763b": {
+        "kop": "Carols from Scratch",
+        "S": 0.24,
+        "route": "aanhoudend",
+        "K": 0.11,
+        "n": 2,
+        "bronnen": 1
+      },
+      "a:d8412f61d6": {
+        "kop": "Roots aan de Zaan: Eric Devries & The Song & Dance Band",
+        "S": 0.24,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 4,
+        "bronnen": 2
+      },
+      "a:c59a2e183c": {
+        "kop": "Mengelmoes",
+        "S": 0.24,
+        "route": "aanhoudend",
+        "K": 0.05,
+        "n": 5,
+        "bronnen": 1
+      },
+      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Commissaris_van_de_Koning_bezoekt_Bloemendaal": {
+        "kop": "Commissaris van de Koning bezoekt Bloemendaal",
+        "S": 0.23,
+        "route": "aanhoudend",
+        "K": 0.5,
+        "n": 3,
+        "bronnen": 1
+      },
+      "a:bf156f4302": {
+        "kop": "De Fabriek: Royal Opera House 26/27 De Notenkraker",
+        "S": 0.23,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 2,
+        "bronnen": 2
+      },
+      "a:9a50cb33f2": {
+        "kop": "Kerstconcert met Dickenskoor",
+        "S": 0.22,
+        "route": "aanhoudend",
+        "K": 0.12,
+        "n": 2,
+        "bronnen": 1
+      },
+      "a:c62cd1f867": {
+        "kop": "Verhalenvertellers Marin & Marike",
+        "S": 0.21,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 2,
+        "bronnen": 1
+      },
+      "a:6ad6eed2ae": {
+        "kop": "Hemlab: Kaars Licht Vuur! (7-14 jaar)",
+        "S": 0.19,
+        "route": "aanhoudend",
+        "K": 0.14,
+        "n": 2,
+        "bronnen": 1
+      },
+      "a:d29eee7d18": {
+        "kop": "Hemlab: Kaars Licht Vuur! (7-14 jaar)",
+        "S": 0.19,
+        "route": "aanhoudend",
+        "K": 0.14,
+        "n": 2,
+        "bronnen": 1
+      },
+      "a:3fe418a988": {
+        "kop": "Winter-Lichtjes-Wandeling",
+        "S": 0.19,
+        "route": "aanhoudend",
+        "K": 0.37,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:c5d9152f73": {
+        "kop": "De Fabriek: De Notenkraker",
+        "S": 0.19,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:45c1f24cab": {
+        "kop": "MuziekHaven: Nathalia Milstein",
+        "S": 0.19,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:4697a1da38": {
+        "kop": "Maartje & Kine",
+        "S": 0.18,
+        "route": "aanhoudend",
+        "K": 0.35,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:500d170cae": {
+        "kop": "A Good Ole Country Christmas",
+        "S": 0.18,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 2,
+        "bronnen": 1
+      },
+      "a:105856f4eb": {
+        "kop": "Concerten bij Kaarslicht: Nuron Mukumi",
+        "S": 0.17,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:410e914bd6": {
+        "kop": "Popup Choir Christmas Singalong 2026",
+        "S": 0.16,
+        "route": "aanhoudend",
+        "K": 0.15,
+        "n": 1,
+        "bronnen": 1
+      },
+      "n:https://zoek.officielebekendmakingen.nl/gmb-2026-577196.html": {
+        "kop": "Melding graven bodem - Nabij Vinkenstraat 1 Zaandam , 5 meter richting zuiden",
+        "S": 0.15,
+        "route": "aanhoudend",
+        "K": 0.15,
+        "n": 1,
         "bronnen": 1
       }
     }

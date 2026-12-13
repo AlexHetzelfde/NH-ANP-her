@@ -1,14 +1,14 @@
 {
-  "gegenereerdOp": "2026-12-12T20:40:05.106Z",
+  "gegenereerdOp": "2026-12-13T09:04:32.213Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 1104,
-    "verhalen": 861,
-    "metMeerStukken": 121,
-    "bijgesneden": 4,
+    "stukken": 1102,
+    "verhalen": 846,
+    "metMeerStukken": 119,
+    "bijgesneden": 3,
     "teGroot": 0,
-    "aiGevraagd": 10,
+    "aiGevraagd": 4,
     "aiBanden": 1,
     "metRoute": 1,
     "nieuwRood": 0,
@@ -17,8 +17,8 @@
   },
   "verhalen": [
     {
-      "id": "n:https://www.deorkaan.nl/dit-weekend-den-uylbrug-afgesloten/",
-      "kop": "Dit weekend Den Uylbrug afgesloten",
+      "id": "b:https://zaanstad.nieuws.nl/actueel/verlengde-stellingweg-dicht-in-het-weekend-fietstunnel-open",
+      "kop": "Verlengde Stellingweg dicht in het weekend; fietstunnel open",
       "meting": {
         "stukken": 11,
         "media": 2,
@@ -26,24 +26,17 @@
         "echo": 0,
         "onafhankelijk": 2,
         "dagen": 10,
-        "eerste": "2026-11-12T23:00:00.000Z",
-        "laatste": "2026-12-11T23:00:00.000Z"
+        "eerste": "2026-11-23T14:00:00.000Z",
+        "laatste": "2026-12-12T23:00:00.000Z"
       },
       "routes": [
         {
           "route": "vervolg",
-          "reden": "Vervolg: verhaal van 29 dagen met stukken op 10 dagen en een nieuw stuk",
+          "reden": "Vervolg: verhaal van 19 dagen met stukken op 10 dagen en een nieuw stuk",
           "doel": null
         }
       ],
       "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/dit-weekend-den-uylbrug-afgesloten/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-12T23:00:00.000Z",
-          "type": null,
-          "titel": "Dit weekend Den Uylbrug afgesloten"
-        },
         {
           "k": "b:https://zaanstad.nieuws.nl/actueel/verlengde-stellingweg-dicht-in-het-weekend-fietstunnel-open",
           "bron": "zaanstad-nieuws",
@@ -113,6 +106,107 @@
           "datum": "2026-12-11T23:00:00.000Z",
           "type": null,
           "titel": "Dronevlucht over autoloze Thorbeckeweg 🎥"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/sluiproute-zuiddijk-snel-ontdekt-door-automobilisten/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-12T23:00:00.000Z",
+          "type": null,
+          "titel": "Sluiproute Zuiddijk snel ontdekt door automobilisten"
+        }
+      ]
+    },
+    {
+      "id": "n:https://www.deorkaan.nl/schiphol-poller-en-zaanse-schans-in-de-week-van-de-orkaan/",
+      "kop": "Schiphol, poller en Zaanse Schans in de Week van De Orkaan 🎧",
+      "meting": {
+        "stukken": 11,
+        "media": 3,
+        "mediaStukken": 8,
+        "echo": 1,
+        "onafhankelijk": 5,
+        "dagen": 7,
+        "eerste": "2026-11-27T23:00:00.000Z",
+        "laatste": "2026-12-11T08:37:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/schiphol-poller-en-zaanse-schans-in-de-week-van-de-orkaan/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-27T23:00:00.000Z",
+          "type": null,
+          "titel": "Schiphol, poller en Zaanse Schans in de Week van De Orkaan 🎧"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/wethouder-saskia-groenewoud-d66-stapt-per-direct-op/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-06T23:00:00.000Z",
+          "type": null,
+          "titel": "Wethouder Saskia Groenewoud (D66) stapt per direct op"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/a3ef0f50-0857-43db-ac35-5454720f4526",
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-12-06T23:00:00.000Z",
+          "type": "uitkomst",
+          "titel": "Ontslag Saskia Groenewoud"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/fluxus-verandert-in-2027-in-cultuurbedrijf-zaanstad",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-07T11:50:00.000Z",
+          "type": null,
+          "titel": "FluXus verandert in 2027 in Cultuurbedrijf Zaanstad"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/wethouder-saskia-groenewoud-per-direct-weg-om-prive-redenen",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-07T13:00:00.000Z",
+          "type": null,
+          "titel": "Wethouder Saskia Groenewoud per direct weg om privé redenen"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/514760/d66-wethouder-saskia-groenewoud-legt-functie-neer-in-zaanstad-vanwege-persoonlijke-omstandigheden",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-07T13:43:00.000Z",
+          "type": null,
+          "titel": "D66-wethouder Saskia Groenewoud legt functie neer in Zaanstad vanwege…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/na-26-jaar-wordt-fluxus-noor-brak-en-locc-geen-mu/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-07T23:00:00.000Z",
+          "type": null,
+          "titel": "Na 26 jaar wordt Fluxus NOOR, BRAK en LOCC (geen MU)"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/258c8afa-6fda-4a87-b95d-ebd17214e830",
+          "bron": "ibabs-collegeberichten",
+          "datum": "2026-12-08T23:00:00.000Z",
+          "type": "uitkomst",
+          "titel": "Kennisgeving Vertrek wethouder Saskia Groenewoud"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/julie-van-t-veer-en-stephanie-onclin-nemen-werk-van-opgestapte-wethouder-groenewoud-over/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-09T23:00:00.000Z",
+          "type": null,
+          "titel": "Julie van ’t Veer en Stephanie Onclin nemen werk van opgestapte wetho…"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/515183/fluxus-heet-vanaf-2027-cultuurbedrijf-zaanstad-met-drie-nieuwe-labels",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-10T08:00:00.000Z",
+          "type": null,
+          "titel": "Fluxus heet vanaf 2027 Cultuurbedrijf Zaanstad, met drie nieuwe labels"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/515286/ingrid-rohde-geniet-van-vrijwilligerswerk-bij-fluxus-je-moet-het-gewoon-doen",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-11T08:37:00.000Z",
+          "type": null,
+          "titel": "Ingrid Rohde (66) geniet van vrijwilligerswerk bij Fluxus: ‘Je moet h…"
         }
       ]
     },
@@ -224,51 +318,6 @@
           "datum": "2026-12-02T23:00:00.000Z",
           "type": "incident",
           "titel": "Ramen ingegooid bij galerie UNKnowN in Zaandam"
-        }
-      ]
-    },
-    {
-      "id": "b:https://zaanstad.nieuws.nl/bedrijvigheid/fluxus-verandert-in-2027-in-cultuurbedrijf-zaanstad",
-      "kop": "FluXus verandert in 2027 in Cultuurbedrijf Zaanstad",
-      "meting": {
-        "stukken": 4,
-        "media": 3,
-        "mediaStukken": 4,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 3,
-        "eerste": "2026-12-07T11:50:00.000Z",
-        "laatste": "2026-12-11T08:37:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/fluxus-verandert-in-2027-in-cultuurbedrijf-zaanstad",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-07T11:50:00.000Z",
-          "type": null,
-          "titel": "FluXus verandert in 2027 in Cultuurbedrijf Zaanstad"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/na-26-jaar-wordt-fluxus-noor-brak-en-locc-geen-mu/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-07T23:00:00.000Z",
-          "type": null,
-          "titel": "Na 26 jaar wordt Fluxus NOOR, BRAK en LOCC (geen MU)"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/515183/fluxus-heet-vanaf-2027-cultuurbedrijf-zaanstad-met-drie-nieuwe-labels",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-10T08:00:00.000Z",
-          "type": null,
-          "titel": "Fluxus heet vanaf 2027 Cultuurbedrijf Zaanstad, met drie nieuwe labels"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/515286/ingrid-rohde-geniet-van-vrijwilligerswerk-bij-fluxus-je-moet-het-gewoon-doen",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-11T08:37:00.000Z",
-          "type": null,
-          "titel": "Ingrid Rohde (66) geniet van vrijwilligerswerk bij Fluxus: ‘Je moet h…"
         }
       ]
     },
@@ -578,6 +627,93 @@
       ]
     },
     {
+      "id": "n:https://www.deorkaan.nl/wethouder-karst-onderworpen-aan-vragenvuur-over-zaanse-schans/",
+      "kop": "Wethouder Karst onderworpen aan vragenvuur over Zaanse Schans",
+      "meting": {
+        "stukken": 10,
+        "media": 2,
+        "mediaStukken": 4,
+        "echo": 0,
+        "onafhankelijk": 4,
+        "dagen": 6,
+        "eerste": "2026-11-19T23:00:00.000Z",
+        "laatste": "2026-12-01T23:00:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/wethouder-karst-onderworpen-aan-vragenvuur-over-zaanse-schans/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-19T23:00:00.000Z",
+          "type": null,
+          "titel": "Wethouder Karst onderworpen aan vragenvuur over Zaanse Schans"
+        },
+        {
+          "k": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-547364.html",
+          "bron": "bekendmakingen",
+          "datum": "2026-11-24T23:00:00.000Z",
+          "type": null,
+          "titel": "Verordening vermakelijkhedenretributie Zaanse Schans 2026"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/b8de4ab0-799c-47ab-a539-bca0d23252a6",
+          "bron": "zaanstad-moties",
+          "datum": "2026-11-26T20:15:30.029Z",
+          "type": null,
+          "titel": "Motie verworpen: vrijwillig blijft vrijwillig"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/c10b884e-a835-46d5-a7f4-824ffb421179",
+          "bron": "zaanstad-moties",
+          "datum": "2026-11-26T20:15:30.029Z",
+          "type": null,
+          "titel": "Motie verworpen: Volg de visie op participatie, ook voor de Zaanse Sc…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/raad-kiest-voor-nieuwe-koers-zaanse-schans/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-26T23:00:00.000Z",
+          "type": null,
+          "titel": "Zaanstad wil vrijwillige bijdragen voor Zaanse Schans"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/vermakelijkhedentaks-schans-ongewijzigd-ondanks-tekort",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-28T11:33:00.000Z",
+          "type": null,
+          "titel": "Vermakelijkhedentaks Schans ongewijzigd ondanks tekort"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/092e1f4c-2aa8-468e-be97-c9b019f08f6d",
+          "bron": "zaanstad-moties",
+          "datum": "2026-11-30T09:45:28.423Z",
+          "type": "uitkomst",
+          "titel": "Motie verworpen: vrijwillig blijft vrijwillig"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/be99a1b2-447b-460a-bf7f-3d32d7af8589",
+          "bron": "zaanstad-moties",
+          "datum": "2026-11-30T09:45:28.423Z",
+          "type": "uitkomst",
+          "titel": "Motie verworpen: Volg de visie op participatie, ook voor de Zaanse Sc…"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/e24741ff-6abd-493a-8f8e-5b25e6b62082",
+          "bron": "zaanstad-moties",
+          "datum": "2026-11-30T10:15:28.673Z",
+          "type": "uitkomst",
+          "titel": "Motie aangenomen: Herziene Participatieverordening"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/beloofd-is-beloofd-zaanstad-negeert-participatieverordening-en-bij-plan-zaanse-schans/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-01T23:00:00.000Z",
+          "type": null,
+          "titel": "Beloofd is beloofd: Zaanstad negeert participatieverordening en bij p…"
+        }
+      ]
+    },
+    {
       "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/f3618e7b-a471-457c-bf28-97e387fb3800",
       "kop": "Kennisgeving wethouder Sahin: Vertrek programmadirecteuren Pact Zaandam Oost",
       "meting": {
@@ -661,6 +797,72 @@
           "datum": "2026-12-10T23:00:00.000Z",
           "type": null,
           "titel": "Wethouder Şahin: opstappen directeuren PACT ‘gezond’, raad onrustig d…"
+        }
+      ]
+    },
+    {
+      "id": "b:https://zaanstad.nieuws.nl/gemeente/russische-buurt-wil-poller-houden-truc-voor-247-opening-busbrug",
+      "kop": "Russische Buurt wil poller houden; truc voor 24/7 opening busbrug",
+      "meting": {
+        "stukken": 7,
+        "media": 2,
+        "mediaStukken": 6,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 6,
+        "eerste": "2026-11-19T08:00:00.000Z",
+        "laatste": "2026-12-10T11:23:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/russische-buurt-wil-poller-houden-truc-voor-247-opening-busbrug",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-19T08:00:00.000Z",
+          "type": null,
+          "titel": "Russische Buurt wil poller houden; truc voor 24/7 opening busbrug"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/poller-omlaag-winst-of-verlies/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-19T23:00:00.000Z",
+          "type": null,
+          "titel": "Poller omlaag: winst of verlies?"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/1fe97f25-192b-4c40-a232-a4084e5083e8",
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-11-25T23:00:00.000Z",
+          "type": null,
+          "titel": "Vragen over de uitvoering motie Parameters monitoring en handelingspe…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/zaanstad-wacht-bezwaarprocedure-niet-af-poller-definitief-gezakt/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-29T23:00:00.000Z",
+          "type": null,
+          "titel": "Zaanstad wacht bezwaarprocedure niet af: poller definitief gezakt"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/nog-een-bezwaar-tegen-verdwijnen-poller-eerst-de-veiligheid-regelen/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-30T23:00:00.000Z",
+          "type": null,
+          "titel": "Buurtbewoonster: als poller verdwijnt moet Hogendijk echt veiliger"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/fietsersbond-vecht-weghalen-poller-czaar-peterstraat-aan",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-07T09:39:00.000Z",
+          "type": null,
+          "titel": "Fietsersbond vecht weghalen poller Czaar Peterstraat aan"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/spitsontheffingen-mogelijk-irrelevant-voor-stikstofslot-busbrug",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-10T11:23:00.000Z",
+          "type": null,
+          "titel": "Spitsontheffingen mogelijk irrelevant voor stikstofslot busbrug"
         }
       ]
     },
@@ -1074,44 +1276,6 @@
       ]
     },
     {
-      "id": "n:https://www.deorkaan.nl/wethouder-saskia-groenewoud-d66-stapt-per-direct-op/",
-      "kop": "Wethouder Saskia Groenewoud (D66) stapt per direct op",
-      "meting": {
-        "stukken": 3,
-        "media": 2,
-        "mediaStukken": 3,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 3,
-        "eerste": "2026-12-06T23:00:00.000Z",
-        "laatste": "2026-12-09T23:00:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/wethouder-saskia-groenewoud-d66-stapt-per-direct-op/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-06T23:00:00.000Z",
-          "type": null,
-          "titel": "Wethouder Saskia Groenewoud (D66) stapt per direct op"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/514760/d66-wethouder-saskia-groenewoud-legt-functie-neer-in-zaanstad-vanwege-persoonlijke-omstandigheden",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-07T13:43:00.000Z",
-          "type": null,
-          "titel": "D66-wethouder Saskia Groenewoud legt functie neer in Zaanstad vanwege…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/julie-van-t-veer-en-stephanie-onclin-nemen-werk-van-opgestapte-wethouder-groenewoud-over/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-09T23:00:00.000Z",
-          "type": null,
-          "titel": "Julie van ’t Veer en Stephanie Onclin nemen werk van opgestapte wetho…"
-        }
-      ]
-    },
-    {
       "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/f3c2e31e-a45b-49b8-8da5-c7fed64fbc10",
       "kop": "Indienen zienswijzen en lobbybrief aanvragen nieuwe scholen PO en VO",
       "meting": {
@@ -1182,7 +1346,7 @@
           "k": "n:https://www.deorkaan.nl/de-facebook-ai-robot-van-het-padje/",
           "bron": "DeOrkaan",
           "datum": "2026-11-28T23:00:00.000Z",
-          "type": "incident",
+          "type": null,
           "titel": "De Facebook AI-robot van het padje…"
         }
       ]
@@ -1424,37 +1588,6 @@
           "titel": "Van banketletters tot cadeautasjes: Sinterklaasmuseum in Westzaan too…"
         }
       ]
-    },
-    {
-      "id": "b:https://zaanstad.nieuws.nl/112/waarschuwing-voor-ziekmakende-hondenbrokken-op-straat",
-      "kop": "Waarschuwing voor ziekmakende hondenbrokken op straat",
-      "meting": {
-        "stukken": 2,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 1,
-        "eerste": "2026-11-17T12:17:00.000Z",
-        "laatste": "2026-11-17T13:30:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "b:https://zaanstad.nieuws.nl/112/waarschuwing-voor-ziekmakende-hondenbrokken-op-straat",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-17T12:17:00.000Z",
-          "type": "incident",
-          "titel": "Waarschuwing voor ziekmakende hondenbrokken op straat"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/512801/politiewaarschuwing-voor-hondenbrokjes-in-saendelft-zorgt-voor-ongeruste-reacties",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-11-17T13:30:00.000Z",
-          "type": null,
-          "titel": "Politiewaarschuwing voor hondenbrokjes in Saendelft zorgt voor ongeru…"
-        }
-      ]
     }
   ],
   "aiVeto": {},
@@ -1521,10 +1654,6 @@
     "logDagen": 14
   },
   "dagen": {
-    "2026-11-29": {
-      "nieuwRood": [],
-      "zonderDoel": []
-    },
     "2026-11-30": {
       "nieuwRood": [],
       "zonderDoel": []
@@ -1633,6 +1762,10 @@
       "zonderDoel": []
     },
     "2026-12-12": {
+      "nieuwRood": [],
+      "zonderDoel": []
+    },
+    "2026-12-13": {
       "nieuwRood": [],
       "zonderDoel": []
     }
