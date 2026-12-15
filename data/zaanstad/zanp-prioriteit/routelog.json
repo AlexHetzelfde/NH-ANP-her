@@ -1,125 +1,130 @@
 {
-  "gegenereerdOp": "2026-12-14T15:34:04.893Z",
+  "gegenereerdOp": "2026-12-15T12:37:33.373Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 1126,
-    "verhalen": 849,
-    "metMeerStukken": 124,
+    "stukken": 1125,
+    "verhalen": 844,
+    "metMeerStukken": 119,
     "bijgesneden": 2,
     "teGroot": 0,
-    "aiGevraagd": 17,
+    "aiGevraagd": 16,
     "aiBanden": 0,
-    "metRoute": 4,
+    "metRoute": 3,
     "nieuwRood": 0,
-    "zonderDoel": 0,
+    "zonderDoel": 1,
     "routeRood": 6
   },
   "verhalen": [
     {
-      "id": "b:https://zaanstad.nieuws.nl/actueel/verlengde-stellingweg-dicht-in-het-weekend-fietstunnel-open",
-      "kop": "Verlengde Stellingweg dicht in het weekend; fietstunnel open",
+      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/620cdfc3-9c82-4018-ab03-3129661ef80f",
+      "kop": "Aanvragen omgevingsvergunning voor het kappen van bomen voor project POOORT Zaandam Oost",
       "meting": {
         "stukken": 12,
-        "media": 2,
-        "mediaStukken": 12,
+        "media": 3,
+        "mediaStukken": 10,
         "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 11,
-        "eerste": "2026-11-23T14:00:00.000Z",
-        "laatste": "2026-12-14T00:49:29.931Z"
+        "onafhankelijk": 5,
+        "dagen": 9,
+        "eerste": "2026-11-17T23:00:00.000Z",
+        "laatste": "2026-12-15T10:30:00.000Z"
       },
       "routes": [
         {
+          "route": "breed",
+          "reden": "Breed opgepikt: 3 media in 24 uur (Rodi (Zaanstad), De Orkaan, Zaanstad.nieuws.nl)",
+          "doel": null
+        },
+        {
           "route": "vervolg",
-          "reden": "Vervolg: verhaal van 20 dagen met stukken op 11 dagen en een nieuw stuk",
+          "reden": "Vervolg: verhaal van 27 dagen met stukken op 9 dagen en een nieuw stuk",
           "doel": null
         }
       ],
       "leden": [
         {
-          "k": "b:https://zaanstad.nieuws.nl/actueel/verlengde-stellingweg-dicht-in-het-weekend-fietstunnel-open",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-23T14:00:00.000Z",
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/620cdfc3-9c82-4018-ab03-3129661ef80f",
+          "bron": "ibabs-collegeberichten",
+          "datum": "2026-11-17T23:00:00.000Z",
           "type": null,
-          "titel": "Verlengde Stellingweg dicht in het weekend; fietstunnel open"
+          "titel": "Aanvragen omgevingsvergunning voor het kappen van bomen voor project…"
         },
         {
-          "k": "n:https://www.deorkaan.nl/verlengde-stellingweg-komend-weekend-dicht/",
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/russische-buurt-wil-poller-houden-truc-voor-247-opening-busbrug",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-19T08:00:00.000Z",
+          "type": null,
+          "titel": "Russische Buurt wil poller houden; truc voor 24/7 opening busbrug"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/meer-bomen-dan-wenselijk-gekapt-voor-bouw-poort-zaandam-oost",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-19T12:00:00.000Z",
+          "type": null,
+          "titel": "Meer bomen dan wenselijk gekapt voor bouw Poort Zaandam Oost"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/poller-omlaag-winst-of-verlies/",
           "bron": "DeOrkaan",
+          "datum": "2026-11-19T23:00:00.000Z",
+          "type": null,
+          "titel": "Poller omlaag: winst of verlies?"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/1fe97f25-192b-4c40-a232-a4084e5083e8",
+          "bron": "ibabs-ingekomen-stukken",
           "datum": "2026-11-25T23:00:00.000Z",
           "type": null,
-          "titel": "Verlengde Stellingweg komend weekend dicht 🎥"
+          "titel": "Vragen over de uitvoering motie Parameters monitoring en handelingspe…"
         },
         {
-          "k": "n:https://www.deorkaan.nl/fietsen-door-nieuwe-skoon-tunnel-kan-nu-al-verlengde-stellingweg-dit-weekend-dicht/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-26T23:00:00.000Z",
-          "type": null,
-          "titel": "Fietsen door nieuwe Skoon-tunnel! (Verlengde Stellingweg dit weekend…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/diamonds-are-not-forever-bye-bye-ddi-%f0%9f%8e%a5/",
+          "k": "n:https://www.deorkaan.nl/zaanstad-wacht-bezwaarprocedure-niet-af-poller-definitief-gezakt/",
           "bron": "DeOrkaan",
           "datum": "2026-11-29T23:00:00.000Z",
           "type": null,
-          "titel": "Diamonds are not forever: Bye Bye DDI 🎥"
+          "titel": "Zaanstad wacht bezwaarprocedure niet af: poller definitief gezakt"
         },
         {
-          "k": "n:https://www.deorkaan.nl/den-uylbrug-dicht-frankentunnel-open-kruising-wibautstraat-4-maanden-afgesloten/",
+          "k": "n:https://www.deorkaan.nl/nog-een-bezwaar-tegen-verdwijnen-poller-eerst-de-veiligheid-regelen/",
           "bron": "DeOrkaan",
-          "datum": "2026-12-01T23:00:00.000Z",
+          "datum": "2026-11-30T23:00:00.000Z",
           "type": null,
-          "titel": "Den Uylbrug dicht, Frankentunnel open, kruising Wibautstraat 4 maande…"
+          "titel": "Buurtbewoonster: als poller verdwijnt moet Hogendijk echt veiliger"
         },
         {
-          "k": "n:https://www.deorkaan.nl/fietspad-langs-verlengde-stellingweg-weer-open/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-06T23:00:00.000Z",
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/fietsersbond-vecht-weghalen-poller-czaar-peterstraat-aan",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-07T09:39:00.000Z",
           "type": null,
-          "titel": "Fietspad langs Verlengde Stellingweg weer open"
+          "titel": "Fietsersbond vecht weghalen poller Czaar Peterstraat aan"
         },
         {
-          "k": "n:https://www.deorkaan.nl/dit-weekend-den-uylbrug-dicht-frankentunnel-open/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-09T23:00:00.000Z",
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/spitsontheffingen-mogelijk-irrelevant-voor-stikstofslot-busbrug",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-10T11:23:00.000Z",
           "type": null,
-          "titel": "Dit weekend Den Uylbrug dicht, Frankentunnel open"
+          "titel": "Spitsontheffingen mogelijk irrelevant voor stikstofslot busbrug"
         },
         {
-          "k": "n:https://www.deorkaan.nl/afscheid-van-de-ddi-wachten-op-de-tunnel-%f0%9f%8e%a5/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-10T23:00:00.000Z",
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/515505/omgevingsvergunning-verleend-voor-kappen-78-bomen-op-rondweg-westerkoog",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-14T10:51:00.000Z",
           "type": null,
-          "titel": "Afscheid van de DDI, wachten op de tunnel… 🎥"
+          "titel": "Omgevingsvergunning verleend voor kappen 78 bomen op rondweg Westerko…"
         },
         {
-          "k": "n:https://www.deorkaan.nl/afsluiting-den-uylbrug-en-kruispunt-wibautstraat-%f0%9f%8e%a5-%f0%9f%93%b8/",
+          "k": "n:https://www.deorkaan.nl/kapvergunning-voor-78-bomen-in-westerkoog-meer-verkeer-minder-bomen/",
           "bron": "DeOrkaan",
-          "datum": "2026-12-11T23:00:00.000Z",
+          "datum": "2026-12-14T23:00:00.000Z",
           "type": null,
-          "titel": "Afsluiting Den Uylbrug en kruispunt Wibautstraat 🎥 / 📸"
+          "titel": "Kapvergunning voor 78 bomen in Westerkoog: meer verkeer, minder bomen?"
         },
         {
-          "k": "n:https://www.deorkaan.nl/dronevlucht-over-autoloze-thorbeckeweg-%f0%9f%8e%a5/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-11T23:00:00.000Z",
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/brandbrief-westerkogers-over-kap-78-volwassen-bomen",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-15T10:30:00.000Z",
           "type": null,
-          "titel": "Dronevlucht over autoloze Thorbeckeweg 🎥"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/brug-weg-2/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-12T23:00:00.000Z",
-          "type": null,
-          "titel": "Brug weg… 🎥 / 📸"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/sluiproute-zuiddijk-snel-ontdekt-door-automobilisten/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-14T00:49:29.931Z",
-          "type": null,
-          "titel": "Sluiproute Zuiddijk snel ontdekt door automobilisten – update"
+          "titel": "Brandbrief Westerkogers over kap 78 volwassen bomen"
         }
       ]
     },
@@ -203,104 +208,46 @@
       ]
     },
     {
-      "id": "n:https://www.deorkaan.nl/sport-laatste-kraaien-juich-in-wijdewormer-kz-onderuit/",
-      "kop": "Sport: laatste Kraaien-juich in Wijdewormer, KZ onderuit",
-      "meting": {
-        "stukken": 5,
-        "media": 1,
-        "mediaStukken": 5,
-        "echo": 0,
-        "onafhankelijk": 1,
-        "dagen": 5,
-        "eerste": "2026-11-22T23:00:00.000Z",
-        "laatste": "2026-12-13T23:00:00.000Z"
-      },
-      "routes": [
-        {
-          "route": "vervolg",
-          "reden": "Vervolg: verhaal van 21 dagen met stukken op 5 dagen en een nieuw stuk",
-          "doel": null
-        }
-      ],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/sport-laatste-kraaien-juich-in-wijdewormer-kz-onderuit/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-22T23:00:00.000Z",
-          "type": null,
-          "titel": "Sport: laatste Kraaien-juich in Wijdewormer, KZ onderuit"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/sport-laatste-kwart-nekt-dames-de-zaan-kz-heeft-niet-veel-aan-gelijkspel/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-29T23:00:00.000Z",
-          "type": null,
-          "titel": "Sport: laatste kwart nekt dames De Zaan, KZ heeft niet veel aan gelij…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/sport-heerlijk-avondje-kvz-groen-geel-en-furore/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-06T23:00:00.000Z",
-          "type": null,
-          "titel": "Sport: Heerlijk avondje KVZ, Groen Geel en Furore"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/sporting-krommenie-nog-altijd-koploper-na-heerlijke-clash-met-fortuna-wormerveer-%e2%9a%bd%ef%b8%8f%f0%9f%8e%99/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-11T23:00:00.000Z",
-          "type": null,
-          "titel": "Sporting Krommenie nog altijd koploper na héérlijke clash met Fortuna…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/sport-strijd-om-goed-gevoel-tijdens-kerststop/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-13T23:00:00.000Z",
-          "type": null,
-          "titel": "Sport: strijd om goed gevoel tijdens kerststop"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Gedeputeerde_Staten_stellen_N203_langs_spoor_in_Krommenie_voor",
-      "kop": "Gedeputeerde Staten stellen N203 langs spoor in Krommenie voor",
+      "id": "n:https://www.stroomstoringkaart.nl/storing/2026/krommenie-2026-11-23-b29a46",
+      "kop": "Stroomstoring in Krommenie",
       "meting": {
         "stukken": 3,
         "media": 1,
-        "mediaStukken": 1,
+        "mediaStukken": 2,
         "echo": 0,
-        "onafhankelijk": 3,
+        "onafhankelijk": 2,
         "dagen": 3,
-        "eerste": "2026-11-24T13:42:30.000Z",
-        "laatste": "2026-12-13T23:00:00.000Z"
+        "eerste": "2026-11-23T08:01:00.000Z",
+        "laatste": "2026-12-15T12:30:00.000Z"
       },
       "routes": [
         {
           "route": "vervolg",
-          "reden": "Vervolg: verhaal van 19 dagen met stukken op 3 dagen en een nieuw stuk",
+          "reden": "Vervolg: verhaal van 22 dagen met stukken op 3 dagen en een nieuw stuk",
           "doel": null
         }
       ],
       "leden": [
         {
-          "k": "n:https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Gedeputeerde_Staten_stellen_N203_langs_spoor_in_Krommenie_voor",
-          "bron": "nh-actueel",
-          "datum": "2026-11-24T13:42:30.000Z",
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/krommenie-2026-11-23-b29a46",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-11-23T08:01:00.000Z",
           "type": null,
-          "titel": "Gedeputeerde Staten stellen N203 langs spoor in Krommenie voor"
+          "titel": "Stroomstoring in Krommenie"
         },
         {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/in-februari-knoop-doorgehakt-over-verleggen-n203-in-krommenie",
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/geen-vergunning-voor-drie-woningen-noorderhoofdstraat-krommenie",
           "bron": "zaanstad-nieuws",
-          "datum": "2026-11-26T16:00:00.000Z",
+          "datum": "2026-12-01T15:12:00.000Z",
           "type": null,
-          "titel": "In februari knoop doorgehakt over verleggen N203 in Krommenie"
+          "titel": "Geen vergunning voor drie woningen Noorderhoofdstraat Krommenie"
         },
         {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/ebf7b7a6-3d59-422d-bbb3-736774a9c6d2",
-          "bron": "ibabs-collegeberichten",
-          "datum": "2026-12-13T23:00:00.000Z",
-          "type": "overig",
-          "titel": "Kennisgeving wethouder De Boer: Antwoordbrief Gedeputeerde Staten op…"
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/morgen-opnieuw-oordeel-rvs-over-noorderhoofdstraat-149",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-15T12:30:00.000Z",
+          "type": null,
+          "titel": "Morgen opnieuw oordeel RvS over Noorderhoofdstraat 149"
         }
       ]
     },
@@ -683,6 +630,107 @@
       ]
     },
     {
+      "id": "b:https://zaanstad.nieuws.nl/actueel/verlengde-stellingweg-dicht-in-het-weekend-fietstunnel-open",
+      "kop": "Verlengde Stellingweg dicht in het weekend; fietstunnel open",
+      "meting": {
+        "stukken": 12,
+        "media": 2,
+        "mediaStukken": 12,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 11,
+        "eerste": "2026-11-23T14:00:00.000Z",
+        "laatste": "2026-12-14T00:49:29.931Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "b:https://zaanstad.nieuws.nl/actueel/verlengde-stellingweg-dicht-in-het-weekend-fietstunnel-open",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-23T14:00:00.000Z",
+          "type": null,
+          "titel": "Verlengde Stellingweg dicht in het weekend; fietstunnel open"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/verlengde-stellingweg-komend-weekend-dicht/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-25T23:00:00.000Z",
+          "type": null,
+          "titel": "Verlengde Stellingweg komend weekend dicht 🎥"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/fietsen-door-nieuwe-skoon-tunnel-kan-nu-al-verlengde-stellingweg-dit-weekend-dicht/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-26T23:00:00.000Z",
+          "type": null,
+          "titel": "Fietsen door nieuwe Skoon-tunnel! (Verlengde Stellingweg dit weekend…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/diamonds-are-not-forever-bye-bye-ddi-%f0%9f%8e%a5/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-29T23:00:00.000Z",
+          "type": null,
+          "titel": "Diamonds are not forever: Bye Bye DDI 🎥"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/den-uylbrug-dicht-frankentunnel-open-kruising-wibautstraat-4-maanden-afgesloten/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-01T23:00:00.000Z",
+          "type": null,
+          "titel": "Den Uylbrug dicht, Frankentunnel open, kruising Wibautstraat 4 maande…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/fietspad-langs-verlengde-stellingweg-weer-open/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-06T23:00:00.000Z",
+          "type": null,
+          "titel": "Fietspad langs Verlengde Stellingweg weer open"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/dit-weekend-den-uylbrug-dicht-frankentunnel-open/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-09T23:00:00.000Z",
+          "type": null,
+          "titel": "Dit weekend Den Uylbrug dicht, Frankentunnel open"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/afscheid-van-de-ddi-wachten-op-de-tunnel-%f0%9f%8e%a5/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-10T23:00:00.000Z",
+          "type": null,
+          "titel": "Afscheid van de DDI, wachten op de tunnel… 🎥"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/afsluiting-den-uylbrug-en-kruispunt-wibautstraat-%f0%9f%8e%a5-%f0%9f%93%b8/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-11T23:00:00.000Z",
+          "type": null,
+          "titel": "Afsluiting Den Uylbrug en kruispunt Wibautstraat 🎥 / 📸"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/dronevlucht-over-autoloze-thorbeckeweg-%f0%9f%8e%a5/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-11T23:00:00.000Z",
+          "type": null,
+          "titel": "Dronevlucht over autoloze Thorbeckeweg 🎥"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/brug-weg-2/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-12T23:00:00.000Z",
+          "type": null,
+          "titel": "Brug weg… 🎥 / 📸"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/sluiproute-zuiddijk-snel-ontdekt-door-automobilisten/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-14T00:49:29.931Z",
+          "type": null,
+          "titel": "Sluiproute Zuiddijk snel ontdekt door automobilisten – update"
+        }
+      ]
+    },
+    {
       "id": "n:https://www.deorkaan.nl/het-blauwe-pand-dichtgespijkerd/",
       "kop": "Het Blauwe Pand dichtgespijkerd",
       "meting": {
@@ -780,6 +828,93 @@
           "datum": "2026-12-12T23:00:00.000Z",
           "type": null,
           "titel": "Creatieve oplossing: schuin oversteken bij Savornin Lohmanstraat…"
+        }
+      ]
+    },
+    {
+      "id": "n:https://www.deorkaan.nl/wethouder-karst-onderworpen-aan-vragenvuur-over-zaanse-schans/",
+      "kop": "Wethouder Karst onderworpen aan vragenvuur over Zaanse Schans",
+      "meting": {
+        "stukken": 10,
+        "media": 2,
+        "mediaStukken": 4,
+        "echo": 0,
+        "onafhankelijk": 4,
+        "dagen": 6,
+        "eerste": "2026-11-19T23:00:00.000Z",
+        "laatste": "2026-12-01T23:00:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/wethouder-karst-onderworpen-aan-vragenvuur-over-zaanse-schans/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-19T23:00:00.000Z",
+          "type": null,
+          "titel": "Wethouder Karst onderworpen aan vragenvuur over Zaanse Schans"
+        },
+        {
+          "k": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-547364.html",
+          "bron": "bekendmakingen",
+          "datum": "2026-11-24T23:00:00.000Z",
+          "type": null,
+          "titel": "Verordening vermakelijkhedenretributie Zaanse Schans 2026"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/b8de4ab0-799c-47ab-a539-bca0d23252a6",
+          "bron": "zaanstad-moties",
+          "datum": "2026-11-26T20:15:30.029Z",
+          "type": null,
+          "titel": "Motie verworpen: vrijwillig blijft vrijwillig"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/c10b884e-a835-46d5-a7f4-824ffb421179",
+          "bron": "zaanstad-moties",
+          "datum": "2026-11-26T20:15:30.029Z",
+          "type": null,
+          "titel": "Motie verworpen: Volg de visie op participatie, ook voor de Zaanse Sc…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/raad-kiest-voor-nieuwe-koers-zaanse-schans/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-26T23:00:00.000Z",
+          "type": null,
+          "titel": "Zaanstad wil vrijwillige bijdragen voor Zaanse Schans"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/vermakelijkhedentaks-schans-ongewijzigd-ondanks-tekort",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-28T11:33:00.000Z",
+          "type": null,
+          "titel": "Vermakelijkhedentaks Schans ongewijzigd ondanks tekort"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/092e1f4c-2aa8-468e-be97-c9b019f08f6d",
+          "bron": "zaanstad-moties",
+          "datum": "2026-11-30T09:45:28.423Z",
+          "type": null,
+          "titel": "Motie verworpen: vrijwillig blijft vrijwillig"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/be99a1b2-447b-460a-bf7f-3d32d7af8589",
+          "bron": "zaanstad-moties",
+          "datum": "2026-11-30T09:45:28.423Z",
+          "type": null,
+          "titel": "Motie verworpen: Volg de visie op participatie, ook voor de Zaanse Sc…"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/e24741ff-6abd-493a-8f8e-5b25e6b62082",
+          "bron": "zaanstad-moties",
+          "datum": "2026-11-30T10:15:28.673Z",
+          "type": null,
+          "titel": "Motie aangenomen: Herziene Participatieverordening"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/beloofd-is-beloofd-zaanstad-negeert-participatieverordening-en-bij-plan-zaanse-schans/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-01T23:00:00.000Z",
+          "type": null,
+          "titel": "Beloofd is beloofd: Zaanstad negeert participatieverordening en bij p…"
         }
       ]
     },
@@ -982,72 +1117,6 @@
           "datum": "2026-12-10T23:00:00.000Z",
           "type": null,
           "titel": "Wethouder Şahin: opstappen directeuren PACT ‘gezond’, raad onrustig d…"
-        }
-      ]
-    },
-    {
-      "id": "b:https://zaanstad.nieuws.nl/gemeente/russische-buurt-wil-poller-houden-truc-voor-247-opening-busbrug",
-      "kop": "Russische Buurt wil poller houden; truc voor 24/7 opening busbrug",
-      "meting": {
-        "stukken": 7,
-        "media": 2,
-        "mediaStukken": 6,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 6,
-        "eerste": "2026-11-19T08:00:00.000Z",
-        "laatste": "2026-12-10T11:23:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/russische-buurt-wil-poller-houden-truc-voor-247-opening-busbrug",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-19T08:00:00.000Z",
-          "type": null,
-          "titel": "Russische Buurt wil poller houden; truc voor 24/7 opening busbrug"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/poller-omlaag-winst-of-verlies/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-19T23:00:00.000Z",
-          "type": null,
-          "titel": "Poller omlaag: winst of verlies?"
-        },
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/1fe97f25-192b-4c40-a232-a4084e5083e8",
-          "bron": "ibabs-ingekomen-stukken",
-          "datum": "2026-11-25T23:00:00.000Z",
-          "type": null,
-          "titel": "Vragen over de uitvoering motie Parameters monitoring en handelingspe…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/zaanstad-wacht-bezwaarprocedure-niet-af-poller-definitief-gezakt/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-29T23:00:00.000Z",
-          "type": null,
-          "titel": "Zaanstad wacht bezwaarprocedure niet af: poller definitief gezakt"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/nog-een-bezwaar-tegen-verdwijnen-poller-eerst-de-veiligheid-regelen/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-30T23:00:00.000Z",
-          "type": null,
-          "titel": "Buurtbewoonster: als poller verdwijnt moet Hogendijk echt veiliger"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/fietsersbond-vecht-weghalen-poller-czaar-peterstraat-aan",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-07T09:39:00.000Z",
-          "type": null,
-          "titel": "Fietsersbond vecht weghalen poller Czaar Peterstraat aan"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/spitsontheffingen-mogelijk-irrelevant-voor-stikstofslot-busbrug",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-10T11:23:00.000Z",
-          "type": null,
-          "titel": "Spitsontheffingen mogelijk irrelevant voor stikstofslot busbrug"
         }
       ]
     },
@@ -1375,14 +1444,14 @@
           "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/a6b5defe-1075-4427-a368-4d6a1ecb0b39",
           "bron": "ibabs-ingekomen-stukken",
           "datum": "2026-11-30T23:00:00.000Z",
-          "type": "uitkomst",
+          "type": null,
           "titel": "Aanbieding provinciaal verslag asielopvang NH - tweede cyclus spreidi…"
         },
         {
           "k": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Noord_Hollandse_gemeenten_bieden_samen_95_procent_van_gevraagde_opvangplekken_voor_de_spreidingswet_aan",
           "bron": "nh-actueel",
           "datum": "2026-12-01T09:46:33.000Z",
-          "type": "uitkomst",
+          "type": null,
           "titel": "Noord-Hollandse gemeenten bieden samen 95 procent van gevraagde opvan…"
         },
         {
@@ -1749,10 +1818,6 @@
     "logDagen": 14
   },
   "dagen": {
-    "2026-12-01": {
-      "nieuwRood": [],
-      "zonderDoel": []
-    },
     "2026-12-02": {
       "nieuwRood": [],
       "zonderDoel": []
@@ -1863,6 +1928,18 @@
     "2026-12-14": {
       "nieuwRood": [],
       "zonderDoel": []
+    },
+    "2026-12-15": {
+      "nieuwRood": [],
+      "zonderDoel": [
+        {
+          "verhaal": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/620cdfc3-9c82-4018-ab03-3129661ef80f",
+          "kop": "Aanvragen omgevingsvergunning voor het kappen van bomen voor project POOORT Zaandam Oost",
+          "route": "breed",
+          "reden": "Breed opgepikt: 3 media in 24 uur (Rodi (Zaanstad), De Orkaan, Zaanstad.nieuws.nl)",
+          "sinds": "2026-12-15T12:37:33.373Z"
+        }
+      ]
     }
   }
 }
