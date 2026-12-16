@@ -1,9 +1,9 @@
 {
-  "gegenereerdOp": "2026-12-16T06:30:28.301Z",
+  "gegenereerdOp": "2026-12-16T17:55:01.208Z",
   "samenvatting": {
     "totaal": 20,
-    "gezond": 19,
-    "letOp": 0,
+    "gezond": 13,
+    "letOp": 6,
     "stuk": 1,
     "onbekend": 0
   },
@@ -17,19 +17,19 @@
       "status": "gezond",
       "sinds": "2026-12-04T21:30:38.308Z",
       "reden": null,
-      "laatsteScrape": "2026-12-15T12:37:33.373Z",
-      "laatsteSucces": "2026-12-15T12:37:33.373Z",
-      "gevonden": 1,
+      "laatsteScrape": "2026-12-16T17:55:01.208Z",
+      "laatsteSucces": "2026-12-16T17:55:01.208Z",
+      "gevonden": 8,
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
       "meldtLijst": true,
       "gezien": 100,
-      "laatsteLijstGelezen": "2026-12-15T12:37:33.373Z",
+      "laatsteLijstGelezen": "2026-12-16T17:55:01.208Z",
       "opeenvolgendZonderLijst": 0,
       "laatsteBericht": {
-        "kop": "Kennisgeving wethouder De Boer: Antwoordbrief Gedeputeerde Staten op reactiebrief college n.a.v. voorgenomen besluit voorkeursvariant Variantenstudie N203 Krom…",
-        "url": "https://zaanstad.bestuurlijkeinformatie.nl/Document/View/ebf7b7a6-3d59-422d-bbb3-736774a9c6d2",
-        "tijd": "2026-12-13T23:00:00.000Z"
+        "kop": "Jaarwisseling 2026-2027",
+        "url": "https://zaanstad.bestuurlijkeinformatie.nl/Document/View/3dfac858-9951-4156-97ab-6a250bcd6e72",
+        "tijd": "2026-12-15T23:00:00.000Z"
       },
       "kan": null
     },
@@ -39,24 +39,33 @@
       "type": "ibabs",
       "soort": "nieuws",
       "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Details/58e397b1-0b36-49e2-90ed-325405f27f72",
-      "status": "gezond",
-      "sinds": "2026-12-04T21:30:38.308Z",
-      "reden": null,
-      "laatsteScrape": "2026-12-15T12:37:33.373Z",
+      "status": "letop",
+      "sinds": "2026-12-16T17:55:01.208Z",
+      "reden": {
+        "categorie": "time-out",
+        "tekst": "De site antwoordde niet op tijd (of de verbinding werd afgebroken).",
+        "tijdelijk": true,
+        "nu": "time-out na 45.0s bij ibabs-ingekomen-stukken",
+        "aantal": 1
+      },
+      "laatsteScrape": "2026-12-16T17:55:01.208Z",
       "laatsteSucces": "2026-12-15T12:37:33.373Z",
-      "gevonden": 3,
-      "opeenvolgendLeeg": 0,
-      "opeenvolgendFout": 0,
+      "gevonden": 0,
+      "opeenvolgendLeeg": 1,
+      "opeenvolgendFout": 1,
       "meldtLijst": true,
       "gezien": 100,
-      "laatsteLijstGelezen": "2026-12-15T12:37:33.373Z",
+      "laatsteLijstGelezen": "2026-12-16T17:55:01.208Z",
       "opeenvolgendZonderLijst": 0,
       "laatsteBericht": {
         "kop": "Politiek Dier",
         "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/dede8a49-4830-4323-99f8-cb22218256b7",
         "tijd": "2026-12-13T23:00:00.000Z"
       },
-      "kan": null
+      "kan": {
+        "herstellen": false,
+        "verwijderen": true
+      }
     },
     "nh-actueel": {
       "id": "nh-actueel",
@@ -67,15 +76,15 @@
       "status": "gezond",
       "sinds": "2026-12-01T07:15:30.110Z",
       "reden": null,
-      "laatsteScrape": "2026-12-16T06:30:28.301Z",
-      "laatsteSucces": "2026-12-16T06:30:28.301Z",
+      "laatsteScrape": "2026-12-16T17:55:01.208Z",
+      "laatsteSucces": "2026-12-16T17:55:01.208Z",
       "gevonden": 15,
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
       "laatsteBericht": {
-        "kop": "Gewijzigde Omgevingsverordening Noord-Holland geldt vanaf 1 januari",
-        "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Gewijzigde_Omgevingsverordening_Noord_Holland_geldt_vanaf_1_januari",
-        "tijd": "2026-12-15T16:35:42.000Z"
+        "kop": "Miljoen euro voor coaching agrariërs",
+        "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Miljoen_euro_voor_coaching_agrariers",
+        "tijd": "2026-12-16T13:34:21.000Z"
       },
       "kan": null
     },
@@ -88,15 +97,15 @@
       "status": "gezond",
       "sinds": "2026-12-15T12:37:33.373Z",
       "reden": null,
-      "laatsteScrape": "2026-12-16T06:30:28.301Z",
-      "laatsteSucces": "2026-12-16T06:30:28.301Z",
-      "gevonden": 3,
+      "laatsteScrape": "2026-12-16T17:55:01.208Z",
+      "laatsteSucces": "2026-12-16T17:55:01.208Z",
+      "gevonden": 15,
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
       "laatsteBericht": {
-        "kop": "38 rijksmonumenten ontvangen subsidie voor restauratie",
-        "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/38_rijksmonumenten_ontvangen_subsidie_voor_restauratie",
-        "tijd": "2026-12-13T23:00:00.000Z"
+        "kop": "Miljoen euro voor coaching agrariërs",
+        "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Miljoen_euro_voor_coaching_agrariers",
+        "tijd": "2026-12-16T13:34:21.000Z"
       },
       "kan": null
     },
@@ -109,8 +118,8 @@
       "status": "gezond",
       "sinds": "2026-12-01T07:15:30.110Z",
       "reden": null,
-      "laatsteScrape": "2026-12-15T12:37:33.373Z",
-      "laatsteSucces": "2026-12-15T12:37:33.373Z",
+      "laatsteScrape": "2026-12-16T17:55:01.208Z",
+      "laatsteSucces": "2026-12-16T17:55:01.208Z",
       "gevonden": 8,
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
@@ -127,20 +136,29 @@
       "type": "wordpress-html",
       "soort": "nieuws",
       "url": "https://odnzkg.nl/nieuws/",
-      "status": "gezond",
-      "sinds": "2026-12-15T12:37:33.373Z",
-      "reden": null,
-      "laatsteScrape": "2026-12-15T12:37:33.373Z",
+      "status": "letop",
+      "sinds": "2026-12-16T17:55:01.208Z",
+      "reden": {
+        "categorie": "verbinding",
+        "tekst": "Er kwam geen verbinding tot stand met de site.",
+        "tijdelijk": true,
+        "nu": "Kon de pagina niet ophalen: fetch failed — oorzaak: AggregateError [ETIMEDOUT]",
+        "aantal": 1
+      },
+      "laatsteScrape": "2026-12-16T17:55:01.208Z",
       "laatsteSucces": "2026-12-15T12:37:33.373Z",
-      "gevonden": 10,
-      "opeenvolgendLeeg": 0,
-      "opeenvolgendFout": 0,
+      "gevonden": 0,
+      "opeenvolgendLeeg": 1,
+      "opeenvolgendFout": 1,
       "laatsteBericht": {
         "kop": "Tata Steel vraagt uitstel; planning verduurzamingsproject schuift opnieuw op",
         "url": "https://odnzkg.nl/nieuws/tata-steel-vraagt-uitstel-planning-verduurzamingsproject-schuift-opnieuw-op/",
         "tijd": "2026-12-09T14:04:55.000Z"
       },
-      "kan": null
+      "kan": {
+        "herstellen": true,
+        "verwijderen": true
+      }
     },
     "rechtspraak-noord-holland": {
       "id": "rechtspraak-noord-holland",
@@ -151,8 +169,8 @@
       "status": "gezond",
       "sinds": "2026-12-01T07:15:30.110Z",
       "reden": null,
-      "laatsteScrape": "2026-12-15T12:37:33.373Z",
-      "laatsteSucces": "2026-12-15T12:37:33.373Z",
+      "laatsteScrape": "2026-12-16T17:55:01.208Z",
+      "laatsteSucces": "2026-12-16T17:55:01.208Z",
       "gevonden": 3,
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
@@ -169,20 +187,30 @@
       "type": "rss",
       "soort": "nieuws",
       "url": "https://zoek.officielebekendmakingen.nl/rss?q=(c.product-area==%22officielepublicaties%22)and(dt.creator==%22Zaanstad%22)and((dt.type==%22algemeen%20verbindend%20voorschrift%20(ministeri%C3%ABle%20regeling)%22)or(dt.type==%22algemeen%20verbindend%20voorschrift%20(verordening)%22)or(dt.type==%22algemeenverbindendverklaring%20van%20cao-bepalingen%22)or(dt.type==%22ander%20besluit%20van%20algemene%20strekking%22)or(dt.type==%22bekendmaking%20aan%20de%20scheepvaart%22)or(dt.type==%22beleidsregel%22)or(dt.type==%22delegatie-%20of%20mandaatbesluit%22)or(dt.type==%22gemeenschappelijke%20regeling%22)or(dt.type==%22ruimtelijk%20plan%20of%20omgevingsdocument%22)or(dt.type==%22verkeersbesluit%20of%20-mededeling%22)or(dt.type==%22andere%20melding%22)or(dt.type==%22evenementmelding%22)or(dt.type==%22exploitatiemelding%22)or(dt.type==%22melding%20van%20activiteiten%20op%20of%20in%20oppervlaktewater%22)or(dt.type==%22omgevingsmelding%22)or(dt.type==%22benoeming%20of%20ontslag%22)or(dt.type==%22circulaire%22)or(dt.type==%22convenant%22)or(dt.type==%22interne%20regeling%22)or(dt.type==%22kieswetpublicatie%22)or(dt.type==%22koninklijke%20onderscheiding%22)or(dt.type==%22mededeling%20verzekeringswezen%22)or(dt.type==%22onteigening%22)or(dt.type==%22overige%20overheidsinformatie%22)or(dt.type==%22participatie%22)or(dt.type==%22pensioenen%22)or(dt.type==%22tuchtrechtelijke%20uitspraak%22)or(dt.type==%22vervreemding%20erfgoed%22)or(dt.type==%22andere%20beschikking%22)or(dt.type==%22andere%20vergunning%22)or(dt.type==%22evenementenvergunning%22)or(dt.type==%22exploitatievergunning%22)or(dt.type==%22vergunning%20voor%20activiteiten%20op%20of%20in%20oppervlaktewater%22)or(dt.type==%22afvalinzameling%22)or(dt.type==%22andere%20voorlichtingsinformatie%22)or(dt.type==%22inspraak%22)or(dt.type==%22openingstijden%22)or(dt.type==%22vergadering%20of%20stuk%20van%20het%20bestuur%22)or(dt.type==%22verkiezingen%22))and(((w.publicatienaam==%22Tractatenblad%22))or((w.publicatienaam==%22Staatsblad%22))or((w.publicatienaam==%22Staatscourant%22))or((w.publicatienaam==%22Gemeenteblad%22))or((w.publicatienaam==%22Provinciaal%20blad%22))or((w.publicatienaam==%22Waterschapsblad%22))or((w.publicatienaam==%22Blad%20gemeenschappelijke%20regeling%22)))",
-      "status": "gezond",
-      "sinds": "2026-12-09T12:40:54.411Z",
-      "reden": null,
-      "laatsteScrape": "2026-12-15T12:37:33.373Z",
+      "status": "letop",
+      "sinds": "2026-12-16T17:55:01.208Z",
+      "reden": {
+        "categorie": "geblokkeerd",
+        "tekst": "De site weigert ons (HTTP 401 of 403): we zijn waarschijnlijk geblokkeerd.",
+        "tijdelijk": false,
+        "nu": "HTTP 403 voor https://zoek.officielebekendmakingen.nl/rss?q=(c.product-area==%22officielepublicaties%22)and(dt.creator==%22Zaanstad%22)and((dt.type==%22algemeen%20verbindend%20voorschrift%20(minister…",
+        "aantal": 1
+      },
+      "laatsteScrape": "2026-12-16T17:55:01.208Z",
       "laatsteSucces": "2026-12-15T12:37:33.373Z",
-      "gevonden": 150,
-      "opeenvolgendLeeg": 0,
-      "opeenvolgendFout": 0,
+      "gevonden": 0,
+      "opeenvolgendLeeg": 1,
+      "opeenvolgendFout": 1,
       "laatsteBericht": {
         "kop": "Subsidieregeling Voor- en vroegschoolse voorzieningen en onderwijsachterstandenbeleid Zaanstad 2024",
         "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-578028.html",
         "tijd": "2026-12-10T23:00:00.000Z"
       },
-      "kan": null
+      "kan": {
+        "herstellen": true,
+        "verwijderen": false,
+        "uitleg": "De code zelf gebruikt de bron \"bekendmakingen\" (kern/signalering/dossiers.js, kern/signalering/prioriteit/instellingen.js). Haal hem eerst uit de code, anders breekt er iets af."
+      }
     },
     "wetenregelgeving": {
       "id": "wetenregelgeving",
@@ -193,8 +221,8 @@
       "status": "gezond",
       "sinds": "2026-12-01T07:15:30.110Z",
       "reden": null,
-      "laatsteScrape": "2026-12-15T12:37:33.373Z",
-      "laatsteSucces": "2026-12-15T12:37:33.373Z",
+      "laatsteScrape": "2026-12-16T17:55:01.208Z",
+      "laatsteSucces": "2026-12-16T17:55:01.208Z",
       "gevonden": 50,
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
@@ -214,8 +242,8 @@
       "status": "gezond",
       "sinds": "2026-12-01T07:15:30.110Z",
       "reden": null,
-      "laatsteScrape": "2026-12-15T12:37:33.373Z",
-      "laatsteSucces": "2026-12-15T12:37:33.373Z",
+      "laatsteScrape": "2026-12-16T17:55:01.208Z",
+      "laatsteSucces": "2026-12-16T17:55:01.208Z",
       "gevonden": 15,
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
@@ -238,12 +266,12 @@
         "categorie": "leeg",
         "tekst": "De site antwoordde, maar er werd niets gevonden. De opbouw van de pagina is misschien veranderd.",
         "tijdelijk": false,
-        "aantal": 51
+        "aantal": 52
       },
-      "laatsteScrape": "2026-12-15T12:37:33.373Z",
+      "laatsteScrape": "2026-12-16T17:55:01.208Z",
       "laatsteSucces": null,
       "gevonden": 0,
-      "opeenvolgendLeeg": 51,
+      "opeenvolgendLeeg": 52,
       "opeenvolgendFout": 0,
       "laatsteBericht": null,
       "kan": {
@@ -260,15 +288,15 @@
       "status": "gezond",
       "sinds": "2026-12-01T07:15:30.110Z",
       "reden": null,
-      "laatsteScrape": "2026-12-16T06:30:28.301Z",
-      "laatsteSucces": "2026-12-16T06:30:28.301Z",
+      "laatsteScrape": "2026-12-16T17:55:01.208Z",
+      "laatsteSucces": "2026-12-16T17:55:01.208Z",
       "gevonden": 12,
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
       "laatsteBericht": {
-        "kop": "Merel Kingma nieuwe D66-wethouder",
-        "url": "https://www.deorkaan.nl/merel-kingma-nieuwe-d66-wethouder/",
-        "tijd": "2026-12-14T23:00:00.000Z"
+        "kop": "Guido van Zanen raadslid D66 als Merel Kingma wethouder wordt",
+        "url": "https://www.deorkaan.nl/guido-van-zanen-raadslid-d66-als-merel-kingma-wethouder-wordt/",
+        "tijd": "2026-12-15T23:00:00.000Z"
       },
       "kan": null
     },
@@ -281,8 +309,8 @@
       "status": "gezond",
       "sinds": "2026-12-16T06:30:28.301Z",
       "reden": null,
-      "laatsteScrape": "2026-12-16T06:30:28.301Z",
-      "laatsteSucces": "2026-12-16T06:30:28.301Z",
+      "laatsteScrape": "2026-12-16T17:55:01.208Z",
+      "laatsteSucces": "2026-12-16T17:55:01.208Z",
       "gevonden": 10,
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
@@ -299,20 +327,29 @@
       "type": "generieke-lijst",
       "soort": "nieuws",
       "url": "https://www.rekenkamer.amsterdam.nl/nieuws/",
-      "status": "gezond",
-      "sinds": "2026-12-15T12:37:33.373Z",
-      "reden": null,
-      "laatsteScrape": "2026-12-15T12:37:33.373Z",
+      "status": "letop",
+      "sinds": "2026-12-16T17:55:01.208Z",
+      "reden": {
+        "categorie": "verbinding",
+        "tekst": "Er kwam geen verbinding tot stand met de site.",
+        "tijdelijk": true,
+        "nu": "Generieke lijst-scraper mislukt: fetch failed — oorzaak: AggregateError [ETIMEDOUT]",
+        "aantal": 1
+      },
+      "laatsteScrape": "2026-12-16T17:55:01.208Z",
       "laatsteSucces": "2026-12-15T12:37:33.373Z",
-      "gevonden": 100,
-      "opeenvolgendLeeg": 0,
-      "opeenvolgendFout": 0,
+      "gevonden": 0,
+      "opeenvolgendLeeg": 1,
+      "opeenvolgendFout": 1,
       "laatsteBericht": {
         "kop": "Het onderzoek P+R is gepubliceerd",
         "url": "https://www.rekenkamer.amsterdam.nl/nieuws/het-onderzoek-pr-is-gepubliceerd/",
         "tijd": "2026-12-14T23:01:25.000Z"
       },
-      "kan": null
+      "kan": {
+        "herstellen": true,
+        "verwijderen": true
+      }
     },
     "vervoerregio-overzichten": {
       "id": "vervoerregio-overzichten",
@@ -323,19 +360,19 @@
       "status": "gezond",
       "sinds": "2026-12-01T07:15:30.110Z",
       "reden": null,
-      "laatsteScrape": "2026-12-16T06:30:28.301Z",
-      "laatsteSucces": "2026-12-09T12:40:54.411Z",
-      "gevonden": 0,
-      "opeenvolgendLeeg": 10,
+      "laatsteScrape": "2026-12-16T17:55:01.208Z",
+      "laatsteSucces": "2026-12-16T17:55:01.208Z",
+      "gevonden": 1,
+      "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
       "meldtLijst": true,
       "gezien": 10,
-      "laatsteLijstGelezen": "2026-12-16T06:30:28.301Z",
+      "laatsteLijstGelezen": "2026-12-16T17:55:01.208Z",
       "opeenvolgendZonderLijst": 0,
       "laatsteBericht": {
-        "kop": "Status initiatiefvoorstel Gastvrije stations en haltes",
-        "url": "https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/8de9e98a-11e5-41c6-abbb-fa98b8dd03f8",
-        "tijd": "2026-12-07T23:00:00.000Z"
+        "kop": "Nachtverbinding Amstelveen en ov tijdens jaarwisseling 2026",
+        "url": "https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/b54ccbc9-61cb-4370-8d32-894ff0a69791",
+        "tijd": "2026-12-15T23:00:00.000Z"
       },
       "kan": null
     },
@@ -348,14 +385,14 @@
       "status": "gezond",
       "sinds": "2026-12-15T12:37:33.373Z",
       "reden": null,
-      "laatsteScrape": "2026-12-16T06:30:28.301Z",
+      "laatsteScrape": "2026-12-16T17:55:01.208Z",
       "laatsteSucces": null,
       "gevonden": 0,
-      "opeenvolgendLeeg": 394,
+      "opeenvolgendLeeg": 395,
       "opeenvolgendFout": 0,
       "meldtLijst": true,
       "gezien": 500,
-      "laatsteLijstGelezen": "2026-12-16T06:30:28.301Z",
+      "laatsteLijstGelezen": "2026-12-16T17:55:01.208Z",
       "opeenvolgendZonderLijst": 0,
       "laatsteBericht": null,
       "kan": null
@@ -366,24 +403,34 @@
       "type": "schriftelijke-vragen",
       "soort": "nieuws",
       "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Details/36b1b6ca-8c4b-4d88-b910-a1edba601ac1",
-      "status": "gezond",
-      "sinds": "2026-12-07T17:00:51.848Z",
-      "reden": null,
-      "laatsteScrape": "2026-12-16T06:30:28.301Z",
+      "status": "letop",
+      "sinds": "2026-12-16T17:55:01.208Z",
+      "reden": {
+        "categorie": "time-out",
+        "tekst": "De site antwoordde niet op tijd (of de verbinding werd afgebroken).",
+        "tijdelijk": true,
+        "nu": "Lijst ophalen mislukt: This operation was aborted",
+        "aantal": 1
+      },
+      "laatsteScrape": "2026-12-16T17:55:01.208Z",
       "laatsteSucces": "2026-12-16T06:30:28.301Z",
-      "gevonden": 1,
-      "opeenvolgendLeeg": 0,
-      "opeenvolgendFout": 0,
+      "gevonden": 0,
+      "opeenvolgendLeeg": 1,
+      "opeenvolgendFout": 1,
       "meldtLijst": true,
-      "gezien": 300,
+      "gezien": 0,
       "laatsteLijstGelezen": "2026-12-16T06:30:28.301Z",
-      "opeenvolgendZonderLijst": 0,
+      "opeenvolgendZonderLijst": 1,
       "laatsteBericht": {
         "kop": "Schriftelijke vragen: Artikel 51 vragen CDA - DZ kaartverkoop en veiligheid tijdens ADE op het Hembrugterrein",
         "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/a228fdfb-2484-4823-baab-682bcdf89953",
         "tijd": "2026-12-16T06:30:29.853Z"
       },
-      "kan": null
+      "kan": {
+        "herstellen": false,
+        "verwijderen": false,
+        "uitleg": "De bron \"zaanstad-schriftelijke-vragen\" heeft een eigen scraper (type schriftelijke-vragen) en kan hier niet worden verwijderd."
+      }
     },
     "zaanstad-camera": {
       "id": "zaanstad-camera",
@@ -391,24 +438,34 @@
       "type": "camera",
       "soort": "nieuws",
       "url": "https://zoek.officielebekendmakingen.nl/rss?q=(c.product-area==%22officielepublicaties%22)and(((w.publicatienaam==%22Tractatenblad%22))or((w.publicatienaam==%22Staatsblad%22))or((w.publicatienaam==%22Staatscourant%22))or((w.publicatienaam==%22Gemeenteblad%22))or((w.publicatienaam==%22Provinciaal%20blad%22))or((w.publicatienaam==%22Waterschapsblad%22))or((w.publicatienaam==%22Blad%20gemeenschappelijke%20regeling%22)))and(cql.textAndIndexes=%22camera%22)%20AND%20dt.creator==%22Zaanstad%22",
-      "status": "gezond",
-      "sinds": "2026-12-12T04:08:07.762Z",
-      "reden": null,
-      "laatsteScrape": "2026-12-16T06:30:28.301Z",
+      "status": "letop",
+      "sinds": "2026-12-16T17:55:01.208Z",
+      "reden": {
+        "categorie": "geblokkeerd",
+        "tekst": "De site weigert ons (HTTP 401 of 403): we zijn waarschijnlijk geblokkeerd.",
+        "tijdelijk": false,
+        "nu": "RSS-feed ophalen mislukt: HTTP 403",
+        "aantal": 1
+      },
+      "laatsteScrape": "2026-12-16T17:55:01.208Z",
       "laatsteSucces": "2026-12-06T22:30:33.631Z",
       "gevonden": 0,
-      "opeenvolgendLeeg": 81,
-      "opeenvolgendFout": 0,
+      "opeenvolgendLeeg": 82,
+      "opeenvolgendFout": 1,
       "meldtLijst": true,
-      "gezien": 87,
+      "gezien": 0,
       "laatsteLijstGelezen": "2026-12-16T06:30:28.301Z",
-      "opeenvolgendZonderLijst": 0,
+      "opeenvolgendZonderLijst": 1,
       "laatsteBericht": {
         "kop": "Aanwijzingsbesluit verlenging tijdelijk cameratoezicht Zuiddijk te Zaandam",
         "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-569477.html",
         "tijd": "2026-12-03T23:00:00.000Z"
       },
-      "kan": null
+      "kan": {
+        "herstellen": false,
+        "verwijderen": false,
+        "uitleg": "De bron \"zaanstad-camera\" heeft een eigen scraper (type camera) en kan hier niet worden verwijderd."
+      }
     },
     "stroomstoringkaart": {
       "id": "stroomstoringkaart",
@@ -419,15 +476,15 @@
       "status": "gezond",
       "sinds": "2026-12-15T12:37:33.373Z",
       "reden": null,
-      "laatsteScrape": "2026-12-16T06:30:28.301Z",
-      "laatsteSucces": "2026-12-15T12:37:33.373Z",
-      "gevonden": 0,
-      "opeenvolgendLeeg": 1,
+      "laatsteScrape": "2026-12-16T17:55:01.208Z",
+      "laatsteSucces": "2026-12-16T17:55:01.208Z",
+      "gevonden": 1,
+      "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
       "laatsteBericht": {
-        "kop": "Stroomstoring in Zuidoostbeemster",
-        "url": "https://www.stroomstoringkaart.nl/storing/2026/zuidoostbeemster-2026-12-15-3d748c",
-        "tijd": "2026-12-15T10:45:00.000Z"
+        "kop": "Stroomstoring in Oostzaan",
+        "url": "https://www.stroomstoringkaart.nl/storing/2026/oostzaan-2026-12-16-7ca80e",
+        "tijd": "2026-12-16T15:48:00.000Z"
       },
       "kan": null
     },
@@ -440,15 +497,15 @@
       "status": "gezond",
       "sinds": "2026-12-01T07:15:30.110Z",
       "reden": null,
-      "laatsteScrape": "2026-12-15T12:37:33.373Z",
-      "laatsteSucces": "2026-12-15T12:37:33.373Z",
+      "laatsteScrape": "2026-12-16T17:55:01.208Z",
+      "laatsteSucces": "2026-12-16T17:55:01.208Z",
       "gevonden": 120,
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
       "laatsteBericht": {
-        "kop": "Hans Klok",
-        "url": "https://waarheen.deorkaan.nl/agenda/hans-klok/",
-        "tijd": "2026-12-28T23:00:00.000Z"
+        "kop": "Pubquiz bij De Koperen Bel",
+        "url": "https://waarheen.deorkaan.nl/agenda/pubquiz-bij-de-koperen-bel-7/",
+        "tijd": "2026-12-29T23:00:00.000Z"
       },
       "kan": null
     }

@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-16T06:30:28.301Z",
+  "gegenereerdOp": "2026-12-16T17:55:01.208Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -10,43 +10,43 @@
     "formule": "v4-22806000",
     "routes": "r1-d3346bca",
     "tekst": {
-      "werklijst": 11,
-      "lokaal": 10,
-      "opgehaald": 1,
+      "werklijst": 31,
+      "lokaal": 26,
+      "opgehaald": 5,
       "mislukt": 0,
       "uitgesteld": 0
     },
     "bewijsNieuw": 8,
-    "vergeten": 0,
-    "tekstenOpgeruimd": 1,
+    "vergeten": 8,
+    "tekstenOpgeruimd": 0,
     "tekstDekkingPct": 100,
-    "stukken": 1076,
-    "bewijsStukken": 260,
-    "kandidaten": 133,
-    "metAnker": 133,
+    "stukken": 1101,
+    "bewijsStukken": 266,
+    "kandidaten": 146,
+    "metAnker": 146,
     "zonderAnker": 0,
     "afgelast": 0,
     "dubbel": 0,
     "tau": 0.5,
     "besluit": {
       "boven": 1,
-      "wacht": 1,
+      "wacht": 0,
       "onderdrukt": 0,
       "veto": 0,
-      "nieuwRood": 0,
+      "nieuwRood": 1,
       "noodrem": false
     },
-    "rood": 5,
+    "rood": 6,
     "verhalen": {
-      "stukken": 1143,
-      "verhalen": 857,
-      "metMeerStukken": 118,
+      "stukken": 1174,
+      "verhalen": 876,
+      "metMeerStukken": 125,
       "bijgesneden": 2,
       "teGroot": 0,
-      "aiGevraagd": 14,
-      "aiBanden": 3,
-      "metRoute": 6,
-      "nieuwRood": 1,
+      "aiGevraagd": 24,
+      "aiBanden": 4,
+      "metRoute": 10,
+      "nieuwRood": 0,
       "zonderDoel": 1,
       "routeRood": 7
     }
@@ -56,21 +56,21 @@
       "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Ge_Frankentunnel_in_Zaandam_geopend_betere_doorstroom_op_de_Thorbeckeweg_N516",
       "soort": "nieuws",
       "kop": "Gé Frankentunnel in Zaandam geopend: betere doorstroom op de Thorbeckeweg (N516)",
-      "S": 0.65,
-      "Sa": 0.65,
+      "S": 0.64,
+      "Sa": 0.64,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.74,
-      "Kp": 0.49,
+      "K": 0.73,
+      "Kp": 0.48,
       "n": 8,
       "dagen": 8,
       "bronnen": 3,
       "ankers": [
         "frankentunnel",
         "thorbeckeweg",
-        "beter",
         "dorstrom",
         "geopend",
+        "beter",
         "avant",
         "verkersdruk",
         "n516",
@@ -119,12 +119,12 @@
       "key": "a:85a9cac1f9",
       "soort": "agenda",
       "kop": "Kerstavond in de Jisper Kerk",
-      "S": 0.5,
-      "Sa": 0.5,
+      "S": 0.49,
+      "Sa": 0.49,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.27,
-      "Kp": 0.27,
+      "K": 0.26,
+      "Kp": 0.26,
       "n": 15,
       "dagen": 2,
       "bronnen": 1,
@@ -171,15 +171,116 @@
       ]
     },
     {
-      "key": "a:e6273eef19",
+      "key": "a:2222866d7f",
       "soort": "agenda",
-      "kop": "Sluiting van een woning aan de Parkrijklaan 101 in Assendelft voor de duur van zes maanden.",
+      "kop": "Kerststukjes maken bij De Bovenkruier",
       "S": 0.35,
       "Sa": 0.35,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.62,
-      "Kp": 0.33,
+      "K": 0.15,
+      "Kp": 0,
+      "n": 4,
+      "dagen": 3,
+      "bronnen": 1,
+      "ankers": [
+        "bovenkruier",
+        "kerststukje",
+        "driels",
+        "wetering"
+      ],
+      "bewijs": [
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-09T12:40:54.411Z",
+          "c": 1,
+          "plek": "kop",
+          "titel": "Kerstdiner in De Bovenkruier"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-16T17:55:01.208Z",
+          "c": 0.89,
+          "plek": "kop",
+          "titel": "Bingo in de Bovenkruier"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-15T12:37:33.373Z",
+          "c": 0.41,
+          "plek": "tekst",
+          "titel": "Dart toernooi in Koppiebar"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-16T17:55:01.208Z",
+          "c": 0.41,
+          "plek": "tekst",
+          "titel": "Pubquiz bij De Koperen Bel"
+        }
+      ]
+    },
+    {
+      "key": "a:4adf5e18e3",
+      "soort": "agenda",
+      "kop": "Kerstdiner in De Bovenkruier",
+      "S": 0.35,
+      "Sa": 0.35,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.15,
+      "Kp": 0,
+      "n": 4,
+      "dagen": 3,
+      "bronnen": 1,
+      "ankers": [
+        "bovenkruier",
+        "kerstdiner",
+        "driels",
+        "burthuis",
+        "wetering"
+      ],
+      "bewijs": [
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-09T12:40:54.411Z",
+          "c": 1,
+          "plek": "kop",
+          "titel": "Kerststukjes maken bij De Bovenkruier"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-16T17:55:01.208Z",
+          "c": 0.86,
+          "plek": "kop",
+          "titel": "Bingo in de Bovenkruier"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-15T12:37:33.373Z",
+          "c": 0.41,
+          "plek": "tekst",
+          "titel": "Dart toernooi in Koppiebar"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-16T17:55:01.208Z",
+          "c": 0.41,
+          "plek": "tekst",
+          "titel": "Pubquiz bij De Koperen Bel"
+        }
+      ]
+    },
+    {
+      "key": "a:e6273eef19",
+      "soort": "agenda",
+      "kop": "Sluiting van een woning aan de Parkrijklaan 101 in Assendelft voor de duur van zes maanden.",
+      "S": 0.34,
+      "Sa": 0.34,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.61,
+      "Kp": 0.32,
       "n": 3,
       "dagen": 3,
       "bronnen": 1,
@@ -205,9 +306,97 @@
         {
           "bron": "DeOrkaan",
           "datum": "2026-12-01T23:00:00.000Z",
-          "c": 0.87,
+          "c": 0.88,
           "plek": "kop",
           "titel": "14 miljoen pillen in Westzaanse loods: verhuurder vecht sluiting aan 📸 🎥"
+        }
+      ]
+    },
+    {
+      "key": "a:dbe27d31c5",
+      "soort": "agenda",
+      "kop": "Bingo in de Bovenkruier",
+      "S": 0.29,
+      "Sa": 0.29,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.11,
+      "Kp": 0,
+      "n": 4,
+      "dagen": 3,
+      "bronnen": 1,
+      "ankers": [
+        "bovenkruier",
+        "bingo",
+        "driels",
+        "wetering",
+        "nauerna",
+        "kanaldijk"
+      ],
+      "bewijs": [
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-09T12:40:54.411Z",
+          "c": 0.85,
+          "plek": "kop",
+          "titel": "Kerststukjes maken bij De Bovenkruier"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-09T12:40:54.411Z",
+          "c": 0.85,
+          "plek": "kop",
+          "titel": "Kerstdiner in De Bovenkruier"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-16T17:55:01.208Z",
+          "c": 0.48,
+          "plek": "tekst",
+          "titel": "Pubquiz bij De Koperen Bel"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-15T12:37:33.373Z",
+          "c": 0.4,
+          "plek": "tekst",
+          "titel": "Dart toernooi in Koppiebar"
+        }
+      ]
+    },
+    {
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/2dc9d0a5-c84a-4aeb-9cf8-d2c5aafa1c4b",
+      "soort": "nieuws",
+      "kop": "Omgevingsvergunning Peperstraat fase 2 bouw 216 woningen met commerciële ruimten en horeca",
+      "S": 0.25,
+      "Sa": 0.25,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.67,
+      "Kp": 0.31,
+      "n": 2,
+      "dagen": 2,
+      "bronnen": 1,
+      "ankers": [
+        "peperstrat",
+        "commerciel",
+        "horeca",
+        "geheimhouding"
+      ],
+      "bewijs": [
+        {
+          "bron": "ibabs-collegeberichten",
+          "datum": "2026-12-09T23:00:00.000Z",
+          "c": 0.64,
+          "plek": "intro",
+          "titel": "Start procedure afwijken bestemmingsplan Rustenburg 49 Zaandam"
+        },
+        {
+          "bron": "ibabs-collegeberichten",
+          "datum": "2026-12-03T23:00:00.000Z",
+          "c": 0.6,
+          "plek": "intro",
+          "titel": "Overzicht moties en toezeggingen wethouder van der Laan afgedaan"
         }
       ]
     },
@@ -215,8 +404,8 @@
       "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Omgevingsvisie_vastgesteld",
       "soort": "nieuws",
       "kop": "Omgevingsvisie vastgesteld",
-      "S": 0.25,
-      "Sa": 0.25,
+      "S": 0.24,
+      "Sa": 0.24,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.36,
@@ -241,11 +430,11 @@
       "key": "a:1e990e95fd",
       "soort": "agenda",
       "kop": "Kerstborrel in De DorpsTaveerne",
-      "S": 0.23,
-      "Sa": 0.23,
+      "S": 0.22,
+      "Sa": 0.22,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.28,
+      "K": 0.27,
       "Kp": 0.19,
       "n": 2,
       "dagen": 1,
@@ -279,8 +468,8 @@
       "key": "a:17f1dc2cd1",
       "soort": "agenda",
       "kop": "Vonk debat: Is cultuur een katalysator voor de stad?",
-      "S": 0.23,
-      "Sa": 0.23,
+      "S": 0.22,
+      "Sa": 0.22,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
@@ -320,12 +509,12 @@
       "key": "a:346de8eb3b",
       "soort": "agenda",
       "kop": "Geweigerde omgevingsvergunning O2025048257 aanleggen van een in- of uitrit Raaigras 88 Assendelt",
-      "S": 0.21,
-      "Sa": 0.21,
+      "S": 0.2,
+      "Sa": 0.2,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.5,
-      "Kp": 0.34,
+      "K": 0.49,
+      "Kp": 0.33,
       "n": 1,
       "dagen": 1,
       "bronnen": 1,
@@ -347,109 +536,6 @@
       ]
     },
     {
-      "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/38_rijksmonumenten_ontvangen_subsidie_voor_restauratie",
-      "soort": "nieuws",
-      "kop": "38 rijksmonumenten ontvangen subsidie voor restauratie",
-      "S": 0.2,
-      "Sa": 0.2,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.17,
-      "Kp": 0.17,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "restaurati",
-        "rijksmonument",
-        "subsidi",
-        "wonhuis",
-        "stimulert"
-      ],
-      "bewijs": [
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-12-14T23:00:00.000Z",
-          "c": 0.87,
-          "plek": "kop",
-          "titel": "Half miljoen euro voor restauratie voormalig raadhuis Zaandijk"
-        }
-      ]
-    },
-    {
-      "key": "a:2222866d7f",
-      "soort": "agenda",
-      "kop": "Kerststukjes maken bij De Bovenkruier",
-      "S": 0.19,
-      "Sa": 0.19,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.15,
-      "Kp": 0,
-      "n": 2,
-      "dagen": 2,
-      "bronnen": 1,
-      "ankers": [
-        "bovenkruier",
-        "kerststukje",
-        "driels",
-        "wetering"
-      ],
-      "bewijs": [
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-09T12:40:54.411Z",
-          "c": 1,
-          "plek": "kop",
-          "titel": "Kerstdiner in De Bovenkruier"
-        },
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-15T12:37:33.373Z",
-          "c": 0.41,
-          "plek": "tekst",
-          "titel": "Dart toernooi in Koppiebar"
-        }
-      ]
-    },
-    {
-      "key": "a:4adf5e18e3",
-      "soort": "agenda",
-      "kop": "Kerstdiner in De Bovenkruier",
-      "S": 0.19,
-      "Sa": 0.19,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.15,
-      "Kp": 0,
-      "n": 2,
-      "dagen": 2,
-      "bronnen": 1,
-      "ankers": [
-        "bovenkruier",
-        "kerstdiner",
-        "driels",
-        "wetering",
-        "burthuis"
-      ],
-      "bewijs": [
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-09T12:40:54.411Z",
-          "c": 1,
-          "plek": "kop",
-          "titel": "Kerststukjes maken bij De Bovenkruier"
-        },
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-15T12:37:33.373Z",
-          "c": 0.41,
-          "plek": "tekst",
-          "titel": "Dart toernooi in Koppiebar"
-        }
-      ]
-    },
-    {
       "key": "a:bf156f4302",
       "soort": "agenda",
       "kop": "De Fabriek: Royal Opera House 26/27 De Notenkraker",
@@ -463,9 +549,9 @@
       "dagen": 2,
       "bronnen": 2,
       "ankers": [
-        "notenkraker",
         "opera",
         "house",
+        "notenkraker",
         "royal",
         "drosselmeyer",
         "ballet",
@@ -489,44 +575,15 @@
       ]
     },
     {
-      "key": "a:e9a0f1edef",
-      "soort": "agenda",
-      "kop": "De Fabriek: Camembert met Kerstdiner",
-      "S": 0.18,
-      "Sa": 0.18,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.1,
-      "Kp": 0,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "kerstdiner",
-        "camembert",
-        "guillermo",
-        "frans"
-      ],
-      "bewijs": [
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-14T15:34:04.893Z",
-          "c": 0.87,
-          "plek": "kop",
-          "titel": "De Fabriek: A Talent For Murder met Kerstdiner"
-        }
-      ]
-    },
-    {
       "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Provincie_reserveert_2_9_miljoen_voor_betaalbare_woningbouw_en_duurzame_bereikbaarheid_Schagen_Oost",
       "soort": "nieuws",
       "kop": "Provincie reserveert € 2,9 miljoen voor betaalbare woningbouw en duurzame bereikbaarheid Schagen Oost",
-      "S": 0.17,
-      "Sa": 0.17,
+      "S": 0.16,
+      "Sa": 0.16,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.81,
-      "Kp": 0.48,
+      "Kp": 0.47,
       "n": 1,
       "dagen": 1,
       "bronnen": 1,
@@ -645,8 +702,8 @@
       "key": "a:c5d9152f73",
       "soort": "agenda",
       "kop": "De Fabriek: De Notenkraker",
-      "S": 0.15,
-      "Sa": 0.15,
+      "S": 0.14,
+      "Sa": 0.14,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
@@ -657,7 +714,9 @@
       "ankers": [
         "notenkraker",
         "drosselmeyer",
-        "clara"
+        "clara",
+        "opera",
+        "house"
       ],
       "bewijs": [
         {
@@ -673,8 +732,8 @@
       "key": "a:81f7ee894f",
       "soort": "agenda",
       "kop": "ABBA Kerst Dinner Show",
-      "S": 0.15,
-      "Sa": 0.15,
+      "S": 0.14,
+      "Sa": 0.14,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
@@ -704,7 +763,7 @@
       "Sa": 0.14,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.3,
+      "K": 0.29,
       "Kp": 0.25,
       "n": 1,
       "dagen": 1,
@@ -732,7 +791,7 @@
       "Sa": 0.14,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.12,
+      "K": 0.11,
       "Kp": 0.09,
       "n": 2,
       "dagen": 2,
@@ -749,7 +808,7 @@
         {
           "bron": "waarheen-deorkaan-agenda",
           "datum": "2026-11-29T21:30:43.091Z",
-          "c": 0.69,
+          "c": 0.7,
           "plek": "intro",
           "titel": "Een historische pakjesavond vol humor, muziek en romantiek"
         },
@@ -763,6 +822,32 @@
       ]
     },
     {
+      "key": "a:01f48c46b0",
+      "soort": "agenda",
+      "kop": "Alzheimer Café Zaanstad",
+      "S": 0.13,
+      "Sa": 0.13,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0,
+      "Kp": 0,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "alzheimer"
+      ],
+      "bewijs": [
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-16T17:55:01.208Z",
+          "c": 0.66,
+          "plek": "intro",
+          "titel": "Bingo in de Bovenkruier"
+        }
+      ]
+    },
+    {
       "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/a228fdfb-2484-4823-baab-682bcdf89953",
       "soort": "nieuws",
       "kop": "Schriftelijke vragen: Artikel 51 vragen CDA - DZ kaartverkoop en veiligheid tijdens ADE op het Hembrugterrein",
@@ -770,7 +855,7 @@
       "Sa": 0.13,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.48,
+      "K": 0.47,
       "Kp": 0.29,
       "n": 2,
       "dagen": 2,
@@ -850,17 +935,78 @@
       ]
     },
     {
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/3dfac858-9951-4156-97ab-6a250bcd6e72",
+      "soort": "nieuws",
+      "kop": "Jaarwisseling 2026-2027",
+      "S": 0.1,
+      "Sa": 0.1,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.66,
+      "Kp": 0.5,
+      "n": 2,
+      "dagen": 2,
+      "bronnen": 2,
+      "ankers": [
+        "jarwisseling"
+      ],
+      "bewijs": [
+        {
+          "bron": "bekendmakingen",
+          "datum": "2026-11-24T23:00:00.000Z",
+          "c": 0.86,
+          "plek": "kop",
+          "titel": "Beleidsregel ontheffingsbevoegdheid Wet veilige jaarwisseling gemeente Zaanstad 2026"
+        },
+        {
+          "bron": "wetenregelgeving",
+          "datum": "2026-11-26T18:23:04.904Z",
+          "c": 0.86,
+          "plek": "kop",
+          "titel": "Beleidsregel ontheffingsbevoegdheid Wet veilige jaarwisseling gemeente Zaanstad 2026"
+        }
+      ]
+    },
+    {
+      "key": "a:c151f2d554",
+      "soort": "agenda",
+      "kop": "Kerst met Xcusa in Tapperij De Verwachting",
+      "S": 0.09,
+      "Sa": 0.09,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0,
+      "Kp": 0,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "xcusa",
+        "tapperij",
+        "verwachting"
+      ],
+      "bewijs": [
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-10T19:35:00.724Z",
+          "c": 0.72,
+          "plek": "intro",
+          "titel": "Kerstballen Muziekbingo"
+        }
+      ]
+    },
+    {
       "key": "a:5fc1529ee0",
       "soort": "agenda",
       "kop": "Kerststallen tentoonstelling",
-      "S": 0.1,
-      "Sa": 0.1,
+      "S": 0.09,
+      "Sa": 0.09,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
       "Kp": 0,
       "n": 2,
-      "dagen": 2,
+      "dagen": 1,
       "bronnen": 2,
       "ankers": [
         "kerststallenexpositi",
@@ -883,72 +1029,6 @@
           "c": 0.26,
           "plek": "tekst",
           "titel": "Wintermarkt Kogerkerk"
-        }
-      ]
-    },
-    {
-      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/1eb7ce7c-261d-487c-8a88-7654912c4fdb",
-      "soort": "nieuws",
-      "kop": "nieuwsbrief / december 2026 / nummer 04",
-      "S": 0.1,
-      "Sa": 0.1,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.08,
-      "Kp": 0.08,
-      "n": 2,
-      "dagen": 2,
-      "bronnen": 1,
-      "ankers": [
-        "erfgoed",
-        "culturel",
-        "steunpunt",
-        "moinord",
-        "advie",
-        "mailchi"
-      ],
-      "bewijs": [
-        {
-          "bron": "nh-actueel",
-          "datum": "2026-11-16T16:16:53.000Z",
-          "c": 0.68,
-          "plek": "intro",
-          "titel": "Nieuwe archeologische kroniek bundelt kennis uit de bodem"
-        },
-        {
-          "bron": "nh-actueel",
-          "datum": "2026-12-14T09:58:20.000Z",
-          "c": 0.27,
-          "plek": "tekst",
-          "titel": "38 rijksmonumenten ontvangen subsidie voor restauratie"
-        }
-      ]
-    },
-    {
-      "key": "a:c151f2d554",
-      "soort": "agenda",
-      "kop": "Kerst met Xcusa in Tapperij De Verwachting",
-      "S": 0.1,
-      "Sa": 0.1,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0,
-      "Kp": 0,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "xcusa",
-        "tapperij",
-        "verwachting"
-      ],
-      "bewijs": [
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-10T19:35:00.724Z",
-          "c": 0.72,
-          "plek": "intro",
-          "titel": "Kerstballen Muziekbingo"
         }
       ]
     },
@@ -980,7 +1060,7 @@
         {
           "bron": "waarheen-deorkaan-agenda",
           "datum": "2026-12-05T17:30:39.710Z",
-          "c": 0.86,
+          "c": 0.85,
           "plek": "kop",
           "titel": "Zaanse Big Band aan de haven"
         },
@@ -994,55 +1074,11 @@
       ]
     },
     {
-      "key": "a:1b59958d5a",
-      "soort": "agenda",
-      "kop": "Amsterdam op stap",
-      "S": 0.08,
-      "Sa": 0.08,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0,
-      "Kp": 0,
-      "n": 2,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "enthov",
-        "andre",
-        "nauerna",
-        "kanaldijk",
-        "barend",
-        "vrolijk",
-        "inverdan",
-        "decemberavond",
-        "histori",
-        "havenrestaurant",
-        "rijke",
-        "legendarisch"
-      ],
-      "bewijs": [
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-05T17:30:39.710Z",
-          "c": 0.76,
-          "plek": "intro",
-          "titel": "Hollands Kerstfeest aan de haven"
-        },
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-05T17:30:39.710Z",
-          "c": 0.69,
-          "plek": "intro",
-          "titel": "Zaanse Big Band aan de haven"
-        }
-      ]
-    },
-    {
       "key": "a:cd966aa1cd",
       "soort": "agenda",
       "kop": "Kerstfeest bij Café Lamers",
-      "S": 0.08,
-      "Sa": 0.08,
+      "S": 0.07,
+      "Sa": 0.07,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.05,
@@ -1077,8 +1113,8 @@
       "key": "a:b06271bac5",
       "soort": "agenda",
       "kop": "Probieren Bierproefcafé",
-      "S": 0.07,
-      "Sa": 0.07,
+      "S": 0.06,
+      "Sa": 0.06,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
@@ -1108,11 +1144,44 @@
       ]
     },
     {
+      "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Onderzoek_geen_totaalverbod_op_gewasbeschermingsmiddelen_in_onderzochte_gebieden",
+      "soort": "nieuws",
+      "kop": "Onderzoek: geen totaalverbod op gewasbeschermingsmiddelen in onderzochte gebieden",
+      "S": 0.06,
+      "Sa": 0.06,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.06,
+      "Kp": 0,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "totalverbod",
+        "gewasbeschermingsmiddel",
+        "kaderrichtlijn",
+        "kennemerland",
+        "natura",
+        "onderzocht",
+        "toegelat",
+        "grondwaterbeschermingsgebied"
+      ],
+      "bewijs": [
+        {
+          "bron": "nh-actueel",
+          "datum": "2026-12-02T11:17:00.000Z",
+          "c": 0.62,
+          "plek": "intro",
+          "titel": "Noord-Holland zet extra stappen voor schoon en gezond water"
+        }
+      ]
+    },
+    {
       "key": "a:d9fc4b319b",
       "soort": "agenda",
       "kop": "Piggelmee en het tovervisje",
-      "S": 0.06,
-      "Sa": 0.06,
+      "S": 0.05,
+      "Sa": 0.05,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.18,
@@ -1133,6 +1202,43 @@
           "c": 1,
           "plek": "kop",
           "titel": "In het land der blonde duinen… (Piggelmee in Krommenie)"
+        }
+      ]
+    },
+    {
+      "key": "a:1b59958d5a",
+      "soort": "agenda",
+      "kop": "Amsterdam op stap",
+      "S": 0.05,
+      "Sa": 0.05,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0,
+      "Kp": 0,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "enthov",
+        "andre",
+        "nauerna",
+        "kanaldijk",
+        "barend",
+        "vrolijk",
+        "inverdan",
+        "decemberavond",
+        "histori",
+        "rijke",
+        "legendarisch",
+        "moist"
+      ],
+      "bewijs": [
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-05T17:30:39.710Z",
+          "c": 0.73,
+          "plek": "intro",
+          "titel": "Hollands Kerstfeest aan de haven"
         }
       ]
     },
@@ -1171,8 +1277,8 @@
       "Sa": 0.04,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.04,
-      "Kp": 0.04,
+      "K": 0.03,
+      "Kp": 0.03,
       "n": 2,
       "dagen": 1,
       "bronnen": 1,
@@ -1202,6 +1308,33 @@
       ]
     },
     {
+      "key": "n:https://www.stroomstoringkaart.nl/storing/2026/oostzaan-2026-12-16-7ca80e",
+      "soort": "nieuws",
+      "kop": "Stroomstoring in Oostzaan",
+      "S": 0.04,
+      "Sa": 0.04,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.65,
+      "Kp": 0.51,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "grashof",
+        "lisweg"
+      ],
+      "bewijs": [
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-11-22T23:00:00.000Z",
+          "c": 0.64,
+          "plek": "intro",
+          "titel": "Groetjes uit de Villa – deel 6: Huub (‘Ik ben mijn hoofd kwijt’)"
+        }
+      ]
+    },
+    {
       "key": "a:63e449f881",
       "soort": "agenda",
       "kop": "Hembrug bij Nacht",
@@ -1226,6 +1359,39 @@
           "c": 0.9,
           "plek": "kop",
           "titel": "Adventivent 2026"
+        }
+      ]
+    },
+    {
+      "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Miljoen_euro_voor_coaching_agrariers",
+      "soort": "nieuws",
+      "kop": "Miljoen euro voor coaching agrariërs",
+      "S": 0.03,
+      "Sa": 0.03,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.24,
+      "Kp": 0.24,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "coaching",
+        "agrarier",
+        "landbouwportal",
+        "anouk",
+        "miljo",
+        "bedrijfsadvie",
+        "geinteresserd",
+        "tiend"
+      ],
+      "bewijs": [
+        {
+          "bron": "nh-actueel",
+          "datum": "2026-11-25T17:00:50.587Z",
+          "c": 0.66,
+          "plek": "intro",
+          "titel": "De Sandvennen versterkt Heemskerk tegen wateroverlast"
         }
       ]
     },
@@ -1265,7 +1431,7 @@
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.18,
-      "Kp": 0.03,
+      "Kp": 0.02,
       "n": 1,
       "dagen": 1,
       "bronnen": 1,
@@ -1276,8 +1442,8 @@
         "algeme",
         "sprektijd",
         "participatiewet",
-        "vaststel",
         "stemming",
+        "vaststel",
         "najarsrapportag",
         "veiligheidsplan",
         "grondstoffenplan",
@@ -1321,104 +1487,6 @@
           "titel": "Waarheen: Disco Party, Soli Zaandam & Excelsior Oostzaan, Barpuru 🎙"
         }
       ]
-    },
-    {
-      "key": "a:dc6214b33b",
-      "soort": "agenda",
-      "kop": "Kerstconcert Zaans Symfonie Orkest",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0.23,
-      "Kp": 0.23,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "symfoni",
-        "orkest",
-        "ceyda",
-        "overtur",
-        "idomeneo",
-        "ouvertur",
-        "menuet",
-        "gavot",
-        "masque",
-        "bergamasque",
-        "faure",
-        "larsson"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:a083f4538e",
-      "soort": "agenda",
-      "kop": "OEN! Orkaans Eindejaars Nieuwsquiz",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "nieuwsquiz",
-        "eindejar",
-        "vetbol",
-        "kalender",
-        "weggescheurd",
-        "oliebol",
-        "getest",
-        "langzamerhand",
-        "nieuwtje",
-        "erfgoedvereniging",
-        "archiefexpert",
-        "wandelar"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:ce65f6086a",
-      "soort": "agenda",
-      "kop": "Is cultuur een kostenpost of motor voor de ontwikkeling van de stad?",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "kostenpost",
-        "motor",
-        "ontwikkeling",
-        "save",
-        "date"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:01f48c46b0",
-      "soort": "agenda",
-      "kop": "Alzheimer Café Zaanstad",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "alzheimer"
-      ],
-      "bewijs": []
     }
   ],
   "formule": {
@@ -4117,12 +4185,44 @@
         "n": 3,
         "bronnen": 1
       },
+      "a:2222866d7f": {
+        "kop": "Kerststukjes maken bij De Bovenkruier",
+        "S": 0.35,
+        "route": "aanhoudend",
+        "K": 0.15,
+        "n": 4,
+        "bronnen": 1
+      },
+      "a:4adf5e18e3": {
+        "kop": "Kerstdiner in De Bovenkruier",
+        "S": 0.35,
+        "route": "aanhoudend",
+        "K": 0.15,
+        "n": 4,
+        "bronnen": 1
+      },
+      "a:dbe27d31c5": {
+        "kop": "Bingo in de Bovenkruier",
+        "S": 0.29,
+        "route": "aanhoudend",
+        "K": 0.11,
+        "n": 4,
+        "bronnen": 1
+      },
       "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Omgevingsvisie_vastgesteld": {
         "kop": "Omgevingsvisie vastgesteld",
         "S": 0.25,
         "route": "aanhoudend",
         "K": 0.36,
         "n": 1,
+        "bronnen": 1
+      },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/2dc9d0a5-c84a-4aeb-9cf8-d2c5aafa1c4b": {
+        "kop": "Omgevingsvergunning Peperstraat fase 2 bouw 216 woningen met commerciële ruimten en horeca",
+        "S": 0.25,
+        "route": "aanhoudend",
+        "K": 0.67,
+        "n": 2,
         "bronnen": 1
       },
       "a:1e990e95fd": {
@@ -4155,22 +4255,6 @@
         "route": "aanhoudend",
         "K": 0.17,
         "n": 1,
-        "bronnen": 1
-      },
-      "a:2222866d7f": {
-        "kop": "Kerststukjes maken bij De Bovenkruier",
-        "S": 0.19,
-        "route": "aanhoudend",
-        "K": 0.15,
-        "n": 2,
-        "bronnen": 1
-      },
-      "a:4adf5e18e3": {
-        "kop": "Kerstdiner in De Bovenkruier",
-        "S": 0.19,
-        "route": "aanhoudend",
-        "K": 0.15,
-        "n": 2,
         "bronnen": 1
       },
       "a:bf156f4302": {
@@ -4261,36 +4345,20 @@
         "n": 2,
         "bronnen": 1
       },
+      "a:01f48c46b0": {
+        "kop": "Alzheimer Café Zaanstad",
+        "S": 0.13,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
       "a:f447d6a195": {
         "kop": "Kerstbingo",
         "S": 0.11,
         "route": "aanhoudend",
         "K": 0,
         "n": 3,
-        "bronnen": 1
-      },
-      "a:5fc1529ee0": {
-        "kop": "Kerststallen tentoonstelling",
-        "S": 0.1,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 2,
-        "bronnen": 2
-      },
-      "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/1eb7ce7c-261d-487c-8a88-7654912c4fdb": {
-        "kop": "nieuwsbrief / december 2026 / nummer 04",
-        "S": 0.1,
-        "route": "aanhoudend",
-        "K": 0.08,
-        "n": 2,
-        "bronnen": 1
-      },
-      "a:c151f2d554": {
-        "kop": "Kerst met Xcusa in Tapperij De Verwachting",
-        "S": 0.1,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
         "bronnen": 1
       }
     }
