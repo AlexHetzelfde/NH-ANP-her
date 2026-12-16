@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-15T12:37:33.373Z",
+  "gegenereerdOp": "2026-12-16T06:30:28.301Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -10,58 +10,121 @@
     "formule": "v4-22806000",
     "routes": "r1-d3346bca",
     "tekst": {
-      "werklijst": 16,
-      "lokaal": 14,
-      "opgehaald": 2,
+      "werklijst": 11,
+      "lokaal": 10,
+      "opgehaald": 1,
       "mislukt": 0,
       "uitgesteld": 0
     },
-    "bewijsNieuw": 9,
-    "vergeten": 1,
+    "bewijsNieuw": 8,
+    "vergeten": 0,
     "tekstenOpgeruimd": 1,
     "tekstDekkingPct": 100,
-    "stukken": 1065,
-    "bewijsStukken": 252,
-    "kandidaten": 130,
-    "metAnker": 129,
-    "zonderAnker": 1,
+    "stukken": 1076,
+    "bewijsStukken": 260,
+    "kandidaten": 133,
+    "metAnker": 133,
+    "zonderAnker": 0,
     "afgelast": 0,
     "dubbel": 0,
     "tau": 0.5,
     "besluit": {
       "boven": 1,
-      "wacht": 0,
+      "wacht": 1,
       "onderdrukt": 0,
-      "veto": 1,
+      "veto": 0,
       "nieuwRood": 0,
       "noodrem": false
     },
     "rood": 5,
     "verhalen": {
-      "stukken": 1125,
-      "verhalen": 844,
-      "metMeerStukken": 119,
+      "stukken": 1143,
+      "verhalen": 857,
+      "metMeerStukken": 118,
       "bijgesneden": 2,
       "teGroot": 0,
-      "aiGevraagd": 16,
-      "aiBanden": 0,
-      "metRoute": 3,
-      "nieuwRood": 0,
+      "aiGevraagd": 14,
+      "aiBanden": 3,
+      "metRoute": 6,
+      "nieuwRood": 1,
       "zonderDoel": 1,
-      "routeRood": 6
+      "routeRood": 7
     }
   },
   "top": [
     {
+      "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Ge_Frankentunnel_in_Zaandam_geopend_betere_doorstroom_op_de_Thorbeckeweg_N516",
+      "soort": "nieuws",
+      "kop": "Gé Frankentunnel in Zaandam geopend: betere doorstroom op de Thorbeckeweg (N516)",
+      "S": 0.65,
+      "Sa": 0.65,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.74,
+      "Kp": 0.49,
+      "n": 8,
+      "dagen": 8,
+      "bronnen": 3,
+      "ankers": [
+        "frankentunnel",
+        "thorbeckeweg",
+        "beter",
+        "dorstrom",
+        "geopend",
+        "avant",
+        "verkersdruk",
+        "n516",
+        "mijlpal",
+        "voltoid"
+      ],
+      "bewijs": [
+        {
+          "bron": "nh-actueel",
+          "datum": "2026-11-17T15:43:55.000Z",
+          "c": 1,
+          "plek": "kop",
+          "titel": "Kruispunt Wibautstraat/Thorbeckeweg (N516) in Zaandam 4 maanden dicht wegens werkzaamheden"
+        },
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-12-12T23:00:00.000Z",
+          "c": 0.96,
+          "plek": "kop",
+          "titel": "Maandag voor het eerst door de Gé Frankentunnel"
+        },
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-12-13T23:00:00.000Z",
+          "c": 0.89,
+          "plek": "kop",
+          "titel": "Hij is écht open… de Gé Frankentunnel 🎥"
+        },
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-12-09T23:00:00.000Z",
+          "c": 0.88,
+          "plek": "kop",
+          "titel": "Dit weekend Den Uylbrug dicht, Frankentunnel open"
+        },
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-11-29T23:00:00.000Z",
+          "c": 0.76,
+          "plek": "intro",
+          "titel": "Diamonds are not forever: Bye Bye DDI 🎥"
+        }
+      ]
+    },
+    {
       "key": "a:85a9cac1f9",
       "soort": "agenda",
       "kop": "Kerstavond in de Jisper Kerk",
-      "S": 0.52,
-      "Sa": 0.52,
+      "S": 0.5,
+      "Sa": 0.5,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.28,
-      "Kp": 0.28,
+      "K": 0.27,
+      "Kp": 0.27,
       "n": 15,
       "dagen": 2,
       "bronnen": 1,
@@ -111,12 +174,12 @@
       "key": "a:e6273eef19",
       "soort": "agenda",
       "kop": "Sluiting van een woning aan de Parkrijklaan 101 in Assendelft voor de duur van zes maanden.",
-      "S": 0.37,
-      "Sa": 0.37,
+      "S": 0.35,
+      "Sa": 0.35,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.64,
-      "Kp": 0.34,
+      "K": 0.62,
+      "Kp": 0.33,
       "n": 3,
       "dagen": 3,
       "bronnen": 1,
@@ -149,11 +212,37 @@
       ]
     },
     {
+      "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Omgevingsvisie_vastgesteld",
+      "soort": "nieuws",
+      "kop": "Omgevingsvisie vastgesteld",
+      "S": 0.25,
+      "Sa": 0.25,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.36,
+      "Kp": 0,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "omgevingsvisi"
+      ],
+      "bewijs": [
+        {
+          "bron": "nh-actueel",
+          "datum": "2026-12-15T16:02:46.000Z",
+          "c": 0.62,
+          "plek": "intro",
+          "titel": "Besluiten Provinciale Staten Noord-Holland van 14 december 2026"
+        }
+      ]
+    },
+    {
       "key": "a:1e990e95fd",
       "soort": "agenda",
       "kop": "Kerstborrel in De DorpsTaveerne",
-      "S": 0.25,
-      "Sa": 0.25,
+      "S": 0.23,
+      "Sa": 0.23,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.28,
@@ -187,47 +276,17 @@
       ]
     },
     {
-      "key": "a:346de8eb3b",
-      "soort": "agenda",
-      "kop": "Geweigerde omgevingsvergunning O2025048257 aanleggen van een in- of uitrit Raaigras 88 Assendelt",
-      "S": 0.22,
-      "Sa": 0.22,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.51,
-      "Kp": 0.35,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "o2025048257",
-        "assendelt",
-        "geweigerd",
-        "raigras",
-        "uitrit"
-      ],
-      "bewijs": [
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-12-13T23:00:00.000Z",
-          "c": 0.66,
-          "plek": "intro",
-          "titel": "Zaans voor ’t hekje: ijsbaan & woninginbraak"
-        }
-      ]
-    },
-    {
       "key": "a:17f1dc2cd1",
       "soort": "agenda",
       "kop": "Vonk debat: Is cultuur een katalysator voor de stad?",
-      "S": 0.21,
-      "Sa": 0.21,
+      "S": 0.23,
+      "Sa": 0.23,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
       "Kp": 0,
       "n": 2,
-      "dagen": 1,
+      "dagen": 2,
       "bronnen": 1,
       "ankers": [
         "katalysator",
@@ -258,11 +317,71 @@
       ]
     },
     {
+      "key": "a:346de8eb3b",
+      "soort": "agenda",
+      "kop": "Geweigerde omgevingsvergunning O2025048257 aanleggen van een in- of uitrit Raaigras 88 Assendelt",
+      "S": 0.21,
+      "Sa": 0.21,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.5,
+      "Kp": 0.34,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "o2025048257",
+        "assendelt",
+        "geweigerd",
+        "raigras",
+        "uitrit"
+      ],
+      "bewijs": [
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-12-13T23:00:00.000Z",
+          "c": 0.66,
+          "plek": "intro",
+          "titel": "Zaans voor ’t hekje: ijsbaan & woninginbraak"
+        }
+      ]
+    },
+    {
+      "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/38_rijksmonumenten_ontvangen_subsidie_voor_restauratie",
+      "soort": "nieuws",
+      "kop": "38 rijksmonumenten ontvangen subsidie voor restauratie",
+      "S": 0.2,
+      "Sa": 0.2,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.17,
+      "Kp": 0.17,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "restaurati",
+        "rijksmonument",
+        "subsidi",
+        "wonhuis",
+        "stimulert"
+      ],
+      "bewijs": [
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-12-14T23:00:00.000Z",
+          "c": 0.87,
+          "plek": "kop",
+          "titel": "Half miljoen euro voor restauratie voormalig raadhuis Zaandijk"
+        }
+      ]
+    },
+    {
       "key": "a:2222866d7f",
       "soort": "agenda",
       "kop": "Kerststukjes maken bij De Bovenkruier",
-      "S": 0.21,
-      "Sa": 0.21,
+      "S": 0.19,
+      "Sa": 0.19,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.15,
@@ -297,8 +416,8 @@
       "key": "a:4adf5e18e3",
       "soort": "agenda",
       "kop": "Kerstdiner in De Bovenkruier",
-      "S": 0.2,
-      "Sa": 0.2,
+      "S": 0.19,
+      "Sa": 0.19,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.15,
@@ -334,8 +453,8 @@
       "key": "a:bf156f4302",
       "soort": "agenda",
       "kop": "De Fabriek: Royal Opera House 26/27 De Notenkraker",
-      "S": 0.2,
-      "Sa": 0.2,
+      "S": 0.18,
+      "Sa": 0.18,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
@@ -373,8 +492,8 @@
       "key": "a:e9a0f1edef",
       "soort": "agenda",
       "kop": "De Fabriek: Camembert met Kerstdiner",
-      "S": 0.19,
-      "Sa": 0.19,
+      "S": 0.18,
+      "Sa": 0.18,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.1,
@@ -399,15 +518,46 @@
       ]
     },
     {
+      "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Provincie_reserveert_2_9_miljoen_voor_betaalbare_woningbouw_en_duurzame_bereikbaarheid_Schagen_Oost",
+      "soort": "nieuws",
+      "kop": "Provincie reserveert € 2,9 miljoen voor betaalbare woningbouw en duurzame bereikbaarheid Schagen Oost",
+      "S": 0.17,
+      "Sa": 0.17,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.81,
+      "Kp": 0.48,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "schag",
+        "woningbouw",
+        "durzam",
+        "bereikbarheid",
+        "reservert",
+        "betalbar"
+      ],
+      "bewijs": [
+        {
+          "bron": "nh-actueel",
+          "datum": "2026-12-09T14:45:37.000Z",
+          "c": 0.95,
+          "plek": "kop",
+          "titel": "Provincie reserveert € 8,5 miljoen voor bereikbaarheid van woningbouw in Amsterdam Zuidoost en Ouder-Amstel"
+        }
+      ]
+    },
+    {
       "key": "a:3fe418a988",
       "soort": "agenda",
       "kop": "Winter-Lichtjes-Wandeling",
-      "S": 0.16,
-      "Sa": 0.16,
+      "S": 0.15,
+      "Sa": 0.15,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.33,
-      "Kp": 0.33,
+      "K": 0.31,
+      "Kp": 0.31,
       "n": 1,
       "dagen": 1,
       "bronnen": 1,
@@ -431,8 +581,8 @@
       "key": "a:3912e61901",
       "soort": "agenda",
       "kop": "Walking Christmas Dinner",
-      "S": 0.16,
-      "Sa": 0.16,
+      "S": 0.15,
+      "Sa": 0.15,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
@@ -459,12 +609,12 @@
       "key": "a:d29eee7d18",
       "soort": "agenda",
       "kop": "Hemlab: Kaars Licht Vuur! (7-14 jaar)",
-      "S": 0.16,
-      "Sa": 0.16,
+      "S": 0.15,
+      "Sa": 0.15,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.12,
-      "Kp": 0.12,
+      "K": 0.11,
+      "Kp": 0.11,
       "n": 2,
       "dagen": 1,
       "bronnen": 1,
@@ -495,8 +645,8 @@
       "key": "a:c5d9152f73",
       "soort": "agenda",
       "kop": "De Fabriek: De Notenkraker",
-      "S": 0.16,
-      "Sa": 0.16,
+      "S": 0.15,
+      "Sa": 0.15,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
@@ -523,8 +673,8 @@
       "key": "a:81f7ee894f",
       "soort": "agenda",
       "kop": "ABBA Kerst Dinner Show",
-      "S": 0.16,
-      "Sa": 0.16,
+      "S": 0.15,
+      "Sa": 0.15,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
@@ -550,12 +700,12 @@
       "key": "a:6a92a12fe6",
       "soort": "agenda",
       "kop": "Derde kerstdag in Buurthuis de Kolk",
-      "S": 0.15,
-      "Sa": 0.15,
+      "S": 0.14,
+      "Sa": 0.14,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.32,
-      "Kp": 0.27,
+      "K": 0.3,
+      "Kp": 0.25,
       "n": 1,
       "dagen": 1,
       "bronnen": 1,
@@ -578,12 +728,12 @@
       "key": "a:93395680b2",
       "soort": "agenda",
       "kop": "Onder de kerstboom van het Honig Breethuis",
-      "S": 0.15,
-      "Sa": 0.15,
+      "S": 0.14,
+      "Sa": 0.14,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.12,
-      "Kp": 0.1,
+      "Kp": 0.09,
       "n": 2,
       "dagen": 2,
       "bronnen": 1,
@@ -613,11 +763,53 @@
       ]
     },
     {
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/a228fdfb-2484-4823-baab-682bcdf89953",
+      "soort": "nieuws",
+      "kop": "Schriftelijke vragen: Artikel 51 vragen CDA - DZ kaartverkoop en veiligheid tijdens ADE op het Hembrugterrein",
+      "S": 0.13,
+      "Sa": 0.13,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.48,
+      "Kp": 0.29,
+      "n": 2,
+      "dagen": 2,
+      "bronnen": 1,
+      "ankers": [
+        "hembrugterrein",
+        "kartverkop",
+        "schriftelijkevragenad",
+        "parol",
+        "event",
+        "dance",
+        "veiligheid",
+        "hendrik",
+        "evenementenorganisator",
+        "anzienlijk"
+      ],
+      "bewijs": [
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-11-18T23:00:00.000Z",
+          "c": 0.91,
+          "plek": "kop",
+          "titel": "Feesten én wonen op Hembrugterrein (met ‘aanvaardbare overlast’)"
+        },
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-12-05T23:00:00.000Z",
+          "c": 0.7,
+          "plek": "intro",
+          "titel": "ADE dreunt na: Sona verkocht meer kaarten dan mocht"
+        }
+      ]
+    },
+    {
       "key": "a:f447d6a195",
       "soort": "agenda",
       "kop": "Kerstbingo",
-      "S": 0.12,
-      "Sa": 0.12,
+      "S": 0.11,
+      "Sa": 0.11,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
@@ -661,8 +853,8 @@
       "key": "a:5fc1529ee0",
       "soort": "agenda",
       "kop": "Kerststallen tentoonstelling",
-      "S": 0.11,
-      "Sa": 0.11,
+      "S": 0.1,
+      "Sa": 0.1,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
@@ -681,7 +873,7 @@
         {
           "bron": "DeOrkaan",
           "datum": "2026-12-04T23:00:00.000Z",
-          "c": 0.86,
+          "c": 0.87,
           "plek": "kop",
           "titel": "Sint nog in het land, kerststallen al uitgestald in Bonifatiuskerk"
         },
@@ -698,8 +890,8 @@
       "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/1eb7ce7c-261d-487c-8a88-7654912c4fdb",
       "soort": "nieuws",
       "kop": "nieuwsbrief / december 2026 / nummer 04",
-      "S": 0.11,
-      "Sa": 0.11,
+      "S": 0.1,
+      "Sa": 0.1,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.08,
@@ -764,8 +956,8 @@
       "key": "a:191700252a",
       "soort": "agenda",
       "kop": "Hollands Kerstfeest aan de haven",
-      "S": 0.1,
-      "Sa": 0.1,
+      "S": 0.09,
+      "Sa": 0.09,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
@@ -805,8 +997,8 @@
       "key": "a:1b59958d5a",
       "soort": "agenda",
       "kop": "Amsterdam op stap",
-      "S": 0.09,
-      "Sa": 0.09,
+      "S": 0.08,
+      "Sa": 0.08,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
@@ -853,8 +1045,8 @@
       "Sa": 0.08,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.06,
-      "Kp": 0.06,
+      "K": 0.05,
+      "Kp": 0.05,
       "n": 2,
       "dagen": 1,
       "bronnen": 1,
@@ -923,7 +1115,7 @@
       "Sa": 0.06,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.19,
+      "K": 0.18,
       "Kp": 0.15,
       "n": 1,
       "dagen": 1,
@@ -948,8 +1140,8 @@
       "key": "a:9138a04f4b",
       "soort": "agenda",
       "kop": "Kerst-Inn Westzaan: kerstconcert met Oecumenisch Projectkoor Zaanstreek",
-      "S": 0.06,
-      "Sa": 0.06,
+      "S": 0.05,
+      "Sa": 0.05,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
@@ -975,8 +1167,8 @@
       "key": "a:875c359ece",
       "soort": "agenda",
       "kop": "Zaans Interkerkelijk Mannenkoor Kerstconcert",
-      "S": 0.05,
-      "Sa": 0.05,
+      "S": 0.04,
+      "Sa": 0.04,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.04,
@@ -1072,7 +1264,7 @@
       "Sa": 0.02,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.19,
+      "K": 0.18,
       "Kp": 0.03,
       "n": 1,
       "dagen": 1,
@@ -1129,31 +1321,6 @@
           "titel": "Waarheen: Disco Party, Soli Zaandam & Excelsior Oostzaan, Barpuru 🎙"
         }
       ]
-    },
-    {
-      "key": "a:fe7c24e744",
-      "soort": "agenda",
-      "kop": "Kerstavond in De Zeskanter",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0.15,
-      "Kp": 0.15,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "zeskanter",
-        "ontdec",
-        "kerstavond",
-        "enzamheid",
-        "kerstquiz",
-        "kerstkartje",
-        "samenbreng",
-        "muziekbingo"
-      ],
-      "bewijs": []
     },
     {
       "key": "a:dc6214b33b",
@@ -1252,112 +1419,6 @@
         "alzheimer"
       ],
       "bewijs": []
-    },
-    {
-      "key": "a:b19d7b7765",
-      "soort": "agenda",
-      "kop": "Draagkracht",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0.15,
-      "Kp": 0.15,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "dragkracht",
-        "indonesisch",
-        "indisch",
-        "moluks",
-        "ketuturan",
-        "dansvorstelling",
-        "onverteld",
-        "voelbar",
-        "geschiedenisboek",
-        "eretitel",
-        "dorgegev",
-        "verdragt"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:9e14a41279",
-      "soort": "agenda",
-      "kop": "We zijn toch familie",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "award",
-        "polman",
-        "veluw",
-        "evert",
-        "marjan",
-        "annick",
-        "musical",
-        "famili",
-        "familiewekend",
-        "musicalcomedy",
-        "satir",
-        "ongemak"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:b93d42f201",
-      "soort": "agenda",
-      "kop": "Adem",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "adem",
-        "punch",
-        "pronk",
-        "indringend",
-        "gelagd",
-        "jongvolwassen",
-        "suicidal",
-        "loslat",
-        "ongekend",
-        "brein",
-        "verborg",
-        "worstelt"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:eb6cd8a6a0",
-      "soort": "agenda",
-      "kop": "Buurtlunch in de Kwaker",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "kwaker",
-        "burtlunch"
-      ],
-      "bewijs": []
     }
   ],
   "formule": {
@@ -1405,208 +1466,6 @@
     "aiPerVerzoek": 6
   },
   "dagen": {
-    "2026-12-02": {
-      "a:aea0d9f918": {
-        "kop": "Last onder bestuursdwang sluiting bedrijfspand Rak 39 te Westzaan",
-        "S": 0.62,
-        "route": "aanhoudend",
-        "K": 0.65,
-        "n": 10,
-        "bronnen": 2
-      },
-      "a:053eab63f6": {
-        "kop": "Regioraad",
-        "S": 0.58,
-        "route": "aanhoudend",
-        "K": 0.6,
-        "n": 9,
-        "bronnen": 3
-      },
-      "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/be99a1b2-447b-460a-bf7f-3d32d7af8589": {
-        "kop": "Motie verworpen: Volg de visie op participatie, ook voor de Zaanse Schans",
-        "S": 0.41,
-        "route": "aanhoudend",
-        "K": 0.71,
-        "n": 4,
-        "bronnen": 2
-      },
-      "a:e694b9a1f5": {
-        "kop": "Sluiting woning i.v.m. overtreding Opiumwet Parkrijklaan 101 te Assendelft",
-        "S": 0.37,
-        "route": "aanhoudend",
-        "K": 0.5,
-        "n": 3,
-        "bronnen": 2
-      },
-      "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/092e1f4c-2aa8-468e-be97-c9b019f08f6d": {
-        "kop": "Motie verworpen: vrijwillig blijft vrijwillig",
-        "S": 0.35,
-        "route": "aanhoudend",
-        "K": 0.82,
-        "n": 2,
-        "bronnen": 1
-      },
-      "a:522df7bca5": {
-        "kop": "Sinterklaas-Kerst Bingo",
-        "S": 0.35,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 5,
-        "bronnen": 1
-      },
-      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Noord_Hollandse_gemeenten_bieden_samen_95_procent_van_gevraagde_opvangplekken_voor_de_spreidingswet_aan": {
-        "kop": "Noord-Hollandse gemeenten bieden samen 95 procent van gevraagde opvangplekken voor de spreidingswet aan",
-        "S": 0.31,
-        "route": "aanhoudend",
-        "K": 0.25,
-        "n": 2,
-        "bronnen": 2
-      },
-      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Gedeputeerde_Staten_willen_ontheffing_verlenen_voor_batterijopslag_in_Wijdewormer": {
-        "kop": "Gedeputeerde Staten willen ontheffing verlenen voor batterijopslag in Wijdewormer",
-        "S": 0.3,
-        "route": "aanhoudend",
-        "K": 0.48,
-        "n": 1,
-        "bronnen": 1
-      },
-      "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/a6b5defe-1075-4427-a368-4d6a1ecb0b39": {
-        "kop": "Aanbieding provinciaal verslag asielopvang NH - tweede cyclus spreidingswet",
-        "S": 0.25,
-        "route": "aanhoudend",
-        "K": 0.24,
-        "n": 1,
-        "bronnen": 1
-      },
-      "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/aa4d222f-e2fc-4fa9-b8a0-062cba136ad4": {
-        "kop": "Motie verworpen: verplichte participatie bij afwijkende bouwplannen",
-        "S": 0.2,
-        "route": "aanhoudend",
-        "K": 0.62,
-        "n": 1,
-        "bronnen": 1
-      },
-      "n:https://www.stroomstoringkaart.nl/storing/2026/middenbeemster-2026-12-02-0632a4": {
-        "kop": "Stroomstoring in Middenbeemster",
-        "S": 0.16,
-        "route": "aanhoudend",
-        "K": 0.78,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:0ab37c4d5c": {
-        "kop": "Boban Braspenning",
-        "S": 0.14,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:04822ca725": {
-        "kop": "Jaap Schipperlezing | De winnaars van de Jonge Maaskantprijs 2026!",
-        "S": 0.13,
-        "route": "aanhoudend",
-        "K": 0.19,
-        "n": 1,
-        "bronnen": 1
-      },
-      "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/e06ae510-c26b-4cdd-a336-a3cd63625878": {
-        "kop": "Implementatie nieuw metronetwerk en maatregelenpakket",
-        "S": 0.13,
-        "route": "aanhoudend",
-        "K": 1,
-        "n": 2,
-        "bronnen": 1
-      },
-      "a:567263ea05": {
-        "kop": "Winterse vaartocht door het Wormer- en Jisperveld",
-        "S": 0.12,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:013c8c7800": {
-        "kop": "Winter bij de Poelboerderij",
-        "S": 0.11,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:3773e103de": {
-        "kop": "Rondleiding over het Hembrugterrein",
-        "S": 0.1,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/12b3e6b9-ccf3-4ec6-a4f7-1acde9f73908": {
-        "kop": "Motie verworpen: Kies voor leefbaarheid en daarom tegen erfgoedstatus schootsvelden",
-        "S": 0.1,
-        "route": "aanhoudend",
-        "K": 0.35,
-        "n": 1,
-        "bronnen": 1
-      },
-      "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/e24741ff-6abd-493a-8f8e-5b25e6b62082": {
-        "kop": "Motie aangenomen: Herziene Participatieverordening",
-        "S": 0.07,
-        "route": "aanhoudend",
-        "K": 0.14,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:462a1ee306": {
-        "kop": "Zaanstad Beraad",
-        "S": 0.07,
-        "route": "aanhoudend",
-        "K": 0.26,
-        "n": 1,
-        "bronnen": 1
-      },
-      "n:https://zoek.officielebekendmakingen.nl/gmb-2026-557870.html": {
-        "kop": "Melding toepassen grond en baggerspecie - Nabij Molenwerf 98 Koog aan de Zaan , 7 meter richting oosten",
-        "S": 0.07,
-        "route": "aanhoudend",
-        "K": 0.18,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:3616a13544": {
-        "kop": "Sinterklaasmuseum Westzaan",
-        "S": 0.06,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:860bf35798": {
-        "kop": "Tegen verkeersbesluit 10407261 plaatsen laadpaal locatie Saendelverlaan Assendelft",
-        "S": 0.05,
-        "route": "aanhoudend",
-        "K": 0.31,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:e38b5e1899": {
-        "kop": "Last onder dwangsom m.b.t. schuttingen locatie Fluitekruidweg 1 Zaandam",
-        "S": 0.05,
-        "route": "aanhoudend",
-        "K": 0.16,
-        "n": 1,
-        "bronnen": 1
-      },
-      "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/39d03aed-627f-4ce0-ba50-0464473011a0": {
-        "kop": "Kennisgeving burgemeester Hamming: Raad en bewonersbrief verlenging maatregelen Elzenstraat",
-        "S": 0.05,
-        "route": "aanhoudend",
-        "K": 0.21,
-        "n": 3,
-        "bronnen": 3
-      }
-    },
     "2026-12-03": {
       "n:https://www.stroomstoringkaart.nl/storing/2026/broek-in-waterland-2026-12-03-affe1f": {
         "kop": "Stroomstoring in Broek in Waterland",
@@ -4229,6 +4088,208 @@
         "S": 0.06,
         "route": "aanhoudend",
         "K": 0.19,
+        "n": 1,
+        "bronnen": 1
+      }
+    },
+    "2026-12-16": {
+      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Ge_Frankentunnel_in_Zaandam_geopend_betere_doorstroom_op_de_Thorbeckeweg_N516": {
+        "kop": "Gé Frankentunnel in Zaandam geopend: betere doorstroom op de Thorbeckeweg (N516)",
+        "S": 0.65,
+        "route": "aanhoudend",
+        "K": 0.74,
+        "n": 8,
+        "bronnen": 3
+      },
+      "a:85a9cac1f9": {
+        "kop": "Kerstavond in de Jisper Kerk",
+        "S": 0.5,
+        "route": "aanhoudend",
+        "K": 0.27,
+        "n": 15,
+        "bronnen": 1
+      },
+      "a:e6273eef19": {
+        "kop": "Sluiting van een woning aan de Parkrijklaan 101 in Assendelft voor de duur van zes maanden.",
+        "S": 0.35,
+        "route": "aanhoudend",
+        "K": 0.62,
+        "n": 3,
+        "bronnen": 1
+      },
+      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Omgevingsvisie_vastgesteld": {
+        "kop": "Omgevingsvisie vastgesteld",
+        "S": 0.25,
+        "route": "aanhoudend",
+        "K": 0.36,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:1e990e95fd": {
+        "kop": "Kerstborrel in De DorpsTaveerne",
+        "S": 0.23,
+        "route": "aanhoudend",
+        "K": 0.28,
+        "n": 2,
+        "bronnen": 1
+      },
+      "a:17f1dc2cd1": {
+        "kop": "Vonk debat: Is cultuur een katalysator voor de stad?",
+        "S": 0.23,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 2,
+        "bronnen": 1
+      },
+      "a:346de8eb3b": {
+        "kop": "Geweigerde omgevingsvergunning O2025048257 aanleggen van een in- of uitrit Raaigras 88 Assendelt",
+        "S": 0.21,
+        "route": "aanhoudend",
+        "K": 0.5,
+        "n": 1,
+        "bronnen": 1
+      },
+      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/38_rijksmonumenten_ontvangen_subsidie_voor_restauratie": {
+        "kop": "38 rijksmonumenten ontvangen subsidie voor restauratie",
+        "S": 0.2,
+        "route": "aanhoudend",
+        "K": 0.17,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:2222866d7f": {
+        "kop": "Kerststukjes maken bij De Bovenkruier",
+        "S": 0.19,
+        "route": "aanhoudend",
+        "K": 0.15,
+        "n": 2,
+        "bronnen": 1
+      },
+      "a:4adf5e18e3": {
+        "kop": "Kerstdiner in De Bovenkruier",
+        "S": 0.19,
+        "route": "aanhoudend",
+        "K": 0.15,
+        "n": 2,
+        "bronnen": 1
+      },
+      "a:bf156f4302": {
+        "kop": "De Fabriek: Royal Opera House 26/27 De Notenkraker",
+        "S": 0.18,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 2,
+        "bronnen": 2
+      },
+      "a:e9a0f1edef": {
+        "kop": "De Fabriek: Camembert met Kerstdiner",
+        "S": 0.18,
+        "route": "aanhoudend",
+        "K": 0.1,
+        "n": 1,
+        "bronnen": 1
+      },
+      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Provincie_reserveert_2_9_miljoen_voor_betaalbare_woningbouw_en_duurzame_bereikbaarheid_Schagen_Oost": {
+        "kop": "Provincie reserveert € 2,9 miljoen voor betaalbare woningbouw en duurzame bereikbaarheid Schagen Oost",
+        "S": 0.17,
+        "route": "aanhoudend",
+        "K": 0.81,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:3fe418a988": {
+        "kop": "Winter-Lichtjes-Wandeling",
+        "S": 0.15,
+        "route": "aanhoudend",
+        "K": 0.31,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:3912e61901": {
+        "kop": "Walking Christmas Dinner",
+        "S": 0.15,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:d29eee7d18": {
+        "kop": "Hemlab: Kaars Licht Vuur! (7-14 jaar)",
+        "S": 0.15,
+        "route": "aanhoudend",
+        "K": 0.11,
+        "n": 2,
+        "bronnen": 1
+      },
+      "a:c5d9152f73": {
+        "kop": "De Fabriek: De Notenkraker",
+        "S": 0.15,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:81f7ee894f": {
+        "kop": "ABBA Kerst Dinner Show",
+        "S": 0.15,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:6a92a12fe6": {
+        "kop": "Derde kerstdag in Buurthuis de Kolk",
+        "S": 0.14,
+        "route": "aanhoudend",
+        "K": 0.3,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:93395680b2": {
+        "kop": "Onder de kerstboom van het Honig Breethuis",
+        "S": 0.14,
+        "route": "aanhoudend",
+        "K": 0.12,
+        "n": 2,
+        "bronnen": 1
+      },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/a228fdfb-2484-4823-baab-682bcdf89953": {
+        "kop": "Schriftelijke vragen: Artikel 51 vragen CDA - DZ kaartverkoop en veiligheid tijdens ADE op het Hembrugterrein",
+        "S": 0.13,
+        "route": "aanhoudend",
+        "K": 0.48,
+        "n": 2,
+        "bronnen": 1
+      },
+      "a:f447d6a195": {
+        "kop": "Kerstbingo",
+        "S": 0.11,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 3,
+        "bronnen": 1
+      },
+      "a:5fc1529ee0": {
+        "kop": "Kerststallen tentoonstelling",
+        "S": 0.1,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 2,
+        "bronnen": 2
+      },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/1eb7ce7c-261d-487c-8a88-7654912c4fdb": {
+        "kop": "nieuwsbrief / december 2026 / nummer 04",
+        "S": 0.1,
+        "route": "aanhoudend",
+        "K": 0.08,
+        "n": 2,
+        "bronnen": 1
+      },
+      "a:c151f2d554": {
+        "kop": "Kerst met Xcusa in Tapperij De Verwachting",
+        "S": 0.1,
+        "route": "aanhoudend",
+        "K": 0,
         "n": 1,
         "bronnen": 1
       }
