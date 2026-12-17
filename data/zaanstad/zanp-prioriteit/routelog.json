@@ -1,232 +1,148 @@
 {
-  "gegenereerdOp": "2026-12-17T12:52:53.782Z",
+  "gegenereerdOp": "2026-12-17T18:22:04.878Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 1173,
-    "verhalen": 888,
-    "metMeerStukken": 129,
-    "bijgesneden": 3,
+    "stukken": 1207,
+    "verhalen": 925,
+    "metMeerStukken": 131,
+    "bijgesneden": 4,
     "teGroot": 0,
-    "aiGevraagd": 14,
+    "aiGevraagd": 24,
     "aiBanden": 1,
-    "metRoute": 5,
+    "metRoute": 4,
     "nieuwRood": 0,
     "zonderDoel": 0,
     "routeRood": 7
   },
   "verhalen": [
     {
-      "id": "b:https://zaanstad.nieuws.nl/agenda/kerstconcert-harmonie-nuevo-op-vrijdag-18-december-in-koog",
-      "kop": "Kerstconcert Harmonie Nuevo op vrijdag 18 december in Koog",
+      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/620cdfc3-9c82-4018-ab03-3129661ef80f",
+      "kop": "Aanvragen omgevingsvergunning voor het kappen van bomen voor project POOORT Zaandam Oost",
       "meting": {
-        "stukken": 11,
-        "media": 2,
-        "mediaStukken": 5,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 9,
-        "eerste": "2026-11-22T11:18:00.000Z",
-        "laatste": "2026-12-15T14:36:00.000Z"
-      },
-      "routes": [
-        {
-          "route": "gepland",
-          "reden": "Gepland: Kerstconcert in de Kogerkerk op 18 december; 5 stukken in 2 media (Zaanstad.nieuws.nl, De Orkaan)",
-          "doel": "a:46fc613378"
-        }
-      ],
-      "leden": [
-        {
-          "k": "b:https://zaanstad.nieuws.nl/agenda/kerstconcert-harmonie-nuevo-op-vrijdag-18-december-in-koog",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-22T11:18:00.000Z",
-          "type": null,
-          "titel": "Kerstconcert Harmonie Nuevo op vrijdag 18 december in Koog"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/vraagtekens-bij-schimmige-regels-camperplaats-wormerveer",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-29T14:00:00.000Z",
-          "type": null,
-          "titel": "Vraagtekens bij schimmige regels camperplaats Wormerveer"
-        },
-        {
-          "k": "a:46fc613378",
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-11-29T21:30:43.091Z",
-          "type": null,
-          "titel": "Kerstconcert in de Kogerkerk"
-        },
-        {
-          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/wormerveer-2026-12-02-bd40da",
-          "bron": "stroomstoringkaart",
-          "datum": "2026-12-02T11:48:00.000Z",
-          "type": null,
-          "titel": "Stroomstoring in Wormerveer"
-        },
-        {
-          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/wormerveer-2026-12-03-b7d8ab",
-          "bron": "stroomstoringkaart",
-          "datum": "2026-12-03T17:36:00.000Z",
-          "type": null,
-          "titel": "Stroomstoring in Wormerveer"
-        },
-        {
-          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/oostzaan-2026-12-04-98f34b",
-          "bron": "stroomstoringkaart",
-          "datum": "2026-12-04T08:32:00.000Z",
-          "type": null,
-          "titel": "Stroomstoring in Oostzaan"
-        },
-        {
-          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/wormerveer-2026-12-05-4f1284",
-          "bron": "stroomstoringkaart",
-          "datum": "2026-12-05T07:17:00.000Z",
-          "type": null,
-          "titel": "Stroomstoring in Wormerveer"
-        },
-        {
-          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/wormerveer-2026-12-05-0ff1c8",
-          "bron": "stroomstoringkaart",
-          "datum": "2026-12-05T09:13:00.000Z",
-          "type": null,
-          "titel": "Stroomstoring in Wormerveer"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/handhaving-vindt-camperplaats-wormerveer-maar-waar-moeten-de-bewoners-heen/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-05T23:00:00.000Z",
-          "type": null,
-          "titel": "Handhaving bij Camperplaats Wormerveer, maar waar moeten bewoners hee…"
-        },
-        {
-          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/oostzaan-2026-12-07-baedb5",
-          "bron": "stroomstoringkaart",
-          "datum": "2026-12-06T23:54:00.000Z",
-          "type": null,
-          "titel": "Stroomstoring in Oostzaan"
-        },
-        {
-          "k": "a:771713e1b8",
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-07T09:30:44.639Z",
-          "type": null,
-          "titel": "Black Barn in Cafe de Melterij"
-        },
-        {
-          "k": "a:40a07b9379",
-          "bron": "zaanstad-kalender",
-          "datum": "2026-12-10T19:35:00.724Z",
-          "type": null,
-          "titel": "Onthulling Social Sofa voor en door jongeren in Wormerveer"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/zaanse-olifantenpaadjes-xxxiii-kerkstraat-wormerveer/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-11T23:00:00.000Z",
-          "type": null,
-          "titel": "Zaanse Olifantenpaadjes XXXIII: Kerkstraat, Wormerveer"
-        },
-        {
-          "k": "a:068d3feb22",
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-12T04:08:07.762Z",
-          "type": null,
-          "titel": "Winterwarmte in Oud Koog"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/zeven-fracties-willen-af-van-camperplaats-in-wormerveer",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-15T14:36:00.000Z",
-          "type": null,
-          "titel": "Zeven fracties willen af van camperplaats in Wormerveer"
-        }
-      ]
-    },
-    {
-      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/f3618e7b-a471-457c-bf28-97e387fb3800",
-      "kop": "Kennisgeving wethouder Sahin: Vertrek programmadirecteuren Pact Zaandam Oost",
-      "meting": {
-        "stukken": 9,
-        "media": 2,
+        "stukken": 7,
+        "media": 3,
         "mediaStukken": 4,
-        "echo": 1,
+        "echo": 0,
         "onafhankelijk": 5,
-        "dagen": 8,
-        "eerste": "2026-11-23T23:00:00.000Z",
-        "laatste": "2026-12-17T10:30:00.000Z"
+        "dagen": 6,
+        "eerste": "2026-11-17T23:00:00.000Z",
+        "laatste": "2026-12-16T23:00:00.000Z"
       },
       "routes": [
         {
           "route": "vervolg",
-          "reden": "Vervolg: verhaal van 23 dagen met stukken op 8 dagen en een nieuw stuk",
+          "reden": "Vervolg: verhaal van 29 dagen met stukken op 6 dagen en een nieuw stuk",
           "doel": null
         }
       ],
       "leden": [
         {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/f3618e7b-a471-457c-bf28-97e387fb3800",
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/620cdfc3-9c82-4018-ab03-3129661ef80f",
           "bron": "ibabs-collegeberichten",
-          "datum": "2026-11-23T23:00:00.000Z",
+          "datum": "2026-11-17T23:00:00.000Z",
           "type": null,
-          "titel": "Kennisgeving wethouder Sahin: Vertrek programmadirecteuren Pact Zaand…"
+          "titel": "Aanvragen omgevingsvergunning voor het kappen van bomen voor project…"
         },
         {
-          "k": "n:https://www.deorkaan.nl/beide-directeuren-pact-zaandam-oost-stoppen-dz-stelt-35-raadsvragen/",
-          "bron": "DeOrkaan",
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/meer-bomen-dan-wenselijk-gekapt-voor-bouw-poort-zaandam-oost",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-19T12:00:00.000Z",
+          "type": null,
+          "titel": "Meer bomen dan wenselijk gekapt voor bouw Poort Zaandam Oost"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/1fe97f25-192b-4c40-a232-a4084e5083e8",
+          "bron": "ibabs-ingekomen-stukken",
           "datum": "2026-11-25T23:00:00.000Z",
           "type": null,
-          "titel": "Beide directeuren Pact Zaandam-Oost stoppen: DZ stelt 35 raadsvragen"
+          "titel": "Vragen over de uitvoering motie Parameters monitoring en handelingspe…"
         },
         {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/5c3626f1-e06d-41ac-b03d-759663b86088",
-          "bron": "zaanstad-schriftelijke-vragen",
-          "datum": "2026-12-03T14:01:38.592Z",
-          "type": "overig",
-          "titel": "Schriftelijke vragen: Artikel 51 vragen DZ Vertrek programmadirecteur…"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/rosa-en-dz-ongerust-over-gerommel-binnen-pact-zaandam-oost",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-03T15:30:00.000Z",
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/515505/omgevingsvergunning-verleend-voor-kappen-78-bomen-op-rondweg-westerkoog",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-14T10:51:00.000Z",
           "type": null,
-          "titel": "Rosa en DZ ongerust over gerommel binnen Pact Zaandam Oost"
+          "titel": "Omgevingsvergunning verleend voor kappen 78 bomen op rondweg Westerko…"
         },
         {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/97671d61-8820-419f-91e5-01ae63058182",
+          "k": "n:https://www.deorkaan.nl/kapvergunning-voor-78-bomen-in-westerkoog-meer-verkeer-minder-bomen/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-14T23:00:00.000Z",
+          "type": null,
+          "titel": "Kapvergunning voor 78 bomen in Westerkoog: meer verkeer, minder bomen?"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/brandbrief-westerkogers-over-kap-78-volwassen-bomen",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-15T10:30:00.000Z",
+          "type": null,
+          "titel": "Brandbrief Westerkogers over kap 78 volwassen bomen"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/a85b158a-0df2-4f27-a867-3053f3aa65c6",
           "bron": "ibabs-ingekomen-stukken",
-          "datum": "2026-12-06T23:00:00.000Z",
+          "datum": "2026-12-16T23:00:00.000Z",
           "type": "overig",
-          "titel": "Brief aan de gemeenteraad over de toekomst van Zaandam-Oost"
-        },
+          "titel": "Brandbrief Westerkoog: verzoek om opschorting uitvoering verleende ka…"
+        }
+      ]
+    },
+    {
+      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/a6b5defe-1075-4427-a368-4d6a1ecb0b39",
+      "kop": "Aanbieding provinciaal verslag asielopvang NH - tweede cyclus spreidingswet",
+      "meting": {
+        "stukken": 5,
+        "media": 3,
+        "mediaStukken": 3,
+        "echo": 0,
+        "onafhankelijk": 5,
+        "dagen": 4,
+        "eerste": "2026-11-30T23:00:00.000Z",
+        "laatste": "2026-12-16T23:00:00.000Z"
+      },
+      "routes": [
         {
-          "k": "n:https://www.deorkaan.nl/professionals-zaandam-oost-vrezen-verlies-van-opgebouwd-werk-na-vertrek-pact-directeuren/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-07T23:00:00.000Z",
+          "route": "vervolg",
+          "reden": "Vervolg: verhaal van 16 dagen met stukken op 4 dagen en een nieuw stuk",
+          "doel": null
+        }
+      ],
+      "leden": [
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/a6b5defe-1075-4427-a368-4d6a1ecb0b39",
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-11-30T23:00:00.000Z",
           "type": null,
-          "titel": "Professionals Zaandam-Oost vrezen verlies van opgebouwd werk na vertr…"
+          "titel": "Aanbieding provinciaal verslag asielopvang NH - tweede cyclus spreidi…"
         },
         {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/3299fe70-9de1-4860-a90d-b486b711d51b",
-          "bron": "zaanstad-schriftelijke-vragen",
-          "datum": "2026-12-10T04:04:49.129Z",
-          "type": "uitkomst",
-          "titel": "Antwoord op schriftelijke vragen: Artikel 51 vragen DZ Vertrek progra…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/dz-en-rosa-willen-onafhankelijk-onderzoek-naar-pact/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-15T23:00:00.000Z",
+          "k": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Noord_Hollandse_gemeenten_bieden_samen_95_procent_van_gevraagde_opvangplekken_voor_de_spreidingswet_aan",
+          "bron": "nh-actueel",
+          "datum": "2026-12-01T09:46:33.000Z",
           "type": null,
-          "titel": "DZ en ROSA willen onafhankelijk onderzoek naar Pact"
+          "titel": "Noord-Hollandse gemeenten bieden samen 95 procent van gevraagde opvan…"
         },
         {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/reden-vertrek-leiding-pact-zaandam-oost-blijft-in-nevelen-gehuld",
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/514208/noord-holland-komt-plekken-tekort-voor-opvang-asielzoekers",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-01T14:35:00.000Z",
+          "type": null,
+          "titel": "Noord-Holland komt plekken tekort voor opvang asielzoekers"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/actueel/nog-vijf-procent-opvangplekken-asielzoekers-te-gaan-in-nh",
           "bron": "zaanstad-nieuws",
-          "datum": "2026-12-17T10:30:00.000Z",
+          "datum": "2026-12-03T14:30:00.000Z",
           "type": null,
-          "titel": "Reden vertrek leiding Pact Zaandam Oost blijft in nevelen gehuld"
+          "titel": "Nog vijf procent opvangplekken asielzoekers te gaan in NH"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/spreidingswet-zaanstreek-hoeft-geen-extra-asielopvangplaatsen-te-regelen/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-16T23:00:00.000Z",
+          "type": null,
+          "titel": "Spreidingswet: Zaanstreek hoeft geen extra asielopvangplaatsen te reg…"
         }
       ]
     },
@@ -285,126 +201,124 @@
           "datum": "2026-12-17T11:30:00.000Z",
           "type": null,
           "titel": "RvS wijst bezwaren tegen twaalf woningen in Krommenie af"
+        },
+        {
+          "k": "a:47bf369f46",
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-17T18:22:04.878Z",
+          "type": null,
+          "titel": "Kerstifal"
         }
       ]
     },
     {
-      "id": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-547876.html",
-      "kop": "Beleidsregel ontheffingsbevoegdheid Wet veilige jaarwisseling gemeente Zaanstad 2026",
+      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/f3618e7b-a471-457c-bf28-97e387fb3800",
+      "kop": "Kennisgeving wethouder Sahin: Vertrek programmadirecteuren Pact Zaandam Oost",
       "meting": {
-        "stukken": 4,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 4,
-        "dagen": 3,
-        "eerste": "2026-11-24T23:00:00.000Z",
-        "laatste": "2026-12-16T15:53:00.000Z"
+        "stukken": 10,
+        "media": 1,
+        "mediaStukken": 3,
+        "echo": 2,
+        "onafhankelijk": 5,
+        "dagen": 9,
+        "eerste": "2026-11-23T23:00:00.000Z",
+        "laatste": "2026-12-17T10:30:00.000Z"
       },
       "routes": [
         {
           "route": "vervolg",
-          "reden": "Vervolg: verhaal van 22 dagen met stukken op 3 dagen en een nieuw stuk",
+          "reden": "Vervolg: verhaal van 23 dagen met stukken op 9 dagen en een nieuw stuk",
           "doel": null
         }
       ],
       "leden": [
         {
-          "k": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-547876.html",
-          "bron": "bekendmakingen",
-          "datum": "2026-11-24T23:00:00.000Z",
-          "type": null,
-          "titel": "Beleidsregel ontheffingsbevoegdheid Wet veilige jaarwisseling gemeent…"
-        },
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/3dfac858-9951-4156-97ab-6a250bcd6e72",
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/f3618e7b-a471-457c-bf28-97e387fb3800",
           "bron": "ibabs-collegeberichten",
-          "datum": "2026-12-15T23:00:00.000Z",
-          "type": "overig",
-          "titel": "Jaarwisseling 2026-2027"
+          "datum": "2026-11-23T23:00:00.000Z",
+          "type": null,
+          "titel": "Kennisgeving wethouder Sahin: Vertrek programmadirecteuren Pact Zaand…"
         },
         {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/openbare-orde-veiligheid-en-gezelligheid-centraal-met-oud-nieuw",
+          "k": "n:https://www.deorkaan.nl/beide-directeuren-pact-zaandam-oost-stoppen-dz-stelt-35-raadsvragen/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-25T23:00:00.000Z",
+          "type": null,
+          "titel": "Beide directeuren Pact Zaandam-Oost stoppen: DZ stelt 35 raadsvragen"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/5c3626f1-e06d-41ac-b03d-759663b86088",
+          "bron": "zaanstad-schriftelijke-vragen",
+          "datum": "2026-12-03T14:01:38.592Z",
+          "type": null,
+          "titel": "Schriftelijke vragen: Artikel 51 vragen DZ Vertrek programmadirecteur…"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/rosa-en-dz-ongerust-over-gerommel-binnen-pact-zaandam-oost",
           "bron": "zaanstad-nieuws",
-          "datum": "2026-12-16T14:30:00.000Z",
+          "datum": "2026-12-03T15:30:00.000Z",
           "type": null,
-          "titel": "Openbare orde, veiligheid én gezelligheid centraal met oud & nieuw"
+          "titel": "Rosa en DZ ongerust over gerommel binnen Pact Zaandam Oost"
         },
         {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/515905/zaanstad-neemt-extra-maatregelen-tijdens-eerste-jaarwisseling-met-vuurwerkverbod-dit-gaat-er-gebeuren",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-16T15:53:00.000Z",
-          "type": null,
-          "titel": "Zaanstad neemt extra maatregelen tijdens eerste jaarwisseling met vuu…"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.stroomstoringkaart.nl/storing/2026/monnickendam-2026-12-02-680117",
-      "kop": "Stroomstoring in Monnickendam",
-      "meting": {
-        "stukken": 3,
-        "media": 0,
-        "mediaStukken": 0,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 3,
-        "eerste": "2026-12-02T11:47:00.000Z",
-        "laatste": "2026-12-16T12:58:02.000Z"
-      },
-      "routes": [
-        {
-          "route": "vervolg",
-          "reden": "Vervolg: verhaal van 14 dagen met stukken op 3 dagen en een nieuw stuk",
-          "doel": null
-        }
-      ],
-      "leden": [
-        {
-          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/monnickendam-2026-12-02-680117",
-          "bron": "stroomstoringkaart",
-          "datum": "2026-12-02T11:47:00.000Z",
-          "type": null,
-          "titel": "Stroomstoring in Monnickendam"
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/97671d61-8820-419f-91e5-01ae63058182",
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-12-06T23:00:00.000Z",
+          "type": "overig",
+          "titel": "Brief aan de gemeenteraad over de toekomst van Zaandam-Oost"
         },
         {
-          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/monnickendam-2026-12-07-374ddb",
-          "bron": "stroomstoringkaart",
-          "datum": "2026-12-07T08:12:00.000Z",
+          "k": "n:https://www.deorkaan.nl/professionals-zaandam-oost-vrezen-verlies-van-opgebouwd-werk-na-vertrek-pact-directeuren/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-07T23:00:00.000Z",
           "type": null,
-          "titel": "Stroomstoring in Monnickendam"
+          "titel": "Professionals Zaandam-Oost vrezen verlies van opgebouwd werk na vertr…"
         },
         {
-          "k": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Meer_onderzoek_nodig_voor_vervanging_Bernhardbrug",
-          "bron": "nh-actueel",
-          "datum": "2026-12-16T12:58:02.000Z",
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/3299fe70-9de1-4860-a90d-b486b711d51b",
+          "bron": "zaanstad-schriftelijke-vragen",
+          "datum": "2026-12-10T04:04:49.129Z",
           "type": "uitkomst",
-          "titel": "Meer onderzoek nodig voor vervanging Bernhardbrug"
+          "titel": "Antwoord op schriftelijke vragen: Artikel 51 vragen DZ Vertrek progra…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/dz-en-rosa-willen-onafhankelijk-onderzoek-naar-pact/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-15T23:00:00.000Z",
+          "type": null,
+          "titel": "DZ en ROSA willen onafhankelijk onderzoek naar Pact"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/457daa14-e7c8-424a-b982-067c1df6931a",
+          "bron": "ibabs-collegeberichten",
+          "datum": "2026-12-16T23:00:00.000Z",
+          "type": "uitkomst",
+          "titel": "Voortgang Pact Zaandam Oost en planning transitiefase"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/reden-vertrek-leiding-pact-zaandam-oost-blijft-in-nevelen-gehuld",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-17T10:30:00.000Z",
+          "type": null,
+          "titel": "Reden vertrek leiding Pact Zaandam Oost blijft in nevelen gehuld"
         }
       ]
     },
     {
-      "id": "n:https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Kruispunt_Wibautstraat_Thorbeckeweg_N516_in_Zaandam_4_maanden_dicht_wegens_werkzaamheden",
-      "kop": "Kruispunt Wibautstraat/Thorbeckeweg (N516) in Zaandam 4 maanden dicht wegens werkzaamheden",
+      "id": "b:https://zaanstad.nieuws.nl/actueel/verlengde-stellingweg-dicht-in-het-weekend-fietstunnel-open",
+      "kop": "Verlengde Stellingweg dicht in het weekend; fietstunnel open",
       "meting": {
-        "stukken": 13,
+        "stukken": 11,
         "media": 3,
-        "mediaStukken": 12,
+        "mediaStukken": 11,
         "echo": 0,
-        "onafhankelijk": 4,
-        "dagen": 11,
-        "eerste": "2026-11-17T15:43:55.000Z",
-        "laatste": "2026-12-14T23:00:00.000Z"
+        "onafhankelijk": 3,
+        "dagen": 10,
+        "eerste": "2026-11-23T14:00:00.000Z",
+        "laatste": "2026-12-14T00:49:29.931Z"
       },
       "routes": [],
       "leden": [
-        {
-          "k": "n:https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Kruispunt_Wibautstraat_Thorbeckeweg_N516_in_Zaandam_4_maanden_dicht_wegens_werkzaamheden",
-          "bron": "nh-actueel",
-          "datum": "2026-11-17T15:43:55.000Z",
-          "type": null,
-          "titel": "Kruispunt Wibautstraat/Thorbeckeweg (N516) in Zaandam 4 maanden dicht…"
-        },
         {
           "k": "b:https://zaanstad.nieuws.nl/actueel/verlengde-stellingweg-dicht-in-het-weekend-fietstunnel-open",
           "bron": "zaanstad-nieuws",
@@ -481,114 +395,6 @@
           "datum": "2026-12-14T00:49:29.931Z",
           "type": null,
           "titel": "Sluiproute Zuiddijk snel ontdekt door automobilisten – update"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/bord-kan-nu-wel-weg/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-14T23:00:00.000Z",
-          "type": null,
-          "titel": "Bord kan nu wel weg…"
-        }
-      ]
-    },
-    {
-      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/620cdfc3-9c82-4018-ab03-3129661ef80f",
-      "kop": "Aanvragen omgevingsvergunning voor het kappen van bomen voor project POOORT Zaandam Oost",
-      "meting": {
-        "stukken": 12,
-        "media": 3,
-        "mediaStukken": 10,
-        "echo": 0,
-        "onafhankelijk": 5,
-        "dagen": 9,
-        "eerste": "2026-11-17T23:00:00.000Z",
-        "laatste": "2026-12-15T10:30:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/620cdfc3-9c82-4018-ab03-3129661ef80f",
-          "bron": "ibabs-collegeberichten",
-          "datum": "2026-11-17T23:00:00.000Z",
-          "type": null,
-          "titel": "Aanvragen omgevingsvergunning voor het kappen van bomen voor project…"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/russische-buurt-wil-poller-houden-truc-voor-247-opening-busbrug",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-19T08:00:00.000Z",
-          "type": null,
-          "titel": "Russische Buurt wil poller houden; truc voor 24/7 opening busbrug"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/meer-bomen-dan-wenselijk-gekapt-voor-bouw-poort-zaandam-oost",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-19T12:00:00.000Z",
-          "type": null,
-          "titel": "Meer bomen dan wenselijk gekapt voor bouw Poort Zaandam Oost"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/poller-omlaag-winst-of-verlies/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-19T23:00:00.000Z",
-          "type": null,
-          "titel": "Poller omlaag: winst of verlies?"
-        },
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/1fe97f25-192b-4c40-a232-a4084e5083e8",
-          "bron": "ibabs-ingekomen-stukken",
-          "datum": "2026-11-25T23:00:00.000Z",
-          "type": null,
-          "titel": "Vragen over de uitvoering motie Parameters monitoring en handelingspe…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/zaanstad-wacht-bezwaarprocedure-niet-af-poller-definitief-gezakt/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-29T23:00:00.000Z",
-          "type": null,
-          "titel": "Zaanstad wacht bezwaarprocedure niet af: poller definitief gezakt"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/nog-een-bezwaar-tegen-verdwijnen-poller-eerst-de-veiligheid-regelen/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-30T23:00:00.000Z",
-          "type": null,
-          "titel": "Buurtbewoonster: als poller verdwijnt moet Hogendijk echt veiliger"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/fietsersbond-vecht-weghalen-poller-czaar-peterstraat-aan",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-07T09:39:00.000Z",
-          "type": null,
-          "titel": "Fietsersbond vecht weghalen poller Czaar Peterstraat aan"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/spitsontheffingen-mogelijk-irrelevant-voor-stikstofslot-busbrug",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-10T11:23:00.000Z",
-          "type": null,
-          "titel": "Spitsontheffingen mogelijk irrelevant voor stikstofslot busbrug"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/515505/omgevingsvergunning-verleend-voor-kappen-78-bomen-op-rondweg-westerkoog",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-14T10:51:00.000Z",
-          "type": null,
-          "titel": "Omgevingsvergunning verleend voor kappen 78 bomen op rondweg Westerko…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/kapvergunning-voor-78-bomen-in-westerkoog-meer-verkeer-minder-bomen/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-14T23:00:00.000Z",
-          "type": null,
-          "titel": "Kapvergunning voor 78 bomen in Westerkoog: meer verkeer, minder bomen?"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/brandbrief-westerkogers-over-kap-78-volwassen-bomen",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-15T10:30:00.000Z",
-          "type": null,
-          "titel": "Brandbrief Westerkogers over kap 78 volwassen bomen"
         }
       ]
     },
@@ -922,6 +728,107 @@
       ]
     },
     {
+      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/5a8422ec-6dec-4b3a-9e42-72664554b74b",
+      "kop": "Schriftelijke vragen: Artikel 51-vragen POV inzake Opname Jagersveld in de Gemeenschappelijke Regeling (GR) Twiske-Wate…",
+      "meting": {
+        "stukken": 12,
+        "media": 2,
+        "mediaStukken": 2,
+        "echo": 0,
+        "onafhankelijk": 5,
+        "dagen": 9,
+        "eerste": "2026-11-23T16:00:54.475Z",
+        "laatste": "2026-12-16T15:16:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/5a8422ec-6dec-4b3a-9e42-72664554b74b",
+          "bron": "zaanstad-schriftelijke-vragen",
+          "datum": "2026-11-23T16:00:54.475Z",
+          "type": null,
+          "titel": "Schriftelijke vragen: Artikel 51-vragen POV inzake Opname Jagersveld…"
+        },
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/landsmeer-2026-11-24-deb16c",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-11-24T07:21:00.000Z",
+          "type": null,
+          "titel": "Stroomstoring in Landsmeer"
+        },
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/landsmeer-2026-11-24-0a723a",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-11-24T11:00:55.107Z",
+          "type": null,
+          "titel": "Stroomstoring in Landsmeer"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/identiteit-en-voorzieningen-centraal-in-verder-overleg-oostzaan-purmerend/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-25T23:00:00.000Z",
+          "type": null,
+          "titel": "Identiteit en voorzieningen centraal in verder overleg Oostzaan – Pur…"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/6f1574e7-0e4e-4333-af60-8545713561a2",
+          "bron": "zaanstad-schriftelijke-vragen",
+          "datum": "2026-11-26T18:23:17.496Z",
+          "type": null,
+          "titel": "Schriftelijke vragen: Artikel 51-vragen POV inzake Opname Jagersveld…"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/6bfaf369-b501-4255-9d04-d33b9859753f",
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-12-01T23:00:00.000Z",
+          "type": null,
+          "titel": "Bestuursmededeling raden en Staten nav vergadering Algemeen Bestuur r…"
+        },
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/volendam-2026-12-07-8c908e",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-12-07T09:31:04.722Z",
+          "type": null,
+          "titel": "Stroomstoring in Volendam"
+        },
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/landsmeer-2026-12-07-1f37ad",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-12-07T10:30:43.837Z",
+          "type": null,
+          "titel": "Stroomstoring in Landsmeer"
+        },
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/landsmeer-2026-12-07-6bd0c5",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-12-07T12:43:00.000Z",
+          "type": null,
+          "titel": "Stroomstoring in Landsmeer"
+        },
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/landsmeer-2026-12-09-4ab231",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-12-09T10:06:00.000Z",
+          "type": null,
+          "titel": "Stroomstoring in Landsmeer"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/b695fcfd-e6a0-4581-ac79-2d03c8fa2f55",
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-12-15T23:00:00.000Z",
+          "type": "overig",
+          "titel": "Kadernota 2028 Recreatieschap Twiske-Waterland ter kennisname aan rad…"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/515893/verkocht-dit-is-de-nieuwe-eigenaar-van-restaurant-de-krokodil-in-krommenie",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-16T15:16:00.000Z",
+          "type": null,
+          "titel": "Verkocht! Dit is de nieuwe eigenaar van restaurant De Krokodil in Kro…"
+        }
+      ]
+    },
+    {
       "id": "n:https://www.deorkaan.nl/megabatterij-in-wijdewormer-provincie-wil-afzien-van-landschapscompensatie/",
       "kop": "Megabatterij in Wijdewormer: provincie wil afzien van landschapscompensatie",
       "meting": {
@@ -1134,6 +1041,58 @@
       ]
     },
     {
+      "id": "b:https://zaanstad.nieuws.nl/gemeente/russische-buurt-wil-poller-houden-truc-voor-247-opening-busbrug",
+      "kop": "Russische Buurt wil poller houden; truc voor 24/7 opening busbrug",
+      "meting": {
+        "stukken": 5,
+        "media": 2,
+        "mediaStukken": 5,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 4,
+        "eerste": "2026-11-19T08:00:00.000Z",
+        "laatste": "2026-12-07T09:39:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/russische-buurt-wil-poller-houden-truc-voor-247-opening-busbrug",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-19T08:00:00.000Z",
+          "type": null,
+          "titel": "Russische Buurt wil poller houden; truc voor 24/7 opening busbrug"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/poller-omlaag-winst-of-verlies/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-19T23:00:00.000Z",
+          "type": null,
+          "titel": "Poller omlaag: winst of verlies?"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/zaanstad-wacht-bezwaarprocedure-niet-af-poller-definitief-gezakt/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-29T23:00:00.000Z",
+          "type": null,
+          "titel": "Zaanstad wacht bezwaarprocedure niet af: poller definitief gezakt"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/nog-een-bezwaar-tegen-verdwijnen-poller-eerst-de-veiligheid-regelen/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-30T23:00:00.000Z",
+          "type": null,
+          "titel": "Buurtbewoonster: als poller verdwijnt moet Hogendijk echt veiliger"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/fietsersbond-vecht-weghalen-poller-czaar-peterstraat-aan",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-07T09:39:00.000Z",
+          "type": null,
+          "titel": "Fietsersbond vecht weghalen poller Czaar Peterstraat aan"
+        }
+      ]
+    },
+    {
       "id": "b:https://zaanstad.nieuws.nl/actueel/aanknopingspunten-voor-fusie-wormerland-en-purmerend",
       "kop": "'Aanknopingspunten' voor fusie Wormerland en Purmerend",
       "meting": {
@@ -1182,58 +1141,6 @@
           "datum": "2026-11-28T23:00:00.000Z",
           "type": null,
           "titel": "Bestuurlijke fusie Oostzaan; CDA tekent niet zomaar bij het kruisje"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.deorkaan.nl/coenbrug-minder-sterk-dan-verwacht-maximaal-70-km-u/",
-      "kop": "Coenbrug minder sterk dan verwacht: maximaal 70 km/u",
-      "meting": {
-        "stukken": 5,
-        "media": 2,
-        "mediaStukken": 4,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 3,
-        "eerste": "2026-11-26T23:00:00.000Z",
-        "laatste": "2026-11-30T13:00:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/coenbrug-minder-sterk-dan-verwacht-maximaal-70-km-u/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-26T23:00:00.000Z",
-          "type": null,
-          "titel": "Coenbrug minder sterk dan verwacht: maximaal 70 km/u"
-        },
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/98fa0674-7cb4-4b75-959b-08b5585e743b",
-          "bron": "ibabs-collegeberichten",
-          "datum": "2026-11-26T23:00:00.000Z",
-          "type": null,
-          "titel": "Kennisgeving wethouder De Boer: Maatregelen Coenbrug A8 Rijkswatersta…"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/coenbrug-verzwakt-smallere-rijstroken-en-langzamer-rijden",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-27T10:46:00.000Z",
-          "type": null,
-          "titel": "Coenbrug verzwakt: smallere rijstroken en langzamer rijden"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/coenbrug-verzwakt-smallere-rijstroken-en-langzamer-rijden",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-27T10:46:00.000Z",
-          "type": null,
-          "titel": "Coenbrug verzwakt: smallere rijstroken en langzamer rijden"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/mr-coenbrug-jan-broersma-lid-in-de-orde-van-oranje-nassau",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-30T13:00:00.000Z",
-          "type": null,
-          "titel": "'Mr Coenbrug' Jan Broersma Lid in de Orde van Oranje-Nassau"
         }
       ]
     },
@@ -1328,6 +1235,51 @@
       ]
     },
     {
+      "id": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-547876.html",
+      "kop": "Beleidsregel ontheffingsbevoegdheid Wet veilige jaarwisseling gemeente Zaanstad 2026",
+      "meting": {
+        "stukken": 4,
+        "media": 2,
+        "mediaStukken": 2,
+        "echo": 0,
+        "onafhankelijk": 4,
+        "dagen": 3,
+        "eerste": "2026-11-24T23:00:00.000Z",
+        "laatste": "2026-12-16T15:53:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-547876.html",
+          "bron": "bekendmakingen",
+          "datum": "2026-11-24T23:00:00.000Z",
+          "type": null,
+          "titel": "Beleidsregel ontheffingsbevoegdheid Wet veilige jaarwisseling gemeent…"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/3dfac858-9951-4156-97ab-6a250bcd6e72",
+          "bron": "ibabs-collegeberichten",
+          "datum": "2026-12-15T23:00:00.000Z",
+          "type": "overig",
+          "titel": "Jaarwisseling 2026-2027"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/openbare-orde-veiligheid-en-gezelligheid-centraal-met-oud-nieuw",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-16T14:30:00.000Z",
+          "type": null,
+          "titel": "Openbare orde, veiligheid én gezelligheid centraal met oud & nieuw"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/515905/zaanstad-neemt-extra-maatregelen-tijdens-eerste-jaarwisseling-met-vuurwerkverbod-dit-gaat-er-gebeuren",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-16T15:53:00.000Z",
+          "type": null,
+          "titel": "Zaanstad neemt extra maatregelen tijdens eerste jaarwisseling met vuu…"
+        }
+      ]
+    },
+    {
       "id": "n:https://www.deorkaan.nl/gewapende-beroving-bij-verkoopafspraak-in-krommenie/",
       "kop": "Gewapende beroving bij verkoopafspraak in Krommenie",
       "meting": {
@@ -1373,85 +1325,47 @@
       ]
     },
     {
-      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/a6b5defe-1075-4427-a368-4d6a1ecb0b39",
-      "kop": "Aanbieding provinciaal verslag asielopvang NH - tweede cyclus spreidingswet",
+      "id": "n:https://www.deorkaan.nl/coenbrug-minder-sterk-dan-verwacht-maximaal-70-km-u/",
+      "kop": "Coenbrug minder sterk dan verwacht: maximaal 70 km/u",
       "meting": {
         "stukken": 4,
         "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 4,
-        "dagen": 3,
-        "eerste": "2026-11-30T23:00:00.000Z",
-        "laatste": "2026-12-03T14:30:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/a6b5defe-1075-4427-a368-4d6a1ecb0b39",
-          "bron": "ibabs-ingekomen-stukken",
-          "datum": "2026-11-30T23:00:00.000Z",
-          "type": null,
-          "titel": "Aanbieding provinciaal verslag asielopvang NH - tweede cyclus spreidi…"
-        },
-        {
-          "k": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Noord_Hollandse_gemeenten_bieden_samen_95_procent_van_gevraagde_opvangplekken_voor_de_spreidingswet_aan",
-          "bron": "nh-actueel",
-          "datum": "2026-12-01T09:46:33.000Z",
-          "type": null,
-          "titel": "Noord-Hollandse gemeenten bieden samen 95 procent van gevraagde opvan…"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/514208/noord-holland-komt-plekken-tekort-voor-opvang-asielzoekers",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-01T14:35:00.000Z",
-          "type": null,
-          "titel": "Noord-Holland komt plekken tekort voor opvang asielzoekers"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/actueel/nog-vijf-procent-opvangplekken-asielzoekers-te-gaan-in-nh",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-03T14:30:00.000Z",
-          "type": null,
-          "titel": "Nog vijf procent opvangplekken asielzoekers te gaan in NH"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.deorkaan.nl/maandag-voor-het-eerst-door-de-ge-frankentunnel/",
-      "kop": "Maandag voor het eerst door de Gé Frankentunnel",
-      "meting": {
-        "stukken": 3,
-        "media": 2,
-        "mediaStukken": 2,
+        "mediaStukken": 3,
         "echo": 0,
         "onafhankelijk": 3,
-        "dagen": 3,
-        "eerste": "2026-12-12T23:00:00.000Z",
-        "laatste": "2026-12-16T10:30:00.000Z"
+        "dagen": 2,
+        "eerste": "2026-11-26T23:00:00.000Z",
+        "laatste": "2026-11-27T10:46:00.000Z"
       },
       "routes": [],
       "leden": [
         {
-          "k": "n:https://www.deorkaan.nl/maandag-voor-het-eerst-door-de-ge-frankentunnel/",
+          "k": "n:https://www.deorkaan.nl/coenbrug-minder-sterk-dan-verwacht-maximaal-70-km-u/",
           "bron": "DeOrkaan",
-          "datum": "2026-12-12T23:00:00.000Z",
+          "datum": "2026-11-26T23:00:00.000Z",
           "type": null,
-          "titel": "Maandag voor het eerst door de Gé Frankentunnel"
+          "titel": "Coenbrug minder sterk dan verwacht: maximaal 70 km/u"
         },
         {
-          "k": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Ge_Frankentunnel_in_Zaandam_geopend_betere_doorstroom_op_de_Thorbeckeweg_N516",
-          "bron": "nh-actueel",
-          "datum": "2026-12-15T15:18:43.000Z",
-          "type": "uitkomst",
-          "titel": "Gé Frankentunnel in Zaandam geopend: betere doorstroom op de Thorbeck…"
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/98fa0674-7cb4-4b75-959b-08b5585e743b",
+          "bron": "ibabs-collegeberichten",
+          "datum": "2026-11-26T23:00:00.000Z",
+          "type": null,
+          "titel": "Kennisgeving wethouder De Boer: Maatregelen Coenbrug A8 Rijkswatersta…"
         },
         {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/verkeer-snel-ingespeeld-op-afsluiting-kruising-en-opening-tunnel",
+          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/coenbrug-verzwakt-smallere-rijstroken-en-langzamer-rijden",
           "bron": "zaanstad-nieuws",
-          "datum": "2026-12-16T10:30:00.000Z",
+          "datum": "2026-11-27T10:46:00.000Z",
           "type": null,
-          "titel": "Verkeer snel ingespeeld op afsluiting kruising en opening tunnel"
+          "titel": "Coenbrug verzwakt: smallere rijstroken en langzamer rijden"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/coenbrug-verzwakt-smallere-rijstroken-en-langzamer-rijden",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-27T10:46:00.000Z",
+          "type": null,
+          "titel": "Coenbrug verzwakt: smallere rijstroken en langzamer rijden"
         }
       ]
     },
@@ -1680,6 +1594,44 @@
           "datum": "2026-12-04T13:36:00.000Z",
           "type": null,
           "titel": "Eisen tegen drie betrokkenen bij moord in Zaandam bekend"
+        }
+      ]
+    },
+    {
+      "id": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/38_rijksmonumenten_ontvangen_subsidie_voor_restauratie",
+      "kop": "38 rijksmonumenten ontvangen subsidie voor restauratie",
+      "meting": {
+        "stukken": 3,
+        "media": 2,
+        "mediaStukken": 2,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 1,
+        "eerste": "2026-12-14T09:58:20.000Z",
+        "laatste": "2026-12-14T23:00:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/38_rijksmonumenten_ontvangen_subsidie_voor_restauratie",
+          "bron": "nh-actueel",
+          "datum": "2026-12-14T09:58:20.000Z",
+          "type": "overig",
+          "titel": "38 rijksmonumenten ontvangen subsidie voor restauratie"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/geld-voor-restauratie-drie-kerken-en-raadhuis-zaandijk",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-14T11:00:00.000Z",
+          "type": null,
+          "titel": "Geld voor restauratie drie kerken en Raadhuis Zaandijk"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/half-miljoen-euro-voor-restauratie-voormalig-raadhuis-zaandijk/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-14T23:00:00.000Z",
+          "type": null,
+          "titel": "Half miljoen euro voor restauratie voormalig raadhuis Zaandijk"
         }
       ]
     }
