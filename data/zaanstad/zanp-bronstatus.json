@@ -1,9 +1,9 @@
 {
-  "gegenereerdOp": "2026-12-17T05:41:57.638Z",
+  "gegenereerdOp": "2026-12-17T12:52:53.782Z",
   "samenvatting": {
     "totaal": 20,
-    "gezond": 13,
-    "letOp": 6,
+    "gezond": 15,
+    "letOp": 4,
     "stuk": 1,
     "onbekend": 0
   },
@@ -76,15 +76,15 @@
       "status": "gezond",
       "sinds": "2026-12-01T07:15:30.110Z",
       "reden": null,
-      "laatsteScrape": "2026-12-17T05:41:57.638Z",
-      "laatsteSucces": "2026-12-17T05:41:57.638Z",
+      "laatsteScrape": "2026-12-17T12:52:53.782Z",
+      "laatsteSucces": "2026-12-17T12:52:53.782Z",
       "gevonden": 15,
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
       "laatsteBericht": {
-        "kop": "Miljoen euro voor coaching agrariërs",
-        "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Miljoen_euro_voor_coaching_agrariers",
-        "tijd": "2026-12-16T13:34:21.000Z"
+        "kop": "Definitieve geluidproductieplafonds provinciale wegen Noord-Holland vastgesteld",
+        "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Definitieve_geluidproductieplafonds_provinciale_wegen_Noord_Holland_vastgesteld",
+        "tijd": "2026-12-17T11:45:25.000Z"
       },
       "kan": null
     },
@@ -97,15 +97,15 @@
       "status": "gezond",
       "sinds": "2026-12-15T12:37:33.373Z",
       "reden": null,
-      "laatsteScrape": "2026-12-17T05:41:57.638Z",
-      "laatsteSucces": "2026-12-17T05:41:57.638Z",
-      "gevonden": 15,
+      "laatsteScrape": "2026-12-17T12:52:53.782Z",
+      "laatsteSucces": "2026-12-17T12:52:53.782Z",
+      "gevonden": 3,
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
       "laatsteBericht": {
-        "kop": "Miljoen euro voor coaching agrariërs",
-        "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Miljoen_euro_voor_coaching_agrariers",
-        "tijd": "2026-12-16T13:34:21.000Z"
+        "kop": "38 rijksmonumenten ontvangen subsidie voor restauratie",
+        "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/38_rijksmonumenten_ontvangen_subsidie_voor_restauratie",
+        "tijd": "2026-12-13T23:00:00.000Z"
       },
       "kan": null
     },
@@ -288,15 +288,15 @@
       "status": "gezond",
       "sinds": "2026-12-01T07:15:30.110Z",
       "reden": null,
-      "laatsteScrape": "2026-12-17T05:41:57.638Z",
-      "laatsteSucces": "2026-12-17T05:41:57.638Z",
+      "laatsteScrape": "2026-12-17T12:52:53.782Z",
+      "laatsteSucces": "2026-12-17T12:52:53.782Z",
       "gevonden": 12,
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
       "laatsteBericht": {
-        "kop": "Opnieuw botsing op Kolkweg in Oostzaan",
-        "url": "https://www.deorkaan.nl/opnieuw-botsing-op-kolkweg-in-oostzaan/",
-        "tijd": "2026-12-15T23:00:00.000Z"
+        "kop": "Zaanse Olifantenpaadjes XXXV: Prins Clausbrug, Wormer (ook een korte)",
+        "url": "https://www.deorkaan.nl/zaanse-olifantenpaadjes-xxxv-prins-clausbrug-wormer-ook-een-korte/",
+        "tijd": "2026-12-16T23:00:00.000Z"
       },
       "kan": null
     },
@@ -306,30 +306,20 @@
       "type": "gemini-recept",
       "soort": "nieuws",
       "url": "https://www.veiligheidsregiozaanstreekwaterland.nl/nieuws",
-      "status": "letop",
-      "sinds": "2026-12-17T05:41:57.638Z",
-      "reden": {
-        "categorie": "verbinding",
-        "tekst": "Er kwam geen verbinding tot stand met de site.",
-        "tijdelijk": true,
-        "nu": "fetch failed — oorzaak: AggregateError [ETIMEDOUT]",
-        "aantal": 1
-      },
-      "laatsteScrape": "2026-12-17T05:41:57.638Z",
-      "laatsteSucces": "2026-12-16T23:58:37.727Z",
-      "gevonden": 0,
-      "opeenvolgendLeeg": 1,
-      "opeenvolgendFout": 1,
+      "status": "gezond",
+      "sinds": "2026-12-17T12:52:53.782Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-17T12:52:53.782Z",
+      "laatsteSucces": "2026-12-17T12:52:53.782Z",
+      "gevonden": 10,
+      "opeenvolgendLeeg": 0,
+      "opeenvolgendFout": 0,
       "laatsteBericht": {
         "kop": "Brand en stroomstoring in Volendam: samen zorgen voor de veiligheid van bewoners",
         "url": "https://www.veiligheidsregiozaanstreekwaterland.nl/nieuws/nieuwsbericht/artikel/brand-en-stroomstoring-in-volendam-samen-zorgen-voor-de-veiligheid-van-bewoners",
         "tijd": "2026-11-02T00:00:00.000Z"
       },
-      "kan": {
-        "herstellen": true,
-        "verwijderen": false,
-        "uitleg": "De code zelf gebruikt de bron \"veiligheidsregio-nieuws\" (kern/signalering/prioriteit/instellingen.js). Haal hem eerst uit de code, anders breekt er iets af."
-      }
+      "kan": null
     },
     "rekenkamer-amsterdam-zaanstad": {
       "id": "rekenkamer-amsterdam-zaanstad",
@@ -370,14 +360,14 @@
       "status": "gezond",
       "sinds": "2026-12-01T07:15:30.110Z",
       "reden": null,
-      "laatsteScrape": "2026-12-17T05:41:57.638Z",
-      "laatsteSucces": "2026-12-17T05:41:57.638Z",
+      "laatsteScrape": "2026-12-17T12:52:53.782Z",
+      "laatsteSucces": "2026-12-17T12:52:53.782Z",
       "gevonden": 1,
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
       "meldtLijst": true,
       "gezien": 10,
-      "laatsteLijstGelezen": "2026-12-17T05:41:57.638Z",
+      "laatsteLijstGelezen": "2026-12-17T12:52:53.782Z",
       "opeenvolgendZonderLijst": 0,
       "laatsteBericht": {
         "kop": "Nachtverbinding Amstelveen en ov tijdens jaarwisseling 2026",
@@ -392,30 +382,20 @@
       "type": "moties",
       "soort": "nieuws",
       "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Details/4b5dcb7b-adc3-4253-bad3-7bfd16341021",
-      "status": "letop",
-      "sinds": "2026-12-17T05:41:57.638Z",
-      "reden": {
-        "categorie": "time-out",
-        "tekst": "De site antwoordde niet op tijd (of de verbinding werd afgebroken).",
-        "tijdelijk": true,
-        "nu": "Lijst ophalen mislukt: This operation was aborted",
-        "aantal": 1
-      },
-      "laatsteScrape": "2026-12-17T05:41:57.638Z",
+      "status": "gezond",
+      "sinds": "2026-12-17T12:52:53.782Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-17T12:52:53.782Z",
       "laatsteSucces": null,
       "gevonden": 0,
-      "opeenvolgendLeeg": 397,
-      "opeenvolgendFout": 1,
+      "opeenvolgendLeeg": 398,
+      "opeenvolgendFout": 0,
       "meldtLijst": true,
-      "gezien": 0,
-      "laatsteLijstGelezen": "2026-12-16T23:58:37.727Z",
-      "opeenvolgendZonderLijst": 1,
+      "gezien": 500,
+      "laatsteLijstGelezen": "2026-12-17T12:52:53.782Z",
+      "opeenvolgendZonderLijst": 0,
       "laatsteBericht": null,
-      "kan": {
-        "herstellen": false,
-        "verwijderen": false,
-        "uitleg": "De bron \"zaanstad-moties\" heeft een eigen scraper (type moties) en kan hier niet worden verwijderd."
-      }
+      "kan": null
     },
     "zaanstad-schriftelijke-vragen": {
       "id": "zaanstad-schriftelijke-vragen",
@@ -426,14 +406,14 @@
       "status": "gezond",
       "sinds": "2026-12-16T23:58:37.727Z",
       "reden": null,
-      "laatsteScrape": "2026-12-17T05:41:57.638Z",
+      "laatsteScrape": "2026-12-17T12:52:53.782Z",
       "laatsteSucces": "2026-12-16T06:30:28.301Z",
       "gevonden": 0,
-      "opeenvolgendLeeg": 3,
+      "opeenvolgendLeeg": 4,
       "opeenvolgendFout": 0,
       "meldtLijst": true,
       "gezien": 300,
-      "laatsteLijstGelezen": "2026-12-17T05:41:57.638Z",
+      "laatsteLijstGelezen": "2026-12-17T12:52:53.782Z",
       "opeenvolgendZonderLijst": 0,
       "laatsteBericht": {
         "kop": "Schriftelijke vragen: Artikel 51 vragen CDA - DZ kaartverkoop en veiligheid tijdens ADE op het Hembrugterrein",
@@ -451,14 +431,14 @@
       "status": "gezond",
       "sinds": "2026-12-16T23:58:37.727Z",
       "reden": null,
-      "laatsteScrape": "2026-12-17T05:41:57.638Z",
+      "laatsteScrape": "2026-12-17T12:52:53.782Z",
       "laatsteSucces": "2026-12-06T22:30:33.631Z",
       "gevonden": 0,
-      "opeenvolgendLeeg": 84,
+      "opeenvolgendLeeg": 85,
       "opeenvolgendFout": 0,
       "meldtLijst": true,
       "gezien": 87,
-      "laatsteLijstGelezen": "2026-12-17T05:41:57.638Z",
+      "laatsteLijstGelezen": "2026-12-17T12:52:53.782Z",
       "opeenvolgendZonderLijst": 0,
       "laatsteBericht": {
         "kop": "Aanwijzingsbesluit verlenging tijdelijk cameratoezicht Zuiddijk te Zaandam",
@@ -476,15 +456,15 @@
       "status": "gezond",
       "sinds": "2026-12-15T12:37:33.373Z",
       "reden": null,
-      "laatsteScrape": "2026-12-17T05:41:57.638Z",
-      "laatsteSucces": "2026-12-16T17:55:01.208Z",
-      "gevonden": 0,
-      "opeenvolgendLeeg": 2,
+      "laatsteScrape": "2026-12-17T12:52:53.782Z",
+      "laatsteSucces": "2026-12-17T12:52:53.782Z",
+      "gevonden": 1,
+      "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
       "laatsteBericht": {
-        "kop": "Stroomstoring in Oostzaan",
-        "url": "https://www.stroomstoringkaart.nl/storing/2026/oostzaan-2026-12-16-7ca80e",
-        "tijd": "2026-12-16T15:48:00.000Z"
+        "kop": "Stroomstoring in Spijkerboor en Starnmeer",
+        "url": "https://www.stroomstoringkaart.nl/storing/2026/spijkerboor-2026-12-17-14ac48",
+        "tijd": "2026-12-17T11:49:00.000Z"
       },
       "kan": null
     },
