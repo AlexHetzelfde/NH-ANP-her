@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-17T18:22:04.878Z",
+  "gegenereerdOp": "2026-12-17T22:45:24.533Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -433,6 +433,117 @@
   ],
   "berichten": [
     {
+      "id": "407862d3c6-v1",
+      "groepId": "407862d3c6",
+      "versie": 1,
+      "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/38e32761-8c3f-4314-96b7-49cb805629a7",
+      "kop": "Gemeenteraad verworpen motie Grondstoffenplan over hogere beloning recycle-keuze",
+      "tekst": null,
+      "rubriek": "GEM",
+      "tagBron": "bron",
+      "herkomst": "officieel",
+      "prio": 3,
+      "tijd": "2026-12-17T22:45:25.864Z",
+      "heeftTijd": true,
+      "woorden": 126,
+      "afgekapt": false,
+      "bronId": "zaanstad-moties",
+      "bronNaam": "Gemeente Zaanstad: moties en stemmingen (iBabs)",
+      "ai": true,
+      "controle": "cijfers-ok",
+      "eerstGezienOp": "2026-12-17T22:45:24.533Z",
+      "gecontroleerdOp": "2026-12-17T22:45:24.533Z",
+      "bronTitel": "Motie verworpen: Grondstoffenplan – Hogere beloning recycle-keuze",
+      "bronLengte": 798,
+      "stemming": {
+        "uitslag": "verworpen",
+        "voorPct": 26,
+        "tegenPct": 74,
+        "fractiesVoor": [
+          "Partij voor de Dieren (1)",
+          "PRO (6)",
+          "ROSA (2)",
+          "SP (1)"
+        ],
+        "fractiesTegen": [
+          "CDA  (1)",
+          "D66 (2)",
+          "Democratisch Zaanstad (2)",
+          "DENK (2)",
+          "Forum voor Democratie (3)",
+          "Lokaal Zaans (8)",
+          "POV (4)",
+          "PVV (3)",
+          "VVD (3)"
+        ],
+        "indiener": "Schuttevaer, Mariska",
+        "fracties": [
+          "ROSA",
+          "SP",
+          "PvdD",
+          "PRO"
+        ],
+        "medeondertekenaars": [
+          "Groot, Anna de",
+          "Pieterson, Marijn",
+          "Marlen, David van"
+        ],
+        "vergaderdatum": "2026-12-17",
+        "vergadering": "Raadsvergadering 2026",
+        "agendapunt": "6.2. Grondstoffenplan 2027-2032",
+        "type": "Motie",
+        "code": "26M115"
+      },
+      "strekking": {
+        "tekst": "Verzoekt het college van burgemeester en wethouders: • Om bij de uitwerking van de recyclekeuze tevens een scenario uit te laten werken waarbij een hogere korting wordt toegepast, die jaarlijks naar rato met de afvalstoffenheffing meestijgt. Namens: ROSA - Mariska Schuttevaer SP - Anna de Groot PvdD - Marijn Pieterson PRO - David van Marlen",
+        "aanleiding": "Constaterende dat: • De afvalstoffenheffing in Zaanstad in 2026 € 362,95 per jaar, per huishouden bedroeg.",
+        "bron": "dictum"
+      },
+      "persType": {
+        "soort": "uitkomst",
+        "zin": "Motie verworpen: Grondstoffenplan – Hogere beloning recycle-keuze"
+      }
+    },
+    {
+      "id": "fa077df3e4-v2",
+      "groepId": "fa077df3e4",
+      "versie": 2,
+      "url": "https://www.deorkaan.nl/spreidingswet-zaanstreek-hoeft-geen-extra-asielopvangplaatsen-te-regelen/",
+      "kop": "Spreidingswet: geen extra Zaanse opvangplaatsen",
+      "tekst": null,
+      "rubriek": "GEM",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-17T22:45:24.533Z",
+      "heeftTijd": true,
+      "woorden": 686,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-12-17T22:45:24.533Z",
+      "gecontroleerdOp": "2026-12-17T22:45:24.533Z",
+      "bronTitel": "Spreidingswet: geen extra Zaanse opvangplaatsen",
+      "bronLengte": 4757,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": true,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true
+    },
+    {
       "id": "41226e9c74-v2",
       "groepId": "41226e9c74",
       "versie": 2,
@@ -452,7 +563,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-17T18:22:04.878Z",
-      "gecontroleerdOp": "2026-12-17T18:22:04.878Z",
+      "gecontroleerdOp": "2026-12-17T22:45:24.533Z",
       "bronTitel": "Bomen over boom: een kerstboom met een verleden (en een toekomst)",
       "bronLengte": 4027,
       "checklist": {
@@ -469,67 +580,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
-    },
-    {
-      "id": "0b6f548469-v1",
-      "groepId": "0b6f548469",
-      "versie": 1,
-      "url": "https://www.stroomstoringkaart.nl/storing/2026/zuidoostbeemster-2026-12-17-655d12",
-      "kop": "Stroomstoring in Zuidoostbeemster",
-      "tekst": null,
-      "rubriek": "112",
-      "tagBron": "bron",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-12-17T17:07:00.000Z",
-      "heeftTijd": true,
-      "woorden": 44,
-      "afgekapt": false,
-      "bronId": "stroomstoringkaart",
-      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
-      "ai": false,
-      "controle": "geen-ai",
-      "eerstGezienOp": "2026-12-17T18:22:04.878Z",
-      "gecontroleerdOp": "2026-12-17T18:22:04.878Z",
-      "bronTitel": "Stroomstoring in Zuidoostbeemster",
-      "bronLengte": 321,
-      "huishoudens": 25,
-      "ernst": {
-        "huishoudens": 25,
-        "piek": 300,
-        "percentage": 8
-      }
-    },
-    {
-      "id": "97479e22ee-v1",
-      "groepId": "97479e22ee",
-      "versie": 1,
-      "url": "https://www.stroomstoringkaart.nl/storing/2026/purmerend-2026-12-17-b01fa5",
-      "kop": "Stroomstoring in Purmerend",
-      "tekst": null,
-      "rubriek": "112",
-      "tagBron": "bron",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-12-17T15:41:00.000Z",
-      "heeftTijd": true,
-      "woorden": 51,
-      "afgekapt": false,
-      "bronId": "stroomstoringkaart",
-      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
-      "ai": false,
-      "controle": "geen-ai",
-      "eerstGezienOp": "2026-12-17T18:22:04.878Z",
-      "gecontroleerdOp": "2026-12-17T18:22:04.878Z",
-      "bronTitel": "Stroomstoring in Purmerend",
-      "bronLengte": 369,
-      "huishoudens": 50,
-      "ernst": {
-        "huishoudens": 50,
-        "piek": 300,
-        "percentage": 17
-      }
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "48a69f6cf2-v1",
@@ -570,7 +622,8 @@
       "persType": {
         "soort": "uitkomst",
         "zin": "De rechtbank komt in deze uitspraak tot het oordeel dat het beroep gegrond is."
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "407c28d5a1-v1",
@@ -592,7 +645,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2026-12-17T12:52:53.782Z",
-      "gecontroleerdOp": "2026-12-17T18:22:04.878Z",
+      "gecontroleerdOp": "2026-12-17T22:45:24.533Z",
       "bronTitel": "Definitieve geluidproductieplafonds provinciale wegen Noord-Holland vastgesteld",
       "bronLengte": 2872,
       "checklist": {
@@ -653,7 +706,47 @@
       "persType": {
         "soort": "gepland",
         "zin": "In dit onderzoek willen we nagaan hoe de gemeente leert over het omgaan met signalen bij het aardgasvrij maken van bestaande woningen."
-      }
+      },
+      "tagVersie": 2
+    },
+    {
+      "id": "07194473a5-v1",
+      "groepId": "07194473a5",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/celstraf-vrouw-die-partner-zaandam-neerstak-en-met-hete-olie-overgoot/",
+      "kop": "Celstraf vrouw die partner Zaandam neerstak en met hete olie overgoot",
+      "tekst": null,
+      "rubriek": "REC",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-16T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 737,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2026-12-17T22:45:24.533Z",
+      "gecontroleerdOp": "2026-12-17T22:45:24.533Z",
+      "bronTitel": "Celstraf vrouw die partner Zaandam neerstak en met hete olie overgoot",
+      "bronLengte": 4651,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": true,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": 25000,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true
     },
     {
       "id": "ad4c57b1a7-v1",
@@ -695,6 +788,7 @@
         "soort": "uitkomst",
         "zin": "Er is echter meer tijd nodig om de aanbesteding voor fase 1 te kunnen starten en daarmee de volgende projectfase in te kunnen gaan."
       },
+      "tagVersie": 2,
       "alertKandidaat": {
         "niveau": "oranje",
         "categorie": "bestuur",
@@ -742,7 +836,8 @@
       "persType": {
         "soort": "uitkomst",
         "zin": "Het college heeft gebruik gemaakt van de gelegenheid om een zienswijze in te dienen op het Ontwerp Natuurplan dat door het Rijk ter inzage is gelegd."
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "bf4b2f916d-v1",
@@ -783,7 +878,8 @@
       "persType": {
         "soort": "uitkomst",
         "zin": "Het DB heeft op 16 december 2026 besloten middels een transitiefase vorm te geven aan deze ontwikkeling."
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "66fcce716f-v1",
@@ -805,7 +901,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-17T18:22:04.878Z",
-      "gecontroleerdOp": "2026-12-17T18:22:04.878Z",
+      "gecontroleerdOp": "2026-12-17T22:45:24.533Z",
       "bronTitel": "Rechter geeft Let’s Taste gelijk: Zaanse vergunningplicht ter discussie",
       "bronLengte": 4467,
       "checklist": {
@@ -822,7 +918,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "3f624406b6-v1",
@@ -844,7 +941,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-17T18:22:04.878Z",
-      "gecontroleerdOp": "2026-12-17T18:22:04.878Z",
+      "gecontroleerdOp": "2026-12-17T22:45:24.533Z",
       "bronTitel": "Bromfietsster zwaargewond door roodrijder in Westzaan: automobiliste krijgt taakstraf",
       "bronLengte": 2259,
       "checklist": {
@@ -861,7 +958,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "fa077df3e4-v1",
@@ -900,7 +998,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "638e904e3c-v1",
@@ -922,7 +1021,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-17T18:22:04.878Z",
-      "gecontroleerdOp": "2026-12-17T18:22:04.878Z",
+      "gecontroleerdOp": "2026-12-17T22:45:24.533Z",
       "bronTitel": "Vertraging en tekort van € 33 miljoen dreigen voor project Guisweg",
       "bronLengte": 2669,
       "checklist": {
@@ -939,7 +1038,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "2218c59387-v1",
@@ -961,7 +1061,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-17T18:22:04.878Z",
-      "gecontroleerdOp": "2026-12-17T18:22:04.878Z",
+      "gecontroleerdOp": "2026-12-17T22:45:24.533Z",
       "bronTitel": "Streekdichter Frans Reichardt: Woorden voor gemis 🎥",
       "bronLengte": 1323,
       "checklist": {
@@ -978,7 +1078,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "fa462db14d-v1",
@@ -1019,7 +1120,8 @@
       "persType": {
         "soort": "uitkomst",
         "zin": "Met deze brief informeer ik u dat ik heb besloten het onderzoek Wonen niet te zullen starten."
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "bd21b3f2f3-v1",
@@ -1060,7 +1162,8 @@
       "persType": {
         "soort": "overig"
       },
-      "kopSpelling": "terugval"
+      "kopSpelling": "terugval",
+      "tagVersie": 2
     },
     {
       "id": "475629263b-v1",
@@ -1100,7 +1203,8 @@
       "checklistBron": "ai",
       "persType": {
         "soort": "overig"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "da1748377e-v1",
@@ -1140,7 +1244,8 @@
       "checklistBron": "ai",
       "persType": {
         "soort": "overig"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "9c892a88e0-v1",
@@ -1180,7 +1285,8 @@
       "checklistBron": "ai",
       "persType": {
         "soort": "overig"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "464907402f-v1",
@@ -1220,7 +1326,8 @@
       "checklistBron": "ai",
       "persType": {
         "soort": "overig"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "901c89f5df-v1",
@@ -1260,7 +1367,8 @@
       "checklistBron": "ai",
       "persType": {
         "soort": "overig"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "2f1e229fcd-v1",
@@ -1301,6 +1409,7 @@
       "persType": {
         "soort": "overig"
       },
+      "tagVersie": 2,
       "alertKandidaat": {
         "niveau": "oranje",
         "categorie": "bestuur",
@@ -1348,7 +1457,8 @@
       "persType": {
         "soort": "gepland",
         "zin": "Uitnodiging Informatiebijeenkomst"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "ae31912cb8-v1",
@@ -1388,7 +1498,8 @@
       "checklistBron": "ai",
       "persType": {
         "soort": "overig"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "3092a76be7-v1",
@@ -1410,7 +1521,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-17T12:52:53.782Z",
-      "gecontroleerdOp": "2026-12-17T18:22:04.878Z",
+      "gecontroleerdOp": "2026-12-17T22:45:24.533Z",
       "bronTitel": "Zaanse Olifantenpaadjes XXXV: Prins Clausbrug, Wormer (ook een korte)",
       "bronLengte": 1490,
       "checklist": {
@@ -1450,7 +1561,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-17T12:52:53.782Z",
-      "gecontroleerdOp": "2026-12-17T18:22:04.878Z",
+      "gecontroleerdOp": "2026-12-17T22:45:24.533Z",
       "bronTitel": "De Orkaan in 2 minuten: 17 december 🎧",
       "bronLengte": 328,
       "checklist": {
@@ -1490,7 +1601,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-17T12:52:53.782Z",
-      "gecontroleerdOp": "2026-12-17T18:22:04.878Z",
+      "gecontroleerdOp": "2026-12-17T22:45:24.533Z",
       "bronTitel": "Zaantheater wordt ZAANtheater (en kreeg brasserie)",
       "bronLengte": 1524,
       "checklist": {
@@ -1530,7 +1641,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-17T12:52:53.782Z",
-      "gecontroleerdOp": "2026-12-17T18:22:04.878Z",
+      "gecontroleerdOp": "2026-12-17T22:45:24.533Z",
       "bronTitel": "De 38e Zaanse fakkeloptocht tegen discriminatie",
       "bronLengte": 2078,
       "checklist": {
@@ -1584,7 +1695,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-17T12:52:53.782Z",
-      "gecontroleerdOp": "2026-12-17T18:22:04.878Z",
+      "gecontroleerdOp": "2026-12-17T22:45:24.533Z",
       "bronTitel": "Waarheen: kerstconcerten, -stallen, -voorstellingen en nog veel meer kerst 🎅🔔",
       "bronLengte": 5993,
       "checklist": {
@@ -1781,7 +1892,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2026-12-17T12:52:53.782Z",
-      "gecontroleerdOp": "2026-12-17T18:22:04.878Z",
+      "gecontroleerdOp": "2026-12-17T22:45:24.533Z",
       "bronTitel": "Procesupdate Programma Natuurherstel en stikstofvermindering",
       "bronLengte": 3492,
       "checklist": {
@@ -2099,7 +2210,8 @@
       "persType": {
         "soort": "uitkomst",
         "zin": "Vandaag publiceerden we het onderzoek Bestuurlijk stelsel."
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "d46f0735d6-v1",
@@ -2139,7 +2251,8 @@
       "checklistBron": "ai",
       "persType": {
         "soort": "overig"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "81560a4289-v1",
@@ -2179,7 +2292,8 @@
       "checklistBron": "ai",
       "persType": {
         "soort": "overig"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "0f6b98da1b-v1",
@@ -2219,7 +2333,8 @@
       "checklistBron": "ai",
       "persType": {
         "soort": "overig"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "2b6c652cf7-v1",
@@ -2278,7 +2393,8 @@
           "zekerheid": "letterlijk"
         }
       ],
-      "agendapuntenBron": "ai"
+      "agendapuntenBron": "ai",
+      "tagVersie": 2
     },
     {
       "id": "50770bc02b-v1",
@@ -2319,7 +2435,8 @@
       "persType": {
         "soort": "uitkomst",
         "zin": "Het Algemeen Bestuur van Veiligheidsregio Zaanstreek-Waterland heeft 9 december 2026 de Kaderbrief 2028 vastgesteld."
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "4348602e22-v1",
@@ -2365,7 +2482,8 @@
       "checklistBron": "ai",
       "persType": {
         "soort": "overig"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "9da8964ab9-v1",
@@ -2405,7 +2523,8 @@
       "checklistBron": "ai",
       "persType": {
         "soort": "overig"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "1240144e73-v1",
@@ -3206,7 +3325,14 @@
       "persType": {
         "soort": "overig"
       },
-      "tagVersie": 2
+      "tagVersie": 2,
+      "alertKandidaat": {
+        "niveau": "oranje",
+        "categorie": "bestuur",
+        "reden": "besluit met groot gevolg (officiële bron)",
+        "aangemaaktOp": "2026-12-17T22:45:24.533Z",
+        "tot": "2026-12-18T22:45:24.533Z"
+      }
     },
     {
       "id": "16df724a2b-v1",
