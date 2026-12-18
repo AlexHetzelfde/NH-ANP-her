@@ -1,21 +1,128 @@
 {
-  "gegenereerdOp": "2026-12-18T02:11:18.023Z",
+  "gegenereerdOp": "2026-12-18T09:27:14.869Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 1195,
-    "verhalen": 891,
+    "stukken": 1205,
+    "verhalen": 900,
     "metMeerStukken": 135,
     "bijgesneden": 3,
     "teGroot": 0,
-    "aiGevraagd": 0,
-    "aiBanden": 0,
-    "metRoute": 3,
+    "aiGevraagd": 13,
+    "aiBanden": 1,
+    "metRoute": 5,
     "nieuwRood": 0,
     "zonderDoel": 0,
     "routeRood": 7
   },
   "verhalen": [
+    {
+      "id": "b:https://zaanstad.nieuws.nl/actueel/verlengde-stellingweg-dicht-in-het-weekend-fietstunnel-open",
+      "kop": "Verlengde Stellingweg dicht in het weekend; fietstunnel open",
+      "meting": {
+        "stukken": 12,
+        "media": 3,
+        "mediaStukken": 12,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 11,
+        "eerste": "2026-11-23T14:00:00.000Z",
+        "laatste": "2026-12-17T23:00:00.000Z"
+      },
+      "routes": [
+        {
+          "route": "vervolg",
+          "reden": "Vervolg: verhaal van 24 dagen met stukken op 11 dagen en een nieuw stuk",
+          "doel": null
+        }
+      ],
+      "leden": [
+        {
+          "k": "b:https://zaanstad.nieuws.nl/actueel/verlengde-stellingweg-dicht-in-het-weekend-fietstunnel-open",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-23T14:00:00.000Z",
+          "type": null,
+          "titel": "Verlengde Stellingweg dicht in het weekend; fietstunnel open"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/verlengde-stellingweg-komend-weekend-dicht/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-25T23:00:00.000Z",
+          "type": null,
+          "titel": "Verlengde Stellingweg komend weekend dicht 🎥"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/513721/langdurige-werkzaamheden-kruispunt-wibautstraat-en-thorbeckeweg-in-zaandam-vier-maanden-afgesloten",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-11-26T10:03:00.000Z",
+          "type": null,
+          "titel": "Langdurige werkzaamheden: Kruispunt Wibautstraat en Thorbeckeweg in Z…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/fietsen-door-nieuwe-skoon-tunnel-kan-nu-al-verlengde-stellingweg-dit-weekend-dicht/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-26T23:00:00.000Z",
+          "type": null,
+          "titel": "Fietsen door nieuwe Skoon-tunnel! (Verlengde Stellingweg dit weekend…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/diamonds-are-not-forever-bye-bye-ddi-%f0%9f%8e%a5/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-29T23:00:00.000Z",
+          "type": null,
+          "titel": "Diamonds are not forever: Bye Bye DDI 🎥"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/den-uylbrug-dicht-frankentunnel-open-kruising-wibautstraat-4-maanden-afgesloten/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-01T23:00:00.000Z",
+          "type": null,
+          "titel": "Den Uylbrug dicht, Frankentunnel open, kruising Wibautstraat 4 maande…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/fietspad-langs-verlengde-stellingweg-weer-open/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-06T23:00:00.000Z",
+          "type": null,
+          "titel": "Fietspad langs Verlengde Stellingweg weer open"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/dit-weekend-den-uylbrug-dicht-frankentunnel-open/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-09T23:00:00.000Z",
+          "type": null,
+          "titel": "Dit weekend Den Uylbrug dicht, Frankentunnel open"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/afscheid-van-de-ddi-wachten-op-de-tunnel-%f0%9f%8e%a5/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-10T23:00:00.000Z",
+          "type": null,
+          "titel": "Afscheid van de DDI, wachten op de tunnel… 🎥"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/afsluiting-den-uylbrug-en-kruispunt-wibautstraat-%f0%9f%8e%a5-%f0%9f%93%b8/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-11T23:00:00.000Z",
+          "type": null,
+          "titel": "Afsluiting Den Uylbrug en kruispunt Wibautstraat 🎥 / 📸"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/sluiproute-zuiddijk-snel-ontdekt-door-automobilisten/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-14T00:49:29.931Z",
+          "type": null,
+          "titel": "Sluiproute Zuiddijk snel ontdekt door automobilisten – update"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/borden-paaltjes-en-waarschuwingen-moet-sluipverkeer-zuiddijk-tegengaan/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-17T23:00:00.000Z",
+          "type": null,
+          "titel": "Borden, paaltjes en waarschuwingen tegen sluipverkeer Zuiddijk"
+        }
+      ]
+    },
     {
       "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/a6b5defe-1075-4427-a368-4d6a1ecb0b39",
       "kop": "Aanbieding provinciaal verslag asielopvang NH - tweede cyclus spreidingswet",
@@ -136,6 +243,57 @@
           "datum": "2026-12-17T18:22:04.878Z",
           "type": null,
           "titel": "Kerstifal"
+        }
+      ]
+    },
+    {
+      "id": "n:https://www.deorkaan.nl/wethouder-saskia-groenewoud-d66-stapt-per-direct-op/",
+      "kop": "Wethouder Saskia Groenewoud (D66) stapt per direct op",
+      "meting": {
+        "stukken": 4,
+        "media": 2,
+        "mediaStukken": 4,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 4,
+        "eerste": "2026-12-06T23:00:00.000Z",
+        "laatste": "2026-12-17T23:00:00.000Z"
+      },
+      "routes": [
+        {
+          "route": "vervolg",
+          "reden": "Vervolg: verhaal van 11 dagen met stukken op 4 dagen en een nieuw stuk",
+          "doel": null
+        }
+      ],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/wethouder-saskia-groenewoud-d66-stapt-per-direct-op/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-06T23:00:00.000Z",
+          "type": null,
+          "titel": "Wethouder Saskia Groenewoud (D66) stapt per direct op"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/514760/d66-wethouder-saskia-groenewoud-legt-functie-neer-in-zaanstad-vanwege-persoonlijke-omstandigheden",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-07T13:43:00.000Z",
+          "type": null,
+          "titel": "D66-wethouder Saskia Groenewoud legt functie neer in Zaanstad vanwege…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/julie-van-t-veer-en-stephanie-onclin-nemen-werk-van-opgestapte-wethouder-groenewoud-over/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-09T23:00:00.000Z",
+          "type": null,
+          "titel": "Julie van ’t Veer en Stephanie Onclin nemen werk van opgestapte wetho…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/merel-kingma-nu-ook-officieel-d66-wethouder/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-17T23:00:00.000Z",
+          "type": null,
+          "titel": "Merel Kingma nu ook officieel D66-wethouder"
         }
       ]
     },
@@ -337,100 +495,6 @@
           "datum": "2026-12-15T23:00:00.000Z",
           "type": null,
           "titel": "Rechter fluit Zaanstad terug na controle Interventieteam Zaandam-Oost…"
-        }
-      ]
-    },
-    {
-      "id": "b:https://zaanstad.nieuws.nl/actueel/verlengde-stellingweg-dicht-in-het-weekend-fietstunnel-open",
-      "kop": "Verlengde Stellingweg dicht in het weekend; fietstunnel open",
-      "meting": {
-        "stukken": 11,
-        "media": 3,
-        "mediaStukken": 11,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 10,
-        "eerste": "2026-11-23T14:00:00.000Z",
-        "laatste": "2026-12-14T00:49:29.931Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "b:https://zaanstad.nieuws.nl/actueel/verlengde-stellingweg-dicht-in-het-weekend-fietstunnel-open",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-23T14:00:00.000Z",
-          "type": null,
-          "titel": "Verlengde Stellingweg dicht in het weekend; fietstunnel open"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/verlengde-stellingweg-komend-weekend-dicht/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-25T23:00:00.000Z",
-          "type": null,
-          "titel": "Verlengde Stellingweg komend weekend dicht 🎥"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/513721/langdurige-werkzaamheden-kruispunt-wibautstraat-en-thorbeckeweg-in-zaandam-vier-maanden-afgesloten",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-11-26T10:03:00.000Z",
-          "type": null,
-          "titel": "Langdurige werkzaamheden: Kruispunt Wibautstraat en Thorbeckeweg in Z…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/fietsen-door-nieuwe-skoon-tunnel-kan-nu-al-verlengde-stellingweg-dit-weekend-dicht/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-26T23:00:00.000Z",
-          "type": null,
-          "titel": "Fietsen door nieuwe Skoon-tunnel! (Verlengde Stellingweg dit weekend…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/diamonds-are-not-forever-bye-bye-ddi-%f0%9f%8e%a5/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-29T23:00:00.000Z",
-          "type": null,
-          "titel": "Diamonds are not forever: Bye Bye DDI 🎥"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/den-uylbrug-dicht-frankentunnel-open-kruising-wibautstraat-4-maanden-afgesloten/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-01T23:00:00.000Z",
-          "type": null,
-          "titel": "Den Uylbrug dicht, Frankentunnel open, kruising Wibautstraat 4 maande…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/fietspad-langs-verlengde-stellingweg-weer-open/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-06T23:00:00.000Z",
-          "type": null,
-          "titel": "Fietspad langs Verlengde Stellingweg weer open"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/dit-weekend-den-uylbrug-dicht-frankentunnel-open/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-09T23:00:00.000Z",
-          "type": null,
-          "titel": "Dit weekend Den Uylbrug dicht, Frankentunnel open"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/afscheid-van-de-ddi-wachten-op-de-tunnel-%f0%9f%8e%a5/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-10T23:00:00.000Z",
-          "type": null,
-          "titel": "Afscheid van de DDI, wachten op de tunnel… 🎥"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/afsluiting-den-uylbrug-en-kruispunt-wibautstraat-%f0%9f%8e%a5-%f0%9f%93%b8/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-11T23:00:00.000Z",
-          "type": null,
-          "titel": "Afsluiting Den Uylbrug en kruispunt Wibautstraat 🎥 / 📸"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/sluiproute-zuiddijk-snel-ontdekt-door-automobilisten/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-14T00:49:29.931Z",
-          "type": null,
-          "titel": "Sluiproute Zuiddijk snel ontdekt door automobilisten – update"
         }
       ]
     },
@@ -1631,44 +1695,6 @@
           "datum": "2026-11-19T23:00:00.000Z",
           "type": null,
           "titel": "Zaanstad wil islamitische scholen weren én de wet veranderen"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.deorkaan.nl/wethouder-saskia-groenewoud-d66-stapt-per-direct-op/",
-      "kop": "Wethouder Saskia Groenewoud (D66) stapt per direct op",
-      "meting": {
-        "stukken": 3,
-        "media": 2,
-        "mediaStukken": 3,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 3,
-        "eerste": "2026-12-06T23:00:00.000Z",
-        "laatste": "2026-12-09T23:00:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/wethouder-saskia-groenewoud-d66-stapt-per-direct-op/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-06T23:00:00.000Z",
-          "type": null,
-          "titel": "Wethouder Saskia Groenewoud (D66) stapt per direct op"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/514760/d66-wethouder-saskia-groenewoud-legt-functie-neer-in-zaanstad-vanwege-persoonlijke-omstandigheden",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-07T13:43:00.000Z",
-          "type": null,
-          "titel": "D66-wethouder Saskia Groenewoud legt functie neer in Zaanstad vanwege…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/julie-van-t-veer-en-stephanie-onclin-nemen-werk-van-opgestapte-wethouder-groenewoud-over/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-09T23:00:00.000Z",
-          "type": null,
-          "titel": "Julie van ’t Veer en Stephanie Onclin nemen werk van opgestapte wetho…"
         }
       ]
     },
