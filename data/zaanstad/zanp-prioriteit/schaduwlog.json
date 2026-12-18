@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-18T16:12:13.051Z",
+  "gegenereerdOp": "2026-12-18T21:06:20.118Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -10,42 +10,42 @@
     "formule": "v4-22806000",
     "routes": "r1-d3346bca",
     "tekst": {
-      "werklijst": 17,
-      "lokaal": 13,
-      "opgehaald": 4,
+      "werklijst": 3,
+      "lokaal": 3,
+      "opgehaald": 0,
       "mislukt": 0,
       "uitgesteld": 0
     },
-    "bewijsNieuw": 9,
-    "vergeten": 17,
+    "bewijsNieuw": 1,
+    "vergeten": 0,
     "tekstenOpgeruimd": 0,
     "tekstDekkingPct": 100,
-    "stukken": 1123,
-    "bewijsStukken": 281,
-    "kandidaten": 186,
-    "metAnker": 186,
+    "stukken": 1126,
+    "bewijsStukken": 282,
+    "kandidaten": 172,
+    "metAnker": 172,
     "zonderAnker": 0,
     "afgelast": 0,
     "dubbel": 0,
     "tau": 0.5,
     "besluit": {
-      "boven": 1,
+      "boven": 0,
       "wacht": 0,
       "onderdrukt": 0,
       "veto": 0,
-      "nieuwRood": 1,
+      "nieuwRood": 0,
       "noodrem": false
     },
     "rood": 5,
     "verhalen": {
-      "stukken": 1214,
-      "verhalen": 907,
+      "stukken": 1218,
+      "verhalen": 910,
       "metMeerStukken": 136,
       "bijgesneden": 3,
       "teGroot": 0,
-      "aiGevraagd": 13,
+      "aiGevraagd": 16,
       "aiBanden": 0,
-      "metRoute": 8,
+      "metRoute": 9,
       "nieuwRood": 0,
       "zonderDoel": 0,
       "routeRood": 7
@@ -56,14 +56,14 @@
       "key": "a:e6273eef19",
       "soort": "agenda",
       "kop": "Sluiting van een woning aan de Parkrijklaan 101 in Assendelft voor de duur van zes maanden.",
-      "S": 0.59,
-      "Sa": 0.59,
+      "S": 0.63,
+      "Sa": 0.63,
       "Sp": 0.52,
       "route": "aanhoudend",
       "K": 0.76,
-      "Kp": 0.48,
+      "Kp": 0.47,
       "n": 5,
-      "dagen": 4,
+      "dagen": 5,
       "bronnen": 2,
       "ankers": [
         "parkrijklan",
@@ -111,12 +111,12 @@
       "key": "a:85a9cac1f9",
       "soort": "agenda",
       "kop": "Kerstavond in de Jisper Kerk",
-      "S": 0.44,
-      "Sa": 0.44,
+      "S": 0.43,
+      "Sa": 0.43,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.24,
-      "Kp": 0.24,
+      "K": 0.23,
+      "Kp": 0.23,
       "n": 15,
       "dagen": 2,
       "bronnen": 1,
@@ -284,21 +284,21 @@
         {
           "bron": "ibabs-ingekomen-stukken",
           "datum": "2026-11-18T23:00:00.000Z",
-          "c": 0.7,
+          "c": 0.69,
           "plek": "intro",
           "titel": "Besluit AB l Stichting KCR2"
         },
         {
           "bron": "ibabs-ingekomen-stukken",
           "datum": "2026-11-27T14:30:39.594Z",
-          "c": 0.7,
+          "c": 0.69,
           "plek": "intro",
           "titel": "Reactie op zienswijze fusie GGD-Z-W en VrZW"
         },
         {
           "bron": "ibabs-ingekomen-stukken",
           "datum": "2026-12-15T23:00:00.000Z",
-          "c": 0.7,
+          "c": 0.69,
           "plek": "intro",
           "titel": "Brieven l Begrotingswijziging 2027 en Kaderbrief 2028"
         }
@@ -363,8 +363,8 @@
       "Sa": 0.23,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.49,
-      "Kp": 0.49,
+      "K": 0.48,
+      "Kp": 0.48,
       "n": 1,
       "dagen": 1,
       "bronnen": 1,
@@ -382,34 +382,6 @@
           "c": 1,
           "plek": "kop",
           "titel": "De 38e Zaanse fakkeloptocht tegen discriminatie"
-        }
-      ]
-    },
-    {
-      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/12389801-53e2-4322-a2c5-3e249b0d4e10",
-      "soort": "nieuws",
-      "kop": "Kennisgeving wethouder Sahin: Herinrichting Dam en Damstraat",
-      "S": 0.23,
-      "Sa": 0.23,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.29,
-      "Kp": 0.14,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "damstrat",
-        "herinrichting",
-        "sahin"
-      ],
-      "bewijs": [
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-12-17T23:00:00.000Z",
-          "c": 0.89,
-          "plek": "kop",
-          "titel": "Herinrichting Damgebied voor onbepaalde tijd uitgesteld"
         }
       ]
     },
@@ -456,11 +428,39 @@
       ]
     },
     {
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/12389801-53e2-4322-a2c5-3e249b0d4e10",
+      "soort": "nieuws",
+      "kop": "Kennisgeving wethouder Sahin: Herinrichting Dam en Damstraat",
+      "S": 0.23,
+      "Sa": 0.23,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.29,
+      "Kp": 0.14,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "damstrat",
+        "herinrichting",
+        "sahin"
+      ],
+      "bewijs": [
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-12-17T23:00:00.000Z",
+          "c": 0.89,
+          "plek": "kop",
+          "titel": "Herinrichting Damgebied voor onbepaalde tijd uitgesteld"
+        }
+      ]
+    },
+    {
       "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/8cf79ec4-58e0-4892-b4ea-4138c44d5b1f",
       "soort": "nieuws",
       "kop": "Motie aangenomen: Vreemd Onderzoek naar de inzet en financiering van SUS-teams in het Zaanse uitgaansgebied",
-      "S": 0.23,
-      "Sa": 0.23,
+      "S": 0.22,
+      "Sa": 0.22,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.35,
@@ -561,47 +561,11 @@
       ]
     },
     {
-      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/2dc9d0a5-c84a-4aeb-9cf8-d2c5aafa1c4b",
-      "soort": "nieuws",
-      "kop": "Omgevingsvergunning Peperstraat fase 2 bouw 216 woningen met commerciële ruimten en horeca",
-      "S": 0.22,
-      "Sa": 0.22,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.67,
-      "Kp": 0.31,
-      "n": 2,
-      "dagen": 2,
-      "bronnen": 1,
-      "ankers": [
-        "peperstrat",
-        "commerciel",
-        "horeca",
-        "geheimhouding"
-      ],
-      "bewijs": [
-        {
-          "bron": "ibabs-collegeberichten",
-          "datum": "2026-12-09T23:00:00.000Z",
-          "c": 0.66,
-          "plek": "intro",
-          "titel": "Start procedure afwijken bestemmingsplan Rustenburg 49 Zaandam"
-        },
-        {
-          "bron": "ibabs-collegeberichten",
-          "datum": "2026-12-03T23:00:00.000Z",
-          "c": 0.6,
-          "plek": "intro",
-          "titel": "Overzicht moties en toezeggingen wethouder van der Laan afgedaan"
-        }
-      ]
-    },
-    {
       "key": "a:4a549daec2",
       "soort": "agenda",
       "kop": "Kerstreces",
-      "S": 0.22,
-      "Sa": 0.22,
+      "S": 0.21,
+      "Sa": 0.21,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.15,
@@ -799,8 +763,8 @@
       "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/38e32761-8c3f-4314-96b7-49cb805629a7",
       "soort": "nieuws",
       "kop": "Motie verworpen: Grondstoffenplan – Hogere beloning recycle-keuze",
-      "S": 0.19,
-      "Sa": 0.19,
+      "S": 0.18,
+      "Sa": 0.18,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.31,
@@ -948,8 +912,8 @@
       "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/699f9d87-f846-448d-a1ed-130232b32cfb",
       "soort": "nieuws",
       "kop": "Motie verworpen: Een eerlijke afvalstoffenheffing",
-      "S": 0.16,
-      "Sa": 0.16,
+      "S": 0.15,
+      "Sa": 0.15,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.16,
@@ -1022,7 +986,7 @@
       "Sa": 0.15,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.27,
+      "K": 0.26,
       "Kp": 0.12,
       "n": 1,
       "dagen": 1,
@@ -1163,7 +1127,7 @@
       "Sa": 0.13,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.68,
+      "K": 0.67,
       "Kp": 0.41,
       "n": 1,
       "dagen": 1,
@@ -1433,7 +1397,7 @@
       "Sa": 0.11,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.26,
+      "K": 0.25,
       "Kp": 0.22,
       "n": 1,
       "dagen": 1,
@@ -1486,8 +1450,8 @@
       "key": "a:46fc613378",
       "soort": "agenda",
       "kop": "Harmonie NUEVO Kerstconcert",
-      "S": 0.1,
-      "Sa": 0.1,
+      "S": 0.09,
+      "Sa": 0.09,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
@@ -1506,6 +1470,34 @@
           "c": 0.3,
           "plek": "tekst",
           "titel": "Waarheen: Adventivent, Winter Kerstcircus, bandjes in De Groote Weiver 🎙"
+        }
+      ]
+    },
+    {
+      "key": "a:418afbce63",
+      "soort": "agenda",
+      "kop": "Legesverordening Zaanstad 2026",
+      "S": 0.09,
+      "Sa": 0.09,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.9,
+      "Kp": 0.56,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "legesverordening",
+        "cvdr727831",
+        "pasportwet"
+      ],
+      "bewijs": [
+        {
+          "bron": "bekendmakingen",
+          "datum": "2026-11-24T23:00:00.000Z",
+          "c": 1,
+          "plek": "kop",
+          "titel": "Legesverordening Zaanstad 2026"
         }
       ]
     }
@@ -4184,7 +4176,7 @@
     "2026-12-18": {
       "a:e6273eef19": {
         "kop": "Sluiting van een woning aan de Parkrijklaan 101 in Assendelft voor de duur van zes maanden.",
-        "S": 0.59,
+        "S": 0.63,
         "route": "aanhoudend",
         "K": 0.76,
         "n": 5,

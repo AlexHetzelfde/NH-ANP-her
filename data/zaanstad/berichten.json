@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-18T16:12:13.051Z",
+  "gegenereerdOp": "2026-12-18T21:06:20.118Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -433,6 +433,36 @@
   ],
   "berichten": [
     {
+      "id": "466a0850ed-v1",
+      "groepId": "466a0850ed",
+      "versie": 1,
+      "url": "https://www.stroomstoringkaart.nl/storing/2026/volendam-2026-12-18-252720",
+      "kop": "Stroomstoring in Volendam",
+      "tekst": null,
+      "rubriek": "112",
+      "tagBron": "bron",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-18T19:26:00.000Z",
+      "heeftTijd": true,
+      "woorden": 57,
+      "afgekapt": false,
+      "bronId": "stroomstoringkaart",
+      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
+      "ai": false,
+      "controle": "geen-ai",
+      "eerstGezienOp": "2026-12-18T21:06:20.118Z",
+      "gecontroleerdOp": "2026-12-18T21:06:20.118Z",
+      "bronTitel": "Stroomstoring in Volendam",
+      "bronLengte": 402,
+      "huishoudens": 50,
+      "ernst": {
+        "huishoudens": 50,
+        "piek": 300,
+        "percentage": 17
+      }
+    },
+    {
       "id": "189bf4b6df-v1",
       "groepId": "189bf4b6df",
       "versie": 1,
@@ -503,7 +533,8 @@
         "tekst": "draagt het college op: 1. zich maximaal in te zetten voor het belang en het toekomstperspectief van de Zaanse agrariërs in Polder Westzaan; 2. zich bij provincie en hoogheemraadschap in te zetten voor het scenario van de agrariërs en tegen verbrakking van de hele polder, en als dat scenario na toetsing tekortschiet, voor het scenario met de minste schade voor de agrariërs; 3. Gedeputeerde Staten en het hoogheemraadschap uiterlijk 1 februari 2027 en vóór het GS-procesbesluit over dit standpunt te informeren, met afschrift aan de raad, en het hoogheemraadschap te melden dat de verbrakkingspassage in de zienswijze niet het standpunt van Zaanstad weergeeft; 4.",
         "aanleiding": "constaterende dat: • de agrariërs in Polder Westzaan een eigen verbrakkingsscenario hebben voorgelegd, dat naast dat van het hoogheemraadschap wordt getoetst;",
         "bron": "dictum"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "013b355f20-v1",
@@ -525,7 +556,7 @@
       "ai": false,
       "controle": "geen-ai",
       "eerstGezienOp": "2026-12-18T16:12:13.051Z",
-      "gecontroleerdOp": "2026-12-18T16:12:13.051Z",
+      "gecontroleerdOp": "2026-12-18T21:06:20.118Z",
       "bronTitel": "Stroomstoring in Purmerend",
       "bronLengte": 369,
       "huishoudens": 50,
@@ -533,7 +564,8 @@
         "huishoudens": 50,
         "piek": 300,
         "percentage": 17
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "9c7a459724-v1",
@@ -1035,34 +1067,80 @@
       "tagVersie": 2
     },
     {
-      "id": "aa8d228587-v1",
-      "groepId": "aa8d228587",
+      "id": "1e8c59281d-v1",
+      "groepId": "1e8c59281d",
       "versie": 1,
-      "url": "https://www.stroomstoringkaart.nl/storing/2026/purmerend-2026-12-18-6bfdcd",
-      "kop": "Stroomstoring in Purmerend",
+      "url": "https://www.deorkaan.nl/debuut-van-ibrahimovic-jr-laat-voorlopig-op-zich-wachten-%e2%9a%bd%ef%b8%8f/",
+      "kop": "Debuut van Ibrahimović jr. laat voorlopig op zich wachten ⚽️",
       "tekst": null,
-      "rubriek": "112",
-      "tagBron": "bron",
+      "rubriek": "ALG",
+      "tagBron": "geen",
       "herkomst": "signaal",
       "prio": 3,
-      "tijd": "2026-12-18T09:27:00.000Z",
-      "heeftTijd": true,
-      "woorden": 49,
+      "tijd": "2026-12-17T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 257,
       "afgekapt": false,
-      "bronId": "stroomstoringkaart",
-      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
       "ai": false,
-      "controle": "geen-ai",
-      "eerstGezienOp": "2026-12-18T16:12:13.051Z",
-      "gecontroleerdOp": "2026-12-18T16:12:13.051Z",
-      "bronTitel": "Stroomstoring in Purmerend",
-      "bronLengte": 352,
-      "huishoudens": 50,
-      "ernst": {
-        "huishoudens": 50,
-        "piek": 300,
-        "percentage": 17
-      }
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-18T21:06:20.118Z",
+      "gecontroleerdOp": "2026-12-18T21:06:20.118Z",
+      "bronTitel": "Debuut van Ibrahimović jr. laat voorlopig op zich wachten ⚽️",
+      "bronLengte": 1564,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": false
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
+    {
+      "id": "40b4ccf7e5-v1",
+      "groepId": "40b4ccf7e5",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/pact-soap-krijgt-staartje-sahin-belooft-stukken-na-botsing-over-uitvoerbaarheid/",
+      "kop": "Pact-soap krijgt staartje: Şahin belooft stukken na botsing over uitvoerbaarheid",
+      "tekst": null,
+      "rubriek": "ALG",
+      "tagBron": "geen",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-17T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 450,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-18T21:06:20.118Z",
+      "gecontroleerdOp": "2026-12-18T21:06:20.118Z",
+      "bronTitel": "Pact-soap krijgt staartje: Şahin belooft stukken na botsing over uitvoerbaarheid",
+      "bronLengte": 2928,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
     },
     {
       "id": "7591725d79-v1",
@@ -1099,7 +1177,8 @@
         "banen": null,
         "inRegio": true
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "f80d9628cf-v1",
@@ -1136,7 +1215,8 @@
         "banen": null,
         "inRegio": true
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "5d3fce9ef6-v1",
@@ -1158,7 +1238,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-18T16:12:13.051Z",
-      "gecontroleerdOp": "2026-12-18T16:12:13.051Z",
+      "gecontroleerdOp": "2026-12-18T21:06:20.118Z",
       "bronTitel": "Zaanse raad wil sussen met SUS-teams",
       "bronLengte": 2771,
       "checklist": {
@@ -1174,7 +1254,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "4c1969434c-v1",
@@ -1196,7 +1277,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-18T16:12:13.051Z",
-      "gecontroleerdOp": "2026-12-18T16:12:13.051Z",
+      "gecontroleerdOp": "2026-12-18T21:06:20.118Z",
       "bronTitel": "Volleybal: Compaen leeft toe naar bekerkraker op centercourt 🎙",
       "bronLengte": 3557,
       "checklist": {
@@ -1212,7 +1293,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "09da2597d5-v1",
@@ -1234,7 +1316,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-18T16:12:13.051Z",
-      "gecontroleerdOp": "2026-12-18T16:12:13.051Z",
+      "gecontroleerdOp": "2026-12-18T21:06:20.118Z",
       "bronTitel": "Woningsluiting Parkrijklaan: rechter vindt drugsopslag voldoende aannemelijk",
       "bronLengte": 3651,
       "checklist": {
@@ -1250,7 +1332,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "25a7fe60a7-v1",
@@ -1272,7 +1355,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-18T16:12:13.051Z",
-      "gecontroleerdOp": "2026-12-18T16:12:13.051Z",
+      "gecontroleerdOp": "2026-12-18T21:06:20.118Z",
       "bronTitel": "14-jarige aangehouden na vondst explosieve partij in Zaandam",
       "bronLengte": 2161,
       "checklist": {
@@ -1288,7 +1371,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "54af7e58ba-v1",
@@ -1310,7 +1394,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-18T16:12:13.051Z",
-      "gecontroleerdOp": "2026-12-18T16:12:13.051Z",
+      "gecontroleerdOp": "2026-12-18T21:06:20.118Z",
       "bronTitel": "De Orkaan in 2 minuten: 18 december 🎧",
       "bronLengte": 380,
       "checklist": {
@@ -1326,7 +1410,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "ab61c5f124-v1",
@@ -1348,7 +1433,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-18T16:12:13.051Z",
-      "gecontroleerdOp": "2026-12-18T16:12:13.051Z",
+      "gecontroleerdOp": "2026-12-18T21:06:20.118Z",
       "bronTitel": "Herinrichting Damgebied voor onbepaalde tijd uitgesteld",
       "bronLengte": 2198,
       "checklist": {
@@ -1364,7 +1449,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "c48a2af9b8-v1",
@@ -1386,7 +1472,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-18T16:12:13.051Z",
-      "gecontroleerdOp": "2026-12-18T16:12:13.051Z",
+      "gecontroleerdOp": "2026-12-18T21:06:20.118Z",
       "bronTitel": "Martin Rep: En zachtjes begon het te sneeuwen",
       "bronLengte": 5998,
       "checklist": {
@@ -1402,7 +1488,8 @@
         "inRegio": false
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "04e7bf4b97-v1",
@@ -1424,7 +1511,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-18T16:12:13.051Z",
-      "gecontroleerdOp": "2026-12-18T16:12:13.051Z",
+      "gecontroleerdOp": "2026-12-18T21:06:20.118Z",
       "bronTitel": "Inzicht in rituitval EBS en de verdeling daarvan over buslijnen",
       "bronLengte": 5990,
       "checklist": {
@@ -1439,7 +1526,8 @@
         "banen": null,
         "inRegio": true
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "413a5da420-v1",
@@ -1476,7 +1564,8 @@
         "banen": null,
         "inRegio": false
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "a536a874fa-v1",
@@ -1498,7 +1587,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-18T09:27:14.869Z",
-      "gecontroleerdOp": "2026-12-18T16:12:13.051Z",
+      "gecontroleerdOp": "2026-12-18T21:06:20.118Z",
       "bronTitel": "Zaanstad met kerstreces (met stijl!)",
       "bronLengte": 1599,
       "checklist": {
@@ -1538,7 +1627,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-18T09:27:14.869Z",
-      "gecontroleerdOp": "2026-12-18T16:12:13.051Z",
+      "gecontroleerdOp": "2026-12-18T21:06:20.118Z",
       "bronTitel": "Borden, paaltjes en waarschuwingen tegen sluipverkeer Zuiddijk",
       "bronLengte": 2185,
       "checklist": {
@@ -1578,7 +1667,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2026-12-18T09:27:14.869Z",
-      "gecontroleerdOp": "2026-12-18T16:12:13.051Z",
+      "gecontroleerdOp": "2026-12-18T21:06:20.118Z",
       "bronTitel": "Waarheen: Adventivent, Winter Kerstcircus, bandjes in De Groote Weiver 🎙",
       "bronLengte": 1289,
       "checklist": {
@@ -1992,7 +2081,8 @@
         "banen": null,
         "inRegio": true
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "d710c845f7-v1",
@@ -2114,14 +2204,7 @@
         "soort": "uitkomst",
         "zin": "Er is echter meer tijd nodig om de aanbesteding voor fase 1 te kunnen starten en daarmee de volgende projectfase in te kunnen gaan."
       },
-      "tagVersie": 2,
-      "alertKandidaat": {
-        "niveau": "oranje",
-        "categorie": "bestuur",
-        "reden": "besluit met groot gevolg (officiële bron)",
-        "aangemaaktOp": "2026-12-17T18:22:04.878Z",
-        "tot": "2026-12-18T18:22:04.878Z"
-      }
+      "tagVersie": 2
     },
     {
       "id": "cf6d4b43ea-v1",
@@ -2735,14 +2818,7 @@
       "persType": {
         "soort": "overig"
       },
-      "tagVersie": 2,
-      "alertKandidaat": {
-        "niveau": "oranje",
-        "categorie": "bestuur",
-        "reden": "besluit met groot gevolg (officiële bron)",
-        "aangemaaktOp": "2026-12-17T18:22:04.878Z",
-        "tot": "2026-12-18T18:22:04.878Z"
-      }
+      "tagVersie": 2
     },
     {
       "id": "b3619d9f0f-v1",
