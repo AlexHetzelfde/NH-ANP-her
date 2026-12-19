@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-19T18:20:03.322Z",
+  "gegenereerdOp": "2026-12-19T22:02:45.353Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -10,20 +10,20 @@
     "formule": "v4-22806000",
     "routes": "r1-d3346bca",
     "tekst": {
-      "werklijst": 5,
-      "lokaal": 5,
+      "werklijst": 1,
+      "lokaal": 1,
       "opgehaald": 0,
       "mislukt": 0,
       "uitgesteld": 0
     },
-    "bewijsNieuw": 2,
-    "vergeten": 8,
+    "bewijsNieuw": 0,
+    "vergeten": 0,
     "tekstenOpgeruimd": 0,
     "tekstDekkingPct": 100,
-    "stukken": 1112,
+    "stukken": 1113,
     "bewijsStukken": 277,
-    "kandidaten": 175,
-    "metAnker": 175,
+    "kandidaten": 152,
+    "metAnker": 152,
     "zonderAnker": 0,
     "afgelast": 0,
     "dubbel": 0,
@@ -38,9 +38,9 @@
     },
     "rood": 5,
     "verhalen": {
-      "stukken": 1196,
+      "stukken": 1197,
       "verhalen": 889,
-      "metMeerStukken": 138,
+      "metMeerStukken": 139,
       "bijgesneden": 3,
       "teGroot": 0,
       "aiGevraagd": 24,
@@ -56,14 +56,14 @@
       "key": "a:e6273eef19",
       "soort": "agenda",
       "kop": "Sluiting van een woning aan de Parkrijklaan 101 in Assendelft voor de duur van zes maanden.",
-      "S": 0.55,
-      "Sa": 0.55,
-      "Sp": 0.52,
+      "S": 0.59,
+      "Sa": 0.59,
+      "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.74,
-      "Kp": 0.46,
+      "K": 0.73,
+      "Kp": 0.45,
       "n": 5,
-      "dagen": 4,
+      "dagen": 5,
       "bronnen": 2,
       "ankers": [
         "parkrijklan",
@@ -111,8 +111,8 @@
       "key": "a:85a9cac1f9",
       "soort": "agenda",
       "kop": "Kerstavond in de Jisper Kerk",
-      "S": 0.41,
-      "Sa": 0.41,
+      "S": 0.4,
+      "Sa": 0.4,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.22,
@@ -258,12 +258,12 @@
       "key": "a:d770dc6d7d",
       "soort": "agenda",
       "kop": "Fakkeltocht tegen discriminatie",
-      "S": 0.35,
-      "Sa": 0.35,
+      "S": 0.34,
+      "Sa": 0.34,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.55,
-      "Kp": 0.55,
+      "K": 0.54,
+      "Kp": 0.54,
       "n": 2,
       "dagen": 2,
       "bronnen": 1,
@@ -342,49 +342,6 @@
           "c": 0.41,
           "plek": "tekst",
           "titel": "Nieuwjaarsborrel 't Reghthuys Westzaan"
-        }
-      ]
-    },
-    {
-      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/a85b158a-0df2-4f27-a867-3053f3aa65c6",
-      "soort": "nieuws",
-      "kop": "Brandbrief Westerkoog: verzoek om opschorting uitvoering verleende kapvergunning 78 bomen (O2026057899) en integrale heroverweging Rondweg & Busbrug De Binding.",
-      "S": 0.3,
-      "Sa": 0.3,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.73,
-      "Kp": 0.35,
-      "n": 2,
-      "dagen": 2,
-      "bronnen": 2,
-      "ankers": [
-        "o2026057899",
-        "rondweg",
-        "busbrug",
-        "binding",
-        "westerkog",
-        "opschorting",
-        "heroverweging",
-        "brandbrief",
-        "burtinitiatief",
-        "integral",
-        "verkersveilig"
-      ],
-      "bewijs": [
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-12-14T23:00:00.000Z",
-          "c": 1,
-          "plek": "kop",
-          "titel": "Kapvergunning voor 78 bomen in Westerkoog: meer verkeer, minder bomen?"
-        },
-        {
-          "bron": "ibabs-ingekomen-stukken",
-          "datum": "2026-11-25T23:00:00.000Z",
-          "c": 0.89,
-          "plek": "kop",
-          "titel": "Vragen over de uitvoering motie Parameters monitoring en handelingsperspectief Rondweg Westerkoog"
         }
       ]
     },
@@ -485,48 +442,6 @@
       ]
     },
     {
-      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/dc71dea0-ccb6-458a-b115-ec410c33f2d8",
-      "soort": "nieuws",
-      "kop": "VrZW Bestuursmededeling - nieuwsbrief Algemeen Bestuur",
-      "S": 0.24,
-      "Sa": 0.24,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.14,
-      "Kp": 0,
-      "n": 3,
-      "dagen": 3,
-      "bronnen": 1,
-      "ankers": [
-        "bestursmededeling",
-        "algeme",
-        "bestur"
-      ],
-      "bewijs": [
-        {
-          "bron": "ibabs-ingekomen-stukken",
-          "datum": "2026-12-01T23:00:00.000Z",
-          "c": 0.93,
-          "plek": "kop",
-          "titel": "Bestuursmededeling raden en Staten nav vergadering Algemeen Bestuur recreatieschap Twiske-Waterland"
-        },
-        {
-          "bron": "ibabs-ingekomen-stukken",
-          "datum": "2026-11-27T14:30:39.594Z",
-          "c": 0.72,
-          "plek": "intro",
-          "titel": "Reactie op zienswijze fusie GGD-Z-W en VrZW"
-        },
-        {
-          "bron": "ibabs-ingekomen-stukken",
-          "datum": "2026-12-15T23:00:00.000Z",
-          "c": 0.72,
-          "plek": "intro",
-          "titel": "Brieven l Begrotingswijziging 2027 en Kaderbrief 2028"
-        }
-      ]
-    },
-    {
       "key": "a:dbe27d31c5",
       "soort": "agenda",
       "kop": "Bingo in de Bovenkruier",
@@ -534,7 +449,7 @@
       "Sa": 0.23,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.1,
+      "K": 0.09,
       "Kp": 0,
       "n": 4,
       "dagen": 3,
@@ -654,7 +569,7 @@
         {
           "bron": "waarheen-deorkaan-agenda",
           "datum": "2026-11-29T21:30:43.091Z",
-          "c": 0.31,
+          "c": 0.33,
           "plek": "tekst",
           "titel": "Rondleiding over het Hembrugterrein"
         }
@@ -692,8 +607,8 @@
       "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/8cf79ec4-58e0-4892-b4ea-4138c44d5b1f",
       "soort": "nieuws",
       "kop": "Motie aangenomen: Vreemd Onderzoek naar de inzet en financiering van SUS-teams in het Zaanse uitgaansgebied",
-      "S": 0.21,
-      "Sa": 0.21,
+      "S": 0.2,
+      "Sa": 0.2,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.34,
@@ -862,8 +777,8 @@
       "key": "a:4a549daec2",
       "soort": "agenda",
       "kop": "Kerstreces",
-      "S": 0.2,
-      "Sa": 0.2,
+      "S": 0.19,
+      "Sa": 0.19,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.14,
@@ -1054,8 +969,8 @@
       "key": "a:191700252a",
       "soort": "agenda",
       "kop": "Hollands Kerstfeest aan de haven",
-      "S": 0.18,
-      "Sa": 0.18,
+      "S": 0.17,
+      "Sa": 0.17,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
@@ -1101,6 +1016,39 @@
       ]
     },
     {
+      "key": "a:1eb50acd35",
+      "soort": "agenda",
+      "kop": "Lichtjestocht door Wormerveer",
+      "S": 0.17,
+      "Sa": 0.17,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0,
+      "Kp": 0,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "warmoesstrat",
+        "lichtjestocht",
+        "evean",
+        "bloesem",
+        "gezamenlijk",
+        "nageniet",
+        "burtlunch",
+        "gezong"
+      ],
+      "bewijs": [
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-12-18T23:00:00.000Z",
+          "c": 0.89,
+          "plek": "kop",
+          "titel": "Lichtjestocht in petit comité door Wormerveer 📸"
+        }
+      ]
+    },
+    {
       "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/38e32761-8c3f-4314-96b7-49cb805629a7",
       "soort": "nieuws",
       "kop": "Motie verworpen: Grondstoffenplan – Hogere beloning recycle-keuze",
@@ -1136,12 +1084,12 @@
       "key": "a:93395680b2",
       "soort": "agenda",
       "kop": "Onder de kerstboom van het Honig Breethuis",
-      "S": 0.16,
-      "Sa": 0.16,
+      "S": 0.15,
+      "Sa": 0.15,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.12,
-      "Kp": 0.08,
+      "Kp": 0.07,
       "n": 4,
       "dagen": 3,
       "bronnen": 2,
@@ -1254,8 +1202,8 @@
       "key": "a:6c6a11d124",
       "soort": "agenda",
       "kop": "Dart toernooi in Koppiebar",
-      "S": 0.15,
-      "Sa": 0.15,
+      "S": 0.14,
+      "Sa": 0.14,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
@@ -1531,8 +1479,8 @@
       "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/98f4083d-2a25-43e6-a5ad-dd2916a5654a",
       "soort": "nieuws",
       "kop": "Motie aangenomen: Vreemd Opheffen camperplaats Wandelweg Wormerveer",
-      "S": 0.12,
-      "Sa": 0.12,
+      "S": 0.11,
+      "Sa": 0.11,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.65,
@@ -1581,6 +1529,42 @@
           "c": 0.88,
           "plek": "kop",
           "titel": "ABBA Kerst Dinner Show"
+        }
+      ]
+    },
+    {
+      "key": "a:3e779e3237",
+      "soort": "agenda",
+      "kop": "Kerst op De Kip",
+      "S": 0.11,
+      "Sa": 0.11,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0,
+      "Kp": 0,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "kerstkor",
+        "bonte",
+        "zansch",
+        "kalverringdijk",
+        "molen",
+        "zopie",
+        "berucht",
+        "lantarn",
+        "oliemol",
+        "pannenkoek",
+        "pauwin"
+      ],
+      "bewijs": [
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-19T13:09:44.888Z",
+          "c": 0.45,
+          "plek": "tekst",
+          "titel": "Oliebollenbingo"
         }
       ]
     }
@@ -4259,9 +4243,9 @@
     "2026-12-19": {
       "a:e6273eef19": {
         "kop": "Sluiting van een woning aan de Parkrijklaan 101 in Assendelft voor de duur van zes maanden.",
-        "S": 0.58,
+        "S": 0.59,
         "route": "aanhoudend",
-        "K": 0.76,
+        "K": 0.73,
         "n": 5,
         "bronnen": 2
       },
