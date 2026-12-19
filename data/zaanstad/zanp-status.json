@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-19T00:28:00.059Z",
+  "gegenereerdOp": "2026-12-19T06:08:06.052Z",
   "alertModus": "log",
   "bronnen": {
     "ibabs-collegeberichten": {
@@ -47,9 +47,9 @@
       }
     },
     "nh-actueel": {
-      "laatsteScrape": "2026-12-19T00:28:00.059Z",
+      "laatsteScrape": "2026-12-19T06:08:06.052Z",
       "gevonden": 15,
-      "laatsteSucces": "2026-12-19T00:28:00.059Z",
+      "laatsteSucces": "2026-12-19T06:08:06.052Z",
       "laatsteBericht": {
         "kop": "Definitieve geluidproductieplafonds provinciale wegen Noord-Holland vastgesteld",
         "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Definitieve_geluidproductieplafonds_provinciale_wegen_Noord_Holland_vastgesteld",
@@ -64,14 +64,15 @@
       }
     },
     "nh-cultuur": {
-      "laatsteScrape": "2026-12-19T00:28:00.059Z",
+      "laatsteScrape": "2026-12-19T06:08:06.052Z",
       "gevonden": 3,
-      "laatsteSucces": "2026-12-19T00:28:00.059Z",
+      "laatsteSucces": "2026-12-19T06:08:06.052Z",
       "laatsteBericht": {
         "kop": "38 rijksmonumenten ontvangen subsidie voor restauratie",
         "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/38_rijksmonumenten_ontvangen_subsidie_voor_restauratie",
         "tijd": "2026-12-13T23:00:00.000Z"
       },
+      "pogingen": 2,
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
       "laatsteFout": {
@@ -169,13 +170,13 @@
       "opeenvolgendFout": 0
     },
     "vervoerregio-overzichten": {
-      "laatsteScrape": "2026-12-19T00:28:00.059Z",
+      "laatsteScrape": "2026-12-19T06:08:06.052Z",
       "gevonden": 1,
       "meldtLijst": true,
       "gezien": 10,
-      "laatsteLijstGelezen": "2026-12-19T00:28:00.059Z",
+      "laatsteLijstGelezen": "2026-12-19T06:08:06.052Z",
       "opeenvolgendZonderLijst": 0,
-      "laatsteSucces": "2026-12-19T00:28:00.059Z",
+      "laatsteSucces": "2026-12-19T06:08:06.052Z",
       "laatsteBericht": {
         "kop": "Inzicht in rituitval EBS en de verdeling daarvan over buslijnen",
         "url": "https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/6d63c9a8-46ea-4bd7-b861-310bf0ded3fb",
@@ -190,11 +191,11 @@
       }
     },
     "zaanstad-moties": {
-      "laatsteScrape": "2026-12-19T00:28:00.059Z",
+      "laatsteScrape": "2026-12-19T06:08:06.052Z",
       "gevonden": 0,
       "meldtLijst": true,
       "gezien": 500,
-      "laatsteLijstGelezen": "2026-12-19T00:28:00.059Z",
+      "laatsteLijstGelezen": "2026-12-19T06:08:06.052Z",
       "opeenvolgendZonderLijst": 0,
       "laatsteSucces": "2026-12-18T16:12:13.051Z",
       "laatsteBericht": {
@@ -202,7 +203,8 @@
         "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/043cc226-bf3a-45f0-9326-9266e9737bd6",
         "tijd": "2026-12-18T16:13:23.698Z"
       },
-      "opeenvolgendLeeg": 2,
+      "pogingen": 2,
+      "opeenvolgendLeeg": 3,
       "opeenvolgendFout": 0,
       "laatsteFout": {
         "tijd": "2026-12-18T02:11:18.023Z",
@@ -211,22 +213,22 @@
       }
     },
     "zaanstad-camera": {
-      "laatsteScrape": "2026-12-19T00:28:00.059Z",
+      "laatsteScrape": "2026-12-19T06:08:06.052Z",
       "gevonden": 0,
       "meldtLijst": true,
-      "gezien": 87,
+      "gezien": 0,
       "laatsteLijstGelezen": "2026-12-19T00:28:00.059Z",
-      "opeenvolgendZonderLijst": 0,
+      "opeenvolgendZonderLijst": 1,
       "laatsteSucces": "2026-12-06T22:30:33.631Z",
       "laatsteBericht": {
         "kop": "Aanwijzingsbesluit verlenging tijdelijk cameratoezicht Zuiddijk te Zaandam",
         "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-569477.html",
         "tijd": "2026-12-03T23:00:00.000Z"
       },
-      "opeenvolgendLeeg": 92,
-      "opeenvolgendFout": 0,
+      "opeenvolgendLeeg": 93,
+      "opeenvolgendFout": 1,
       "laatsteFout": {
-        "tijd": "2026-12-16T17:55:01.208Z",
+        "tijd": "2026-12-19T06:08:06.052Z",
         "bericht": "RSS-feed ophalen mislukt: HTTP 403",
         "duurSec": null
       }
@@ -249,11 +251,11 @@
       }
     },
     "zaanstad-schriftelijke-vragen": {
-      "laatsteScrape": "2026-12-19T00:28:00.059Z",
+      "laatsteScrape": "2026-12-19T06:08:06.052Z",
       "gevonden": 0,
       "meldtLijst": true,
       "gezien": 300,
-      "laatsteLijstGelezen": "2026-12-19T00:28:00.059Z",
+      "laatsteLijstGelezen": "2026-12-19T06:08:06.052Z",
       "opeenvolgendZonderLijst": 0,
       "laatsteSucces": "2026-12-16T06:30:28.301Z",
       "laatsteBericht": {
@@ -261,7 +263,7 @@
         "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/a228fdfb-2484-4823-baab-682bcdf89953",
         "tijd": "2026-12-16T06:30:29.853Z"
       },
-      "opeenvolgendLeeg": 11,
+      "opeenvolgendLeeg": 12,
       "opeenvolgendFout": 0,
       "laatsteFout": {
         "tijd": "2026-12-17T22:45:24.533Z",
@@ -270,12 +272,12 @@
       }
     },
     "DeOrkaan": {
-      "laatsteScrape": "2026-12-19T00:28:00.059Z",
+      "laatsteScrape": "2026-12-19T06:08:06.052Z",
       "gevonden": 12,
-      "laatsteSucces": "2026-12-19T00:28:00.059Z",
+      "laatsteSucces": "2026-12-19T06:08:06.052Z",
       "laatsteBericht": {
-        "kop": "Debuut van Ibrahimović jr. laat voorlopig op zich wachten ⚽️",
-        "url": "https://www.deorkaan.nl/debuut-van-ibrahimovic-jr-laat-voorlopig-op-zich-wachten-%e2%9a%bd%ef%b8%8f/",
+        "kop": "Scooterbestuurder laat gewonde bezorger achter in Wormerveer",
+        "url": "https://www.deorkaan.nl/scooterbestuurder-laat-gewonde-bezorger-achter-in-wormerveer/",
         "tijd": "2026-12-17T23:00:00.000Z"
       },
       "opeenvolgendLeeg": 0,
@@ -287,26 +289,27 @@
       }
     },
     "veiligheidsregio-nieuws": {
-      "laatsteScrape": "2026-12-19T00:28:00.059Z",
-      "gevonden": 10,
+      "laatsteScrape": "2026-12-19T06:08:06.052Z",
+      "gevonden": 0,
       "laatsteSucces": "2026-12-19T00:28:00.059Z",
       "laatsteBericht": {
         "kop": "Brand en stroomstoring in Volendam: samen zorgen voor de veiligheid van bewoners",
         "url": "https://www.veiligheidsregiozaanstreekwaterland.nl/nieuws/nieuwsbericht/artikel/brand-en-stroomstoring-in-volendam-samen-zorgen-voor-de-veiligheid-van-bewoners",
         "tijd": "2026-11-02T00:00:00.000Z"
       },
-      "opeenvolgendLeeg": 0,
-      "opeenvolgendFout": 0,
+      "pogingen": 2,
+      "opeenvolgendLeeg": 1,
+      "opeenvolgendFout": 1,
       "laatsteFout": {
-        "tijd": "2026-12-17T05:41:57.638Z",
+        "tijd": "2026-12-19T06:08:06.052Z",
         "bericht": "fetch failed — oorzaak: AggregateError [ETIMEDOUT]",
         "duurSec": 3.8
       }
     },
     "stroomstoringkaart": {
-      "laatsteScrape": "2026-12-19T00:28:00.059Z",
+      "laatsteScrape": "2026-12-19T06:08:06.052Z",
       "gevonden": 1,
-      "laatsteSucces": "2026-12-19T00:28:00.059Z",
+      "laatsteSucces": "2026-12-19T06:08:06.052Z",
       "laatsteBericht": {
         "kop": "Stroomstoring in Purmerend",
         "url": "https://www.stroomstoringkaart.nl/storing/2026/purmerend-2026-12-18-e52f42",
@@ -571,18 +574,18 @@
     },
     "2026-12-19": {
       "verzoeken": 0,
-      "berichten": 10,
+      "berichten": 21,
       "ok": 0,
       "analyseOk": 0,
       "cijfersAfgekeurd": 0,
       "onvoldoende": 0,
-      "fout": 10,
+      "fout": 21,
       "overgeslagen": 0,
       "tagAi": 0,
       "tagTrefwoord": 0,
       "tagBron": 0,
       "tagGeen": 0,
-      "runs": 1
+      "runs": 2
     }
   },
   "laatsteRun": {
@@ -591,7 +594,7 @@
       "bijgewerkt": 0,
       "behouden": 214,
       "verdwenen": 0,
-      "verlopen": 14,
+      "verlopen": 0,
       "uitBerichten": 41,
       "uitCamera": 3,
       "zichtbaar": 244,
@@ -599,10 +602,10 @@
       "inAfwachting": 0
     },
     "berichten": {
-      "nieuw": 0,
+      "nieuw": 1,
       "update": 0,
       "opnieuw": 10,
-      "ongewijzigd": 4,
+      "ongewijzigd": 3,
       "seed": 0
     },
     "cluster": {
@@ -616,16 +619,16 @@
     },
     "alerts": 0,
     "stroomOpgelost": {
-      "gecontroleerd": 1,
-      "opgelost": 1,
+      "gecontroleerd": 0,
+      "opgelost": 0,
       "teOud": 0,
       "onzeker": 0
     },
     "agendaSignalering": {
-      "nieuw": 0,
+      "nieuw": 1,
       "metSignaal": 0,
       "zonderSignaal": 1,
-      "wachtendVooraf": 5,
+      "wachtendVooraf": 4,
       "aanAI": 4,
       "klaar": 0,
       "punten": 0,
@@ -634,7 +637,7 @@
       "fouten": 4,
       "mislukt": 0,
       "geenTekst": 0,
-      "verlopen": 21,
+      "verlopen": 0,
       "aiReden": null,
       "nogOpen": 4
     },
@@ -667,17 +670,17 @@
       "formule": "v4-22806000",
       "routes": "r1-d3346bca",
       "tekst": {
-        "werklijst": 0,
-        "lokaal": 0,
+        "werklijst": 1,
+        "lokaal": 1,
         "opgehaald": 0,
         "mislukt": 0,
         "uitgesteld": 0
       },
       "bewijsNieuw": 0,
-      "vergeten": 25,
-      "tekstenOpgeruimd": 1,
+      "vergeten": 0,
+      "tekstenOpgeruimd": 0,
       "tekstDekkingPct": 100,
-      "stukken": 1101,
+      "stukken": 1102,
       "bewijsStukken": 282,
       "kandidaten": 166,
       "metAnker": 166,
@@ -695,12 +698,12 @@
       },
       "rood": 5,
       "verhalen": {
-        "stukken": 1188,
-        "verhalen": 890,
+        "stukken": 1189,
+        "verhalen": 891,
         "metMeerStukken": 136,
         "bijgesneden": 3,
         "teGroot": 0,
-        "aiGevraagd": 17,
+        "aiGevraagd": 18,
         "aiBanden": 0,
         "metRoute": 2,
         "nieuwRood": 0,
@@ -728,7 +731,7 @@
     },
     "samengesteld": {
       "modus": "schaduw",
-      "stukken": 88,
+      "stukken": 89,
       "groepen": 4,
       "nieuw": 0,
       "bijgewerkt": 0,
@@ -763,7 +766,7 @@
       "overgeslagen": 0,
       "afgekeurd": 0,
       "klaar": 0,
-      "fouten": 0
+      "fouten": 1
     },
     "dossiers": {
       "stubsNieuw": 0,
@@ -782,12 +785,12 @@
     },
     "kwaliteit": {
       "verzoeken": 0,
-      "berichten": 10,
+      "berichten": 11,
       "ok": 0,
       "analyseOk": 0,
       "cijfersAfgekeurd": 0,
       "onvoldoende": 0,
-      "fout": 10,
+      "fout": 11,
       "overgeslagen": 0,
       "tagAi": 0,
       "tagTrefwoord": 0,
