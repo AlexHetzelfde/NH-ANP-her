@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-18T21:06:20.118Z",
+  "gegenereerdOp": "2026-12-19T00:28:00.059Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -10,20 +10,20 @@
     "formule": "v4-22806000",
     "routes": "r1-d3346bca",
     "tekst": {
-      "werklijst": 3,
-      "lokaal": 3,
+      "werklijst": 0,
+      "lokaal": 0,
       "opgehaald": 0,
       "mislukt": 0,
       "uitgesteld": 0
     },
-    "bewijsNieuw": 1,
-    "vergeten": 0,
-    "tekstenOpgeruimd": 0,
+    "bewijsNieuw": 0,
+    "vergeten": 25,
+    "tekstenOpgeruimd": 1,
     "tekstDekkingPct": 100,
-    "stukken": 1126,
+    "stukken": 1101,
     "bewijsStukken": 282,
-    "kandidaten": 172,
-    "metAnker": 172,
+    "kandidaten": 166,
+    "metAnker": 166,
     "zonderAnker": 0,
     "afgelast": 0,
     "dubbel": 0,
@@ -38,14 +38,14 @@
     },
     "rood": 5,
     "verhalen": {
-      "stukken": 1218,
-      "verhalen": 910,
+      "stukken": 1188,
+      "verhalen": 890,
       "metMeerStukken": 136,
       "bijgesneden": 3,
       "teGroot": 0,
-      "aiGevraagd": 16,
+      "aiGevraagd": 17,
       "aiBanden": 0,
-      "metRoute": 9,
+      "metRoute": 2,
       "nieuwRood": 0,
       "zonderDoel": 0,
       "routeRood": 7
@@ -56,14 +56,14 @@
       "key": "a:e6273eef19",
       "soort": "agenda",
       "kop": "Sluiting van een woning aan de Parkrijklaan 101 in Assendelft voor de duur van zes maanden.",
-      "S": 0.63,
-      "Sa": 0.63,
+      "S": 0.58,
+      "Sa": 0.58,
       "Sp": 0.52,
       "route": "aanhoudend",
       "K": 0.76,
       "Kp": 0.47,
       "n": 5,
-      "dagen": 5,
+      "dagen": 4,
       "bronnen": 2,
       "ankers": [
         "parkrijklan",
@@ -163,61 +163,11 @@
       ]
     },
     {
-      "key": "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/6d63c9a8-46ea-4bd7-b861-310bf0ded3fb",
-      "soort": "nieuws",
-      "kop": "Inzicht in rituitval EBS en de verdeling daarvan over buslijnen",
-      "S": 0.34,
-      "Sa": 0.34,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.79,
-      "Kp": 0.43,
-      "n": 3,
-      "dagen": 3,
-      "bronnen": 1,
-      "ankers": [
-        "rituitval",
-        "buslijn",
-        "verdeling",
-        "input",
-        "inzicht",
-        "moeskop",
-        "vragensteller",
-        "toeristenbus",
-        "beantwording",
-        "volendam",
-        "radsvrag"
-      ],
-      "bewijs": [
-        {
-          "bron": "vervoerregio-overzichten",
-          "datum": "2026-12-07T23:00:00.000Z",
-          "c": 1,
-          "plek": "kop",
-          "titel": "Prioritering EBS van buslijnen tijdens stakingen"
-        },
-        {
-          "bron": "vervoerregio-overzichten",
-          "datum": "2026-11-22T23:00:00.000Z",
-          "c": 0.64,
-          "plek": "intro",
-          "titel": "Aanvullende vragen nieuwe ov-abonnementenstructuur"
-        },
-        {
-          "bron": "vervoerregio-overzichten",
-          "datum": "2026-12-15T23:00:00.000Z",
-          "c": 0.6,
-          "plek": "intro",
-          "titel": "Nachtverbinding Amstelveen en ov tijdens jaarwisseling 2026"
-        }
-      ]
-    },
-    {
       "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/a85b158a-0df2-4f27-a867-3053f3aa65c6",
       "soort": "nieuws",
       "kop": "Brandbrief Westerkoog: verzoek om opschorting uitvoering verleende kapvergunning 78 bomen (O2026057899) en integrale heroverweging Rondweg & Busbrug De Binding.",
-      "S": 0.32,
-      "Sa": 0.32,
+      "S": 0.31,
+      "Sa": 0.31,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.74,
@@ -259,14 +209,14 @@
       "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/dc71dea0-ccb6-458a-b115-ec410c33f2d8",
       "soort": "nieuws",
       "kop": "VrZW Bestuursmededeling - nieuwsbrief Algemeen Bestuur",
-      "S": 0.26,
-      "Sa": 0.26,
+      "S": 0.25,
+      "Sa": 0.25,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.14,
       "Kp": 0,
-      "n": 4,
-      "dagen": 4,
+      "n": 3,
+      "dagen": 3,
       "bronnen": 1,
       "ankers": [
         "bestursmededeling",
@@ -277,28 +227,21 @@
         {
           "bron": "ibabs-ingekomen-stukken",
           "datum": "2026-12-01T23:00:00.000Z",
-          "c": 0.92,
+          "c": 0.93,
           "plek": "kop",
           "titel": "Bestuursmededeling raden en Staten nav vergadering Algemeen Bestuur recreatieschap Twiske-Waterland"
         },
         {
           "bron": "ibabs-ingekomen-stukken",
-          "datum": "2026-11-18T23:00:00.000Z",
-          "c": 0.69,
-          "plek": "intro",
-          "titel": "Besluit AB l Stichting KCR2"
-        },
-        {
-          "bron": "ibabs-ingekomen-stukken",
           "datum": "2026-11-27T14:30:39.594Z",
-          "c": 0.69,
+          "c": 0.72,
           "plek": "intro",
           "titel": "Reactie op zienswijze fusie GGD-Z-W en VrZW"
         },
         {
           "bron": "ibabs-ingekomen-stukken",
           "datum": "2026-12-15T23:00:00.000Z",
-          "c": 0.69,
+          "c": 0.72,
           "plek": "intro",
           "titel": "Brieven l Begrotingswijziging 2027 en Kaderbrief 2028"
         }
@@ -359,8 +302,8 @@
       "key": "a:d770dc6d7d",
       "soort": "agenda",
       "kop": "Fakkeltocht tegen discriminatie",
-      "S": 0.23,
-      "Sa": 0.23,
+      "S": 0.22,
+      "Sa": 0.22,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.48,
@@ -372,6 +315,7 @@
         "fakkeltocht",
         "discriminati",
         "zuiderhofdstrat",
+        "industrieweg",
         "traditiegetrouw",
         "fakkel"
       ],
@@ -389,8 +333,8 @@
       "key": "a:63e449f881",
       "soort": "agenda",
       "kop": "Hembrug bij Nacht",
-      "S": 0.23,
-      "Sa": 0.23,
+      "S": 0.22,
+      "Sa": 0.22,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
@@ -414,7 +358,7 @@
         {
           "bron": "DeOrkaan",
           "datum": "2026-12-17T23:00:00.000Z",
-          "c": 0.86,
+          "c": 0.87,
           "plek": "kop",
           "titel": "Waarheen: Adventivent, Winter Kerstcircus, bandjes in De Groote Weiver 🎙"
         },
@@ -431,8 +375,8 @@
       "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/12389801-53e2-4322-a2c5-3e249b0d4e10",
       "soort": "nieuws",
       "kop": "Kennisgeving wethouder Sahin: Herinrichting Dam en Damstraat",
-      "S": 0.23,
-      "Sa": 0.23,
+      "S": 0.22,
+      "Sa": 0.22,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.29,
@@ -488,8 +432,8 @@
       "key": "a:5b112cb824",
       "soort": "agenda",
       "kop": "Adventivent 2026",
-      "S": 0.22,
-      "Sa": 0.22,
+      "S": 0.21,
+      "Sa": 0.21,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
@@ -522,8 +466,8 @@
       "key": "a:e4c7699660",
       "soort": "agenda",
       "kop": "Aanwijsbesluit bij Parkeerverordening Zaanstad",
-      "S": 0.22,
-      "Sa": 0.22,
+      "S": 0.21,
+      "Sa": 0.21,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.59,
@@ -617,8 +561,8 @@
       "key": "a:91f3dbe152",
       "soort": "agenda",
       "kop": "Kerstliedjes zingen op de Fronik",
-      "S": 0.2,
-      "Sa": 0.2,
+      "S": 0.19,
+      "Sa": 0.19,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.15,
@@ -732,8 +676,8 @@
         "inverdan",
         "nauerna",
         "kanaldijk",
-        "kerstavond",
-        "hollands"
+        "hollands",
+        "kerstavond"
       ],
       "bewijs": [
         {
@@ -778,7 +722,8 @@
         "beloning",
         "recycl",
         "schuttevaer",
-        "mariska"
+        "mariska",
+        "keuze"
       ],
       "bewijs": [
         {
@@ -798,7 +743,7 @@
       "Sa": 0.17,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.13,
+      "K": 0.12,
       "Kp": 0.08,
       "n": 4,
       "dagen": 3,
@@ -846,8 +791,8 @@
       "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/fe7e8615-d4a1-46c3-8436-0fb45d878689",
       "soort": "nieuws",
       "kop": "Motie aangenomen: (gewijzigd) Motie Grondstoffenplan – Beloon ook de laagste inkomens",
-      "S": 0.17,
-      "Sa": 0.17,
+      "S": 0.16,
+      "Sa": 0.16,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.31,
@@ -1011,80 +956,38 @@
       ]
     },
     {
-      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/333b6950-d65a-41ea-85ca-2546f320d8e2",
+      "key": "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/6d63c9a8-46ea-4bd7-b861-310bf0ded3fb",
       "soort": "nieuws",
-      "kop": "De laatste van 2026",
-      "S": 0.15,
-      "Sa": 0.15,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0,
-      "Kp": 0,
-      "n": 3,
-      "dagen": 2,
-      "bronnen": 1,
-      "ankers": [
-        "ogn7r7obxo",
-        "2lrfxetlwl",
-        "wm8biqbbt",
-        "l3ry5cidfx",
-        "afzender",
-        "boven",
-        "provider",
-        "advie",
-        "economisch",
-        "email"
-      ],
-      "bewijs": [
-        {
-          "bron": "ibabs-ingekomen-stukken",
-          "datum": "2026-12-13T23:00:00.000Z",
-          "c": 0.69,
-          "plek": "intro",
-          "titel": "Politiek Dier"
-        },
-        {
-          "bron": "ibabs-ingekomen-stukken",
-          "datum": "2026-12-16T23:00:00.000Z",
-          "c": 0.69,
-          "plek": "intro",
-          "titel": "VrZW Bestuursmededeling - nieuwsbrief Algemeen Bestuur"
-        },
-        {
-          "bron": "ibabs-ingekomen-stukken",
-          "datum": "2026-12-16T23:00:00.000Z",
-          "c": 0.69,
-          "plek": "intro",
-          "titel": "Uitnodiging Informatiebijeenkomst"
-        }
-      ]
-    },
-    {
-      "key": "a:e9a0f1edef",
-      "soort": "agenda",
-      "kop": "De Fabriek: Camembert met Kerstdiner",
+      "kop": "Inzicht in rituitval EBS en de verdeling daarvan over buslijnen",
       "S": 0.14,
       "Sa": 0.14,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.1,
-      "Kp": 0,
+      "K": 0.78,
+      "Kp": 0.43,
       "n": 1,
       "dagen": 1,
       "bronnen": 1,
       "ankers": [
-        "kerstdiner",
-        "camembert",
-        "guillermo",
-        "frans"
+        "rituitval",
+        "buslijn",
+        "verdeling",
+        "input",
+        "inzicht",
+        "moeskop",
+        "vragensteller",
+        "toeristenbus",
+        "beantwording",
+        "volendam",
+        "radsvrag"
       ],
       "bewijs": [
         {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-14T15:34:04.893Z",
-          "c": 0.87,
+          "bron": "vervoerregio-overzichten",
+          "datum": "2026-12-07T23:00:00.000Z",
+          "c": 1,
           "plek": "kop",
-          "titel": "De Fabriek: A Talent For Murder met Kerstdiner"
+          "titel": "Prioritering EBS van buslijnen tijdens stakingen"
         }
       ]
     },
@@ -1123,8 +1026,8 @@
       "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/98f4083d-2a25-43e6-a5ad-dd2916a5654a",
       "soort": "nieuws",
       "kop": "Motie aangenomen: Vreemd Opheffen camperplaats Wandelweg Wormerveer",
-      "S": 0.13,
-      "Sa": 0.13,
+      "S": 0.12,
+      "Sa": 0.12,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.67,
@@ -1362,34 +1265,6 @@
       ]
     },
     {
-      "key": "a:eb6cd8a6a0",
-      "soort": "agenda",
-      "kop": "Buurtlunch in de Kwaker",
-      "S": 0.12,
-      "Sa": 0.12,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0,
-      "Kp": 0,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "kwaker",
-        "burtlunch",
-        "bierproefcaf"
-      ],
-      "bewijs": [
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-14T15:34:04.893Z",
-          "c": 0.85,
-          "plek": "kop",
-          "titel": "Probieren Bierproefcafé"
-        }
-      ]
-    },
-    {
       "key": "a:6a92a12fe6",
       "soort": "agenda",
       "kop": "Derde kerstdag in Buurthuis de Kolk",
@@ -1398,7 +1273,7 @@
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.25,
-      "Kp": 0.22,
+      "Kp": 0.21,
       "n": 1,
       "dagen": 1,
       "bronnen": 1,
@@ -1500,6 +1375,121 @@
           "titel": "Legesverordening Zaanstad 2026"
         }
       ]
+    },
+    {
+      "key": "a:f447d6a195",
+      "soort": "agenda",
+      "kop": "Kerstbingo",
+      "S": 0.09,
+      "Sa": 0.09,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0,
+      "Kp": 0,
+      "n": 3,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "kerstbingo",
+        "schatkist",
+        "westerwatering",
+        "elsbroekplantso",
+        "kringlopwinkel",
+        "gezorgd"
+      ],
+      "bewijs": [
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-12T04:08:07.762Z",
+          "c": 0.29,
+          "plek": "tekst",
+          "titel": "Kerst op De Kip"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-12T04:08:07.762Z",
+          "c": 0.28,
+          "plek": "tekst",
+          "titel": "Eindejaars Regenboog Rad van Fortuin"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-12T04:08:07.762Z",
+          "c": 0.25,
+          "plek": "tekst",
+          "titel": "Roeien op de Zaan"
+        }
+      ]
+    },
+    {
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/b695fcfd-e6a0-4581-ac79-2d03c8fa2f55",
+      "soort": "nieuws",
+      "kop": "Kadernota 2028 Recreatieschap Twiske-Waterland ter kennisname aan raden en staten",
+      "S": 0.09,
+      "Sa": 0.09,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.28,
+      "Kp": 0,
+      "n": 2,
+      "dagen": 2,
+      "bronnen": 2,
+      "ankers": [
+        "kadernota",
+        "recreatieschap",
+        "twisk",
+        "groengebied",
+        "raden",
+        "waterland",
+        "genieweg",
+        "norderlaik"
+      ],
+      "bewijs": [
+        {
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-12-01T23:00:00.000Z",
+          "c": 0.96,
+          "plek": "kop",
+          "titel": "Bestuursmededeling raden en Staten nav vergadering Algemeen Bestuur recreatieschap Twiske-Waterland"
+        },
+        {
+          "bron": "zaanstad-schriftelijke-vragen",
+          "datum": "2026-11-23T16:00:54.475Z",
+          "c": 0.89,
+          "plek": "kop",
+          "titel": "Schriftelijke vragen: Artikel 51-vragen POV inzake Opname Jagersveld in de Gemeenschappelijke Regeling (GR) Twiske-Waterland (TW-WL)"
+        }
+      ]
+    },
+    {
+      "key": "a:c10d0eff1a",
+      "soort": "agenda",
+      "kop": "Herrie van hier",
+      "S": 0.08,
+      "Sa": 0.08,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.15,
+      "Kp": 0.15,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "herri",
+        "pulletj",
+        "stenkoud",
+        "nederlandstalig",
+        "rabauw"
+      ],
+      "bewijs": [
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-12T04:08:07.762Z",
+          "c": 0.63,
+          "plek": "intro",
+          "titel": "The Metal Jam – Riffs from the Rift!"
+        }
+      ]
     }
   ],
   "formule": {
@@ -1547,208 +1537,6 @@
     "aiPerVerzoek": 6
   },
   "dagen": {
-    "2026-12-05": {
-      "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/5e03b2ce-1594-448a-9fd4-6a7bcec59bc6": {
-        "kop": "Kennisgeving van Burgemeester Hamming: Verlenging sluiting woning Zuiddijk 172 en cameratoezicht",
-        "S": 0.5,
-        "route": "aanhoudend",
-        "K": 0.75,
-        "n": 6,
-        "bronnen": 4
-      },
-      "a:053eab63f6": {
-        "kop": "Regioraad",
-        "S": 0.47,
-        "route": "aanhoudend",
-        "K": 0.52,
-        "n": 8,
-        "bronnen": 3
-      },
-      "a:ee28225c21": {
-        "kop": "Aanwijzingsbesluit verlenging tijdelijk cameratoezicht Zuiddijk te Zaandam",
-        "S": 0.46,
-        "route": "aanhoudend",
-        "K": 0.87,
-        "n": 4,
-        "bronnen": 4
-      },
-      "a:f22da64e99": {
-        "kop": "Zaanse Big Band aan de haven",
-        "S": 0.32,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 4,
-        "bronnen": 1
-      },
-      "a:e694b9a1f5": {
-        "kop": "Sluiting woning i.v.m. overtreding Opiumwet Parkrijklaan 101 te Assendelft",
-        "S": 0.3,
-        "route": "aanhoudend",
-        "K": 0.47,
-        "n": 2,
-        "bronnen": 2
-      },
-      "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/5c3626f1-e06d-41ac-b03d-759663b86088": {
-        "kop": "Schriftelijke vragen: Artikel 51 vragen DZ Vertrek programmadirecteuren Pact Zaandam-Oost bestuurlijke verantwoordelijkheid en functioneren van de samenwerking",
-        "S": 0.24,
-        "route": "aanhoudend",
-        "K": 0.31,
-        "n": 2,
-        "bronnen": 2
-      },
-      "a:2e1852ae05": {
-        "kop": "Kerststallen tentoonstelling",
-        "S": 0.24,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 2,
-        "bronnen": 2
-      },
-      "a:5fc1529ee0": {
-        "kop": "Kerststallen tentoonstelling",
-        "S": 0.24,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 2,
-        "bronnen": 2
-      },
-      "a:9b509e10b1": {
-        "kop": "Kerststallen tentoonstelling",
-        "S": 0.24,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 2,
-        "bronnen": 2
-      },
-      "a:191700252a": {
-        "kop": "Hollands Kerstfeest aan de haven",
-        "S": 0.22,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 2,
-        "bronnen": 1
-      },
-      "a:1b59958d5a": {
-        "kop": "Amsterdam op stap",
-        "S": 0.21,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 2,
-        "bronnen": 1
-      },
-      "a:3a12629beb": {
-        "kop": "Kerstbuffet United We Shine",
-        "S": 0.19,
-        "route": "aanhoudend",
-        "K": 0.03,
-        "n": 2,
-        "bronnen": 2
-      },
-      "a:1e60368618": {
-        "kop": "United We Shine",
-        "S": 0.19,
-        "route": "aanhoudend",
-        "K": 0.03,
-        "n": 2,
-        "bronnen": 2
-      },
-      "a:233cf3b4ce": {
-        "kop": "Karaoke met de Zaanse Regenboog",
-        "S": 0.18,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:ae37100ef7": {
-        "kop": "Zaansessions bij Podium de Flux",
-        "S": 0.17,
-        "route": "aanhoudend",
-        "K": 0.13,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:3708c76ab0": {
-        "kop": "Seniorenbingo De Vuister",
-        "S": 0.15,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:f36dc4fe9d": {
-        "kop": "ZaanFolk Sessie",
-        "S": 0.13,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:875c359ece": {
-        "kop": "Zaans Interkerkelijk Mannenkoor Kerstconcert",
-        "S": 0.12,
-        "route": "aanhoudend",
-        "K": 0.09,
-        "n": 2,
-        "bronnen": 1
-      },
-      "n:https://www.stroomstoringkaart.nl/storing/2026/landsmeer-2026-12-04-123b57": {
-        "kop": "Stroomstoring in Landsmeer",
-        "S": 0.11,
-        "route": "aanhoudend",
-        "K": 0.65,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:9717cd0b6b": {
-        "kop": "De Fabriek: Royal Opera House 26/27 Carmen",
-        "S": 0.11,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "n:https://www.stroomstoringkaart.nl/storing/2026/landsmeer-2026-12-05-f88a59": {
-        "kop": "Stroomstoring in Landsmeer",
-        "S": 0.11,
-        "route": "aanhoudend",
-        "K": 0.6,
-        "n": 1,
-        "bronnen": 1
-      },
-      "n:https://www.stroomstoringkaart.nl/storing/2026/amsterdam-2026-12-05-f88a59": {
-        "kop": "Stroomstoring in Amsterdam en Landsmeer",
-        "S": 0.11,
-        "route": "aanhoudend",
-        "K": 0.65,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:0ef10919a1": {
-        "kop": "Kerstmarkt Torenerf",
-        "S": 0.11,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:04822ca725": {
-        "kop": "Jaap Schipperlezing | De winnaars van de Jonge Maaskantprijs 2026!",
-        "S": 0.1,
-        "route": "aanhoudend",
-        "K": 0.16,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:567263ea05": {
-        "kop": "Winterse vaartocht door het Wormer- en Jisperveld",
-        "S": 0.09,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      }
-    },
     "2026-12-06": {
       "a:053eab63f6": {
         "kop": "Regioraad",
@@ -4371,6 +4159,208 @@
         "S": 0.16,
         "route": "aanhoudend",
         "K": 0.27,
+        "n": 1,
+        "bronnen": 1
+      }
+    },
+    "2026-12-19": {
+      "a:e6273eef19": {
+        "kop": "Sluiting van een woning aan de Parkrijklaan 101 in Assendelft voor de duur van zes maanden.",
+        "S": 0.58,
+        "route": "aanhoudend",
+        "K": 0.76,
+        "n": 5,
+        "bronnen": 2
+      },
+      "a:85a9cac1f9": {
+        "kop": "Kerstavond in de Jisper Kerk",
+        "S": 0.43,
+        "route": "aanhoudend",
+        "K": 0.23,
+        "n": 15,
+        "bronnen": 1
+      },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/a85b158a-0df2-4f27-a867-3053f3aa65c6": {
+        "kop": "Brandbrief Westerkoog: verzoek om opschorting uitvoering verleende kapvergunning 78 bomen (O2026057899) en integrale heroverweging Rondweg & Busbrug De Binding.",
+        "S": 0.31,
+        "route": "aanhoudend",
+        "K": 0.74,
+        "n": 2,
+        "bronnen": 2
+      },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/dc71dea0-ccb6-458a-b115-ec410c33f2d8": {
+        "kop": "VrZW Bestuursmededeling - nieuwsbrief Algemeen Bestuur",
+        "S": 0.25,
+        "route": "aanhoudend",
+        "K": 0.14,
+        "n": 3,
+        "bronnen": 1
+      },
+      "a:dbe27d31c5": {
+        "kop": "Bingo in de Bovenkruier",
+        "S": 0.25,
+        "route": "aanhoudend",
+        "K": 0.1,
+        "n": 4,
+        "bronnen": 1
+      },
+      "a:d770dc6d7d": {
+        "kop": "Fakkeltocht tegen discriminatie",
+        "S": 0.22,
+        "route": "aanhoudend",
+        "K": 0.48,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:63e449f881": {
+        "kop": "Hembrug bij Nacht",
+        "S": 0.22,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 3,
+        "bronnen": 2
+      },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/12389801-53e2-4322-a2c5-3e249b0d4e10": {
+        "kop": "Kennisgeving wethouder Sahin: Herinrichting Dam en Damstraat",
+        "S": 0.22,
+        "route": "aanhoudend",
+        "K": 0.29,
+        "n": 1,
+        "bronnen": 1
+      },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/8cf79ec4-58e0-4892-b4ea-4138c44d5b1f": {
+        "kop": "Motie aangenomen: Vreemd Onderzoek naar de inzet en financiering van SUS-teams in het Zaanse uitgaansgebied",
+        "S": 0.22,
+        "route": "aanhoudend",
+        "K": 0.35,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:5b112cb824": {
+        "kop": "Adventivent 2026",
+        "S": 0.21,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 2,
+        "bronnen": 2
+      },
+      "a:e4c7699660": {
+        "kop": "Aanwijsbesluit bij Parkeerverordening Zaanstad",
+        "S": 0.21,
+        "route": "aanhoudend",
+        "K": 0.59,
+        "n": 3,
+        "bronnen": 2
+      },
+      "a:4a549daec2": {
+        "kop": "Kerstreces",
+        "S": 0.21,
+        "route": "aanhoudend",
+        "K": 0.15,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:255f9af56a": {
+        "kop": "Reces: Kerstreces tot en met 3 januari 2027",
+        "S": 0.2,
+        "route": "aanhoudend",
+        "K": 0.14,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:91f3dbe152": {
+        "kop": "Kerstliedjes zingen op de Fronik",
+        "S": 0.19,
+        "route": "aanhoudend",
+        "K": 0.15,
+        "n": 5,
+        "bronnen": 1
+      },
+      "a:1e990e95fd": {
+        "kop": "Kerstborrel in De DorpsTaveerne",
+        "S": 0.19,
+        "route": "aanhoudend",
+        "K": 0.26,
+        "n": 2,
+        "bronnen": 1
+      },
+      "a:191700252a": {
+        "kop": "Hollands Kerstfeest aan de haven",
+        "S": 0.19,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 3,
+        "bronnen": 1
+      },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/38e32761-8c3f-4314-96b7-49cb805629a7": {
+        "kop": "Motie verworpen: Grondstoffenplan – Hogere beloning recycle-keuze",
+        "S": 0.18,
+        "route": "aanhoudend",
+        "K": 0.31,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:93395680b2": {
+        "kop": "Onder de kerstboom van het Honig Breethuis",
+        "S": 0.17,
+        "route": "aanhoudend",
+        "K": 0.12,
+        "n": 4,
+        "bronnen": 2
+      },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/fe7e8615-d4a1-46c3-8436-0fb45d878689": {
+        "kop": "Motie aangenomen: (gewijzigd) Motie Grondstoffenplan – Beloon ook de laagste inkomens",
+        "S": 0.16,
+        "route": "aanhoudend",
+        "K": 0.31,
+        "n": 1,
+        "bronnen": 1
+      },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/ba5d7e0d-febe-486a-9c42-1df9cfebe2dd": {
+        "kop": "Motie verworpen: (gewijzigd) Motie Eerst maken, dan pas breken",
+        "S": 0.16,
+        "route": "aanhoudend",
+        "K": 0.16,
+        "n": 1,
+        "bronnen": 1
+      },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/699f9d87-f846-448d-a1ed-130232b32cfb": {
+        "kop": "Motie verworpen: Een eerlijke afvalstoffenheffing",
+        "S": 0.15,
+        "route": "aanhoudend",
+        "K": 0.16,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:bf156f4302": {
+        "kop": "De Fabriek: Royal Opera House 26/27 De Notenkraker",
+        "S": 0.15,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 2,
+        "bronnen": 2
+      },
+      "a:965dfce8d6": {
+        "kop": "Subsidieregeling doorstroming 55-plussers Zaanstreek-Waterland 2027",
+        "S": 0.15,
+        "route": "aanhoudend",
+        "K": 0.26,
+        "n": 1,
+        "bronnen": 1
+      },
+      "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/6d63c9a8-46ea-4bd7-b861-310bf0ded3fb": {
+        "kop": "Inzicht in rituitval EBS en de verdeling daarvan over buslijnen",
+        "S": 0.14,
+        "route": "aanhoudend",
+        "K": 0.78,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:cd21178242": {
+        "kop": "Tomahawk Classic Rock & Alone Together",
+        "S": 0.13,
+        "route": "aanhoudend",
+        "K": 0,
         "n": 1,
         "bronnen": 1
       }
