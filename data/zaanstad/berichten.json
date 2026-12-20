@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-20T13:13:14.258Z",
+  "gegenereerdOp": "2026-12-20T18:16:55.055Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -433,6 +433,120 @@
   ],
   "berichten": [
     {
+      "id": "581e99eee1-v1",
+      "groepId": "581e99eee1",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/decemberhuisjes-kijken-2-hendrik-andriessenstraat-in-zaandijk/",
+      "kop": "Decemberhuisjes kijken #2: Hendrik Andriessenstraat in Zaandijk",
+      "tekst": null,
+      "rubriek": "ALG",
+      "tagBron": "geen",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-19T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 141,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-20T18:16:55.055Z",
+      "gecontroleerdOp": "2026-12-20T18:16:55.055Z",
+      "bronTitel": "Decemberhuisjes kijken #2: Hendrik Andriessenstraat in Zaandijk",
+      "bronLengte": 859,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
+    {
+      "id": "b0c05d2af8-v1",
+      "groepId": "b0c05d2af8",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/zaanse-olifantenpaadjes-xxxvi-hooghaarslaan-zaandam/",
+      "kop": "Zaanse Olifantenpaadjes XXXVI: Hoogaarslaan, Zaandam",
+      "tekst": null,
+      "rubriek": "ALG",
+      "tagBron": "geen",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-19T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 247,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-20T18:16:55.055Z",
+      "gecontroleerdOp": "2026-12-20T18:16:55.055Z",
+      "bronTitel": "Zaanse Olifantenpaadjes XXXVI: Hoogaarslaan, Zaandam",
+      "bronLengte": 1526,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
+    {
+      "id": "8881c6d758-v1",
+      "groepId": "8881c6d758",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/uniek-moment-klokkengieten-op-de-burcht/",
+      "kop": "‘Uniek moment’: klokkengieten op De Burcht!",
+      "tekst": null,
+      "rubriek": "ALG",
+      "tagBron": "geen",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-19T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 282,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-20T18:16:55.055Z",
+      "gecontroleerdOp": "2026-12-20T18:16:55.055Z",
+      "bronTitel": "‘Uniek moment’: klokkengieten op De Burcht!",
+      "bronLengte": 1871,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": 8000,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
+    {
       "id": "f72df5afc6-v1",
       "groepId": "f72df5afc6",
       "versie": 1,
@@ -452,7 +566,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-20T13:13:14.258Z",
-      "gecontroleerdOp": "2026-12-20T13:13:14.258Z",
+      "gecontroleerdOp": "2026-12-20T18:16:55.055Z",
       "bronTitel": "Fototijdreis: Gorterspad, Zaandijk",
       "bronLengte": 5632,
       "checklist": {
@@ -468,7 +582,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "7066303bd0-v1",
@@ -490,7 +605,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-20T13:13:14.258Z",
-      "gecontroleerdOp": "2026-12-20T13:13:14.258Z",
+      "gecontroleerdOp": "2026-12-20T18:16:55.055Z",
       "bronTitel": "Boom optuigen voor Save the Children",
       "bronLengte": 938,
       "checklist": {
@@ -506,7 +621,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "95e1391c9e-v1",
@@ -528,7 +644,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-20T13:13:14.258Z",
-      "gecontroleerdOp": "2026-12-20T13:13:14.258Z",
+      "gecontroleerdOp": "2026-12-20T18:16:55.055Z",
       "bronTitel": "Waarheen: Piggelmee, Het Zwanenmeer, roeien 🎙",
       "bronLengte": 1536,
       "checklist": {
@@ -544,7 +660,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "d948b50430-v1",
@@ -566,7 +683,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-20T13:13:14.258Z",
-      "gecontroleerdOp": "2026-12-20T13:13:14.258Z",
+      "gecontroleerdOp": "2026-12-20T18:16:55.055Z",
       "bronTitel": "Bergingsbedrijf Hoogwout verder als Onero",
       "bronLengte": 3121,
       "checklist": {
@@ -582,7 +699,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "27ba320335-v1",
@@ -604,7 +722,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-20T13:13:14.258Z",
-      "gecontroleerdOp": "2026-12-20T13:13:14.258Z",
+      "gecontroleerdOp": "2026-12-20T18:16:55.055Z",
       "bronTitel": "Bomen over boom: de laatste kerstboom van V&D Zaandam",
       "bronLengte": 5995,
       "checklist": {
@@ -620,7 +738,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "73c0431e2a-v1",
@@ -642,7 +761,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-20T06:12:24.052Z",
-      "gecontroleerdOp": "2026-12-20T13:13:14.258Z",
+      "gecontroleerdOp": "2026-12-20T18:16:55.055Z",
       "bronTitel": "Toyota Yaris knalt tegen boom op Saendelverlaan in Assendelft",
       "bronLengte": 1211,
       "checklist": {
@@ -681,7 +800,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-19T22:02:45.353Z",
-      "gecontroleerdOp": "2026-12-20T13:13:14.258Z",
+      "gecontroleerdOp": "2026-12-20T18:16:55.055Z",
       "bronTitel": "Lichtjestocht in petit comité door Wormerveer 📸",
       "bronLengte": 1008,
       "checklist": {
@@ -720,7 +839,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-19T18:20:03.322Z",
-      "gecontroleerdOp": "2026-12-20T13:13:14.258Z",
+      "gecontroleerdOp": "2026-12-20T18:16:55.055Z",
       "bronTitel": "Decemberhuisjes kijken #1: Burgemeester Smitstraat in Zaandam",
       "bronLengte": 1028,
       "checklist": {
@@ -759,7 +878,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-19T18:20:03.322Z",
-      "gecontroleerdOp": "2026-12-20T13:13:14.258Z",
+      "gecontroleerdOp": "2026-12-20T18:16:55.055Z",
       "bronTitel": "€ 50.000 voor Kraaien van Rabo voor clubhuis, hesjes en duurzame Clubhub",
       "bronLengte": 1046,
       "checklist": {

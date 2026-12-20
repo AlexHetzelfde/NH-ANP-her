@@ -1,128 +1,21 @@
 {
-  "gegenereerdOp": "2026-12-20T13:13:14.258Z",
+  "gegenereerdOp": "2026-12-20T18:16:55.055Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 1179,
-    "verhalen": 894,
+    "stukken": 1182,
+    "verhalen": 896,
     "metMeerStukken": 137,
     "bijgesneden": 4,
     "teGroot": 0,
-    "aiGevraagd": 22,
+    "aiGevraagd": 21,
     "aiBanden": 0,
-    "metRoute": 2,
+    "metRoute": 1,
     "nieuwRood": 0,
     "zonderDoel": 0,
     "routeRood": 7
   },
   "verhalen": [
-    {
-      "id": "b:https://zaanstad.nieuws.nl/actueel/verlengde-stellingweg-dicht-in-het-weekend-fietstunnel-open",
-      "kop": "Verlengde Stellingweg dicht in het weekend; fietstunnel open",
-      "meting": {
-        "stukken": 12,
-        "media": 2,
-        "mediaStukken": 12,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 12,
-        "eerste": "2026-11-23T14:00:00.000Z",
-        "laatste": "2026-12-19T14:00:00.000Z"
-      },
-      "routes": [
-        {
-          "route": "vervolg",
-          "reden": "Vervolg: verhaal van 26 dagen met stukken op 12 dagen en een nieuw stuk",
-          "doel": null
-        }
-      ],
-      "leden": [
-        {
-          "k": "b:https://zaanstad.nieuws.nl/actueel/verlengde-stellingweg-dicht-in-het-weekend-fietstunnel-open",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-23T14:00:00.000Z",
-          "type": null,
-          "titel": "Verlengde Stellingweg dicht in het weekend; fietstunnel open"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/verlengde-stellingweg-komend-weekend-dicht/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-25T23:00:00.000Z",
-          "type": null,
-          "titel": "Verlengde Stellingweg komend weekend dicht 🎥"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/fietsen-door-nieuwe-skoon-tunnel-kan-nu-al-verlengde-stellingweg-dit-weekend-dicht/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-26T23:00:00.000Z",
-          "type": null,
-          "titel": "Fietsen door nieuwe Skoon-tunnel! (Verlengde Stellingweg dit weekend…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/diamonds-are-not-forever-bye-bye-ddi-%f0%9f%8e%a5/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-29T23:00:00.000Z",
-          "type": null,
-          "titel": "Diamonds are not forever: Bye Bye DDI 🎥"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/den-uylbrug-dicht-frankentunnel-open-kruising-wibautstraat-4-maanden-afgesloten/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-01T23:00:00.000Z",
-          "type": null,
-          "titel": "Den Uylbrug dicht, Frankentunnel open, kruising Wibautstraat 4 maande…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/fietspad-langs-verlengde-stellingweg-weer-open/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-06T23:00:00.000Z",
-          "type": null,
-          "titel": "Fietspad langs Verlengde Stellingweg weer open"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/dit-weekend-den-uylbrug-dicht-frankentunnel-open/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-09T23:00:00.000Z",
-          "type": null,
-          "titel": "Dit weekend Den Uylbrug dicht, Frankentunnel open"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/afscheid-van-de-ddi-wachten-op-de-tunnel-%f0%9f%8e%a5/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-10T23:00:00.000Z",
-          "type": null,
-          "titel": "Afscheid van de DDI, wachten op de tunnel… 🎥"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/afsluiting-den-uylbrug-en-kruispunt-wibautstraat-%f0%9f%8e%a5-%f0%9f%93%b8/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-11T23:00:00.000Z",
-          "type": null,
-          "titel": "Afsluiting Den Uylbrug en kruispunt Wibautstraat 🎥 / 📸"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/sluiproute-zuiddijk-snel-ontdekt-door-automobilisten/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-14T00:49:29.931Z",
-          "type": null,
-          "titel": "Sluiproute Zuiddijk snel ontdekt door automobilisten – update"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/borden-paaltjes-en-waarschuwingen-moet-sluipverkeer-zuiddijk-tegengaan/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-17T23:00:00.000Z",
-          "type": null,
-          "titel": "Borden, paaltjes en waarschuwingen tegen sluipverkeer Zuiddijk"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/monitoring-sluipverkeer-tijdens-afsluiting-kruising-wibautstraat",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-19T14:00:00.000Z",
-          "type": null,
-          "titel": "Monitoring sluipverkeer tijdens afsluiting kruising Wibautstraat"
-        }
-      ]
-    },
     {
       "id": "n:https://www.deorkaan.nl/fototijdreis-militaireweg-krommenie/",
       "kop": "Fototijdreis: Militaireweg Krommenie",
@@ -469,6 +362,145 @@
           "datum": "2026-12-03T16:08:00.000Z",
           "type": null,
           "titel": "Echtpaar met 22 koopwoningen en vastgoed van 3,5 miljoen moet sociale…"
+        }
+      ]
+    },
+    {
+      "id": "b:https://www.rodi.nl/zaanstad/nieuws/515969/twee-nieuwe-carillonklokken-worden-live-gegoten-op-de-burcht-in-zaandam",
+      "kop": "Twee nieuwe carillonklokken worden live gegoten op De Burcht in Zaandam",
+      "meting": {
+        "stukken": 3,
+        "media": 3,
+        "mediaStukken": 3,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 2,
+        "eerste": "2026-12-17T09:13:00.000Z",
+        "laatste": "2026-12-19T23:00:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/515969/twee-nieuwe-carillonklokken-worden-live-gegoten-op-de-burcht-in-zaandam",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-17T09:13:00.000Z",
+          "type": null,
+          "titel": "Twee nieuwe carillonklokken worden live gegoten op De Burcht in Zaand…"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/agenda/meester-klokkengieter-live-aan-het-werk-op-de-burcht",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-19T10:53:00.000Z",
+          "type": null,
+          "titel": "Meester klokkengieter live aan het werk op de Burcht"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/uniek-moment-klokkengieten-op-de-burcht/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-19T23:00:00.000Z",
+          "type": null,
+          "titel": "‘Uniek moment’: klokkengieten op De Burcht!"
+        }
+      ]
+    },
+    {
+      "id": "b:https://zaanstad.nieuws.nl/actueel/verlengde-stellingweg-dicht-in-het-weekend-fietstunnel-open",
+      "kop": "Verlengde Stellingweg dicht in het weekend; fietstunnel open",
+      "meting": {
+        "stukken": 12,
+        "media": 2,
+        "mediaStukken": 12,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 12,
+        "eerste": "2026-11-23T14:00:00.000Z",
+        "laatste": "2026-12-19T14:00:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "b:https://zaanstad.nieuws.nl/actueel/verlengde-stellingweg-dicht-in-het-weekend-fietstunnel-open",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-23T14:00:00.000Z",
+          "type": null,
+          "titel": "Verlengde Stellingweg dicht in het weekend; fietstunnel open"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/verlengde-stellingweg-komend-weekend-dicht/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-25T23:00:00.000Z",
+          "type": null,
+          "titel": "Verlengde Stellingweg komend weekend dicht 🎥"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/fietsen-door-nieuwe-skoon-tunnel-kan-nu-al-verlengde-stellingweg-dit-weekend-dicht/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-26T23:00:00.000Z",
+          "type": null,
+          "titel": "Fietsen door nieuwe Skoon-tunnel! (Verlengde Stellingweg dit weekend…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/diamonds-are-not-forever-bye-bye-ddi-%f0%9f%8e%a5/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-29T23:00:00.000Z",
+          "type": null,
+          "titel": "Diamonds are not forever: Bye Bye DDI 🎥"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/den-uylbrug-dicht-frankentunnel-open-kruising-wibautstraat-4-maanden-afgesloten/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-01T23:00:00.000Z",
+          "type": null,
+          "titel": "Den Uylbrug dicht, Frankentunnel open, kruising Wibautstraat 4 maande…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/fietspad-langs-verlengde-stellingweg-weer-open/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-06T23:00:00.000Z",
+          "type": null,
+          "titel": "Fietspad langs Verlengde Stellingweg weer open"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/dit-weekend-den-uylbrug-dicht-frankentunnel-open/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-09T23:00:00.000Z",
+          "type": null,
+          "titel": "Dit weekend Den Uylbrug dicht, Frankentunnel open"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/afscheid-van-de-ddi-wachten-op-de-tunnel-%f0%9f%8e%a5/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-10T23:00:00.000Z",
+          "type": null,
+          "titel": "Afscheid van de DDI, wachten op de tunnel… 🎥"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/afsluiting-den-uylbrug-en-kruispunt-wibautstraat-%f0%9f%8e%a5-%f0%9f%93%b8/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-11T23:00:00.000Z",
+          "type": null,
+          "titel": "Afsluiting Den Uylbrug en kruispunt Wibautstraat 🎥 / 📸"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/sluiproute-zuiddijk-snel-ontdekt-door-automobilisten/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-14T00:49:29.931Z",
+          "type": null,
+          "titel": "Sluiproute Zuiddijk snel ontdekt door automobilisten – update"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/borden-paaltjes-en-waarschuwingen-moet-sluipverkeer-zuiddijk-tegengaan/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-17T23:00:00.000Z",
+          "type": null,
+          "titel": "Borden, paaltjes en waarschuwingen tegen sluipverkeer Zuiddijk"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/monitoring-sluipverkeer-tijdens-afsluiting-kruising-wibautstraat",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-19T14:00:00.000Z",
+          "type": null,
+          "titel": "Monitoring sluipverkeer tijdens afsluiting kruising Wibautstraat"
         }
       ]
     },
@@ -1423,6 +1455,44 @@
       ]
     },
     {
+      "id": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-568466.html",
+      "kop": "Verkeersbesluit instellen van een Parkeerverbodzone in Westzaan",
+      "meting": {
+        "stukken": 3,
+        "media": 2,
+        "mediaStukken": 2,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 3,
+        "eerste": "2026-12-09T23:00:00.000Z",
+        "laatste": "2026-12-19T11:11:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-568466.html",
+          "bron": "bekendmakingen",
+          "datum": "2026-12-09T23:00:00.000Z",
+          "type": "overig",
+          "titel": "Verkeersbesluit instellen van een Parkeerverbodzone in Westzaan"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/zeven-straten-in-westzaan-worden-een-parkeerverbodszone",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-11T12:30:00.000Z",
+          "type": null,
+          "titel": "Zeven straten in Westzaan worden een parkeerverbodszone"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/515537/parkeerverbod-in-zeven-straten-westzaan-borden-staan-er-eind-2026",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-19T11:11:00.000Z",
+          "type": null,
+          "titel": "Parkeerverbod in zeven straten Westzaan: borden staan er eind 2026"
+        }
+      ]
+    },
+    {
       "id": "b:https://www.rodi.nl/zaanstad/nieuws/515264/vishandel-plat-in-zaandam-krijgt-zeven-maanden-extra-we-blijven-positief",
       "kop": "Vishandel Plat in Zaandam krijgt zeven maanden extra: ‘We blijven positief’",
       "meting": {
@@ -1495,82 +1565,6 @@
           "datum": "2026-12-14T23:00:00.000Z",
           "type": null,
           "titel": "Half miljoen euro voor restauratie voormalig raadhuis Zaandijk"
-        }
-      ]
-    },
-    {
-      "id": "b:https://zaanstad.nieuws.nl/agenda/lichtjestocht-jagersveld-op-zaterdag-19-december",
-      "kop": "Lichtjestocht Jagersveld op zaterdag 19 december",
-      "meting": {
-        "stukken": 2,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 2,
-        "eerste": "2026-11-21T12:00:00.000Z",
-        "laatste": "2026-12-18T23:00:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "b:https://zaanstad.nieuws.nl/agenda/lichtjestocht-jagersveld-op-zaterdag-19-december",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-21T12:00:00.000Z",
-          "type": null,
-          "titel": "Lichtjestocht Jagersveld op zaterdag 19 december"
-        },
-        {
-          "k": "a:60f803e0b3",
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-02T09:30:40.735Z",
-          "type": null,
-          "titel": "Ayoub Kharkhach"
-        },
-        {
-          "k": "a:ae1b9a4956",
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-04T01:30:36.377Z",
-          "type": null,
-          "titel": "Lichtjestocht Zaanstad"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/waarheen-ayoub-kharkhach-lichtjestocht-metal-jam%f0%9f%8e%99/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-18T23:00:00.000Z",
-          "type": null,
-          "titel": "Waarheen: Ayoub Kharkhach, lichtjestocht, Metal Jam🎙"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.deorkaan.nl/maandag-voor-het-eerst-door-de-ge-frankentunnel/",
-      "kop": "Maandag voor het eerst door de Gé Frankentunnel",
-      "meting": {
-        "stukken": 2,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 2,
-        "eerste": "2026-12-12T23:00:00.000Z",
-        "laatste": "2026-12-16T10:30:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/maandag-voor-het-eerst-door-de-ge-frankentunnel/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-12T23:00:00.000Z",
-          "type": null,
-          "titel": "Maandag voor het eerst door de Gé Frankentunnel"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/verkeer-snel-ingespeeld-op-afsluiting-kruising-en-opening-tunnel",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-16T10:30:00.000Z",
-          "type": null,
-          "titel": "Verkeer snel ingespeeld op afsluiting kruising en opening tunnel"
         }
       ]
     }
