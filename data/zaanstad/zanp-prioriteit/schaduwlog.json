@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-20T00:52:49.396Z",
+  "gegenereerdOp": "2026-12-20T06:12:24.052Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -10,27 +10,27 @@
     "formule": "v4-22806000",
     "routes": "r1-d3346bca",
     "tekst": {
-      "werklijst": 1,
-      "lokaal": 1,
+      "werklijst": 2,
+      "lokaal": 2,
       "opgehaald": 0,
       "mislukt": 0,
       "uitgesteld": 0
     },
     "bewijsNieuw": 0,
-    "vergeten": 15,
-    "tekstenOpgeruimd": 1,
+    "vergeten": 0,
+    "tekstenOpgeruimd": 0,
     "tekstDekkingPct": 100,
-    "stukken": 1099,
+    "stukken": 1101,
     "bewijsStukken": 277,
-    "kandidaten": 139,
-    "metAnker": 139,
+    "kandidaten": 140,
+    "metAnker": 140,
     "zonderAnker": 0,
     "afgelast": 0,
     "dubbel": 0,
     "tau": 0.5,
     "besluit": {
-      "boven": 0,
-      "wacht": 0,
+      "boven": 1,
+      "wacht": 1,
       "onderdrukt": 0,
       "veto": 0,
       "nieuwRood": 0,
@@ -38,12 +38,12 @@
     },
     "rood": 4,
     "verhalen": {
-      "stukken": 1170,
-      "verhalen": 869,
+      "stukken": 1172,
+      "verhalen": 882,
       "metMeerStukken": 139,
-      "bijgesneden": 3,
+      "bijgesneden": 4,
       "teGroot": 0,
-      "aiGevraagd": 20,
+      "aiGevraagd": 23,
       "aiBanden": 0,
       "metRoute": 1,
       "nieuwRood": 0,
@@ -53,14 +53,69 @@
   },
   "top": [
     {
+      "key": "n:https://www.stroomstoringkaart.nl/storing/2026/volendam-2026-12-20-d034e0",
+      "soort": "nieuws",
+      "kop": "Stroomstoring in Volendam",
+      "S": 0.72,
+      "Sa": 0.72,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 1,
+      "Kp": 0.73,
+      "n": 9,
+      "dagen": 6,
+      "bronnen": 5,
+      "ankers": [
+        "volendam",
+        "haven"
+      ],
+      "bewijs": [
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-05T17:30:39.710Z",
+          "c": 0.87,
+          "plek": "kop",
+          "titel": "Zaanse Big Band aan de haven"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-05T17:30:39.710Z",
+          "c": 0.87,
+          "plek": "kop",
+          "titel": "Hollands Kerstfeest aan de haven"
+        },
+        {
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-12-15T23:00:00.000Z",
+          "c": 0.69,
+          "plek": "intro",
+          "titel": "Kadernota 2028 Recreatieschap Twiske-Waterland ter kennisname aan raden en staten"
+        },
+        {
+          "bron": "vervoerregio-overzichten",
+          "datum": "2026-12-17T23:00:00.000Z",
+          "c": 0.68,
+          "plek": "intro",
+          "titel": "Inzicht in rituitval EBS en de verdeling daarvan over buslijnen"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-05T17:30:39.710Z",
+          "c": 0.65,
+          "plek": "intro",
+          "titel": "Amsterdam op stap"
+        }
+      ]
+    },
+    {
       "key": "a:e6273eef19",
       "soort": "agenda",
       "kop": "Sluiting van een woning aan de Parkrijklaan 101 in Assendelft voor de duur van zes maanden.",
-      "S": 0.55,
-      "Sa": 0.55,
+      "S": 0.54,
+      "Sa": 0.54,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.73,
+      "K": 0.72,
       "Kp": 0.45,
       "n": 5,
       "dagen": 4,
@@ -115,8 +170,8 @@
       "Sa": 0.4,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.22,
-      "Kp": 0.22,
+      "K": 0.21,
+      "Kp": 0.21,
       "n": 15,
       "dagen": 2,
       "bronnen": 1,
@@ -166,8 +221,8 @@
       "key": "a:a3e0500a45",
       "soort": "agenda",
       "kop": "De Magie van Kerst met Petra Berger",
-      "S": 0.35,
-      "Sa": 0.35,
+      "S": 0.34,
+      "Sa": 0.34,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.26,
@@ -222,8 +277,8 @@
       "key": "a:3fe418a988",
       "soort": "agenda",
       "kop": "Winter-Lichtjes-Wandeling",
-      "S": 0.35,
-      "Sa": 0.35,
+      "S": 0.34,
+      "Sa": 0.34,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.23,
@@ -257,12 +312,12 @@
       "key": "a:d770dc6d7d",
       "soort": "agenda",
       "kop": "Fakkeltocht tegen discriminatie",
-      "S": 0.34,
-      "Sa": 0.34,
+      "S": 0.33,
+      "Sa": 0.33,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.54,
-      "Kp": 0.54,
+      "K": 0.53,
+      "Kp": 0.53,
       "n": 2,
       "dagen": 2,
       "bronnen": 1,
@@ -286,6 +341,56 @@
           "c": 0.61,
           "plek": "intro",
           "titel": "Fakkels in Krommenie, lichtjes in Zaandam…"
+        }
+      ]
+    },
+    {
+      "key": "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/6d63c9a8-46ea-4bd7-b861-310bf0ded3fb",
+      "soort": "nieuws",
+      "kop": "Inzicht in rituitval EBS en de verdeling daarvan over buslijnen",
+      "S": 0.31,
+      "Sa": 0.31,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.79,
+      "Kp": 0.43,
+      "n": 3,
+      "dagen": 3,
+      "bronnen": 1,
+      "ankers": [
+        "rituitval",
+        "buslijn",
+        "verdeling",
+        "input",
+        "inzicht",
+        "moeskop",
+        "vragensteller",
+        "toeristenbus",
+        "beantwording",
+        "volendam",
+        "radsvrag"
+      ],
+      "bewijs": [
+        {
+          "bron": "vervoerregio-overzichten",
+          "datum": "2026-12-07T23:00:00.000Z",
+          "c": 1,
+          "plek": "kop",
+          "titel": "Prioritering EBS van buslijnen tijdens stakingen"
+        },
+        {
+          "bron": "vervoerregio-overzichten",
+          "datum": "2026-11-22T23:00:00.000Z",
+          "c": 0.64,
+          "plek": "intro",
+          "titel": "Aanvullende vragen nieuwe ov-abonnementenstructuur"
+        },
+        {
+          "bron": "vervoerregio-overzichten",
+          "datum": "2026-12-15T23:00:00.000Z",
+          "c": 0.6,
+          "plek": "intro",
+          "titel": "Nachtverbinding Amstelveen en ov tijdens jaarwisseling 2026"
         }
       ]
     },
@@ -348,8 +453,8 @@
       "key": "a:d29eee7d18",
       "soort": "agenda",
       "kop": "Hemlab: Kaars Licht Vuur! (7-14 jaar)",
-      "S": 0.31,
-      "Sa": 0.31,
+      "S": 0.3,
+      "Sa": 0.3,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.08,
@@ -399,8 +504,8 @@
       "key": "a:dbe27d31c5",
       "soort": "agenda",
       "kop": "Bingo in de Bovenkruier",
-      "S": 0.23,
-      "Sa": 0.23,
+      "S": 0.22,
+      "Sa": 0.22,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.09,
@@ -449,8 +554,8 @@
       "key": "a:5fc1529ee0",
       "soort": "agenda",
       "kop": "Kerststallen tentoonstelling",
-      "S": 0.23,
-      "Sa": 0.23,
+      "S": 0.22,
+      "Sa": 0.22,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
@@ -526,8 +631,8 @@
       "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/12389801-53e2-4322-a2c5-3e249b0d4e10",
       "soort": "nieuws",
       "kop": "Kennisgeving wethouder Sahin: Herinrichting Dam en Damstraat",
-      "S": 0.21,
-      "Sa": 0.21,
+      "S": 0.2,
+      "Sa": 0.2,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.28,
@@ -558,7 +663,7 @@
       "Sa": 0.2,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.34,
+      "K": 0.33,
       "Kp": 0.18,
       "n": 1,
       "dagen": 1,
@@ -613,12 +718,12 @@
       "key": "a:e4c7699660",
       "soort": "agenda",
       "kop": "Aanwijsbesluit bij Parkeerverordening Zaanstad",
-      "S": 0.2,
-      "Sa": 0.2,
+      "S": 0.19,
+      "Sa": 0.19,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.58,
-      "Kp": 0.23,
+      "Kp": 0.22,
       "n": 3,
       "dagen": 3,
       "bronnen": 2,
@@ -681,8 +786,8 @@
       "key": "a:16c23f8171",
       "soort": "agenda",
       "kop": "The Metal Jam – Riffs from the Rift!",
-      "S": 0.19,
-      "Sa": 0.19,
+      "S": 0.18,
+      "Sa": 0.18,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
@@ -708,8 +813,8 @@
       "key": "a:60f803e0b3",
       "soort": "agenda",
       "kop": "Ayoub Kharkhach",
-      "S": 0.19,
-      "Sa": 0.19,
+      "S": 0.18,
+      "Sa": 0.18,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
@@ -735,8 +840,8 @@
       "key": "a:ae1b9a4956",
       "soort": "agenda",
       "kop": "Lichtjestocht Jagersveld",
-      "S": 0.19,
-      "Sa": 0.19,
+      "S": 0.18,
+      "Sa": 0.18,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
@@ -847,8 +952,8 @@
       "key": "a:1eb50acd35",
       "soort": "agenda",
       "kop": "Lichtjestocht door Wormerveer",
-      "S": 0.17,
-      "Sa": 0.17,
+      "S": 0.16,
+      "Sa": 0.16,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
@@ -884,7 +989,7 @@
       "Sa": 0.15,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.12,
+      "K": 0.11,
       "Kp": 0.07,
       "n": 4,
       "dagen": 3,
@@ -961,8 +1066,8 @@
       "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/ba5d7e0d-febe-486a-9c42-1df9cfebe2dd",
       "soort": "nieuws",
       "kop": "Motie verworpen: (gewijzigd) Motie Eerst maken, dan pas breken",
-      "S": 0.15,
-      "Sa": 0.15,
+      "S": 0.14,
+      "Sa": 0.14,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.16,
@@ -1126,47 +1231,11 @@
       ]
     },
     {
-      "key": "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/6d63c9a8-46ea-4bd7-b861-310bf0ded3fb",
-      "soort": "nieuws",
-      "kop": "Inzicht in rituitval EBS en de verdeling daarvan over buslijnen",
-      "S": 0.13,
-      "Sa": 0.13,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.77,
-      "Kp": 0.43,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "rituitval",
-        "buslijn",
-        "verdeling",
-        "input",
-        "inzicht",
-        "moeskop",
-        "vragensteller",
-        "toeristenbus",
-        "beantwording",
-        "volendam",
-        "radsvrag"
-      ],
-      "bewijs": [
-        {
-          "bron": "vervoerregio-overzichten",
-          "datum": "2026-12-07T23:00:00.000Z",
-          "c": 1,
-          "plek": "kop",
-          "titel": "Prioritering EBS van buslijnen tijdens stakingen"
-        }
-      ]
-    },
-    {
       "key": "a:e9a0f1edef",
       "soort": "agenda",
       "kop": "De Fabriek: Camembert met Kerstdiner",
-      "S": 0.13,
-      "Sa": 0.13,
+      "S": 0.12,
+      "Sa": 0.12,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.1,
@@ -1191,46 +1260,17 @@
       ]
     },
     {
-      "key": "a:771713e1b8",
-      "soort": "agenda",
-      "kop": "Black Barn in Cafe de Melterij",
-      "S": 0.12,
-      "Sa": 0.12,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.15,
-      "Kp": 0.15,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "black",
-        "melterij",
-        "colcast",
-        "barn"
-      ],
-      "bewijs": [
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-12-18T23:00:00.000Z",
-          "c": 0.36,
-          "plek": "tekst",
-          "titel": "Waarheen: Ayoub Kharkhach, lichtjestocht, Metal Jam🎙"
-        }
-      ]
-    },
-    {
       "key": "a:58bf04663f",
       "soort": "agenda",
       "kop": "Kerststallen tentoonstelling",
-      "S": 0.11,
-      "Sa": 0.11,
+      "S": 0.12,
+      "Sa": 0.12,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
       "Kp": 0,
       "n": 3,
-      "dagen": 2,
+      "dagen": 3,
       "bronnen": 2,
       "ankers": [
         "kerststal",
@@ -1266,6 +1306,35 @@
           "c": 0.68,
           "plek": "intro",
           "titel": "Wintermarkt Kogerkerk"
+        }
+      ]
+    },
+    {
+      "key": "a:771713e1b8",
+      "soort": "agenda",
+      "kop": "Black Barn in Cafe de Melterij",
+      "S": 0.11,
+      "Sa": 0.11,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.15,
+      "Kp": 0.15,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "black",
+        "melterij",
+        "colcast",
+        "barn"
+      ],
+      "bewijs": [
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-12-18T23:00:00.000Z",
+          "c": 0.36,
+          "plek": "tekst",
+          "titel": "Waarheen: Ayoub Kharkhach, lichtjestocht, Metal Jam🎙"
         }
       ]
     },
@@ -1423,8 +1492,8 @@
       "key": "a:9142c633f6",
       "soort": "agenda",
       "kop": "Verordening vermakelijkhedenretributie Zaanse Schans 2026",
-      "S": 0.11,
-      "Sa": 0.11,
+      "S": 0.1,
+      "Sa": 0.1,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.63,
@@ -1479,35 +1548,6 @@
           "c": 0.63,
           "plek": "intro",
           "titel": "Zaanstad gaat buurthuissubsidies anders verdelen: wie krijgt wat?"
-        }
-      ]
-    },
-    {
-      "key": "a:410e914bd6",
-      "soort": "agenda",
-      "kop": "Popup Choir Christmas Singalong 2026",
-      "S": 0.08,
-      "Sa": 0.08,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.15,
-      "Kp": 0.15,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "popup",
-        "singalong",
-        "choir",
-        "christmas"
-      ],
-      "bewijs": [
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-13T09:04:32.213Z",
-          "c": 0.69,
-          "plek": "intro",
-          "titel": "Fay Claassen"
         }
       ]
     }
@@ -4184,6 +4224,14 @@
       }
     },
     "2026-12-20": {
+      "n:https://www.stroomstoringkaart.nl/storing/2026/volendam-2026-12-20-d034e0": {
+        "kop": "Stroomstoring in Volendam",
+        "S": 0.72,
+        "route": "aanhoudend",
+        "K": 1,
+        "n": 9,
+        "bronnen": 5
+      },
       "a:e6273eef19": {
         "kop": "Sluiting van een woning aan de Parkrijklaan 101 in Assendelft voor de duur van zes maanden.",
         "S": 0.55,
@@ -4239,6 +4287,14 @@
         "K": 0.08,
         "n": 4,
         "bronnen": 2
+      },
+      "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/6d63c9a8-46ea-4bd7-b861-310bf0ded3fb": {
+        "kop": "Inzicht in rituitval EBS en de verdeling daarvan over buslijnen",
+        "S": 0.31,
+        "route": "aanhoudend",
+        "K": 0.79,
+        "n": 3,
+        "bronnen": 1
       },
       "a:dbe27d31c5": {
         "kop": "Bingo in de Bovenkruier",
@@ -4365,22 +4421,6 @@
         "S": 0.15,
         "route": "aanhoudend",
         "K": 0.31,
-        "n": 1,
-        "bronnen": 1
-      },
-      "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/ba5d7e0d-febe-486a-9c42-1df9cfebe2dd": {
-        "kop": "Motie verworpen: (gewijzigd) Motie Eerst maken, dan pas breken",
-        "S": 0.15,
-        "route": "aanhoudend",
-        "K": 0.16,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:6c6a11d124": {
-        "kop": "Dart toernooi in Koppiebar",
-        "S": 0.14,
-        "route": "aanhoudend",
-        "K": 0,
         "n": 1,
         "bronnen": 1
       }

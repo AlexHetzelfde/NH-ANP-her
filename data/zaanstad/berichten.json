@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-20T00:52:49.396Z",
+  "gegenereerdOp": "2026-12-20T06:12:24.052Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -433,6 +433,36 @@
   ],
   "berichten": [
     {
+      "id": "c3846b9958-v1",
+      "groepId": "c3846b9958",
+      "versie": 1,
+      "url": "https://www.stroomstoringkaart.nl/storing/2026/volendam-2026-12-20-d034e0",
+      "kop": "Stroomstoring in Volendam",
+      "tekst": null,
+      "rubriek": "112",
+      "tagBron": "bron",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-20T04:46:00.000Z",
+      "heeftTijd": true,
+      "woorden": 44,
+      "afgekapt": false,
+      "bronId": "stroomstoringkaart",
+      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
+      "ai": false,
+      "controle": "geen-ai",
+      "eerstGezienOp": "2026-12-20T06:12:24.052Z",
+      "gecontroleerdOp": "2026-12-20T06:12:24.052Z",
+      "bronTitel": "Stroomstoring in Volendam",
+      "bronLengte": 309,
+      "huishoudens": 25,
+      "ernst": {
+        "huishoudens": 25,
+        "piek": 300,
+        "percentage": 8
+      }
+    },
+    {
       "id": "bb78ead69c-v1",
       "groepId": "bb78ead69c",
       "versie": 1,
@@ -452,7 +482,7 @@
       "ai": false,
       "controle": "geen-ai",
       "eerstGezienOp": "2026-12-20T00:52:49.396Z",
-      "gecontroleerdOp": "2026-12-20T00:52:49.396Z",
+      "gecontroleerdOp": "2026-12-20T06:12:24.052Z",
       "bronTitel": "Stroomstoring in Edam",
       "bronLengte": 353,
       "huishoudens": 50,
@@ -460,7 +490,46 @@
         "huishoudens": 50,
         "piek": 300,
         "percentage": 17
-      }
+      },
+      "tagVersie": 2
+    },
+    {
+      "id": "73c0431e2a-v1",
+      "groepId": "73c0431e2a",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/toyota-yaris-knalt-tegen-boom-op-saendelverlaan-in-assendelft/",
+      "kop": "Toyota Yaris knalt tegen boom op Saendelverlaan in Assendelft",
+      "tekst": null,
+      "rubriek": "ALG",
+      "tagBron": "geen",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-18T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 210,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-20T06:12:24.052Z",
+      "gecontroleerdOp": "2026-12-20T06:12:24.052Z",
+      "bronTitel": "Toyota Yaris knalt tegen boom op Saendelverlaan in Assendelft",
+      "bronLengte": 1211,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
     },
     {
       "id": "87ba423e29-v1",
@@ -482,7 +551,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-19T22:02:45.353Z",
-      "gecontroleerdOp": "2026-12-20T00:52:49.396Z",
+      "gecontroleerdOp": "2026-12-20T06:12:24.052Z",
       "bronTitel": "Lichtjestocht in petit comité door Wormerveer 📸",
       "bronLengte": 1008,
       "checklist": {
@@ -521,7 +590,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-19T18:20:03.322Z",
-      "gecontroleerdOp": "2026-12-20T00:52:49.396Z",
+      "gecontroleerdOp": "2026-12-20T06:12:24.052Z",
       "bronTitel": "Decemberhuisjes kijken #1: Burgemeester Smitstraat in Zaandam",
       "bronLengte": 1028,
       "checklist": {
@@ -560,7 +629,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-19T18:20:03.322Z",
-      "gecontroleerdOp": "2026-12-20T00:52:49.396Z",
+      "gecontroleerdOp": "2026-12-20T06:12:24.052Z",
       "bronTitel": "€ 50.000 voor Kraaien van Rabo voor clubhuis, hesjes en duurzame Clubhub",
       "bronLengte": 1046,
       "checklist": {
@@ -599,7 +668,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-19T18:20:03.322Z",
-      "gecontroleerdOp": "2026-12-20T00:52:49.396Z",
+      "gecontroleerdOp": "2026-12-20T06:12:24.052Z",
       "bronTitel": "Missie geslaagd: Roots aan de Zaan kan door 🎧",
       "bronLengte": 2894,
       "checklist": {
@@ -638,7 +707,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-19T18:20:03.322Z",
-      "gecontroleerdOp": "2026-12-20T00:52:49.396Z",
+      "gecontroleerdOp": "2026-12-20T06:12:24.052Z",
       "bronTitel": "Tien ‘sociale starterswoningen’ opgeleverd in Oostzaan",
       "bronLengte": 967,
       "checklist": {
@@ -677,7 +746,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-19T18:20:03.322Z",
-      "gecontroleerdOp": "2026-12-20T00:52:49.396Z",
+      "gecontroleerdOp": "2026-12-20T06:12:24.052Z",
       "bronTitel": "SUS-team, PACT en kerstboom in De Week van De Orkaan 🎙",
       "bronLengte": 1112,
       "checklist": {
@@ -716,7 +785,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-19T13:09:44.888Z",
-      "gecontroleerdOp": "2026-12-20T00:52:49.396Z",
+      "gecontroleerdOp": "2026-12-20T06:12:24.052Z",
       "bronTitel": "Vuurwerkverbod: verblijfsontzeggingen, preventie, boetes, extra licht en cameratoezicht",
       "bronLengte": 3760,
       "checklist": {
@@ -755,7 +824,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-19T13:09:44.888Z",
-      "gecontroleerdOp": "2026-12-20T00:52:49.396Z",
+      "gecontroleerdOp": "2026-12-20T06:12:24.052Z",
       "bronTitel": "ZMC nog niet rond met alle zorgverzekeraars voor 2027",
       "bronLengte": 808,
       "checklist": {
@@ -794,7 +863,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-19T13:09:44.888Z",
-      "gecontroleerdOp": "2026-12-20T00:52:49.396Z",
+      "gecontroleerdOp": "2026-12-20T06:12:24.052Z",
       "bronTitel": "Fakkels in Krommenie, lichtjes in Zaandam…",
       "bronLengte": 1949,
       "checklist": {
@@ -833,7 +902,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-19T13:09:44.888Z",
-      "gecontroleerdOp": "2026-12-20T00:52:49.396Z",
+      "gecontroleerdOp": "2026-12-20T06:12:24.052Z",
       "bronTitel": "Waarheen: Ayoub Kharkhach, lichtjestocht, Metal Jam🎙",
       "bronLengte": 1645,
       "checklist": {
@@ -911,7 +980,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-19T13:09:44.888Z",
-      "gecontroleerdOp": "2026-12-20T00:52:49.396Z",
+      "gecontroleerdOp": "2026-12-20T06:12:24.052Z",
       "bronTitel": "Bomen over boom: kerstboompje voor het leven en daar voorbij…",
       "bronLengte": 4475,
       "checklist": {

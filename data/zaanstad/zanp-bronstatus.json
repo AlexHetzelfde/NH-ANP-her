@@ -1,9 +1,9 @@
 {
-  "gegenereerdOp": "2026-12-20T00:52:49.396Z",
+  "gegenereerdOp": "2026-12-20T06:12:24.052Z",
   "samenvatting": {
     "totaal": 20,
-    "gezond": 16,
-    "letOp": 3,
+    "gezond": 13,
+    "letOp": 6,
     "stuk": 1,
     "onbekend": 0
   },
@@ -67,8 +67,8 @@
       "status": "gezond",
       "sinds": "2026-12-01T07:15:30.110Z",
       "reden": null,
-      "laatsteScrape": "2026-12-20T00:52:49.396Z",
-      "laatsteSucces": "2026-12-20T00:52:49.396Z",
+      "laatsteScrape": "2026-12-20T06:12:24.052Z",
+      "laatsteSucces": "2026-12-20T06:12:24.052Z",
       "gevonden": 15,
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
@@ -88,8 +88,8 @@
       "status": "gezond",
       "sinds": "2026-12-15T12:37:33.373Z",
       "reden": null,
-      "laatsteScrape": "2026-12-20T00:52:49.396Z",
-      "laatsteSucces": "2026-12-20T00:52:49.396Z",
+      "laatsteScrape": "2026-12-20T06:12:24.052Z",
+      "laatsteSucces": "2026-12-20T06:12:24.052Z",
       "gevonden": 15,
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
@@ -269,14 +269,14 @@
       "status": "gezond",
       "sinds": "2026-12-01T07:15:30.110Z",
       "reden": null,
-      "laatsteScrape": "2026-12-20T00:52:49.396Z",
-      "laatsteSucces": "2026-12-20T00:52:49.396Z",
+      "laatsteScrape": "2026-12-20T06:12:24.052Z",
+      "laatsteSucces": "2026-12-20T06:12:24.052Z",
       "gevonden": 12,
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
       "laatsteBericht": {
-        "kop": "Lichtjestocht in petit comité door Wormerveer 📸",
-        "url": "https://www.deorkaan.nl/lichtjestocht-brengt-kerstlicht-door-wormerveer/",
+        "kop": "Toyota Yaris knalt tegen boom op Saendelverlaan in Assendelft",
+        "url": "https://www.deorkaan.nl/toyota-yaris-knalt-tegen-boom-op-saendelverlaan-in-assendelft/",
         "tijd": "2026-12-18T23:00:00.000Z"
       },
       "kan": null
@@ -287,30 +287,20 @@
       "type": "gemini-recept",
       "soort": "nieuws",
       "url": "https://www.veiligheidsregiozaanstreekwaterland.nl/nieuws",
-      "status": "letop",
-      "sinds": "2026-12-20T00:52:49.396Z",
-      "reden": {
-        "categorie": "verbinding",
-        "tekst": "Er kwam geen verbinding tot stand met de site.",
-        "tijdelijk": true,
-        "nu": "fetch failed — oorzaak: AggregateError [ETIMEDOUT]",
-        "aantal": 1
-      },
-      "laatsteScrape": "2026-12-20T00:52:49.396Z",
-      "laatsteSucces": "2026-12-19T22:02:45.353Z",
-      "gevonden": 0,
-      "opeenvolgendLeeg": 1,
-      "opeenvolgendFout": 1,
+      "status": "gezond",
+      "sinds": "2026-12-20T06:12:24.052Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-20T06:12:24.052Z",
+      "laatsteSucces": "2026-12-20T06:12:24.052Z",
+      "gevonden": 10,
+      "opeenvolgendLeeg": 0,
+      "opeenvolgendFout": 0,
       "laatsteBericht": {
         "kop": "Brand en stroomstoring in Volendam: samen zorgen voor de veiligheid van bewoners",
         "url": "https://www.veiligheidsregiozaanstreekwaterland.nl/nieuws/nieuwsbericht/artikel/brand-en-stroomstoring-in-volendam-samen-zorgen-voor-de-veiligheid-van-bewoners",
         "tijd": "2026-11-02T00:00:00.000Z"
       },
-      "kan": {
-        "herstellen": true,
-        "verwijderen": false,
-        "uitleg": "De code zelf gebruikt de bron \"veiligheidsregio-nieuws\" (kern/signalering/prioriteit/instellingen.js). Haal hem eerst uit de code, anders breekt er iets af."
-      }
+      "kan": null
     },
     "rekenkamer-amsterdam-zaanstad": {
       "id": "rekenkamer-amsterdam-zaanstad",
@@ -348,24 +338,34 @@
       "type": "ibabs-dashboard",
       "soort": "nieuws",
       "url": "https://vervoerregio.bestuurlijkeinformatie.nl/",
-      "status": "gezond",
-      "sinds": "2026-12-01T07:15:30.110Z",
-      "reden": null,
-      "laatsteScrape": "2026-12-20T00:52:49.396Z",
+      "status": "letop",
+      "sinds": "2026-12-20T06:12:24.052Z",
+      "reden": {
+        "categorie": "time-out",
+        "tekst": "De site antwoordde niet op tijd (of de verbinding werd afgebroken).",
+        "tijdelijk": true,
+        "nu": "This operation was aborted",
+        "aantal": 1
+      },
+      "laatsteScrape": "2026-12-20T06:12:24.052Z",
       "laatsteSucces": "2026-12-19T22:02:45.353Z",
       "gevonden": 0,
-      "opeenvolgendLeeg": 1,
-      "opeenvolgendFout": 0,
+      "opeenvolgendLeeg": 2,
+      "opeenvolgendFout": 1,
       "meldtLijst": true,
-      "gezien": 10,
+      "gezien": 0,
       "laatsteLijstGelezen": "2026-12-20T00:52:49.396Z",
-      "opeenvolgendZonderLijst": 0,
+      "opeenvolgendZonderLijst": 1,
       "laatsteBericht": {
         "kop": "Inzicht in rituitval EBS en de verdeling daarvan over buslijnen",
         "url": "https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/6d63c9a8-46ea-4bd7-b861-310bf0ded3fb",
         "tijd": "2026-12-17T23:00:00.000Z"
       },
-      "kan": null
+      "kan": {
+        "herstellen": false,
+        "verwijderen": false,
+        "uitleg": "De bron \"vervoerregio-overzichten\" heeft een eigen scraper (type ibabs-dashboard) en kan hier niet worden verwijderd."
+      }
     },
     "zaanstad-moties": {
       "id": "zaanstad-moties",
@@ -373,24 +373,34 @@
       "type": "moties",
       "soort": "nieuws",
       "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Details/4b5dcb7b-adc3-4253-bad3-7bfd16341021",
-      "status": "gezond",
-      "sinds": "2026-12-18T09:27:14.869Z",
-      "reden": null,
-      "laatsteScrape": "2026-12-20T00:52:49.396Z",
+      "status": "letop",
+      "sinds": "2026-12-20T06:12:24.052Z",
+      "reden": {
+        "categorie": "time-out",
+        "tekst": "De site antwoordde niet op tijd (of de verbinding werd afgebroken).",
+        "tijdelijk": true,
+        "nu": "Lijst ophalen mislukt: This operation was aborted",
+        "aantal": 1
+      },
+      "laatsteScrape": "2026-12-20T06:12:24.052Z",
       "laatsteSucces": "2026-12-18T16:12:13.051Z",
       "gevonden": 0,
-      "opeenvolgendLeeg": 7,
-      "opeenvolgendFout": 0,
+      "opeenvolgendLeeg": 8,
+      "opeenvolgendFout": 1,
       "meldtLijst": true,
-      "gezien": 500,
+      "gezien": 0,
       "laatsteLijstGelezen": "2026-12-20T00:52:49.396Z",
-      "opeenvolgendZonderLijst": 0,
+      "opeenvolgendZonderLijst": 1,
       "laatsteBericht": {
         "kop": "Motie aangenomen: Vreemd Zaanse boeren voorop in Polder Westzaan",
         "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/043cc226-bf3a-45f0-9326-9266e9737bd6",
         "tijd": "2026-12-18T16:13:23.698Z"
       },
-      "kan": null
+      "kan": {
+        "herstellen": false,
+        "verwijderen": false,
+        "uitleg": "De bron \"zaanstad-moties\" heeft een eigen scraper (type moties) en kan hier niet worden verwijderd."
+      }
     },
     "zaanstad-schriftelijke-vragen": {
       "id": "zaanstad-schriftelijke-vragen",
@@ -398,24 +408,34 @@
       "type": "schriftelijke-vragen",
       "soort": "nieuws",
       "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Details/36b1b6ca-8c4b-4d88-b910-a1edba601ac1",
-      "status": "gezond",
-      "sinds": "2026-12-18T02:11:18.023Z",
-      "reden": null,
-      "laatsteScrape": "2026-12-20T00:52:49.396Z",
+      "status": "letop",
+      "sinds": "2026-12-20T06:12:24.052Z",
+      "reden": {
+        "categorie": "te-druk",
+        "tekst": "De site vraagt om rustiger aan te doen (HTTP 429).",
+        "tijdelijk": true,
+        "nu": "Lijst ophalen mislukt: HTTP 429 bij https://zaanstad.bestuurlijkeinformatie.nl/Reports/GetReportData/36b1b6ca-8c4b-4d88-b910-a1edba601ac1",
+        "aantal": 1
+      },
+      "laatsteScrape": "2026-12-20T06:12:24.052Z",
       "laatsteSucces": "2026-12-16T06:30:28.301Z",
       "gevonden": 0,
-      "opeenvolgendLeeg": 16,
-      "opeenvolgendFout": 0,
+      "opeenvolgendLeeg": 17,
+      "opeenvolgendFout": 1,
       "meldtLijst": true,
-      "gezien": 300,
+      "gezien": 0,
       "laatsteLijstGelezen": "2026-12-20T00:52:49.396Z",
-      "opeenvolgendZonderLijst": 0,
+      "opeenvolgendZonderLijst": 1,
       "laatsteBericht": {
         "kop": "Schriftelijke vragen: Artikel 51 vragen CDA - DZ kaartverkoop en veiligheid tijdens ADE op het Hembrugterrein",
         "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/a228fdfb-2484-4823-baab-682bcdf89953",
         "tijd": "2026-12-16T06:30:29.853Z"
       },
-      "kan": null
+      "kan": {
+        "herstellen": false,
+        "verwijderen": false,
+        "uitleg": "De bron \"zaanstad-schriftelijke-vragen\" heeft een eigen scraper (type schriftelijke-vragen) en kan hier niet worden verwijderd."
+      }
     },
     "zaanstad-camera": {
       "id": "zaanstad-camera",
@@ -423,24 +443,34 @@
       "type": "camera",
       "soort": "nieuws",
       "url": "https://zoek.officielebekendmakingen.nl/rss?q=(c.product-area==%22officielepublicaties%22)and(((w.publicatienaam==%22Tractatenblad%22))or((w.publicatienaam==%22Staatsblad%22))or((w.publicatienaam==%22Staatscourant%22))or((w.publicatienaam==%22Gemeenteblad%22))or((w.publicatienaam==%22Provinciaal%20blad%22))or((w.publicatienaam==%22Waterschapsblad%22))or((w.publicatienaam==%22Blad%20gemeenschappelijke%20regeling%22)))and(cql.textAndIndexes=%22camera%22)%20AND%20dt.creator==%22Zaanstad%22",
-      "status": "gezond",
-      "sinds": "2026-12-19T13:09:44.888Z",
-      "reden": null,
-      "laatsteScrape": "2026-12-20T00:52:49.396Z",
+      "status": "letop",
+      "sinds": "2026-12-20T06:12:24.052Z",
+      "reden": {
+        "categorie": "geblokkeerd",
+        "tekst": "De site weigert ons (HTTP 401 of 403): we zijn waarschijnlijk geblokkeerd.",
+        "tijdelijk": false,
+        "nu": "RSS-feed ophalen mislukt: HTTP 403",
+        "aantal": 1
+      },
+      "laatsteScrape": "2026-12-20T06:12:24.052Z",
       "laatsteSucces": "2026-12-06T22:30:33.631Z",
       "gevonden": 0,
-      "opeenvolgendLeeg": 97,
-      "opeenvolgendFout": 0,
+      "opeenvolgendLeeg": 98,
+      "opeenvolgendFout": 1,
       "meldtLijst": true,
-      "gezien": 87,
+      "gezien": 0,
       "laatsteLijstGelezen": "2026-12-20T00:52:49.396Z",
-      "opeenvolgendZonderLijst": 0,
+      "opeenvolgendZonderLijst": 1,
       "laatsteBericht": {
         "kop": "Aanwijzingsbesluit verlenging tijdelijk cameratoezicht Zuiddijk te Zaandam",
         "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-569477.html",
         "tijd": "2026-12-03T23:00:00.000Z"
       },
-      "kan": null
+      "kan": {
+        "herstellen": false,
+        "verwijderen": false,
+        "uitleg": "De bron \"zaanstad-camera\" heeft een eigen scraper (type camera) en kan hier niet worden verwijderd."
+      }
     },
     "stroomstoringkaart": {
       "id": "stroomstoringkaart",
@@ -451,15 +481,15 @@
       "status": "gezond",
       "sinds": "2026-12-20T00:52:49.396Z",
       "reden": null,
-      "laatsteScrape": "2026-12-20T00:52:49.396Z",
-      "laatsteSucces": "2026-12-20T00:52:49.396Z",
-      "gevonden": 1,
+      "laatsteScrape": "2026-12-20T06:12:24.052Z",
+      "laatsteSucces": "2026-12-20T06:12:24.052Z",
+      "gevonden": 2,
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
       "laatsteBericht": {
-        "kop": "Stroomstoring in Edam",
-        "url": "https://www.stroomstoringkaart.nl/storing/2026/edam-2026-12-20-30b103",
-        "tijd": "2026-12-20T00:24:00.000Z"
+        "kop": "Stroomstoring in Volendam",
+        "url": "https://www.stroomstoringkaart.nl/storing/2026/volendam-2026-12-20-d034e0",
+        "tijd": "2026-12-20T04:46:00.000Z"
       },
       "kan": null
     },
