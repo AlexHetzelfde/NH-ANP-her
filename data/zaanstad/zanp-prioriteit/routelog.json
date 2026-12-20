@@ -1,16 +1,16 @@
 {
-  "gegenereerdOp": "2026-12-20T06:12:24.052Z",
+  "gegenereerdOp": "2026-12-20T13:13:14.258Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 1172,
-    "verhalen": 882,
-    "metMeerStukken": 139,
+    "stukken": 1179,
+    "verhalen": 894,
+    "metMeerStukken": 137,
     "bijgesneden": 4,
     "teGroot": 0,
-    "aiGevraagd": 23,
+    "aiGevraagd": 22,
     "aiBanden": 0,
-    "metRoute": 1,
+    "metRoute": 2,
     "nieuwRood": 0,
     "zonderDoel": 0,
     "routeRood": 7
@@ -124,6 +124,57 @@
       ]
     },
     {
+      "id": "n:https://www.deorkaan.nl/fototijdreis-militaireweg-krommenie/",
+      "kop": "Fototijdreis: Militaireweg Krommenie",
+      "meting": {
+        "stukken": 4,
+        "media": 1,
+        "mediaStukken": 4,
+        "echo": 0,
+        "onafhankelijk": 1,
+        "dagen": 4,
+        "eerste": "2026-11-21T23:00:00.000Z",
+        "laatste": "2026-12-19T23:00:00.000Z"
+      },
+      "routes": [
+        {
+          "route": "vervolg",
+          "reden": "Vervolg: verhaal van 28 dagen met stukken op 4 dagen en een nieuw stuk",
+          "doel": null
+        }
+      ],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/fototijdreis-militaireweg-krommenie/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-21T23:00:00.000Z",
+          "type": null,
+          "titel": "Fototijdreis: Militaireweg Krommenie"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/fototijdreis-zuiderkerk-zaandam/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-28T23:00:00.000Z",
+          "type": null,
+          "titel": "Fototijdreis: Zuiderkerk Zaandam"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/fototijdreis-tolstoistraat-zaandam/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-05T23:00:00.000Z",
+          "type": null,
+          "titel": "Fototijdreis: Tolstoistraat Zaandam"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/fototijdreis-gorterspad-zaandijk/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-19T23:00:00.000Z",
+          "type": null,
+          "titel": "Fototijdreis: Gorterspad, Zaandijk"
+        }
+      ]
+    },
+    {
       "id": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-547876.html",
       "kop": "Beleidsregel ontheffingsbevoegdheid Wet veilige jaarwisseling gemeente Zaanstad 2026",
       "meting": {
@@ -186,12 +237,12 @@
       "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/1fe97f25-192b-4c40-a232-a4084e5083e8",
       "kop": "Vragen over de uitvoering motie Parameters monitoring en handelingsperspectief Rondweg Westerkoog",
       "meting": {
-        "stukken": 6,
+        "stukken": 5,
         "media": 3,
-        "mediaStukken": 4,
+        "mediaStukken": 3,
         "echo": 0,
         "onafhankelijk": 4,
-        "dagen": 5,
+        "dagen": 4,
         "eerste": "2026-11-25T23:00:00.000Z",
         "laatste": "2026-12-16T23:00:00.000Z"
       },
@@ -203,13 +254,6 @@
           "datum": "2026-11-25T23:00:00.000Z",
           "type": null,
           "titel": "Vragen over de uitvoering motie Parameters monitoring en handelingspe…"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/spitsontheffingen-mogelijk-irrelevant-voor-stikstofslot-busbrug",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-10T11:23:00.000Z",
-          "type": null,
-          "titel": "Spitsontheffingen mogelijk irrelevant voor stikstofslot busbrug"
         },
         {
           "k": "b:https://www.rodi.nl/zaanstad/nieuws/515505/omgevingsvergunning-verleend-voor-kappen-78-bomen-op-rondweg-westerkoog",
@@ -829,58 +873,6 @@
       ]
     },
     {
-      "id": "b:https://zaanstad.nieuws.nl/actueel/aanknopingspunten-voor-fusie-wormerland-en-purmerend",
-      "kop": "'Aanknopingspunten' voor fusie Wormerland en Purmerend",
-      "meting": {
-        "stukken": 5,
-        "media": 2,
-        "mediaStukken": 5,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 3,
-        "eerste": "2026-11-20T12:06:00.000Z",
-        "laatste": "2026-11-28T23:00:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "b:https://zaanstad.nieuws.nl/actueel/aanknopingspunten-voor-fusie-wormerland-en-purmerend",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-20T12:06:00.000Z",
-          "type": null,
-          "titel": "'Aanknopingspunten' voor fusie Wormerland en Purmerend"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/oostzaan-wil-verder-praten-met-purmerend/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-20T23:00:00.000Z",
-          "type": null,
-          "titel": "Oostzaan wil verder praten met Purmerend"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/wormerland-en-oostzaan-nemen-stap-richting-purmerend/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-20T23:00:00.000Z",
-          "type": null,
-          "titel": "Wormerland en Oostzaan zetten stap richting Purmerend"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/drie-oostzaanse-wethouders-bij-radio-9/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-23T14:00:56.794Z",
-          "type": null,
-          "titel": "Drie Oostzaanse wethouders bij Radio 9 📻"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/bestuurlijke-fusie-oostzaan-cda-tekent-niet-zomaar-bij-het-kruisje/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-28T23:00:00.000Z",
-          "type": null,
-          "titel": "Bestuurlijke fusie Oostzaan; CDA tekent niet zomaar bij het kruisje"
-        }
-      ]
-    },
-    {
       "id": "n:https://www.stroomstoringkaart.nl/storing/2026/krommenie-2026-11-23-b29a46",
       "kop": "Stroomstoring in Krommenie",
       "meting": {
@@ -1161,44 +1153,6 @@
           "datum": "2026-11-27T10:46:00.000Z",
           "type": null,
           "titel": "Coenbrug verzwakt: smallere rijstroken en langzamer rijden"
-        }
-      ]
-    },
-    {
-      "id": "b:https://www.rodi.nl/zaanstad/nieuws/513196/avondwandeling-rondom-station-zaandijk-zaanse-schans-vraagt-aandacht-voor-geweld-tegen-vrouwen-en-onveilige-plekken",
-      "kop": "Avondwandeling rondom Station Zaandijk Zaanse Schans vraagt aandacht voor geweld tegen vrouwen en onveilige plekken",
-      "meting": {
-        "stukken": 3,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 3,
-        "eerste": "2026-11-20T12:45:00.000Z",
-        "laatste": "2026-11-25T09:55:23.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/513196/avondwandeling-rondom-station-zaandijk-zaanse-schans-vraagt-aandacht-voor-geweld-tegen-vrouwen-en-onveilige-plekken",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-11-20T12:45:00.000Z",
-          "type": null,
-          "titel": "Avondwandeling rondom Station Zaandijk Zaanse Schans vraagt aandacht…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/wandelen-om-vrouwonveiligheid-te-laten-zien-%f0%9f%8e%a7/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-23T23:00:00.000Z",
-          "type": null,
-          "titel": "Wandelen om vrouwonveiligheid te laten zien 🎧"
-        },
-        {
-          "k": "n:https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Provinciehuis_kleurt_oranje_voor_Orange_the_World",
-          "bron": "nh-actueel",
-          "datum": "2026-11-25T09:55:23.000Z",
-          "type": null,
-          "titel": "Provinciehuis kleurt oranje voor Orange the World"
         }
       ]
     },
@@ -1586,6 +1540,37 @@
           "datum": "2026-12-18T23:00:00.000Z",
           "type": null,
           "titel": "Waarheen: Ayoub Kharkhach, lichtjestocht, Metal Jam🎙"
+        }
+      ]
+    },
+    {
+      "id": "n:https://www.deorkaan.nl/maandag-voor-het-eerst-door-de-ge-frankentunnel/",
+      "kop": "Maandag voor het eerst door de Gé Frankentunnel",
+      "meting": {
+        "stukken": 2,
+        "media": 2,
+        "mediaStukken": 2,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 2,
+        "eerste": "2026-12-12T23:00:00.000Z",
+        "laatste": "2026-12-16T10:30:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/maandag-voor-het-eerst-door-de-ge-frankentunnel/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-12T23:00:00.000Z",
+          "type": null,
+          "titel": "Maandag voor het eerst door de Gé Frankentunnel"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/verkeer-snel-ingespeeld-op-afsluiting-kruising-en-opening-tunnel",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-16T10:30:00.000Z",
+          "type": null,
+          "titel": "Verkeer snel ingespeeld op afsluiting kruising en opening tunnel"
         }
       ]
     }

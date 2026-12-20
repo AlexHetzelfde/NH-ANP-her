@@ -1,6 +1,6 @@
 {
   "versie": 1,
-  "bijgewerkt": "2026-12-20T06:12:24.052Z",
+  "bijgewerkt": "2026-12-20T13:13:14.258Z",
   "items": {
     "6e19d9f059-v1": {
       "status": "geen-signaal",
@@ -1661,9 +1661,9 @@
       "kop": "Vuurwerkverbod: verblijfsontzeggingen, preventie, boetes, extra licht en cameratoezicht",
       "publicatieDag": "2026-12-19",
       "eerstOp": "2026-12-19T13:09:44.888Z",
-      "laatsteOp": "2026-12-20T06:12:24.052Z",
-      "pogingen": 5,
-      "status": "in-afwachting",
+      "laatsteOp": "2026-12-20T13:13:14.258Z",
+      "pogingen": 6,
+      "status": "mislukt",
       "signaal": [
         "1 maart 2027",
         "1 mei 2027",
@@ -1686,8 +1686,8 @@
       "kop": "Fakkels in Krommenie, lichtjes in Zaandam…",
       "publicatieDag": "2026-12-19",
       "eerstOp": "2026-12-19T13:09:44.888Z",
-      "laatsteOp": "2026-12-20T06:12:24.052Z",
-      "pogingen": 3,
+      "laatsteOp": "2026-12-20T13:13:14.258Z",
+      "pogingen": 4,
       "status": "in-afwachting",
       "signaal": [
         "24 december"
@@ -1702,8 +1702,8 @@
       "kop": "Waarheen: Ayoub Kharkhach, lichtjestocht, Metal Jam🎙",
       "publicatieDag": "2026-12-19",
       "eerstOp": "2026-12-19T13:09:44.888Z",
-      "laatsteOp": "2026-12-20T06:12:24.052Z",
-      "pogingen": 3,
+      "laatsteOp": "2026-12-20T13:13:14.258Z",
+      "pogingen": 4,
       "status": "in-afwachting",
       "signaal": [
         "20 december"
@@ -1738,8 +1738,8 @@
       "kop": "Missie geslaagd: Roots aan de Zaan kan door 🎧",
       "publicatieDag": "2026-12-19",
       "eerstOp": "2026-12-19T18:20:03.322Z",
-      "laatsteOp": "2026-12-20T06:12:24.052Z",
-      "pogingen": 3,
+      "laatsteOp": "2026-12-20T13:13:14.258Z",
+      "pogingen": 4,
       "status": "in-afwachting",
       "signaal": [
         "zaterdag 23 januari",
@@ -1770,13 +1770,74 @@
       "kop": "Toyota Yaris knalt tegen boom op Saendelverlaan in Assendelft",
       "publicatieDag": "2026-12-19",
       "eerstOp": "2026-12-20T06:12:24.052Z",
-      "laatsteOp": "2026-12-20T06:12:24.052Z",
-      "pogingen": 1,
+      "laatsteOp": "2026-12-20T13:13:14.258Z",
+      "pogingen": 2,
       "status": "in-afwachting",
       "signaal": [
         "morgen"
       ],
       "fout": "HTTP 401: API key not valid. Please pass a valid API key."
+    },
+    "f72df5afc6-v1": {
+      "url": "https://www.deorkaan.nl/fototijdreis-gorterspad-zaandijk/",
+      "groepId": "f72df5afc6",
+      "versie": 1,
+      "bronId": "DeOrkaan",
+      "kop": "Fototijdreis: Gorterspad, Zaandijk",
+      "publicatieDag": "2026-12-20",
+      "eerstOp": "2026-12-20T13:13:14.258Z",
+      "laatsteOp": "2026-12-20T13:13:14.258Z",
+      "pogingen": 0,
+      "status": "in-afwachting",
+      "signaal": [
+        "Vandaag"
+      ],
+      "fout": "overgeslagen (eerder verzoek mislukt)"
+    },
+    "7066303bd0-v1": {
+      "status": "geen-signaal",
+      "publicatieDag": "2026-12-20",
+      "laatsteOp": "2026-12-20T13:13:14.258Z"
+    },
+    "95e1391c9e-v1": {
+      "url": "https://www.deorkaan.nl/waarheen-piggelmee-het-zwanenmeer-roeien-%f0%9f%8e%99/",
+      "groepId": "95e1391c9e",
+      "versie": 1,
+      "bronId": "DeOrkaan",
+      "kop": "Waarheen: Piggelmee, Het Zwanenmeer, roeien 🎙",
+      "publicatieDag": "2026-12-20",
+      "eerstOp": "2026-12-20T13:13:14.258Z",
+      "laatsteOp": "2026-12-20T13:13:14.258Z",
+      "pogingen": 0,
+      "status": "in-afwachting",
+      "signaal": [
+        "20 december",
+        "vandaag",
+        "zondag"
+      ],
+      "fout": "overgeslagen (eerder verzoek mislukt)"
+    },
+    "d948b50430-v1": {
+      "status": "geen-signaal",
+      "publicatieDag": "2026-12-20",
+      "laatsteOp": "2026-12-20T13:13:14.258Z"
+    },
+    "27ba320335-v1": {
+      "url": "https://www.deorkaan.nl/bomen-over-boom-de-laatste-kerstboom-van-vd-zaandam/",
+      "groepId": "27ba320335",
+      "versie": 1,
+      "bronId": "DeOrkaan",
+      "kop": "Bomen over boom: de laatste kerstboom van V&D Zaandam",
+      "publicatieDag": "2026-12-20",
+      "eerstOp": "2026-12-20T13:13:14.258Z",
+      "laatsteOp": "2026-12-20T13:13:14.258Z",
+      "pogingen": 0,
+      "status": "in-afwachting",
+      "signaal": [
+        "23 december",
+        "24 december"
+      ],
+      "fout": "overgeslagen (eerder verzoek mislukt)"
     }
   }
 }
