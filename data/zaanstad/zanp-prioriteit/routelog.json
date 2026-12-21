@@ -1,14 +1,14 @@
 {
-  "gegenereerdOp": "2026-12-21T01:59:22.963Z",
+  "gegenereerdOp": "2026-12-21T08:46:28.125Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 1146,
-    "verhalen": 852,
-    "metMeerStukken": 135,
+    "stukken": 1150,
+    "verhalen": 854,
+    "metMeerStukken": 136,
     "bijgesneden": 3,
     "teGroot": 0,
-    "aiGevraagd": 15,
+    "aiGevraagd": 18,
     "aiBanden": 0,
     "metRoute": 1,
     "nieuwRood": 0,
@@ -16,6 +16,50 @@
     "routeRood": 7
   },
   "verhalen": [
+    {
+      "id": "n:https://www.stroomstoringkaart.nl/storing/2026/oostzaan-2026-11-27-760c34",
+      "kop": "Stroomstoring in Oostzaan",
+      "meting": {
+        "stukken": 3,
+        "media": 1,
+        "mediaStukken": 1,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 3,
+        "eerste": "2026-11-27T11:15:27.183Z",
+        "laatste": "2026-12-20T23:00:00.000Z"
+      },
+      "routes": [
+        {
+          "route": "vervolg",
+          "reden": "Vervolg: verhaal van 23 dagen met stukken op 3 dagen en een nieuw stuk",
+          "doel": null
+        }
+      ],
+      "leden": [
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/oostzaan-2026-11-27-760c34",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-11-27T11:15:27.183Z",
+          "type": null,
+          "titel": "Stroomstoring in Oostzaan"
+        },
+        {
+          "k": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-577166.html",
+          "bron": "bekendmakingen",
+          "datum": "2026-12-10T23:00:00.000Z",
+          "type": "overig",
+          "titel": "Melding graven bodem - Nabij Stationsstraat 51 Koog aan de Zaan , 9 m…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/stationsstraat-in-koog-aan-de-zaan-gaat-op-de-schop/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-20T23:00:00.000Z",
+          "type": null,
+          "titel": "Stationsstraat in Koog aan de Zaan gaat op de schop"
+        }
+      ]
+    },
     {
       "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/5a8422ec-6dec-4b3a-9e42-72664554b74b",
       "kop": "Schriftelijke vragen: Artikel 51-vragen POV inzake Opname Jagersveld in de Gemeenschappelijke Regeling (GR) Twiske-Wate…",
@@ -29,13 +73,7 @@
         "eerste": "2026-11-23T16:00:54.475Z",
         "laatste": "2026-12-20T04:46:00.000Z"
       },
-      "routes": [
-        {
-          "route": "vervolg",
-          "reden": "Vervolg: verhaal van 27 dagen met stukken op 12 dagen en een nieuw stuk",
-          "doel": null
-        }
-      ],
+      "routes": [],
       "leden": [
         {
           "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/5a8422ec-6dec-4b3a-9e42-72664554b74b",
@@ -1604,44 +1642,6 @@
           "datum": "2026-12-18T10:30:00.000Z",
           "type": null,
           "titel": "Vergunning verleend voor vernieuwing viskiosk in Assendelft"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/38_rijksmonumenten_ontvangen_subsidie_voor_restauratie",
-      "kop": "38 rijksmonumenten ontvangen subsidie voor restauratie",
-      "meting": {
-        "stukken": 3,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 1,
-        "eerste": "2026-12-14T09:58:20.000Z",
-        "laatste": "2026-12-14T23:00:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/38_rijksmonumenten_ontvangen_subsidie_voor_restauratie",
-          "bron": "nh-actueel",
-          "datum": "2026-12-14T09:58:20.000Z",
-          "type": "overig",
-          "titel": "38 rijksmonumenten ontvangen subsidie voor restauratie"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/geld-voor-restauratie-drie-kerken-en-raadhuis-zaandijk",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-14T11:00:00.000Z",
-          "type": null,
-          "titel": "Geld voor restauratie drie kerken en Raadhuis Zaandijk"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/half-miljoen-euro-voor-restauratie-voormalig-raadhuis-zaandijk/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-14T23:00:00.000Z",
-          "type": null,
-          "titel": "Half miljoen euro voor restauratie voormalig raadhuis Zaandijk"
         }
       ]
     }
