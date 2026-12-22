@@ -1,21 +1,123 @@
 {
-  "gegenereerdOp": "2026-12-21T18:52:49.975Z",
+  "gegenereerdOp": "2026-12-22T01:21:13.882Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 1181,
-    "verhalen": 879,
-    "metMeerStukken": 134,
+    "stukken": 1152,
+    "verhalen": 857,
+    "metMeerStukken": 132,
     "bijgesneden": 3,
     "teGroot": 0,
     "aiGevraagd": 24,
     "aiBanden": 0,
-    "metRoute": 6,
-    "nieuwRood": 1,
+    "metRoute": 5,
+    "nieuwRood": 2,
     "zonderDoel": 0,
-    "routeRood": 8
+    "routeRood": 10
   },
   "verhalen": [
+    {
+      "id": "b:https://zaanstad.nieuws.nl/agenda/sprintrace-met-historische-roeisloepen-van-afvalplastic",
+      "kop": "Sprintrace met historische roeisloepen van afvalplastic",
+      "meting": {
+        "stukken": 4,
+        "media": 3,
+        "mediaStukken": 4,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 4,
+        "eerste": "2026-12-02T13:00:00.000Z",
+        "laatste": "2026-12-21T10:58:00.000Z"
+      },
+      "routes": [
+        {
+          "route": "vervolg",
+          "reden": "Vervolg: verhaal van 19 dagen met stukken op 4 dagen en een nieuw stuk",
+          "doel": null
+        }
+      ],
+      "leden": [
+        {
+          "k": "b:https://zaanstad.nieuws.nl/agenda/sprintrace-met-historische-roeisloepen-van-afvalplastic",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-02T13:00:00.000Z",
+          "type": null,
+          "titel": "Sprintrace met historische roeisloepen van afvalplastic"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/bulle-kerst/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-11T23:00:00.000Z",
+          "type": null,
+          "titel": "KerstBull"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/515471/historische-figuren-stelen-de-show-tijdens-wintermarkt-bij-bullekerk-in-zaandam-bekijk-hier-de-fotos-fotos-",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-14T10:34:00.000Z",
+          "type": null,
+          "titel": "Historische figuren stelen de show tijdens Wintermarkt bij Bullekerk…"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/516272/gas-dr-op-historische-roeisloepjes-van-plastic-afval-op-de-zaan-bekijk-hier-het-fotoverslag-fotos-",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-21T10:58:00.000Z",
+          "type": null,
+          "titel": "‘Gas d’r op!’ Historische roeisloepjes van plastic afval op de Zaan:…"
+        }
+      ]
+    },
+    {
+      "id": "a:d770dc6d7d",
+      "kop": "De 38e Zaanse fakkeloptocht tegen discriminatie",
+      "meting": {
+        "stukken": 3,
+        "media": 3,
+        "mediaStukken": 3,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 3,
+        "eerste": "2026-12-16T23:00:00.000Z",
+        "laatste": "2026-12-20T08:07:00.000Z"
+      },
+      "routes": [
+        {
+          "route": "gepland",
+          "reden": "Gepland: Fakkeltocht tegen discriminatie op 24 december; 3 stukken in 3 media (De Orkaan, Zaanstad.nieuws.nl, Rodi (Zaanstad))",
+          "doel": "a:d770dc6d7d"
+        }
+      ],
+      "leden": [
+        {
+          "k": "a:d770dc6d7d",
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-14T15:34:04.893Z",
+          "type": null,
+          "titel": "Fakkeltocht tegen discriminatie"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/de-38e-zaanse-fakkeloptocht-tegen-discriminatie/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-16T23:00:00.000Z",
+          "type": null,
+          "titel": "De 38e Zaanse fakkeloptocht tegen discriminatie"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/agenda/genoeg-redenen-voor-jaarlijkse-fakkeloptocht-tegen-discriminatie",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-17T02:30:00.000Z",
+          "type": null,
+          "titel": "Genoeg redenen voor jaarlijkse fakkeloptocht tegen discriminatie"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/516056/fakkeloptocht-door-wormerveer-en-krommenie-op-kerstavond-vraagt-aandacht-voor-discriminatie-en-haat",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-20T08:07:00.000Z",
+          "type": null,
+          "titel": "Fakkeloptocht door Wormerveer en Krommenie op kerstavond vraagt aanda…"
+        }
+      ]
+    },
     {
       "id": "n:https://www.deorkaan.nl/zaans-voor-t-hekje-ayasofia-moskee-woningsluiting-parkrijklaan/",
       "kop": "Zaans voor ’t hekje: Ayasofia-moskee & woningsluiting Parkrijklaan",
@@ -34,11 +136,6 @@
           "route": "gepland",
           "reden": "Gepland: Sluiting van een woning aan de Parkrijklaan 101 in Assendelft voor de duur van zes maande… op 23 december; 7 stukken in 2 media (De Orkaan, Zaanstad.nieuws.nl)",
           "doel": "a:e6273eef19"
-        },
-        {
-          "route": "vervolg",
-          "reden": "Vervolg: verhaal van 14 dagen met stukken op 8 dagen en een nieuw stuk",
-          "doel": null
         }
       ],
       "leden": [
@@ -115,60 +212,67 @@
       ]
     },
     {
-      "id": "b:https://zaanstad.nieuws.nl/agenda/sprintrace-met-historische-roeisloepen-van-afvalplastic",
-      "kop": "Sprintrace met historische roeisloepen van afvalplastic",
+      "id": "n:https://www.stroomstoringkaart.nl/storing/2026/krommenie-2026-11-23-b29a46",
+      "kop": "Stroomstoring in Krommenie",
       "meting": {
-        "stukken": 4,
-        "media": 3,
+        "stukken": 5,
+        "media": 2,
         "mediaStukken": 4,
         "echo": 0,
         "onafhankelijk": 3,
         "dagen": 4,
-        "eerste": "2026-12-02T13:00:00.000Z",
-        "laatste": "2026-12-21T10:58:00.000Z"
+        "eerste": "2026-11-23T08:01:00.000Z",
+        "laatste": "2026-12-17T11:30:00.000Z"
       },
       "routes": [
         {
-          "route": "vervolg",
-          "reden": "Vervolg: verhaal van 19 dagen met stukken op 4 dagen en een nieuw stuk",
-          "doel": null
+          "route": "gepland",
+          "reden": "Gepland: Kerstifal op 24 december; 4 stukken in 2 media (Zaanstad.nieuws.nl, De Orkaan)",
+          "doel": "a:47bf369f46"
         }
       ],
       "leden": [
         {
-          "k": "b:https://zaanstad.nieuws.nl/agenda/sprintrace-met-historische-roeisloepen-van-afvalplastic",
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/krommenie-2026-11-23-b29a46",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-11-23T08:01:00.000Z",
+          "type": null,
+          "titel": "Stroomstoring in Krommenie"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/geen-vergunning-voor-drie-woningen-noorderhoofdstraat-krommenie",
           "bron": "zaanstad-nieuws",
-          "datum": "2026-12-02T13:00:00.000Z",
+          "datum": "2026-12-01T15:12:00.000Z",
           "type": null,
-          "titel": "Sprintrace met historische roeisloepen van afvalplastic"
+          "titel": "Geen vergunning voor drie woningen Noorderhoofdstraat Krommenie"
         },
         {
-          "k": "n:https://www.deorkaan.nl/bulle-kerst/",
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/morgen-opnieuw-oordeel-rvs-over-noorderhoofdstraat-149",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-15T12:30:00.000Z",
+          "type": null,
+          "titel": "Morgen opnieuw oordeel RvS over Noorderhoofdstraat 149"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/raad-van-state-twaalf-appartementen-krommenie-mogen-komen/",
           "bron": "DeOrkaan",
-          "datum": "2026-12-11T23:00:00.000Z",
+          "datum": "2026-12-15T23:00:00.000Z",
           "type": null,
-          "titel": "KerstBull"
+          "titel": "Raad van State: twaalf appartementen Krommenie mogen komen"
         },
         {
-          "k": "a:d48fe63bc2",
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/rvs-wijst-bezwaren-tegen-twaalf-woningen-in-krommenie-af",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-17T11:30:00.000Z",
+          "type": null,
+          "titel": "RvS wijst bezwaren tegen twaalf woningen in Krommenie af"
+        },
+        {
+          "k": "a:47bf369f46",
           "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-12T04:08:07.762Z",
+          "datum": "2026-12-17T18:22:04.878Z",
           "type": null,
-          "titel": "Roeien op de Zaan"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/515471/historische-figuren-stelen-de-show-tijdens-wintermarkt-bij-bullekerk-in-zaandam-bekijk-hier-de-fotos-fotos-",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-14T10:34:00.000Z",
-          "type": null,
-          "titel": "Historische figuren stelen de show tijdens Wintermarkt bij Bullekerk…"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/516272/gas-dr-op-historische-roeisloepjes-van-plastic-afval-op-de-zaan-bekijk-hier-het-fotoverslag-fotos-",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-21T10:58:00.000Z",
-          "type": null,
-          "titel": "‘Gas d’r op!’ Historische roeisloepjes van plastic afval op de Zaan:…"
+          "titel": "Kerstifal"
         }
       ]
     },
@@ -220,173 +324,6 @@
           "datum": "2026-12-21T11:30:00.000Z",
           "type": null,
           "titel": "Roltrappen ProRail station Zaandam voorlopig nog buiten bedrijf"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.deorkaan.nl/sport-laatste-kraaien-juich-in-wijdewormer-kz-onderuit/",
-      "kop": "Sport: laatste Kraaien-juich in Wijdewormer, KZ onderuit",
-      "meting": {
-        "stukken": 7,
-        "media": 1,
-        "mediaStukken": 7,
-        "echo": 0,
-        "onafhankelijk": 1,
-        "dagen": 7,
-        "eerste": "2026-11-22T23:00:00.000Z",
-        "laatste": "2026-12-20T23:00:00.000Z"
-      },
-      "routes": [
-        {
-          "route": "vervolg",
-          "reden": "Vervolg: verhaal van 28 dagen met stukken op 7 dagen en een nieuw stuk",
-          "doel": null
-        }
-      ],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/sport-laatste-kraaien-juich-in-wijdewormer-kz-onderuit/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-22T23:00:00.000Z",
-          "type": null,
-          "titel": "Sport: laatste Kraaien-juich in Wijdewormer, KZ onderuit"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/sport-laatste-kwart-nekt-dames-de-zaan-kz-heeft-niet-veel-aan-gelijkspel/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-29T23:00:00.000Z",
-          "type": null,
-          "titel": "Sport: laatste kwart nekt dames De Zaan, KZ heeft niet veel aan gelij…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/sport-heerlijk-avondje-kvz-groen-geel-en-furore/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-06T23:00:00.000Z",
-          "type": null,
-          "titel": "Sport: Heerlijk avondje KVZ, Groen Geel en Furore"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/sporting-krommenie-nog-altijd-koploper-na-heerlijke-clash-met-fortuna-wormerveer-%e2%9a%bd%ef%b8%8f%f0%9f%8e%99/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-11T23:00:00.000Z",
-          "type": null,
-          "titel": "Sporting Krommenie nog altijd koploper na héérlijke clash met Fortuna…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/sport-strijd-om-goed-gevoel-tijdens-kerststop/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-13T23:00:00.000Z",
-          "type": null,
-          "titel": "Sport: strijd om goed gevoel tijdens kerststop"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/volleybal-compaen-leeft-toe-naar-bekerkraker-op-centercourt-%f0%9f%8e%99/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-17T23:00:00.000Z",
-          "type": null,
-          "titel": "Volleybal: Compaen leeft toe naar bekerkraker op centercourt 🎙"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/sport-dos-46-en-kz-delen-punten-blijvende-herinnering-compaen/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-20T23:00:00.000Z",
-          "type": null,
-          "titel": "Sport: Dos ’46 en KZ delen punten, blijvende herinnering Compaen"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.deorkaan.nl/ap-zaanse-bijstandsschandpaal-in-strijd-met-privacywet/",
-      "kop": "AP: Zaanse bijstandsschandpaal in strijd met privacywet",
-      "meting": {
-        "stukken": 4,
-        "media": 1,
-        "mediaStukken": 2,
-        "echo": 1,
-        "onafhankelijk": 3,
-        "dagen": 3,
-        "eerste": "2026-12-06T23:00:00.000Z",
-        "laatste": "2026-12-20T23:00:00.000Z"
-      },
-      "routes": [
-        {
-          "route": "vervolg",
-          "reden": "Vervolg: verhaal van 14 dagen met stukken op 3 dagen en een nieuw stuk",
-          "doel": null
-        }
-      ],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/ap-zaanse-bijstandsschandpaal-in-strijd-met-privacywet/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-06T23:00:00.000Z",
-          "type": null,
-          "titel": "AP: Zaanse bijstandsschandpaal in strijd met privacywet"
-        },
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/292bfa3c-7546-491e-9837-87cbaf3ca6ef",
-          "bron": "ibabs-collegeberichten",
-          "datum": "2026-12-06T23:00:00.000Z",
-          "type": null,
-          "titel": "Uitkomst onderzoek Autoriteit Persoonsgegevens"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/tik-op-de-vingers-van-autoriteit-persoonsgegevens",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-08T13:43:00.000Z",
-          "type": null,
-          "titel": "Tik op de vingers van Autoriteit Persoonsgegevens"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/zaanse-bijstandsschandpaal-vier-mensen-meldden-zich-na-publicatie/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-20T23:00:00.000Z",
-          "type": null,
-          "titel": "Zaanse bijstandsschandpaal: vier mensen meldden zich na publicatie"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.stroomstoringkaart.nl/storing/2026/oostzaan-2026-11-27-760c34",
-      "kop": "Stroomstoring in Oostzaan",
-      "meting": {
-        "stukken": 3,
-        "media": 1,
-        "mediaStukken": 1,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 3,
-        "eerste": "2026-11-27T11:15:27.183Z",
-        "laatste": "2026-12-20T23:00:00.000Z"
-      },
-      "routes": [
-        {
-          "route": "vervolg",
-          "reden": "Vervolg: verhaal van 23 dagen met stukken op 3 dagen en een nieuw stuk",
-          "doel": null
-        }
-      ],
-      "leden": [
-        {
-          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/oostzaan-2026-11-27-760c34",
-          "bron": "stroomstoringkaart",
-          "datum": "2026-11-27T11:15:27.183Z",
-          "type": null,
-          "titel": "Stroomstoring in Oostzaan"
-        },
-        {
-          "k": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-577166.html",
-          "bron": "bekendmakingen",
-          "datum": "2026-12-10T23:00:00.000Z",
-          "type": "overig",
-          "titel": "Melding graven bodem - Nabij Stationsstraat 51 Koog aan de Zaan , 9 m…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/stationsstraat-in-koog-aan-de-zaan-gaat-op-de-schop/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-20T23:00:00.000Z",
-          "type": null,
-          "titel": "Stationsstraat in Koog aan de Zaan gaat op de schop"
         }
       ]
     },
@@ -575,12 +512,12 @@
       "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/1fe97f25-192b-4c40-a232-a4084e5083e8",
       "kop": "Vragen over de uitvoering motie Parameters monitoring en handelingsperspectief Rondweg Westerkoog",
       "meting": {
-        "stukken": 5,
+        "stukken": 6,
         "media": 3,
-        "mediaStukken": 3,
+        "mediaStukken": 4,
         "echo": 0,
         "onafhankelijk": 4,
-        "dagen": 4,
+        "dagen": 5,
         "eerste": "2026-11-25T23:00:00.000Z",
         "laatste": "2026-12-16T23:00:00.000Z"
       },
@@ -592,6 +529,13 @@
           "datum": "2026-11-25T23:00:00.000Z",
           "type": null,
           "titel": "Vragen over de uitvoering motie Parameters monitoring en handelingspe…"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/spitsontheffingen-mogelijk-irrelevant-voor-stikstofslot-busbrug",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-10T11:23:00.000Z",
+          "type": null,
+          "titel": "Spitsontheffingen mogelijk irrelevant voor stikstofslot busbrug"
         },
         {
           "k": "b:https://www.rodi.nl/zaanstad/nieuws/515505/omgevingsvergunning-verleend-voor-kappen-78-bomen-op-rondweg-westerkoog",
@@ -811,8 +755,8 @@
       ]
     },
     {
-      "id": "a:d770dc6d7d",
-      "kop": "De 38e Zaanse fakkeloptocht tegen discriminatie",
+      "id": "b:https://www.rodi.nl/zaanstad/nieuws/513785/gezocht-kinderen-die-uit-hun-plaat-durven-gaan-voor-een-voorstelling-in-het-zaantheater",
+      "kop": "Gezocht: kinderen die uit hun plaat durven gaan voor een voorstelling in het Zaantheater",
       "meting": {
         "stukken": 3,
         "media": 3,
@@ -820,38 +764,31 @@
         "echo": 0,
         "onafhankelijk": 3,
         "dagen": 3,
-        "eerste": "2026-12-16T23:00:00.000Z",
-        "laatste": "2026-12-20T08:07:00.000Z"
+        "eerste": "2026-11-28T10:30:00.000Z",
+        "laatste": "2026-12-20T23:00:00.000Z"
       },
       "routes": [],
       "leden": [
         {
-          "k": "a:d770dc6d7d",
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-14T15:34:04.893Z",
-          "type": null,
-          "titel": "Fakkeltocht tegen discriminatie"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/de-38e-zaanse-fakkeloptocht-tegen-discriminatie/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-16T23:00:00.000Z",
-          "type": null,
-          "titel": "De 38e Zaanse fakkeloptocht tegen discriminatie"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/agenda/genoeg-redenen-voor-jaarlijkse-fakkeloptocht-tegen-discriminatie",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-17T02:30:00.000Z",
-          "type": null,
-          "titel": "Genoeg redenen voor jaarlijkse fakkeloptocht tegen discriminatie"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/516056/fakkeloptocht-door-wormerveer-en-krommenie-op-kerstavond-vraagt-aandacht-voor-discriminatie-en-haat",
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/513785/gezocht-kinderen-die-uit-hun-plaat-durven-gaan-voor-een-voorstelling-in-het-zaantheater",
           "bron": "rodi-zaanstad",
-          "datum": "2026-12-20T08:07:00.000Z",
+          "datum": "2026-11-28T10:30:00.000Z",
           "type": null,
-          "titel": "Fakkeloptocht door Wormerveer en Krommenie op kerstavond vraagt aanda…"
+          "titel": "Gezocht: kinderen die uit hun plaat durven gaan voor een voorstelling…"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/agenda/kerstvakantie-weer-een-experience-voor-de-jeugd-en-senioren",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-14T16:00:00.000Z",
+          "type": null,
+          "titel": "Kerstvakantie weer een Experience voor de jeugd én senioren"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/waarheen-kerstvakantie-kinder-special-%e2%9c%a8/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-20T23:00:00.000Z",
+          "type": null,
+          "titel": "Waarheen kerstvakantie kinder-special ✨"
         }
       ]
     },
@@ -1308,65 +1245,6 @@
       ]
     },
     {
-      "id": "n:https://www.stroomstoringkaart.nl/storing/2026/krommenie-2026-11-23-b29a46",
-      "kop": "Stroomstoring in Krommenie",
-      "meting": {
-        "stukken": 5,
-        "media": 2,
-        "mediaStukken": 4,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 4,
-        "eerste": "2026-11-23T08:01:00.000Z",
-        "laatste": "2026-12-17T11:30:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/krommenie-2026-11-23-b29a46",
-          "bron": "stroomstoringkaart",
-          "datum": "2026-11-23T08:01:00.000Z",
-          "type": null,
-          "titel": "Stroomstoring in Krommenie"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/geen-vergunning-voor-drie-woningen-noorderhoofdstraat-krommenie",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-01T15:12:00.000Z",
-          "type": null,
-          "titel": "Geen vergunning voor drie woningen Noorderhoofdstraat Krommenie"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/morgen-opnieuw-oordeel-rvs-over-noorderhoofdstraat-149",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-15T12:30:00.000Z",
-          "type": null,
-          "titel": "Morgen opnieuw oordeel RvS over Noorderhoofdstraat 149"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/raad-van-state-twaalf-appartementen-krommenie-mogen-komen/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-15T23:00:00.000Z",
-          "type": null,
-          "titel": "Raad van State: twaalf appartementen Krommenie mogen komen"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/rvs-wijst-bezwaren-tegen-twaalf-woningen-in-krommenie-af",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-17T11:30:00.000Z",
-          "type": null,
-          "titel": "RvS wijst bezwaren tegen twaalf woningen in Krommenie af"
-        },
-        {
-          "k": "a:47bf369f46",
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-17T18:22:04.878Z",
-          "type": null,
-          "titel": "Kerstifal"
-        }
-      ]
-    },
-    {
       "id": "n:https://www.deorkaan.nl/ov-staking-in-de-zaanstreek-lang-wachten-op-de-bus/",
       "kop": "OV-staking in de Zaanstreek: lang wachten op de bus",
       "meting": {
@@ -1742,6 +1620,82 @@
           "titel": "Fietsersbond vecht weghalen poller Czaar Peterstraat aan"
         }
       ]
+    },
+    {
+      "id": "n:https://www.deorkaan.nl/ade-dreunt-na-sona-verkocht-meer-kaarten-dan-mocht/",
+      "kop": "ADE dreunt na: Sona verkocht meer kaarten dan mocht",
+      "meting": {
+        "stukken": 3,
+        "media": 2,
+        "mediaStukken": 2,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 3,
+        "eerste": "2026-12-05T23:00:00.000Z",
+        "laatste": "2026-12-16T06:30:29.853Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/ade-dreunt-na-sona-verkocht-meer-kaarten-dan-mocht/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-05T23:00:00.000Z",
+          "type": null,
+          "titel": "ADE dreunt na: Sona verkocht meer kaarten dan mocht"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/vragen-over-gesjoemel-festivalorganisator-met-kaartverkoop",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-10T13:00:00.000Z",
+          "type": null,
+          "titel": "Vragen over gesjoemel festivalorganisator met kaartverkoop"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/a228fdfb-2484-4823-baab-682bcdf89953",
+          "bron": "zaanstad-schriftelijke-vragen",
+          "datum": "2026-12-16T06:30:29.853Z",
+          "type": "overig",
+          "titel": "Schriftelijke vragen: Artikel 51 vragen CDA - DZ kaartverkoop en veil…"
+        }
+      ]
+    },
+    {
+      "id": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-568466.html",
+      "kop": "Verkeersbesluit instellen van een Parkeerverbodzone in Westzaan",
+      "meting": {
+        "stukken": 3,
+        "media": 2,
+        "mediaStukken": 2,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 3,
+        "eerste": "2026-12-09T23:00:00.000Z",
+        "laatste": "2026-12-19T11:11:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-568466.html",
+          "bron": "bekendmakingen",
+          "datum": "2026-12-09T23:00:00.000Z",
+          "type": "overig",
+          "titel": "Verkeersbesluit instellen van een Parkeerverbodzone in Westzaan"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/zeven-straten-in-westzaan-worden-een-parkeerverbodszone",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-11T12:30:00.000Z",
+          "type": null,
+          "titel": "Zeven straten in Westzaan worden een parkeerverbodszone"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/515537/parkeerverbod-in-zeven-straten-westzaan-borden-staan-er-eind-2026",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-19T11:11:00.000Z",
+          "type": null,
+          "titel": "Parkeerverbod in zeven straten Westzaan: borden staan er eind 2026"
+        }
+      ]
     }
   ],
   "aiVeto": {},
@@ -1808,22 +1762,6 @@
     "logDagen": 14
   },
   "dagen": {
-    "2026-12-08": {
-      "nieuwRood": [
-        {
-          "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/a3ef0f50-0857-43db-ac35-5454720f4526",
-          "sinds": "2026-12-08T13:07:13.686Z",
-          "routes": [
-            "breed"
-          ],
-          "label": "Breed opgepikt",
-          "reden": "Breed opgepikt: 3 media in 15 uur (De Orkaan, Zaanstad.nieuws.nl, Rodi (Zaanstad))",
-          "kop": "Wethouder Saskia Groenewoud (D66) stapt per direct op",
-          "verhaal": "n:https://www.deorkaan.nl/wethouder-saskia-groenewoud-d66-stapt-per-direct-op/"
-        }
-      ],
-      "zonderDoel": []
-    },
     "2026-12-09": {
       "nieuwRood": [
         {
@@ -1943,6 +1881,33 @@
           "reden": "Gepland: Sluiting van een woning aan de Parkrijklaan 101 in Assendelft voor de duur van zes maande… op 23 december; 7 stukken in 2 media (De Orkaan, Zaanstad.nieuws.nl)",
           "kop": "Zaans voor ’t hekje: Ayasofia-moskee & woningsluiting Parkrijklaan",
           "verhaal": "n:https://www.deorkaan.nl/zaans-voor-t-hekje-ayasofia-moskee-woningsluiting-parkrijklaan/"
+        }
+      ],
+      "zonderDoel": []
+    },
+    "2026-12-22": {
+      "nieuwRood": [
+        {
+          "key": "a:47bf369f46",
+          "sinds": "2026-12-22T01:21:13.882Z",
+          "routes": [
+            "gepland"
+          ],
+          "label": "Gepland moment",
+          "reden": "Gepland: Kerstifal op 24 december; 4 stukken in 2 media (Zaanstad.nieuws.nl, De Orkaan)",
+          "kop": "Stroomstoring in Krommenie",
+          "verhaal": "n:https://www.stroomstoringkaart.nl/storing/2026/krommenie-2026-11-23-b29a46"
+        },
+        {
+          "key": "a:d770dc6d7d",
+          "sinds": "2026-12-22T01:21:13.882Z",
+          "routes": [
+            "gepland"
+          ],
+          "label": "Gepland moment",
+          "reden": "Gepland: Fakkeltocht tegen discriminatie op 24 december; 3 stukken in 3 media (De Orkaan, Zaanstad.nieuws.nl, Rodi (Zaanstad))",
+          "kop": "De 38e Zaanse fakkeloptocht tegen discriminatie",
+          "verhaal": "a:d770dc6d7d"
         }
       ],
       "zonderDoel": []
