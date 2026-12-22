@@ -1,21 +1,79 @@
 {
-  "gegenereerdOp": "2026-12-22T01:21:13.882Z",
+  "gegenereerdOp": "2026-12-22T08:46:05.963Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 1152,
-    "verhalen": 857,
+    "stukken": 1156,
+    "verhalen": 858,
     "metMeerStukken": 132,
     "bijgesneden": 3,
     "teGroot": 0,
     "aiGevraagd": 24,
     "aiBanden": 0,
-    "metRoute": 5,
-    "nieuwRood": 2,
+    "metRoute": 6,
+    "nieuwRood": 0,
     "zonderDoel": 0,
     "routeRood": 10
   },
   "verhalen": [
+    {
+      "id": "b:https://zaanstad.nieuws.nl/bedrijvigheid/oplevering-46-huurwoningen-parteon-anna-de-waalstraat-zaandam",
+      "kop": "Oplevering 46 huurwoningen Parteon Anna de Waalstraat Zaandam",
+      "meting": {
+        "stukken": 5,
+        "media": 3,
+        "mediaStukken": 5,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 4,
+        "eerste": "2026-11-26T12:00:00.000Z",
+        "laatste": "2026-12-21T23:00:00.000Z"
+      },
+      "routes": [
+        {
+          "route": "vervolg",
+          "reden": "Vervolg: verhaal van 25 dagen met stukken op 4 dagen en een nieuw stuk",
+          "doel": null
+        }
+      ],
+      "leden": [
+        {
+          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/oplevering-46-huurwoningen-parteon-anna-de-waalstraat-zaandam",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-26T12:00:00.000Z",
+          "type": null,
+          "titel": "Oplevering 46 huurwoningen Parteon Anna de Waalstraat Zaandam"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/peertjes-aan-het-plafond-nog-geen-gordijnen-en-ikea-kasten-knutselen/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-02T23:00:00.000Z",
+          "type": null,
+          "titel": "Peertje aan plafond, nog geen gordijnen, Ikea-kasten knutselen…"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/dertig-sociale-huurwoningen-er-bij-aan-de-houthavenkade",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-03T10:19:00.000Z",
+          "type": null,
+          "titel": "Dertig sociale huurwoningen er bij aan de Houthavenkade"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/514517/zaandam-krijgt-30-nieuwe-sociale-huurwoningen-voor-jongeren-en-starters-aan-houthavenkade",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-03T11:21:00.000Z",
+          "type": null,
+          "titel": "Zaandam krijgt 30 nieuwe sociale huurwoningen voor jongeren en starte…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/eerste-woningen-zaam-mauritsstraat-zaandam-opleverd/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-21T23:00:00.000Z",
+          "type": null,
+          "titel": "Eerste woningen Zaam (Mauritsstraat, Zaandam) opleverd"
+        }
+      ]
+    },
     {
       "id": "b:https://zaanstad.nieuws.nl/agenda/sprintrace-met-historische-roeisloepen-van-afvalplastic",
       "kop": "Sprintrace met historische roeisloepen van afvalplastic",
@@ -665,51 +723,6 @@
       ]
     },
     {
-      "id": "b:https://zaanstad.nieuws.nl/bedrijvigheid/oplevering-46-huurwoningen-parteon-anna-de-waalstraat-zaandam",
-      "kop": "Oplevering 46 huurwoningen Parteon Anna de Waalstraat Zaandam",
-      "meting": {
-        "stukken": 4,
-        "media": 3,
-        "mediaStukken": 4,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 3,
-        "eerste": "2026-11-26T12:00:00.000Z",
-        "laatste": "2026-12-03T11:21:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/oplevering-46-huurwoningen-parteon-anna-de-waalstraat-zaandam",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-26T12:00:00.000Z",
-          "type": null,
-          "titel": "Oplevering 46 huurwoningen Parteon Anna de Waalstraat Zaandam"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/peertjes-aan-het-plafond-nog-geen-gordijnen-en-ikea-kasten-knutselen/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-02T23:00:00.000Z",
-          "type": null,
-          "titel": "Peertje aan plafond, nog geen gordijnen, Ikea-kasten knutselen…"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/dertig-sociale-huurwoningen-er-bij-aan-de-houthavenkade",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-03T10:19:00.000Z",
-          "type": null,
-          "titel": "Dertig sociale huurwoningen er bij aan de Houthavenkade"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/514517/zaandam-krijgt-30-nieuwe-sociale-huurwoningen-voor-jongeren-en-starters-aan-houthavenkade",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-03T11:21:00.000Z",
-          "type": null,
-          "titel": "Zaandam krijgt 30 nieuwe sociale huurwoningen voor jongeren en starte…"
-        }
-      ]
-    },
-    {
       "id": "n:https://www.deorkaan.nl/rechter-zet-huurders-met-35-miljoen-aan-vastgoed-uit-sociale-huurwoning/",
       "kop": "Rechter zet huurders met 3,5 miljoen aan vastgoed uit sociale huurwoning",
       "meting": {
@@ -834,12 +847,12 @@
       "id": "b:https://zaanstad.nieuws.nl/actueel/verlengde-stellingweg-dicht-in-het-weekend-fietstunnel-open",
       "kop": "Verlengde Stellingweg dicht in het weekend; fietstunnel open",
       "meting": {
-        "stukken": 12,
+        "stukken": 14,
         "media": 2,
-        "mediaStukken": 12,
+        "mediaStukken": 14,
         "echo": 0,
         "onafhankelijk": 2,
-        "dagen": 12,
+        "dagen": 14,
         "eerste": "2026-11-23T14:00:00.000Z",
         "laatste": "2026-12-19T14:00:00.000Z"
       },
@@ -909,11 +922,25 @@
           "titel": "Afsluiting Den Uylbrug en kruispunt Wibautstraat 🎥 / 📸"
         },
         {
+          "k": "n:https://www.deorkaan.nl/maandag-voor-het-eerst-door-de-ge-frankentunnel/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-12T23:00:00.000Z",
+          "type": null,
+          "titel": "Maandag voor het eerst door de Gé Frankentunnel"
+        },
+        {
           "k": "n:https://www.deorkaan.nl/sluiproute-zuiddijk-snel-ontdekt-door-automobilisten/",
           "bron": "DeOrkaan",
           "datum": "2026-12-14T00:49:29.931Z",
           "type": null,
           "titel": "Sluiproute Zuiddijk snel ontdekt door automobilisten – update"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/verkeer-snel-ingespeeld-op-afsluiting-kruising-en-opening-tunnel",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-16T10:30:00.000Z",
+          "type": null,
+          "titel": "Verkeer snel ingespeeld op afsluiting kruising en opening tunnel"
         },
         {
           "k": "n:https://www.deorkaan.nl/borden-paaltjes-en-waarschuwingen-moet-sluipverkeer-zuiddijk-tegengaan/",
