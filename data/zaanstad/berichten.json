@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-22T16:40:26.427Z",
+  "gegenereerdOp": "2026-12-22T21:54:32.117Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -452,7 +452,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-22T16:40:26.427Z",
-      "gecontroleerdOp": "2026-12-22T16:40:26.427Z",
+      "gecontroleerdOp": "2026-12-22T21:54:32.117Z",
       "bronTitel": "Eerste woningen Zaam (Mauritsstraat, Zaandam) opgeleverd",
       "bronLengte": 953,
       "checklist": {
@@ -468,7 +468,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "8d00209d06-v2",
@@ -490,7 +491,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-22T16:40:26.427Z",
-      "gecontroleerdOp": "2026-12-22T16:40:26.427Z",
+      "gecontroleerdOp": "2026-12-22T21:54:32.117Z",
       "bronTitel": "Het Zaanse voetbalweekend ⚽️ Koude douche voor RCZ en op visite bij Jong AZ.🎙/🎥",
       "bronLengte": 854,
       "checklist": {
@@ -506,7 +507,8 @@
         "inRegio": false
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "45f66f3c00-v1",
@@ -528,7 +530,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-22T16:40:26.427Z",
-      "gecontroleerdOp": "2026-12-22T16:40:26.427Z",
+      "gecontroleerdOp": "2026-12-22T21:54:32.117Z",
       "bronTitel": "€ 45.000 beschikbaar voor groene vrijwilligersprojecten - Betrekken bij Groen Fonds 2027",
       "bronLengte": 1859,
       "checklist": {
@@ -543,7 +545,46 @@
         "banen": null,
         "inRegio": false
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
+    },
+    {
+      "id": "dcb15ab84b-v1",
+      "groepId": "dcb15ab84b",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/decemberhuisjes-kijken-2-van-pompoen-tot-rendier/",
+      "kop": "Decemberhuisjes kijken #4: van pompoen tot rendier",
+      "tekst": null,
+      "rubriek": "ALG",
+      "tagBron": "geen",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-21T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 130,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-22T21:54:32.117Z",
+      "gecontroleerdOp": "2026-12-22T21:54:32.117Z",
+      "bronTitel": "Decemberhuisjes kijken #4: van pompoen tot rendier",
+      "bronLengte": 773,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
     },
     {
       "id": "f763d011f3-v1",
@@ -580,7 +621,8 @@
         "banen": null,
         "inRegio": false
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "ca9f306b6f-v1",
@@ -617,7 +659,8 @@
         "banen": null,
         "inRegio": true
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "2688004b64-v1",
@@ -639,7 +682,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-22T16:40:26.427Z",
-      "gecontroleerdOp": "2026-12-22T16:40:26.427Z",
+      "gecontroleerdOp": "2026-12-22T21:54:32.117Z",
       "bronTitel": "Drugs aan de Klaverweg, hennep Aan de Vaart",
       "bronLengte": 1124,
       "checklist": {
@@ -655,7 +698,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "5faa71c8cf-v1",
@@ -677,7 +721,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-22T16:40:26.427Z",
-      "gecontroleerdOp": "2026-12-22T16:40:26.427Z",
+      "gecontroleerdOp": "2026-12-22T21:54:32.117Z",
       "bronTitel": "Snoep voor het oog: de Zaan bij Westknollendam 📸",
       "bronLengte": 485,
       "checklist": {
@@ -693,7 +737,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "034c6a2840-v1",
@@ -715,7 +760,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-22T16:40:26.427Z",
-      "gecontroleerdOp": "2026-12-22T16:40:26.427Z",
+      "gecontroleerdOp": "2026-12-22T21:54:32.117Z",
       "bronTitel": "Zaanse Olifantenpaadjes XXXVII: winkelcentrum Gibraltar, Zaandam",
       "bronLengte": 1630,
       "checklist": {
@@ -731,7 +776,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "6bb85539b7-v1",
@@ -753,7 +799,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-22T16:40:26.427Z",
-      "gecontroleerdOp": "2026-12-22T16:40:26.427Z",
+      "gecontroleerdOp": "2026-12-22T21:54:32.117Z",
       "bronTitel": "Overvaller tabakszaak Van Vuure veroordeeld, tweede nog onbekend",
       "bronLengte": 3726,
       "checklist": {
@@ -769,7 +815,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "0cf77a10c9-v1",
@@ -791,7 +838,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-22T16:40:26.427Z",
-      "gecontroleerdOp": "2026-12-22T16:40:26.427Z",
+      "gecontroleerdOp": "2026-12-22T21:54:32.117Z",
       "bronTitel": "De Orkaan in 2 minuten: 22 december 🎧",
       "bronLengte": 323,
       "checklist": {
@@ -807,7 +854,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "5f7f4c4144-v1",
@@ -829,7 +877,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-22T16:40:26.427Z",
-      "gecontroleerdOp": "2026-12-22T16:40:26.427Z",
+      "gecontroleerdOp": "2026-12-22T21:54:32.117Z",
       "bronTitel": "Kerst 2026: vuilnisvreugd…",
       "bronLengte": 1041,
       "checklist": {
@@ -845,7 +893,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "8b95ebfbaf-v1",
@@ -867,7 +916,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-22T16:40:26.427Z",
-      "gecontroleerdOp": "2026-12-22T16:40:26.427Z",
+      "gecontroleerdOp": "2026-12-22T21:54:32.117Z",
       "bronTitel": "2026 in 100 foto’s, deel 2: Rens Kamminga",
       "bronLengte": 3200,
       "checklist": {
@@ -883,7 +932,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "3698fc8a8d-v1",
@@ -905,7 +955,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-22T16:40:26.427Z",
-      "gecontroleerdOp": "2026-12-22T16:40:26.427Z",
+      "gecontroleerdOp": "2026-12-22T21:54:32.117Z",
       "bronTitel": "Van leeg kastje naar de muur: AED bij Station Zaandam al weken spoorloos",
       "bronLengte": 3280,
       "checklist": {
@@ -921,7 +971,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "e267776a76-v1",
@@ -982,7 +1033,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-22T08:46:05.963Z",
-      "gecontroleerdOp": "2026-12-22T16:40:26.427Z",
+      "gecontroleerdOp": "2026-12-22T21:54:32.117Z",
       "bronTitel": "60.400 m³ bagger…",
       "bronLengte": 1054,
       "checklist": {
@@ -1631,7 +1682,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-21T18:52:49.975Z",
-      "gecontroleerdOp": "2026-12-22T16:40:26.427Z",
+      "gecontroleerdOp": "2026-12-22T21:54:32.117Z",
       "bronTitel": "Provincie zoekt vrouwen voor locatiebezoek bij fietspad langs Vreelandseweg in Kortenhoef",
       "bronLengte": 2188,
       "checklist": {
@@ -1669,7 +1720,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-21T18:52:49.975Z",
-      "gecontroleerdOp": "2026-12-22T16:40:26.427Z",
+      "gecontroleerdOp": "2026-12-22T21:54:32.117Z",
       "bronTitel": "Provincie zoekt vrouwen voor locatiebezoek bij bushalte Vurige Staart in Purmerend",
       "bronLengte": 2260,
       "checklist": {
@@ -1707,7 +1758,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-21T18:52:49.975Z",
-      "gecontroleerdOp": "2026-12-22T16:40:26.427Z",
+      "gecontroleerdOp": "2026-12-22T21:54:32.117Z",
       "bronTitel": "Provincie zoekt vrouwen voor locatiebezoek aan fietstunnel in Heerhugowaard",
       "bronLengte": 2228,
       "checklist": {
@@ -1745,7 +1796,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-22T08:46:05.963Z",
-      "gecontroleerdOp": "2026-12-22T16:40:26.427Z",
+      "gecontroleerdOp": "2026-12-22T21:54:32.117Z",
       "bronTitel": "N242 bij Winkel en Nieuwe Niedorp: omleiding van 4 op 5 januari",
       "bronLengte": 1209,
       "checklist": {
@@ -1783,7 +1834,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-21T18:52:49.975Z",
-      "gecontroleerdOp": "2026-12-22T16:40:26.427Z",
+      "gecontroleerdOp": "2026-12-22T21:54:32.117Z",
       "bronTitel": "Onderzoek naar natuur op locaties in de Oostelijke Vechtplassen afgerond",
       "bronLengte": 2306,
       "checklist": {
