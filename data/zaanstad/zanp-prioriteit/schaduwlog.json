@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-23T09:51:16.755Z",
+  "gegenereerdOp": "2026-12-23T17:12:53.285Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -10,20 +10,20 @@
     "formule": "v4-22806000",
     "routes": "r1-d3346bca",
     "tekst": {
-      "werklijst": 4,
-      "lokaal": 4,
-      "opgehaald": 0,
+      "werklijst": 11,
+      "lokaal": 7,
+      "opgehaald": 4,
       "mislukt": 0,
       "uitgesteld": 0
     },
-    "bewijsNieuw": 2,
-    "vergeten": 6,
+    "bewijsNieuw": 12,
+    "vergeten": 11,
     "tekstenOpgeruimd": 0,
     "tekstDekkingPct": 100,
-    "stukken": 1146,
-    "bewijsStukken": 293,
-    "kandidaten": 110,
-    "metAnker": 110,
+    "stukken": 1152,
+    "bewijsStukken": 299,
+    "kandidaten": 114,
+    "metAnker": 114,
     "zonderAnker": 0,
     "afgelast": 0,
     "dubbel": 0,
@@ -38,16 +38,16 @@
     },
     "rood": 4,
     "verhalen": {
-      "stukken": 1158,
-      "verhalen": 869,
-      "metMeerStukken": 139,
-      "bijgesneden": 4,
+      "stukken": 1169,
+      "verhalen": 870,
+      "metMeerStukken": 141,
+      "bijgesneden": 3,
       "teGroot": 0,
       "aiGevraagd": 24,
       "aiBanden": 0,
       "metRoute": 4,
       "nieuwRood": 0,
-      "zonderDoel": 0,
+      "zonderDoel": 1,
       "routeRood": 10
     }
   },
@@ -117,7 +117,7 @@
       "Sa": 0.43,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.65,
+      "K": 0.64,
       "Kp": 0.39,
       "n": 5,
       "dagen": 4,
@@ -161,65 +161,6 @@
           "c": 0.87,
           "plek": "kop",
           "titel": "14 miljoen pillen in Westzaanse loods: verhuurder vecht sluiting aan 📸 🎥"
-        }
-      ]
-    },
-    {
-      "key": "a:93395680b2",
-      "soort": "agenda",
-      "kop": "Onder de kerstboom van het Honig Breethuis",
-      "S": 0.33,
-      "Sa": 0.33,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.09,
-      "Kp": 0.06,
-      "n": 7,
-      "dagen": 5,
-      "bronnen": 2,
-      "ankers": [
-        "honig",
-        "brethuis",
-        "tonger",
-        "gonda",
-        "zankamer",
-        "kerstbom"
-      ],
-      "bewijs": [
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-11-29T21:30:43.091Z",
-          "c": 0.72,
-          "plek": "intro",
-          "titel": "Een historische pakjesavond vol humor, muziek en romantiek"
-        },
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-12T04:08:07.762Z",
-          "c": 0.7,
-          "plek": "intro",
-          "titel": "Piggelmee en het tovervisje"
-        },
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-20T13:13:14.258Z",
-          "c": 0.7,
-          "plek": "intro",
-          "titel": "De Cabaret Club"
-        },
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-11-29T21:30:43.091Z",
-          "c": 0.68,
-          "plek": "intro",
-          "titel": "Vrijheid op Zaans papier"
-        },
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-20T13:13:14.258Z",
-          "c": 0.42,
-          "plek": "tekst",
-          "titel": "Over het fort bij Krommeniedijk"
         }
       ]
     },
@@ -279,6 +220,65 @@
       ]
     },
     {
+      "key": "a:93395680b2",
+      "soort": "agenda",
+      "kop": "Onder de kerstboom van het Honig Breethuis",
+      "S": 0.31,
+      "Sa": 0.31,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.08,
+      "Kp": 0.05,
+      "n": 7,
+      "dagen": 4,
+      "bronnen": 2,
+      "ankers": [
+        "honig",
+        "brethuis",
+        "tonger",
+        "gonda",
+        "zankamer",
+        "kerstbom"
+      ],
+      "bewijs": [
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-11-29T21:30:43.091Z",
+          "c": 0.72,
+          "plek": "intro",
+          "titel": "Een historische pakjesavond vol humor, muziek en romantiek"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-12T04:08:07.762Z",
+          "c": 0.7,
+          "plek": "intro",
+          "titel": "Piggelmee en het tovervisje"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-20T13:13:14.258Z",
+          "c": 0.7,
+          "plek": "intro",
+          "titel": "De Cabaret Club"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-11-29T21:30:43.091Z",
+          "c": 0.68,
+          "plek": "intro",
+          "titel": "Vrijheid op Zaans papier"
+        },
+        {
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-20T13:13:14.258Z",
+          "c": 0.42,
+          "plek": "tekst",
+          "titel": "Over het fort bij Krommeniedijk"
+        }
+      ]
+    },
+    {
       "key": "a:ea88b342ca",
       "soort": "agenda",
       "kop": "Hemlab: Vulkanen en aardse hitte! (7-14 jaar)",
@@ -286,8 +286,8 @@
       "Sa": 0.3,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.06,
-      "Kp": 0.06,
+      "K": 0.05,
+      "Kp": 0.05,
       "n": 5,
       "dagen": 4,
       "bronnen": 1,
@@ -345,8 +345,8 @@
       "Sa": 0.3,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.06,
-      "Kp": 0.06,
+      "K": 0.05,
+      "Kp": 0.05,
       "n": 5,
       "dagen": 4,
       "bronnen": 1,
@@ -405,7 +405,7 @@
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.73,
-      "Kp": 0.38,
+      "Kp": 0.37,
       "n": 1,
       "dagen": 1,
       "bronnen": 1,
@@ -433,8 +433,8 @@
       "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/0e26553d-8e25-42a2-aa89-b281f94d198b",
       "soort": "nieuws",
       "kop": "Verzoek tot heroverweging afschaffing leeftijdskorting openbaar vervoer voor 65-plussers",
-      "S": 0.25,
-      "Sa": 0.25,
+      "S": 0.24,
+      "Sa": 0.24,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.78,
@@ -453,8 +453,8 @@
         "verzoek",
         "verzond",
         "categorie",
-        "bezorgd",
-        "verbazing"
+        "verbazing",
+        "kennisgenom"
       ],
       "bewijs": [
         {
@@ -470,11 +470,11 @@
       "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Provincie_zoekt_vrouwen_voor_locatiebezoek_bij_fietspad_langs_Vreelandseweg_in_Kortenhoef",
       "soort": "nieuws",
       "kop": "Provincie zoekt vrouwen voor locatiebezoek bij fietspad langs Vreelandseweg in Kortenhoef",
-      "S": 0.24,
-      "Sa": 0.24,
+      "S": 0.23,
+      "Sa": 0.23,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.63,
+      "K": 0.62,
       "Kp": 0.42,
       "n": 1,
       "dagen": 1,
@@ -496,6 +496,48 @@
       ]
     },
     {
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/0ec4f490-355c-43c3-a449-fcda7f37184c",
+      "soort": "nieuws",
+      "kop": "Kopie brief welke is gezonden aan gemeente Zaanstad ivm Parkeerbeleid centrum Wormerveer. Hiermee verzoek ik de gemeenteraad hiervan op de hoogte te brengen.",
+      "S": 0.23,
+      "Sa": 0.23,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.73,
+      "Kp": 0.4,
+      "n": 3,
+      "dagen": 3,
+      "bronnen": 1,
+      "ankers": [
+        "parkerbeleid",
+        "kopie",
+        "hierme"
+      ],
+      "bewijs": [
+        {
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-11-29T23:00:00.000Z",
+          "c": 0.61,
+          "plek": "intro",
+          "titel": "Kennisgeving gemeenteraad Zaanstad - 28-11-2026"
+        },
+        {
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-12-02T23:00:00.000Z",
+          "c": 0.6,
+          "plek": "intro",
+          "titel": "Mail dakloos"
+        },
+        {
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-12-20T23:00:00.000Z",
+          "c": 0.59,
+          "plek": "intro",
+          "titel": "Verzoek tot heroverweging afschaffing leeftijdskorting openbaar vervoer voor 65-plussers"
+        }
+      ]
+    },
+    {
       "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Provincie_zoekt_vrouwen_voor_locatiebezoek_aan_fietstunnel_in_Heerhugowaard",
       "soort": "nieuws",
       "kop": "Provincie zoekt vrouwen voor locatiebezoek aan fietstunnel in Heerhugowaard",
@@ -504,7 +546,7 @@
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.62,
-      "Kp": 0.42,
+      "Kp": 0.41,
       "n": 1,
       "dagen": 1,
       "bronnen": 1,
@@ -554,6 +596,38 @@
       ]
     },
     {
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/db6a6042-bf0e-4c5c-a1ac-3a0b5ff4775c",
+      "soort": "nieuws",
+      "kop": "Bestuursmededeling Alkmaarder- en Uitgeestermeer nav AB-vergadering 4 december 2026",
+      "S": 0.19,
+      "Sa": 0.19,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.6,
+      "Kp": 0.44,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "alkmarder",
+        "uitgestermer",
+        "bestursmededeling",
+        "schorl",
+        "twalfhov",
+        "bakkum",
+        "dorst"
+      ],
+      "bewijs": [
+        {
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-12-15T23:00:00.000Z",
+          "c": 0.89,
+          "plek": "kop",
+          "titel": "Verzoek tot behandeling zienswijze kadernota Recreatieschap Alkmaarder- en Uitgeestermeer 2028"
+        }
+      ]
+    },
+    {
       "key": "a:dbe27d31c5",
       "soort": "agenda",
       "kop": "Bingo in de Bovenkruier",
@@ -561,7 +635,7 @@
       "Sa": 0.17,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.08,
+      "K": 0.07,
       "Kp": 0,
       "n": 4,
       "dagen": 3,
@@ -611,7 +685,7 @@
       "Sa": 0.15,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.3,
+      "K": 0.29,
       "Kp": 0.14,
       "n": 1,
       "dagen": 1,
@@ -639,8 +713,8 @@
       "Sa": 0.15,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.38,
-      "Kp": 0.38,
+      "K": 0.37,
+      "Kp": 0.37,
       "n": 1,
       "dagen": 1,
       "bronnen": 1,
@@ -667,8 +741,8 @@
       "Sa": 0.15,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.22,
-      "Kp": 0.22,
+      "K": 0.21,
+      "Kp": 0.21,
       "n": 1,
       "dagen": 1,
       "bronnen": 1,
@@ -693,8 +767,8 @@
       "key": "a:e4c7699660",
       "soort": "agenda",
       "kop": "Aanwijsbesluit bij Parkeerverordening Zaanstad",
-      "S": 0.15,
-      "Sa": 0.15,
+      "S": 0.14,
+      "Sa": 0.14,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.56,
@@ -735,8 +809,8 @@
       "key": "a:4a549daec2",
       "soort": "agenda",
       "kop": "Kerstreces",
-      "S": 0.15,
-      "Sa": 0.15,
+      "S": 0.14,
+      "Sa": 0.14,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.13,
@@ -761,8 +835,8 @@
       "key": "a:91f3dbe152",
       "soort": "agenda",
       "kop": "Kerstliedjes zingen op de Fronik",
-      "S": 0.14,
-      "Sa": 0.14,
+      "S": 0.13,
+      "Sa": 0.13,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.15,
@@ -816,11 +890,47 @@
       ]
     },
     {
+      "key": "a:0888671c5e",
+      "soort": "agenda",
+      "kop": "Mandaat- en machtigingsbesluit IZA, AZWA en HLO gemeente Zaanstad",
+      "S": 0.13,
+      "Sa": 0.13,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.55,
+      "Kp": 0.37,
+      "n": 2,
+      "dagen": 2,
+      "bronnen": 1,
+      "ankers": [
+        "mandat",
+        "machtigingsbesluit",
+        "cvdr774861",
+        "azwa"
+      ],
+      "bewijs": [
+        {
+          "bron": "ibabs-collegeberichten",
+          "datum": "2026-12-03T23:00:00.000Z",
+          "c": 0.88,
+          "plek": "kop",
+          "titel": "Regionale werkagenda AZWA, begroting SPUK AZWA en mandaat en machtigingenbesluit AZWA"
+        },
+        {
+          "bron": "ibabs-collegeberichten",
+          "datum": "2026-12-08T23:00:00.000Z",
+          "c": 0.45,
+          "plek": "tekst",
+          "titel": "Besluitenlijst B&W Zaanstad 01-12-2026, 03-12-2026, 04-12-2026"
+        }
+      ]
+    },
+    {
       "key": "a:76c11b849d",
       "soort": "agenda",
       "kop": "Kerstbingo in De Bloesem",
-      "S": 0.13,
-      "Sa": 0.13,
+      "S": 0.12,
+      "Sa": 0.12,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
@@ -951,8 +1061,8 @@
       "key": "a:bcb32cc10d",
       "soort": "agenda",
       "kop": "Pippi en de piraten (6+)",
-      "S": 0.12,
-      "Sa": 0.12,
+      "S": 0.11,
+      "Sa": 0.11,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.04,
@@ -1017,8 +1127,8 @@
       "key": "a:6c6a11d124",
       "soort": "agenda",
       "kop": "Dart toernooi in Koppiebar",
-      "S": 0.11,
-      "Sa": 0.11,
+      "S": 0.1,
+      "Sa": 0.1,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0,
@@ -1050,8 +1160,8 @@
       "Sa": 0.1,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.19,
-      "Kp": 0.19,
+      "K": 0.18,
+      "Kp": 0.18,
       "n": 5,
       "dagen": 4,
       "bronnen": 1,
@@ -1112,8 +1222,8 @@
       "bronnen": 1,
       "ankers": [
         "plusser",
-        "cvdr771694",
         "waterland",
+        "cvdr771694",
         "dorstroming",
         "senior",
         "gelijkvloers",
@@ -1121,8 +1231,7 @@
         "subsidieplafond",
         "woningcorporatie",
         "vervalt",
-        "stimuler",
-        "passend"
+        "stimuler"
       ],
       "bewijs": [
         {
@@ -1193,7 +1302,7 @@
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.59,
-      "Kp": 0.36,
+      "Kp": 0.35,
       "n": 1,
       "dagen": 1,
       "bronnen": 1,
@@ -1304,6 +1413,36 @@
       ]
     },
     {
+      "key": "a:c5d02bfee5",
+      "soort": "agenda",
+      "kop": "Verordening maatregelen Participatiewet, IOAW en IOAZ Zaanstad",
+      "S": 0.08,
+      "Sa": 0.08,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.61,
+      "Kp": 0.45,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "participatiewet",
+        "matregel",
+        "cvdr776020",
+        "ioaw",
+        "ioaz"
+      ],
+      "bewijs": [
+        {
+          "bron": "zaanstad-kalender",
+          "datum": "2026-12-12T04:08:07.762Z",
+          "c": 0.5,
+          "plek": "tekst",
+          "titel": "Raadsvergadering"
+        }
+      ]
+    },
+    {
       "key": "a:6a92a12fe6",
       "soort": "agenda",
       "kop": "Derde kerstdag in Buurthuis de Kolk",
@@ -1312,7 +1451,7 @@
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.18,
-      "Kp": 0.16,
+      "Kp": 0.15,
       "n": 1,
       "dagen": 1,
       "bronnen": 1,
@@ -1422,122 +1561,6 @@
           "c": 0.5,
           "plek": "tekst",
           "titel": "Besluitenlijst B&W 17-11-2026"
-        }
-      ]
-    },
-    {
-      "key": "a:ce3e182274",
-      "soort": "agenda",
-      "kop": "Nieuwjaarsborrel 't Reghthuys Westzaan",
-      "S": 0.04,
-      "Sa": 0.04,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0,
-      "Kp": 0,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "reghthuy",
-        "nieuwjarsborrel",
-        "reght",
-        "enthov"
-      ],
-      "bewijs": [
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-07T09:30:44.639Z",
-          "c": 0.9,
-          "plek": "kop",
-          "titel": "Boerenmarkt bij ’t Reghthuys"
-        }
-      ]
-    },
-    {
-      "key": "a:6f5157d149",
-      "soort": "agenda",
-      "kop": "Verordening begraafrechten Zaanstad 2026",
-      "S": 0.04,
-      "Sa": 0.04,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.28,
-      "Kp": 0,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "begrafrecht",
-        "cvdr727841"
-      ],
-      "bewijs": [
-        {
-          "bron": "bekendmakingen",
-          "datum": "2026-11-24T23:00:00.000Z",
-          "c": 1,
-          "plek": "kop",
-          "titel": "Verordening begraafrechten Zaanstad 2026"
-        }
-      ]
-    },
-    {
-      "key": "a:b06271bac5",
-      "soort": "agenda",
-      "kop": "Probieren Bierproefcafé",
-      "S": 0.03,
-      "Sa": 0.03,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0,
-      "Kp": 0,
-      "n": 2,
-      "dagen": 2,
-      "bronnen": 2,
-      "ankers": [
-        "bierproefcaf",
-        "probier"
-      ],
-      "bewijs": [
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-11-25T23:00:00.000Z",
-          "c": 0.88,
-          "plek": "kop",
-          "titel": "Waarheen: Paul Haenen, cadeautjesmarkt, probieren"
-        },
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-11-29T21:30:43.091Z",
-          "c": 0.73,
-          "plek": "intro",
-          "titel": "Buurtlunch in de Kwaker"
-        }
-      ]
-    },
-    {
-      "key": "a:3f4721bcd8",
-      "soort": "agenda",
-      "kop": "Top 111 bij Café De Melterij",
-      "S": 0.02,
-      "Sa": 0.02,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0,
-      "Kp": 0,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "melterij"
-      ],
-      "bewijs": [
-        {
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-04T01:30:36.377Z",
-          "c": 0.68,
-          "plek": "intro",
-          "titel": "ZaanFolk Sessie"
         }
       ]
     }
@@ -4302,6 +4325,22 @@
         "n": 1,
         "bronnen": 1
       },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/0ec4f490-355c-43c3-a449-fcda7f37184c": {
+        "kop": "Kopie brief welke is gezonden aan gemeente Zaanstad ivm Parkeerbeleid centrum Wormerveer. Hiermee verzoek ik de gemeenteraad hiervan op de hoogte te brengen.",
+        "S": 0.23,
+        "route": "aanhoudend",
+        "K": 0.73,
+        "n": 3,
+        "bronnen": 1
+      },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/db6a6042-bf0e-4c5c-a1ac-3a0b5ff4775c": {
+        "kop": "Bestuursmededeling Alkmaarder- en Uitgeestermeer nav AB-vergadering 4 december 2026",
+        "S": 0.19,
+        "route": "aanhoudend",
+        "K": 0.6,
+        "n": 1,
+        "bronnen": 1
+      },
       "a:dbe27d31c5": {
         "kop": "Bingo in de Bovenkruier",
         "S": 0.18,
@@ -4374,6 +4413,14 @@
         "n": 1,
         "bronnen": 1
       },
+      "a:0888671c5e": {
+        "kop": "Mandaat- en machtigingsbesluit IZA, AZWA en HLO gemeente Zaanstad",
+        "S": 0.13,
+        "route": "aanhoudend",
+        "K": 0.55,
+        "n": 2,
+        "bronnen": 1
+      },
       "a:3fe83d6752": {
         "kop": "Winterspelen in Wormer (groep 4 t/m 8)",
         "S": 0.12,
@@ -4387,30 +4434,6 @@
         "S": 0.12,
         "route": "aanhoudend",
         "K": 0.05,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:bcb32cc10d": {
-        "kop": "Pippi en de piraten (6+)",
-        "S": 0.12,
-        "route": "aanhoudend",
-        "K": 0.05,
-        "n": 1,
-        "bronnen": 1
-      },
-      "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/a3a5b6c4-112a-4de4-8c89-7f972dd7ca03": {
-        "kop": "Motie aangenomen: (gewijzigd) Motie Grondstoffenplan – Beloon ook de laagste inkomens",
-        "S": 0.12,
-        "route": "aanhoudend",
-        "K": 0.31,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:6c6a11d124": {
-        "kop": "Dart toernooi in Koppiebar",
-        "S": 0.11,
-        "route": "aanhoudend",
-        "K": 0,
         "n": 1,
         "bronnen": 1
       }
