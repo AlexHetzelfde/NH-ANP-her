@@ -1,16 +1,16 @@
 {
-  "gegenereerdOp": "2026-12-23T02:13:16.333Z",
+  "gegenereerdOp": "2026-12-23T09:51:16.755Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
     "stukken": 1158,
-    "verhalen": 868,
-    "metMeerStukken": 137,
+    "verhalen": 869,
+    "metMeerStukken": 139,
     "bijgesneden": 4,
     "teGroot": 0,
     "aiGevraagd": 24,
     "aiBanden": 0,
-    "metRoute": 5,
+    "metRoute": 4,
     "nieuwRood": 0,
     "zonderDoel": 0,
     "routeRood": 10
@@ -215,71 +215,6 @@
           "datum": "2026-12-20T23:00:00.000Z",
           "type": null,
           "titel": "Zaans voor ’t hekje: Elzenstraat en Parkrijklaan"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.stroomstoringkaart.nl/storing/2026/krommenie-2026-11-23-b29a46",
-      "kop": "Stroomstoring in Krommenie",
-      "meting": {
-        "stukken": 5,
-        "media": 2,
-        "mediaStukken": 4,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 4,
-        "eerste": "2026-11-23T08:01:00.000Z",
-        "laatste": "2026-12-17T11:30:00.000Z"
-      },
-      "routes": [
-        {
-          "route": "gepland",
-          "reden": "Gepland: Kerstifal op 24 december; 4 stukken in 2 media (Zaanstad.nieuws.nl, De Orkaan)",
-          "doel": "a:47bf369f46"
-        }
-      ],
-      "leden": [
-        {
-          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/krommenie-2026-11-23-b29a46",
-          "bron": "stroomstoringkaart",
-          "datum": "2026-11-23T08:01:00.000Z",
-          "type": null,
-          "titel": "Stroomstoring in Krommenie"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/geen-vergunning-voor-drie-woningen-noorderhoofdstraat-krommenie",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-01T15:12:00.000Z",
-          "type": null,
-          "titel": "Geen vergunning voor drie woningen Noorderhoofdstraat Krommenie"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/morgen-opnieuw-oordeel-rvs-over-noorderhoofdstraat-149",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-15T12:30:00.000Z",
-          "type": null,
-          "titel": "Morgen opnieuw oordeel RvS over Noorderhoofdstraat 149"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/raad-van-state-twaalf-appartementen-krommenie-mogen-komen/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-15T23:00:00.000Z",
-          "type": null,
-          "titel": "Raad van State: twaalf appartementen Krommenie mogen komen"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/rvs-wijst-bezwaren-tegen-twaalf-woningen-in-krommenie-af",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-17T11:30:00.000Z",
-          "type": null,
-          "titel": "RvS wijst bezwaren tegen twaalf woningen in Krommenie af"
-        },
-        {
-          "k": "a:47bf369f46",
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-17T18:22:04.878Z",
-          "type": null,
-          "titel": "Kerstifal"
         }
       ]
     },
@@ -1659,6 +1594,44 @@
           "datum": "2026-12-16T06:30:29.853Z",
           "type": "overig",
           "titel": "Schriftelijke vragen: Artikel 51 vragen CDA - DZ kaartverkoop en veil…"
+        }
+      ]
+    },
+    {
+      "id": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-568466.html",
+      "kop": "Verkeersbesluit instellen van een Parkeerverbodzone in Westzaan",
+      "meting": {
+        "stukken": 3,
+        "media": 2,
+        "mediaStukken": 2,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 3,
+        "eerste": "2026-12-09T23:00:00.000Z",
+        "laatste": "2026-12-19T11:11:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-568466.html",
+          "bron": "bekendmakingen",
+          "datum": "2026-12-09T23:00:00.000Z",
+          "type": "overig",
+          "titel": "Verkeersbesluit instellen van een Parkeerverbodzone in Westzaan"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/zeven-straten-in-westzaan-worden-een-parkeerverbodszone",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-11T12:30:00.000Z",
+          "type": null,
+          "titel": "Zeven straten in Westzaan worden een parkeerverbodszone"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/515537/parkeerverbod-in-zeven-straten-westzaan-borden-staan-er-eind-2026",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-19T11:11:00.000Z",
+          "type": null,
+          "titel": "Parkeerverbod in zeven straten Westzaan: borden staan er eind 2026"
         }
       ]
     }
