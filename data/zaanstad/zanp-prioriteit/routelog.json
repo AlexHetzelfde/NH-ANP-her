@@ -1,72 +1,21 @@
 {
-  "gegenereerdOp": "2026-12-23T22:51:01.279Z",
+  "gegenereerdOp": "2026-12-24T03:12:06.493Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 1169,
-    "verhalen": 870,
-    "metMeerStukken": 141,
+    "stukken": 1153,
+    "verhalen": 856,
+    "metMeerStukken": 140,
     "bijgesneden": 3,
     "teGroot": 0,
     "aiGevraagd": 24,
     "aiBanden": 0,
-    "metRoute": 3,
+    "metRoute": 1,
     "nieuwRood": 0,
     "zonderDoel": 1,
     "routeRood": 10
   },
   "verhalen": [
-    {
-      "id": "a:d770dc6d7d",
-      "kop": "De 38e Zaanse fakkeloptocht tegen discriminatie",
-      "meting": {
-        "stukken": 3,
-        "media": 3,
-        "mediaStukken": 3,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 3,
-        "eerste": "2026-12-16T23:00:00.000Z",
-        "laatste": "2026-12-20T08:07:00.000Z"
-      },
-      "routes": [
-        {
-          "route": "gepland",
-          "reden": "Gepland: Fakkeltocht tegen discriminatie op 24 december; 3 stukken in 3 media (De Orkaan, Zaanstad.nieuws.nl, Rodi (Zaanstad))",
-          "doel": "a:d770dc6d7d"
-        }
-      ],
-      "leden": [
-        {
-          "k": "a:d770dc6d7d",
-          "bron": "waarheen-deorkaan-agenda",
-          "datum": "2026-12-14T15:34:04.893Z",
-          "type": null,
-          "titel": "Fakkeltocht tegen discriminatie"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/de-38e-zaanse-fakkeloptocht-tegen-discriminatie/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-16T23:00:00.000Z",
-          "type": null,
-          "titel": "De 38e Zaanse fakkeloptocht tegen discriminatie"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/agenda/genoeg-redenen-voor-jaarlijkse-fakkeloptocht-tegen-discriminatie",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-17T02:30:00.000Z",
-          "type": null,
-          "titel": "Genoeg redenen voor jaarlijkse fakkeloptocht tegen discriminatie"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/516056/fakkeloptocht-door-wormerveer-en-krommenie-op-kerstavond-vraagt-aandacht-voor-discriminatie-en-haat",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-20T08:07:00.000Z",
-          "type": null,
-          "titel": "Fakkeloptocht door Wormerveer en Krommenie op kerstavond vraagt aanda…"
-        }
-      ]
-    },
     {
       "id": "n:https://www.deorkaan.nl/drugs-aan-de-klaverweg-hennep-aan-de-vaart/",
       "kop": "Drugs aan de Klaverweg, hennep Aan de Vaart",
@@ -108,85 +57,6 @@
           "datum": "2026-12-22T16:00:00.000Z",
           "type": null,
           "titel": "Hennepplantage in wooncomplex; drugs en vapes in berging"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-11-24-326b02",
-      "kop": "Stroomstoring in Zaandam",
-      "meting": {
-        "stukken": 8,
-        "media": 2,
-        "mediaStukken": 7,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 7,
-        "eerste": "2026-11-24T16:45:00.000Z",
-        "laatste": "2026-12-22T23:00:00.000Z"
-      },
-      "routes": [
-        {
-          "route": "vervolg",
-          "reden": "Vervolg: verhaal van 28 dagen met stukken op 7 dagen en een nieuw stuk",
-          "doel": null
-        }
-      ],
-      "leden": [
-        {
-          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-11-24-326b02",
-          "bron": "stroomstoringkaart",
-          "datum": "2026-11-24T16:45:00.000Z",
-          "type": null,
-          "titel": "Stroomstoring in Zaandam"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/gele-biggen-op-savornin-lohmanstraat/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-24T23:00:00.000Z",
-          "type": null,
-          "titel": "Gele biggen op Savornin Lohmanstraat"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/vertraging-voor-peperstraat-nog-geen-aannemer-voor-parkeergarage/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-25T23:00:00.000Z",
-          "type": null,
-          "titel": "Vertraging voor Peperstraat: nog geen aannemer voor parkeergarage"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/nog-geen-aannemer-voor-bouw-parkeergarage-peperstraat",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-26T13:00:00.000Z",
-          "type": null,
-          "titel": "Nog geen aannemer voor bouw parkeergarage Peperstraat"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/opening-oostzijde-bij-peperstraat-weekje-uitgesteld/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-06T23:00:00.000Z",
-          "type": null,
-          "titel": "Opening Oostzijde bij Peperstraat weekje uitgesteld"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/kruising-peperstraat-oostzijde-weer-open/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-10T23:00:00.000Z",
-          "type": null,
-          "titel": "Kruising Peperstraat – Oostzijde weer open"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/creatieve-oplossing-schuin-oversteken-bij-savornin-lohmanstraat/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-12T23:00:00.000Z",
-          "type": null,
-          "titel": "Creatieve oplossing: schuin oversteken bij Savornin Lohmanstraat…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/fietsersbond-bezorgd-over-nieuwe-verkeerssituatie-savornin-lohmanstraat/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-22T23:00:00.000Z",
-          "type": null,
-          "titel": "Fietsersbond bezorgd over nieuwe verkeerssituatie Savornin Lohmanstra…"
         }
       ]
     },
@@ -375,12 +245,12 @@
       "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/1fe97f25-192b-4c40-a232-a4084e5083e8",
       "kop": "Vragen over de uitvoering motie Parameters monitoring en handelingsperspectief Rondweg Westerkoog",
       "meting": {
-        "stukken": 5,
+        "stukken": 6,
         "media": 3,
-        "mediaStukken": 3,
+        "mediaStukken": 4,
         "echo": 0,
         "onafhankelijk": 4,
-        "dagen": 4,
+        "dagen": 5,
         "eerste": "2026-11-25T23:00:00.000Z",
         "laatste": "2026-12-16T23:00:00.000Z"
       },
@@ -392,6 +262,13 @@
           "datum": "2026-11-25T23:00:00.000Z",
           "type": null,
           "titel": "Vragen over de uitvoering motie Parameters monitoring en handelingspe…"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/spitsontheffingen-mogelijk-irrelevant-voor-stikstofslot-busbrug",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-10T11:23:00.000Z",
+          "type": null,
+          "titel": "Spitsontheffingen mogelijk irrelevant voor stikstofslot busbrug"
         },
         {
           "k": "b:https://www.rodi.nl/zaanstad/nieuws/515505/omgevingsvergunning-verleend-voor-kappen-78-bomen-op-rondweg-westerkoog",
@@ -701,6 +578,51 @@
       ]
     },
     {
+      "id": "a:d770dc6d7d",
+      "kop": "De 38e Zaanse fakkeloptocht tegen discriminatie",
+      "meting": {
+        "stukken": 3,
+        "media": 3,
+        "mediaStukken": 3,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 3,
+        "eerste": "2026-12-16T23:00:00.000Z",
+        "laatste": "2026-12-20T08:07:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "a:d770dc6d7d",
+          "bron": "waarheen-deorkaan-agenda",
+          "datum": "2026-12-14T15:34:04.893Z",
+          "type": null,
+          "titel": "Fakkeltocht tegen discriminatie"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/de-38e-zaanse-fakkeloptocht-tegen-discriminatie/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-16T23:00:00.000Z",
+          "type": null,
+          "titel": "De 38e Zaanse fakkeloptocht tegen discriminatie"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/agenda/genoeg-redenen-voor-jaarlijkse-fakkeloptocht-tegen-discriminatie",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-17T02:30:00.000Z",
+          "type": null,
+          "titel": "Genoeg redenen voor jaarlijkse fakkeloptocht tegen discriminatie"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/516056/fakkeloptocht-door-wormerveer-en-krommenie-op-kerstavond-vraagt-aandacht-voor-discriminatie-en-haat",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-20T08:07:00.000Z",
+          "type": null,
+          "titel": "Fakkeloptocht door Wormerveer en Krommenie op kerstavond vraagt aanda…"
+        }
+      ]
+    },
+    {
       "id": "b:https://www.rodi.nl/zaanstad/nieuws/515969/twee-nieuwe-carillonklokken-worden-live-gegoten-op-de-burcht-in-zaandam",
       "kop": "Twee nieuwe carillonklokken worden live gegoten op De Burcht in Zaandam",
       "meting": {
@@ -735,6 +657,107 @@
           "datum": "2026-12-19T23:00:00.000Z",
           "type": null,
           "titel": "‘Uniek moment’: klokkengieten op De Burcht!"
+        }
+      ]
+    },
+    {
+      "id": "n:https://www.deorkaan.nl/beide-directeuren-pact-zaandam-oost-stoppen-dz-stelt-35-raadsvragen/",
+      "kop": "Beide directeuren Pact Zaandam-Oost stoppen: DZ stelt 35 raadsvragen",
+      "meting": {
+        "stukken": 12,
+        "media": 2,
+        "mediaStukken": 8,
+        "echo": 0,
+        "onafhankelijk": 4,
+        "dagen": 8,
+        "eerste": "2026-11-25T23:00:00.000Z",
+        "laatste": "2026-12-17T23:00:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/beide-directeuren-pact-zaandam-oost-stoppen-dz-stelt-35-raadsvragen/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-25T23:00:00.000Z",
+          "type": null,
+          "titel": "Beide directeuren Pact Zaandam-Oost stoppen: DZ stelt 35 raadsvragen"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/5c3626f1-e06d-41ac-b03d-759663b86088",
+          "bron": "zaanstad-schriftelijke-vragen",
+          "datum": "2026-12-03T14:01:38.592Z",
+          "type": null,
+          "titel": "Schriftelijke vragen: Artikel 51 vragen DZ Vertrek programmadirecteur…"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/rosa-en-dz-ongerust-over-gerommel-binnen-pact-zaandam-oost",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-03T15:30:00.000Z",
+          "type": null,
+          "titel": "Rosa en DZ ongerust over gerommel binnen Pact Zaandam Oost"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/97671d61-8820-419f-91e5-01ae63058182",
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-12-06T23:00:00.000Z",
+          "type": null,
+          "titel": "Brief aan de gemeenteraad over de toekomst van Zaandam-Oost"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/pact-professionals-uiten-zorgen-over-continuiteit-in-zaandam-oost",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-07T14:11:00.000Z",
+          "type": null,
+          "titel": "Pact-professionals uiten zorgen over continuïteit in Zaandam Oost"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/professionals-zaandam-oost-vrezen-verlies-van-opgebouwd-werk-na-vertrek-pact-directeuren/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-07T23:00:00.000Z",
+          "type": null,
+          "titel": "Professionals Zaandam-Oost vrezen verlies van opgebouwd werk na vertr…"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/29450189-5c3c-40ff-890c-4fc349c0fd04",
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-12-08T23:00:00.000Z",
+          "type": null,
+          "titel": "Wil je weten wat er te doen is in jouw buurt?"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/3299fe70-9de1-4860-a90d-b486b711d51b",
+          "bron": "zaanstad-schriftelijke-vragen",
+          "datum": "2026-12-10T04:04:49.129Z",
+          "type": "uitkomst",
+          "titel": "Antwoord op schriftelijke vragen: Artikel 51 vragen DZ Vertrek progra…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/wethouder-sahin-opstappen-directeuren-pact-gezond-raad-onrustig-door-gebrek-aan-reflectie/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-10T23:00:00.000Z",
+          "type": null,
+          "titel": "Wethouder Şahin: opstappen directeuren PACT ‘gezond’, raad onrustig d…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/dz-en-rosa-willen-onafhankelijk-onderzoek-naar-pact/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-15T23:00:00.000Z",
+          "type": null,
+          "titel": "DZ en ROSA willen onafhankelijk onderzoek naar Pact"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/reden-vertrek-leiding-pact-zaandam-oost-blijft-in-nevelen-gehuld",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-17T10:30:00.000Z",
+          "type": null,
+          "titel": "Reden vertrek leiding Pact Zaandam Oost blijft in nevelen gehuld"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/pact-soap-krijgt-staartje-sahin-belooft-stukken-na-botsing-over-uitvoerbaarheid/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-17T23:00:00.000Z",
+          "type": null,
+          "titel": "Pact-soap krijgt staartje: Şahin belooft stukken na botsing over uitv…"
         }
       ]
     },
@@ -1007,6 +1030,79 @@
       ]
     },
     {
+      "id": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-11-24-326b02",
+      "kop": "Stroomstoring in Zaandam",
+      "meting": {
+        "stukken": 8,
+        "media": 2,
+        "mediaStukken": 7,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 7,
+        "eerste": "2026-11-24T16:45:00.000Z",
+        "laatste": "2026-12-22T23:00:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-11-24-326b02",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-11-24T16:45:00.000Z",
+          "type": null,
+          "titel": "Stroomstoring in Zaandam"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/gele-biggen-op-savornin-lohmanstraat/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-24T23:00:00.000Z",
+          "type": null,
+          "titel": "Gele biggen op Savornin Lohmanstraat"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/vertraging-voor-peperstraat-nog-geen-aannemer-voor-parkeergarage/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-25T23:00:00.000Z",
+          "type": null,
+          "titel": "Vertraging voor Peperstraat: nog geen aannemer voor parkeergarage"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/nog-geen-aannemer-voor-bouw-parkeergarage-peperstraat",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-26T13:00:00.000Z",
+          "type": null,
+          "titel": "Nog geen aannemer voor bouw parkeergarage Peperstraat"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/opening-oostzijde-bij-peperstraat-weekje-uitgesteld/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-06T23:00:00.000Z",
+          "type": null,
+          "titel": "Opening Oostzijde bij Peperstraat weekje uitgesteld"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/kruising-peperstraat-oostzijde-weer-open/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-10T23:00:00.000Z",
+          "type": null,
+          "titel": "Kruising Peperstraat – Oostzijde weer open"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/creatieve-oplossing-schuin-oversteken-bij-savornin-lohmanstraat/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-12T23:00:00.000Z",
+          "type": null,
+          "titel": "Creatieve oplossing: schuin oversteken bij Savornin Lohmanstraat…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/fietsersbond-bezorgd-over-nieuwe-verkeerssituatie-savornin-lohmanstraat/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-22T23:00:00.000Z",
+          "type": null,
+          "titel": "Fietsersbond bezorgd over nieuwe verkeerssituatie Savornin Lohmanstra…"
+        }
+      ]
+    },
+    {
       "id": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-547364.html",
       "kop": "Verordening vermakelijkhedenretributie Zaanse Schans 2026",
       "meting": {
@@ -1260,51 +1356,6 @@
           "datum": "2026-11-30T13:00:00.000Z",
           "type": null,
           "titel": "'Mr Coenbrug' Jan Broersma Lid in de Orde van Oranje-Nassau"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.deorkaan.nl/wethouder-saskia-groenewoud-d66-stapt-per-direct-op/",
-      "kop": "Wethouder Saskia Groenewoud (D66) stapt per direct op",
-      "meting": {
-        "stukken": 4,
-        "media": 2,
-        "mediaStukken": 4,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 4,
-        "eerste": "2026-12-06T23:00:00.000Z",
-        "laatste": "2026-12-17T23:00:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/wethouder-saskia-groenewoud-d66-stapt-per-direct-op/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-06T23:00:00.000Z",
-          "type": null,
-          "titel": "Wethouder Saskia Groenewoud (D66) stapt per direct op"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/514760/d66-wethouder-saskia-groenewoud-legt-functie-neer-in-zaanstad-vanwege-persoonlijke-omstandigheden",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-07T13:43:00.000Z",
-          "type": null,
-          "titel": "D66-wethouder Saskia Groenewoud legt functie neer in Zaanstad vanwege…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/julie-van-t-veer-en-stephanie-onclin-nemen-werk-van-opgestapte-wethouder-groenewoud-over/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-09T23:00:00.000Z",
-          "type": null,
-          "titel": "Julie van ’t Veer en Stephanie Onclin nemen werk van opgestapte wetho…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/merel-kingma-nu-ook-officieel-d66-wethouder/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-17T23:00:00.000Z",
-          "type": null,
-          "titel": "Merel Kingma nu ook officieel D66-wethouder"
         }
       ]
     },
@@ -1572,6 +1623,44 @@
       ]
     },
     {
+      "id": "n:https://www.deorkaan.nl/wethouder-saskia-groenewoud-d66-stapt-per-direct-op/",
+      "kop": "Wethouder Saskia Groenewoud (D66) stapt per direct op",
+      "meting": {
+        "stukken": 3,
+        "media": 2,
+        "mediaStukken": 3,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 3,
+        "eerste": "2026-12-06T23:00:00.000Z",
+        "laatste": "2026-12-09T23:00:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/wethouder-saskia-groenewoud-d66-stapt-per-direct-op/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-06T23:00:00.000Z",
+          "type": null,
+          "titel": "Wethouder Saskia Groenewoud (D66) stapt per direct op"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/514760/d66-wethouder-saskia-groenewoud-legt-functie-neer-in-zaanstad-vanwege-persoonlijke-omstandigheden",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-07T13:43:00.000Z",
+          "type": null,
+          "titel": "D66-wethouder Saskia Groenewoud legt functie neer in Zaanstad vanwege…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/julie-van-t-veer-en-stephanie-onclin-nemen-werk-van-opgestapte-wethouder-groenewoud-over/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-09T23:00:00.000Z",
+          "type": null,
+          "titel": "Julie van ’t Veer en Stephanie Onclin nemen werk van opgestapte wetho…"
+        }
+      ]
+    },
+    {
       "id": "n:https://www.deorkaan.nl/accu-opgeladen-tractor-in-brand/",
       "kop": "Accu opgeladen, tractor in brand",
       "meting": {
@@ -1646,44 +1735,6 @@
           "titel": "Eisen tegen drie betrokkenen bij moord in Zaandam bekend"
         }
       ]
-    },
-    {
-      "id": "n:https://www.deorkaan.nl/zaanstad-wacht-bezwaarprocedure-niet-af-poller-definitief-gezakt/",
-      "kop": "Zaanstad wacht bezwaarprocedure niet af: poller definitief gezakt",
-      "meting": {
-        "stukken": 3,
-        "media": 2,
-        "mediaStukken": 3,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 3,
-        "eerste": "2026-11-29T23:00:00.000Z",
-        "laatste": "2026-12-07T09:39:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/zaanstad-wacht-bezwaarprocedure-niet-af-poller-definitief-gezakt/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-29T23:00:00.000Z",
-          "type": null,
-          "titel": "Zaanstad wacht bezwaarprocedure niet af: poller definitief gezakt"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/nog-een-bezwaar-tegen-verdwijnen-poller-eerst-de-veiligheid-regelen/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-30T23:00:00.000Z",
-          "type": null,
-          "titel": "Buurtbewoonster: als poller verdwijnt moet Hogendijk echt veiliger"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/fietsersbond-vecht-weghalen-poller-czaar-peterstraat-aan",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-07T09:39:00.000Z",
-          "type": null,
-          "titel": "Fietsersbond vecht weghalen poller Czaar Peterstraat aan"
-        }
-      ]
     }
   ],
   "aiVeto": {},
@@ -1750,10 +1801,6 @@
     "logDagen": 14
   },
   "dagen": {
-    "2026-12-10": {
-      "nieuwRood": [],
-      "zonderDoel": []
-    },
     "2026-12-11": {
       "nieuwRood": [],
       "zonderDoel": []
@@ -1882,6 +1929,18 @@
           "route": "breed",
           "reden": "Breed opgepikt: 3 media in 17 uur (De Orkaan, Rodi (Zaanstad), Zaanstad.nieuws.nl)",
           "sinds": "2026-12-23T17:12:53.285Z"
+        }
+      ]
+    },
+    "2026-12-24": {
+      "nieuwRood": [],
+      "zonderDoel": [
+        {
+          "verhaal": "n:https://www.deorkaan.nl/drugs-aan-de-klaverweg-hennep-aan-de-vaart/",
+          "kop": "Drugs aan de Klaverweg, hennep Aan de Vaart",
+          "route": "breed",
+          "reden": "Breed opgepikt: 3 media in 17 uur (De Orkaan, Rodi (Zaanstad), Zaanstad.nieuws.nl)",
+          "sinds": "2026-12-24T03:12:06.493Z"
         }
       ]
     }
