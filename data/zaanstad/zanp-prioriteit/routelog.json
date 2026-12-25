@@ -1,16 +1,16 @@
 {
-  "gegenereerdOp": "2026-12-25T13:35:26.279Z",
+  "gegenereerdOp": "2026-12-25T19:45:38.774Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 1136,
-    "verhalen": 862,
-    "metMeerStukken": 133,
+    "stukken": 1132,
+    "verhalen": 856,
+    "metMeerStukken": 134,
     "bijgesneden": 4,
     "teGroot": 0,
     "aiGevraagd": 24,
     "aiBanden": 0,
-    "metRoute": 5,
+    "metRoute": 4,
     "nieuwRood": 0,
     "zonderDoel": 1,
     "routeRood": 8
@@ -20,9 +20,9 @@
       "id": "a:d770dc6d7d",
       "kop": "De 38e Zaanse fakkeloptocht tegen discriminatie",
       "meting": {
-        "stukken": 5,
+        "stukken": 6,
         "media": 3,
-        "mediaStukken": 5,
+        "mediaStukken": 6,
         "echo": 0,
         "onafhankelijk": 3,
         "dagen": 5,
@@ -85,6 +85,13 @@
           "datum": "2026-12-24T23:00:00.000Z",
           "type": null,
           "titel": "Fakkels tegen discriminatie door Krommenie en Wormerveer 🎥 / 📸"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/lichtjestocht-in-zaandam-voor-vrede-en-gelijkwaardigheid/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-24T23:00:00.000Z",
+          "type": null,
+          "titel": "Lichtjestocht in Zaandam, voor ‘vrede en gelijkwaardigheid’"
         }
       ]
     },
@@ -184,50 +191,6 @@
       ]
     },
     {
-      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/12389801-53e2-4322-a2c5-3e249b0d4e10",
-      "kop": "Kennisgeving wethouder Sahin: Herinrichting Dam en Damstraat",
-      "meting": {
-        "stukken": 3,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 3,
-        "eerste": "2026-12-16T23:00:00.000Z",
-        "laatste": "2026-12-24T14:30:00.000Z"
-      },
-      "routes": [
-        {
-          "route": "vervolg",
-          "reden": "Vervolg: verhaal van 8 dagen met stukken op 3 dagen en een nieuw stuk",
-          "doel": null
-        }
-      ],
-      "leden": [
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/12389801-53e2-4322-a2c5-3e249b0d4e10",
-          "bron": "ibabs-collegeberichten",
-          "datum": "2026-12-16T23:00:00.000Z",
-          "type": null,
-          "titel": "Kennisgeving wethouder Sahin: Herinrichting Dam en Damstraat"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/herinrichting-damgebied-uitgesteld-tot-onbepaalde-tijd/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-17T23:00:00.000Z",
-          "type": null,
-          "titel": "Herinrichting Damgebied voor onbepaalde tijd uitgesteld"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/werk-damgebied-uitgesteld-wegens-ontbreken-aannemer",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-24T14:30:00.000Z",
-          "type": null,
-          "titel": "Werk Damgebied uitgesteld wegens ontbreken aannemer"
-        }
-      ]
-    },
-    {
       "id": "n:https://www.stroomstoringkaart.nl/storing/2026/oostzaan-2026-12-09-3d6640",
       "kop": "Stroomstoring in Oostzaan",
       "meting": {
@@ -287,8 +250,102 @@
           "k": "n:https://www.stroomstoringkaart.nl/storing/2026/oostzaan-2026-12-25-7b59e2",
           "bron": "stroomstoringkaart",
           "datum": "2026-12-25T13:10:00.000Z",
-          "type": "incident",
+          "type": null,
           "titel": "Stroomstoring in Oostzaan"
+        }
+      ]
+    },
+    {
+      "id": "n:https://www.deorkaan.nl/verlengde-stellingweg-komend-weekend-dicht/",
+      "kop": "Verlengde Stellingweg komend weekend dicht 🎥",
+      "meting": {
+        "stukken": 11,
+        "media": 3,
+        "mediaStukken": 11,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 10,
+        "eerste": "2026-11-25T23:00:00.000Z",
+        "laatste": "2026-12-16T10:30:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/verlengde-stellingweg-komend-weekend-dicht/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-25T23:00:00.000Z",
+          "type": null,
+          "titel": "Verlengde Stellingweg komend weekend dicht 🎥"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/513721/langdurige-werkzaamheden-kruispunt-wibautstraat-en-thorbeckeweg-in-zaandam-vier-maanden-afgesloten",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-11-26T10:03:00.000Z",
+          "type": null,
+          "titel": "Langdurige werkzaamheden: Kruispunt Wibautstraat en Thorbeckeweg in Z…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/fietsen-door-nieuwe-skoon-tunnel-kan-nu-al-verlengde-stellingweg-dit-weekend-dicht/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-26T23:00:00.000Z",
+          "type": null,
+          "titel": "Fietsen door nieuwe Skoon-tunnel! (Verlengde Stellingweg dit weekend…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/diamonds-are-not-forever-bye-bye-ddi-%f0%9f%8e%a5/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-29T23:00:00.000Z",
+          "type": null,
+          "titel": "Diamonds are not forever: Bye Bye DDI 🎥"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/den-uylbrug-dicht-frankentunnel-open-kruising-wibautstraat-4-maanden-afgesloten/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-01T23:00:00.000Z",
+          "type": null,
+          "titel": "Den Uylbrug dicht, Frankentunnel open, kruising Wibautstraat 4 maande…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/fietspad-langs-verlengde-stellingweg-weer-open/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-06T23:00:00.000Z",
+          "type": null,
+          "titel": "Fietspad langs Verlengde Stellingweg weer open"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/dit-weekend-den-uylbrug-dicht-frankentunnel-open/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-09T23:00:00.000Z",
+          "type": null,
+          "titel": "Dit weekend Den Uylbrug dicht, Frankentunnel open"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/afscheid-van-de-ddi-wachten-op-de-tunnel-%f0%9f%8e%a5/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-10T23:00:00.000Z",
+          "type": null,
+          "titel": "Afscheid van de DDI, wachten op de tunnel… 🎥"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/afsluiting-den-uylbrug-en-kruispunt-wibautstraat-%f0%9f%8e%a5-%f0%9f%93%b8/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-11T23:00:00.000Z",
+          "type": null,
+          "titel": "Afsluiting Den Uylbrug en kruispunt Wibautstraat 🎥 / 📸"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/maandag-voor-het-eerst-door-de-ge-frankentunnel/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-12T23:00:00.000Z",
+          "type": null,
+          "titel": "Maandag voor het eerst door de Gé Frankentunnel"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/verkeer-snel-ingespeeld-op-afsluiting-kruising-en-opening-tunnel",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-16T10:30:00.000Z",
+          "type": null,
+          "titel": "Verkeer snel ingespeeld op afsluiting kruising en opening tunnel"
         }
       ]
     },
@@ -952,173 +1009,6 @@
       ]
     },
     {
-      "id": "n:https://www.deorkaan.nl/verlengde-stellingweg-komend-weekend-dicht/",
-      "kop": "Verlengde Stellingweg komend weekend dicht 🎥",
-      "meting": {
-        "stukken": 10,
-        "media": 2,
-        "mediaStukken": 10,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 10,
-        "eerste": "2026-11-25T23:00:00.000Z",
-        "laatste": "2026-12-16T10:30:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/verlengde-stellingweg-komend-weekend-dicht/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-25T23:00:00.000Z",
-          "type": null,
-          "titel": "Verlengde Stellingweg komend weekend dicht 🎥"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/fietsen-door-nieuwe-skoon-tunnel-kan-nu-al-verlengde-stellingweg-dit-weekend-dicht/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-26T23:00:00.000Z",
-          "type": null,
-          "titel": "Fietsen door nieuwe Skoon-tunnel! (Verlengde Stellingweg dit weekend…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/diamonds-are-not-forever-bye-bye-ddi-%f0%9f%8e%a5/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-29T23:00:00.000Z",
-          "type": null,
-          "titel": "Diamonds are not forever: Bye Bye DDI 🎥"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/den-uylbrug-dicht-frankentunnel-open-kruising-wibautstraat-4-maanden-afgesloten/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-01T23:00:00.000Z",
-          "type": null,
-          "titel": "Den Uylbrug dicht, Frankentunnel open, kruising Wibautstraat 4 maande…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/fietspad-langs-verlengde-stellingweg-weer-open/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-06T23:00:00.000Z",
-          "type": null,
-          "titel": "Fietspad langs Verlengde Stellingweg weer open"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/dit-weekend-den-uylbrug-dicht-frankentunnel-open/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-09T23:00:00.000Z",
-          "type": null,
-          "titel": "Dit weekend Den Uylbrug dicht, Frankentunnel open"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/afscheid-van-de-ddi-wachten-op-de-tunnel-%f0%9f%8e%a5/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-10T23:00:00.000Z",
-          "type": null,
-          "titel": "Afscheid van de DDI, wachten op de tunnel… 🎥"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/afsluiting-den-uylbrug-en-kruispunt-wibautstraat-%f0%9f%8e%a5-%f0%9f%93%b8/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-11T23:00:00.000Z",
-          "type": null,
-          "titel": "Afsluiting Den Uylbrug en kruispunt Wibautstraat 🎥 / 📸"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/maandag-voor-het-eerst-door-de-ge-frankentunnel/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-12T23:00:00.000Z",
-          "type": null,
-          "titel": "Maandag voor het eerst door de Gé Frankentunnel"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/verkeer-snel-ingespeeld-op-afsluiting-kruising-en-opening-tunnel",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-16T10:30:00.000Z",
-          "type": null,
-          "titel": "Verkeer snel ingespeeld op afsluiting kruising en opening tunnel"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.deorkaan.nl/zaans-voor-t-hekje-ayasofia-moskee-woningsluiting-parkrijklaan/",
-      "kop": "Zaans voor ’t hekje: Ayasofia-moskee & woningsluiting Parkrijklaan",
-      "meting": {
-        "stukken": 9,
-        "media": 2,
-        "mediaStukken": 7,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 8,
-        "eerste": "2026-12-06T23:00:00.000Z",
-        "laatste": "2026-12-20T23:00:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/zaans-voor-t-hekje-ayasofia-moskee-woningsluiting-parkrijklaan/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-06T23:00:00.000Z",
-          "type": null,
-          "titel": "Zaans voor ’t hekje: Ayasofia-moskee & woningsluiting Parkrijklaan"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/buurt-klaagt-over-parkeeroverlast-moskee-kogerveld-denkt-mee/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-08T23:00:00.000Z",
-          "type": null,
-          "titel": "Buurt klaagt over parkeeroverlast, moskee Kogerveld denkt mee"
-        },
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/3cbb4e62-724b-4b5f-a173-e47c89043066",
-          "bron": "zaanstad-schriftelijke-vragen",
-          "datum": "2026-12-10T19:35:16.084Z",
-          "type": null,
-          "titel": "Schriftelijke vragen: Artikel 51 vragen PVV Wel uitbreiden, geen extr…"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/woning-assendelft-zes-maanden-op-slot-vanwege-drugs",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-11T15:05:00.000Z",
-          "type": null,
-          "titel": "Woning Assendelft zes maanden op slot vanwege drugs"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/woning-parkrijklaan-assendelft-zes-maanden-dicht-na-drugsvondst/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-11T23:00:00.000Z",
-          "type": null,
-          "titel": "Woning Parkrijklaan Assendelft zes maanden dicht na drugsvondst"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/pvv-trekt-van-leer-tegen-nieuwbouw-ayasofya-moskee",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-13T15:00:00.000Z",
-          "type": null,
-          "titel": "PVV trekt van leer tegen nieuwbouw Ayasofya-moskee"
-        },
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/54262c3a-a087-466e-adec-96817445dc60",
-          "bron": "zaanstad-schriftelijke-vragen",
-          "datum": "2026-12-14T15:35:21.718Z",
-          "type": "overig",
-          "titel": "Schriftelijke vragen: Artikel 51 vragen PVV Wel uitbreiden, geen extr…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/woningsluiting-parkrijklaan-rechter-vindt-drugsopslag-voldoende-aannemelijk/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-17T23:00:00.000Z",
-          "type": "incident",
-          "titel": "Woningsluiting Parkrijklaan: rechter vindt drugsopslag voldoende aann…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/zaans-voor-t-hekje-elzenstraat-en-parkrijklaan/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-20T23:00:00.000Z",
-          "type": null,
-          "titel": "Zaans voor ’t hekje: Elzenstraat en Parkrijklaan"
-        }
-      ]
-    },
-    {
       "id": "n:https://www.deorkaan.nl/megabatterij-in-wijdewormer-provincie-wil-afzien-van-landschapscompensatie/",
       "kop": "Megabatterij in Wijdewormer: provincie wil afzien van landschapscompensatie",
       "meting": {
@@ -1265,6 +1155,72 @@
       ]
     },
     {
+      "id": "n:https://www.deorkaan.nl/zaans-voor-t-hekje-ayasofia-moskee-woningsluiting-parkrijklaan/",
+      "kop": "Zaans voor ’t hekje: Ayasofia-moskee & woningsluiting Parkrijklaan",
+      "meting": {
+        "stukken": 7,
+        "media": 2,
+        "mediaStukken": 5,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 6,
+        "eerste": "2026-12-06T23:00:00.000Z",
+        "laatste": "2026-12-14T15:35:21.718Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/zaans-voor-t-hekje-ayasofia-moskee-woningsluiting-parkrijklaan/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-06T23:00:00.000Z",
+          "type": null,
+          "titel": "Zaans voor ’t hekje: Ayasofia-moskee & woningsluiting Parkrijklaan"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/buurt-klaagt-over-parkeeroverlast-moskee-kogerveld-denkt-mee/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-08T23:00:00.000Z",
+          "type": null,
+          "titel": "Buurt klaagt over parkeeroverlast, moskee Kogerveld denkt mee"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/3cbb4e62-724b-4b5f-a173-e47c89043066",
+          "bron": "zaanstad-schriftelijke-vragen",
+          "datum": "2026-12-10T19:35:16.084Z",
+          "type": null,
+          "titel": "Schriftelijke vragen: Artikel 51 vragen PVV Wel uitbreiden, geen extr…"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/woning-assendelft-zes-maanden-op-slot-vanwege-drugs",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-11T15:05:00.000Z",
+          "type": null,
+          "titel": "Woning Assendelft zes maanden op slot vanwege drugs"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/woning-parkrijklaan-assendelft-zes-maanden-dicht-na-drugsvondst/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-11T23:00:00.000Z",
+          "type": null,
+          "titel": "Woning Parkrijklaan Assendelft zes maanden dicht na drugsvondst"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/pvv-trekt-van-leer-tegen-nieuwbouw-ayasofya-moskee",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-13T15:00:00.000Z",
+          "type": null,
+          "titel": "PVV trekt van leer tegen nieuwbouw Ayasofya-moskee"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/54262c3a-a087-466e-adec-96817445dc60",
+          "bron": "zaanstad-schriftelijke-vragen",
+          "datum": "2026-12-14T15:35:21.718Z",
+          "type": "overig",
+          "titel": "Schriftelijke vragen: Artikel 51 vragen PVV Wel uitbreiden, geen extr…"
+        }
+      ]
+    },
+    {
       "id": "n:https://www.deorkaan.nl/vertraging-voor-peperstraat-nog-geen-aannemer-voor-parkeergarage/",
       "kop": "Vertraging voor Peperstraat: nog geen aannemer voor parkeergarage",
       "meting": {
@@ -1379,14 +1335,14 @@
       "id": "n:https://www.deorkaan.nl/gewapende-beroving-bij-verkoopafspraak-in-krommenie/",
       "kop": "Gewapende beroving bij verkoopafspraak in Krommenie",
       "meting": {
-        "stukken": 4,
+        "stukken": 5,
         "media": 2,
-        "mediaStukken": 4,
+        "mediaStukken": 5,
         "echo": 0,
         "onafhankelijk": 2,
-        "dagen": 4,
+        "dagen": 5,
         "eerste": "2026-11-26T23:00:00.000Z",
-        "laatste": "2026-12-02T13:30:00.000Z"
+        "laatste": "2026-12-24T10:12:00.000Z"
       },
       "routes": [],
       "leden": [
@@ -1417,6 +1373,13 @@
           "datum": "2026-12-02T13:30:00.000Z",
           "type": "incident",
           "titel": "Zaankanters van zestien vast voor overvallen en een straatroof"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/112/verdachten-opgepakt-voor-runnen-bezorgservice-harddrugs",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-24T10:12:00.000Z",
+          "type": "incident",
+          "titel": "Verdachten opgepakt voor runnen 'bezorgservice' harddrugs"
         }
       ]
     },
@@ -1666,6 +1629,44 @@
           "datum": "2026-12-09T23:00:00.000Z",
           "type": null,
           "titel": "Julie van ’t Veer en Stephanie Onclin nemen werk van opgestapte wetho…"
+        }
+      ]
+    },
+    {
+      "id": "n:https://www.deorkaan.nl/accu-opgeladen-tractor-in-brand/",
+      "kop": "Accu opgeladen, tractor in brand",
+      "meting": {
+        "stukken": 3,
+        "media": 2,
+        "mediaStukken": 3,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 2,
+        "eerste": "2026-11-27T23:00:00.000Z",
+        "laatste": "2026-11-28T14:46:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/accu-opgeladen-tractor-in-brand/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-27T23:00:00.000Z",
+          "type": null,
+          "titel": "Accu opgeladen, tractor in brand"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/112/brandweer-blust-tractor-in-loods-aan-ringweg-zaandam",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-28T14:46:00.000Z",
+          "type": "incident",
+          "titel": "Brandweer blust tractor in loods aan Ringweg Zaandam"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/actueel/brandweer-blust-tractor-in-loods-aan-ringweg-zaandam",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-28T14:46:00.000Z",
+          "type": null,
+          "titel": "Brandweer blust tractor in loods aan Ringweg Zaandam"
         }
       ]
     }

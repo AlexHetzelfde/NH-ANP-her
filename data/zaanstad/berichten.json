@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-25T13:35:26.279Z",
+  "gegenereerdOp": "2026-12-25T19:45:38.774Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -504,34 +504,80 @@
   ],
   "berichten": [
     {
-      "id": "02797917e9-v1",
-      "groepId": "02797917e9",
+      "id": "d8e674b780-v1",
+      "groepId": "d8e674b780",
       "versie": 1,
-      "url": "https://www.stroomstoringkaart.nl/storing/2026/oostzaan-2026-12-25-7b59e2",
-      "kop": "Stroomstoring in Oostzaan",
+      "url": "https://www.deorkaan.nl/lichtjestocht-in-zaandam-voor-vrede-en-gelijkwaardigheid/",
+      "kop": "Lichtjestocht in Zaandam, voor ‘vrede en gelijkwaardigheid’",
       "tekst": null,
-      "rubriek": "112",
-      "tagBron": "bron",
+      "rubriek": "ALG",
+      "tagBron": "geen",
       "herkomst": "signaal",
       "prio": 3,
-      "tijd": "2026-12-25T13:10:00.000Z",
-      "heeftTijd": true,
-      "woorden": 44,
+      "tijd": "2026-12-24T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 209,
       "afgekapt": false,
-      "bronId": "stroomstoringkaart",
-      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
       "ai": false,
-      "controle": "geen-ai",
-      "eerstGezienOp": "2026-12-25T13:35:26.279Z",
-      "gecontroleerdOp": "2026-12-25T13:35:26.279Z",
-      "bronTitel": "Stroomstoring in Oostzaan",
-      "bronLengte": 313,
-      "huishoudens": 25,
-      "ernst": {
-        "huishoudens": 25,
-        "piek": 600,
-        "percentage": 4
-      }
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-25T19:45:38.774Z",
+      "gecontroleerdOp": "2026-12-25T19:45:38.774Z",
+      "bronTitel": "Lichtjestocht in Zaandam, voor ‘vrede en gelijkwaardigheid’",
+      "bronLengte": 1374,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": 50,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
+    {
+      "id": "30e6f1a8b0-v1",
+      "groepId": "30e6f1a8b0",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/heeft-u-misschien-een-schaar-voor-me-het-politieke-jaar-in-oneliners-wormerland-2-3/",
+      "kop": "‘Heeft u misschien een schaar voor me?’ – Het politieke jaar in oneliners: Wormerland (2/3)",
+      "tekst": null,
+      "rubriek": "ALG",
+      "tagBron": "geen",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-24T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 963,
+      "afgekapt": true,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-25T19:45:38.774Z",
+      "gecontroleerdOp": "2026-12-25T19:45:38.774Z",
+      "bronTitel": "‘Heeft u misschien een schaar voor me?’ – Het politieke jaar in oneliners: Wormerland (2/3)",
+      "bronLengte": 5994,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
     },
     {
       "id": "0709fc2de6-v1",
@@ -553,7 +599,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-25T13:35:26.279Z",
-      "gecontroleerdOp": "2026-12-25T13:35:26.279Z",
+      "gecontroleerdOp": "2026-12-25T19:45:38.774Z",
       "bronTitel": "Bomen over boom: bij Rens komt er geen dennennaald meer in",
       "bronLengte": 5039,
       "checklist": {
@@ -569,7 +615,8 @@
         "inRegio": false
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "cf37c46afd-v1",
@@ -591,7 +638,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-25T13:35:26.279Z",
-      "gecontroleerdOp": "2026-12-25T13:35:26.279Z",
+      "gecontroleerdOp": "2026-12-25T19:45:38.774Z",
       "bronTitel": "Fakkels tegen discriminatie door Krommenie en Wormerveer 🎥 / 📸",
       "bronLengte": 1392,
       "checklist": {
@@ -607,7 +654,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "dfd08851b6-v1",
@@ -629,7 +677,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-25T13:35:26.279Z",
-      "gecontroleerdOp": "2026-12-25T13:35:26.279Z",
+      "gecontroleerdOp": "2026-12-25T19:45:38.774Z",
       "bronTitel": "2026 in 100 foto’s, deel 5: Michel Schermer",
       "bronLengte": 5998,
       "checklist": {
@@ -645,7 +693,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "97cced271f-v1",
@@ -667,7 +716,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-25T13:35:26.279Z",
-      "gecontroleerdOp": "2026-12-25T13:35:26.279Z",
+      "gecontroleerdOp": "2026-12-25T19:45:38.774Z",
       "bronTitel": "Water van de Zaam…",
       "bronLengte": 561,
       "checklist": {
@@ -683,7 +732,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "23eea78c61-v1",
@@ -705,7 +755,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-25T13:35:26.279Z",
-      "gecontroleerdOp": "2026-12-25T13:35:26.279Z",
+      "gecontroleerdOp": "2026-12-25T19:45:38.774Z",
       "bronTitel": "Feestdagen van toen #2: pas op met die kerstboom!",
       "bronLengte": 3367,
       "checklist": {
@@ -721,7 +771,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "4323496cac-v1",
@@ -743,7 +794,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-25T13:35:26.279Z",
-      "gecontroleerdOp": "2026-12-25T13:35:26.279Z",
+      "gecontroleerdOp": "2026-12-25T19:45:38.774Z",
       "bronTitel": "Kunstenaar Theo Blankestijn overleden",
       "bronLengte": 3370,
       "checklist": {
@@ -759,7 +810,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "76e9426388-v2",
@@ -820,7 +872,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-24T18:40:27.756Z",
-      "gecontroleerdOp": "2026-12-24T18:40:27.756Z",
+      "gecontroleerdOp": "2026-12-25T19:45:38.774Z",
       "bronTitel": "Van aanvraag tot show: zo houden we vuurwerkshows veilig",
       "bronLengte": 3086,
       "checklist": {
@@ -858,7 +910,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-25T13:35:26.279Z",
-      "gecontroleerdOp": "2026-12-25T13:35:26.279Z",
+      "gecontroleerdOp": "2026-12-25T19:45:38.774Z",
       "bronTitel": "Decemberhuisjes kijken #6: de Grinch in de Belgischestraat",
       "bronLengte": 879,
       "checklist": {
@@ -874,7 +926,8 @@
         "inRegio": false
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "44bb4515da-v1",
@@ -896,7 +949,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-24T18:40:27.756Z",
-      "gecontroleerdOp": "2026-12-24T18:40:27.756Z",
+      "gecontroleerdOp": "2026-12-25T19:45:38.774Z",
       "bronTitel": "Melding graven bodem - Nabij Hyacintstraat 42 Koog aan de Zaan , 7 meter richting noorden",
       "bronLengte": 434,
       "checklist": {
@@ -937,7 +990,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-24T18:40:27.756Z",
-      "gecontroleerdOp": "2026-12-24T18:40:27.756Z",
+      "gecontroleerdOp": "2026-12-25T19:45:38.774Z",
       "bronTitel": "Melding toepassen grond en baggerspecie - Nabij Marslaan 37 Krommenie , 17 meter richting zuiden",
       "bronLengte": 470,
       "checklist": {
@@ -975,7 +1028,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-24T18:40:27.756Z",
-      "gecontroleerdOp": "2026-12-24T18:40:27.756Z",
+      "gecontroleerdOp": "2026-12-25T19:45:38.774Z",
       "bronTitel": "Beleid Toezicht & handhaving Kinderopvang gemeente Zaanstad 2027",
       "bronLengte": 5997,
       "checklist": {
@@ -1013,7 +1066,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-24T18:40:27.756Z",
-      "gecontroleerdOp": "2026-12-24T18:40:27.756Z",
+      "gecontroleerdOp": "2026-12-25T19:45:38.774Z",
       "bronTitel": "Melding saneren bodem - Nabij Hyacintstraat 42 Koog aan de Zaan , 7 meter richting noorden",
       "bronLengte": 435,
       "checklist": {
@@ -1054,7 +1107,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-24T18:40:27.756Z",
-      "gecontroleerdOp": "2026-12-24T18:40:27.756Z",
+      "gecontroleerdOp": "2026-12-25T19:45:38.774Z",
       "bronTitel": "Melding saneren bodem - Dorpsstraat 476 1566BV Assendelft",
       "bronLengte": 421,
       "checklist": {
@@ -1092,7 +1145,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-24T18:40:27.756Z",
-      "gecontroleerdOp": "2026-12-24T18:40:27.756Z",
+      "gecontroleerdOp": "2026-12-25T19:45:38.774Z",
       "bronTitel": "Melding toepassen grond en baggerspecie - Nabij Provincialeweg Zaandam-Castricum 3 Wormerveer , 28 meter richting zuidoosten",
       "bronLengte": 448,
       "checklist": {
@@ -1130,7 +1183,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-24T18:40:27.756Z",
-      "gecontroleerdOp": "2026-12-25T13:35:26.279Z",
+      "gecontroleerdOp": "2026-12-25T19:45:38.774Z",
       "bronTitel": "Stationsstraat op de schop: dit verandert er voor fietsers en automobilisten – update",
       "bronLengte": 2438,
       "checklist": {
@@ -1169,7 +1222,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-24T18:40:27.756Z",
-      "gecontroleerdOp": "2026-12-25T13:35:26.279Z",
+      "gecontroleerdOp": "2026-12-25T19:45:38.774Z",
       "bronTitel": "Brand in meterkast, woningen tijdelijk zonder stroom (Wormerveer)",
       "bronLengte": 1257,
       "checklist": {
@@ -1208,7 +1261,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-24T18:40:27.756Z",
-      "gecontroleerdOp": "2026-12-25T13:35:26.279Z",
+      "gecontroleerdOp": "2026-12-25T19:45:38.774Z",
       "bronTitel": "Kapper dicht door drugs",
       "bronLengte": 819,
       "checklist": {
@@ -12368,47 +12421,6 @@
       "checklistBron": "ai",
       "analyse": true,
       "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "4fd8cd4526-v1",
-      "groepId": "4fd8cd4526",
-      "versie": 1,
-      "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Commissaris_van_de_Koning_bezoekt_Bloemendaal",
-      "kop": "Commissaris van de Koning Arthur van Dijk bezoekt Bloemendaal",
-      "tekst": null,
-      "rubriek": "GEM",
-      "tagBron": "ai",
-      "herkomst": "officieel",
-      "prio": 4,
-      "tijd": "2026-12-11T16:20:06.000Z",
-      "heeftTijd": true,
-      "woorden": 525,
-      "afgekapt": false,
-      "bronId": "nh-actueel",
-      "bronNaam": "Provincie Noord-Holland — Actueel",
-      "ai": true,
-      "controle": "cijfers-ok",
-      "eerstGezienOp": "2026-12-12T04:08:07.762Z",
-      "gecontroleerdOp": "2026-12-12T20:40:05.106Z",
-      "bronTitel": "Commissaris van de Koning bezoekt Bloemendaal",
-      "bronLengte": 3507,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": false
-      },
-      "checklistBron": "ai",
-      "persType": {
-        "soort": "overig"
-      },
       "tagVersie": 2
     }
   ]
