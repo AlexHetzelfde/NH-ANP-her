@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-26T12:52:34.344Z",
+  "gegenereerdOp": "2026-12-26T18:00:34.617Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -504,6 +504,158 @@
   ],
   "berichten": [
     {
+      "id": "d0b2021e54-v1",
+      "groepId": "d0b2021e54",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/twaalf-jaar-cel-voor-doodslag-ana-maria-in-zaandam/",
+      "kop": "Twaalf jaar cel voor doodslag Ana Maria in Zaandam",
+      "tekst": null,
+      "rubriek": "REC",
+      "tagBron": "trefwoord",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-25T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 966,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-26T18:00:34.617Z",
+      "gecontroleerdOp": "2026-12-26T18:00:34.617Z",
+      "bronTitel": "Twaalf jaar cel voor doodslag Ana Maria in Zaandam",
+      "bronLengte": 5868,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": true,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": 120000,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
+    {
+      "id": "7c4fef402c-v1",
+      "groepId": "7c4fef402c",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/snoep-voor-het-oog-blik-vol-vragen-%f0%9f%93%b8/",
+      "kop": "Snoep voor het oog: blik vol vragen 📸",
+      "tekst": null,
+      "rubriek": "ALG",
+      "tagBron": "geen",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-25T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 145,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-26T18:00:34.617Z",
+      "gecontroleerdOp": "2026-12-26T18:00:34.617Z",
+      "bronTitel": "Snoep voor het oog: blik vol vragen 📸",
+      "bronLengte": 805,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
+    {
+      "id": "22614253d2-v1",
+      "groepId": "22614253d2",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/zaanse-olifantenpaadjes-xxxviii-de-belt/",
+      "kop": "Zaanse Olifantenpaadjes XXXVIII: De Belt",
+      "tekst": null,
+      "rubriek": "ALG",
+      "tagBron": "geen",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-25T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 249,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-26T18:00:34.617Z",
+      "gecontroleerdOp": "2026-12-26T18:00:34.617Z",
+      "bronTitel": "Zaanse Olifantenpaadjes XXXVIII: De Belt",
+      "bronLengte": 1606,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": false
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
+    {
+      "id": "27da2e8249-v1",
+      "groepId": "27da2e8249",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/van-boterzacht-tot-overbodige-moties-het-politieke-jaar-in-oneliners-oostzaan-3-3/",
+      "kop": "Van ‘boterzacht’ tot ‘overbodige moties’ – Het politieke jaar in oneliners: Oostzaan (3/3)",
+      "tekst": null,
+      "rubriek": "ALG",
+      "tagBron": "geen",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-25T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 967,
+      "afgekapt": true,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-26T18:00:34.617Z",
+      "gecontroleerdOp": "2026-12-26T18:00:34.617Z",
+      "bronTitel": "Van ‘boterzacht’ tot ‘overbodige moties’ – Het politieke jaar in oneliners: Oostzaan (3/3)",
+      "bronLengte": 5998,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": true,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": 41,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
+    {
       "id": "b15d0d4dfe-v1",
       "groepId": "b15d0d4dfe",
       "versie": 1,
@@ -523,7 +675,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-26T12:52:34.344Z",
-      "gecontroleerdOp": "2026-12-26T12:52:34.344Z",
+      "gecontroleerdOp": "2026-12-26T18:00:34.617Z",
       "bronTitel": "Groetjes uit de Villa – deel 7 – De WKR (winterkouderegeling)",
       "bronLengte": 5774,
       "checklist": {
@@ -539,7 +691,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "de23d0bf7e-v1",
@@ -561,7 +714,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-26T12:52:34.344Z",
-      "gecontroleerdOp": "2026-12-26T12:52:34.344Z",
+      "gecontroleerdOp": "2026-12-26T18:00:34.617Z",
       "bronTitel": "2026 in 100 foto’s, deel 6: Sely Friday",
       "bronLengte": 1329,
       "checklist": {
@@ -577,7 +730,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "3512c728cd-v1",
@@ -599,7 +753,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-26T12:52:34.344Z",
-      "gecontroleerdOp": "2026-12-26T12:52:34.344Z",
+      "gecontroleerdOp": "2026-12-26T18:00:34.617Z",
       "bronTitel": "Trefplein ’t Kalf terug in de schijnwerpers",
       "bronLengte": 1827,
       "checklist": {
@@ -615,7 +769,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "d4c5e043f0-v1",
@@ -637,7 +792,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-26T12:52:34.344Z",
-      "gecontroleerdOp": "2026-12-26T12:52:34.344Z",
+      "gecontroleerdOp": "2026-12-26T18:00:34.617Z",
       "bronTitel": "Feestdagen van toen #3: het drama van Kerstmis in Wormer",
       "bronLengte": 5198,
       "checklist": {
@@ -653,7 +808,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "4f4dd546da-v1",
@@ -675,7 +831,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-26T12:52:34.344Z",
-      "gecontroleerdOp": "2026-12-26T12:52:34.344Z",
+      "gecontroleerdOp": "2026-12-26T18:00:34.617Z",
       "bronTitel": "Waarheen: Celtic Steps, Nicolas van Poucke, kerstbingo 🎙",
       "bronLengte": 1076,
       "checklist": {
@@ -691,7 +847,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "50cc6c1c03-v1",
@@ -713,7 +870,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-26T12:52:34.344Z",
-      "gecontroleerdOp": "2026-12-26T12:52:34.344Z",
+      "gecontroleerdOp": "2026-12-26T18:00:34.617Z",
       "bronTitel": "Decemberhuisjes kijken #7: Kerstmannen in overvloed in Westzaan",
       "bronLengte": 928,
       "checklist": {
@@ -729,7 +886,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "d8e674b780-v1",
@@ -751,7 +909,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-25T19:45:38.774Z",
-      "gecontroleerdOp": "2026-12-26T12:52:34.344Z",
+      "gecontroleerdOp": "2026-12-26T18:00:34.617Z",
       "bronTitel": "Lichtjestocht in Zaandam, voor ‘vrede en gelijkwaardigheid’",
       "bronLengte": 1374,
       "checklist": {
@@ -790,7 +948,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-25T19:45:38.774Z",
-      "gecontroleerdOp": "2026-12-26T12:52:34.344Z",
+      "gecontroleerdOp": "2026-12-26T18:00:34.617Z",
       "bronTitel": "‘Heeft u misschien een schaar voor me?’ – Het politieke jaar in oneliners: Wormerland (2/3)",
       "bronLengte": 5994,
       "checklist": {
@@ -8268,7 +8426,6 @@
       ],
       "agendapuntenBron": "ai",
       "agendaIds": [
-        "5217e50dc0",
         "a3e0500a45"
       ],
       "tagVersie": 2
